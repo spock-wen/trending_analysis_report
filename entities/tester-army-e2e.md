@@ -37,7 +37,7 @@ Next generation e2e testing framework for web and mobile apps.
 
 ## 相关项目
 
-[[conardli-garden-skills]] [[hkuds-cli-anything]] [[toeverything-affine]] [[nvidia-auto-ontology]] [[cursor-plugins]]
+[[toeverything-affine]] [[google-labs-code-stitch-skills]] [[sveltejs-svelte]] [[cathrynlavery-diagram-design]] [[hkuds-cli-anything]]
 
 **所属领域**: [[web]] [[image-gen]]
 

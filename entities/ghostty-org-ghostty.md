@@ -34,7 +34,7 @@ language: "Zig"
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[obra-superpowers]] [[ashhart-tensorfold]] [[zhouxiaoka-autoclip]] [[google-labs-code-stitch-skills]]
+[[lightpanda-io-browser]] [[google-labs-code-stitch-skills]] [[zhouxiaoka-autoclip]] [[hkuds-cli-anything]] [[ashhart-tensorfold]]
 
 **所属领域**: [[cli]]
 

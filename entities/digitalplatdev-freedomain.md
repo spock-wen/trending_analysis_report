@@ -37,7 +37,7 @@ DigitalPlat FreeDomain: Free Domain For Everyone
 
 ## 相关项目
 
-[[sveltejs-svelte]] [[hkuds-cli-anything]] [[obra-superpowers]] [[alchaincyf-huashu-design]] [[mvanhorn-last30days-skill]]
+[[ripienaar-free-for-dev]] [[alchaincyf-huashu-design]] [[sveltejs-svelte]] [[cathrynlavery-diagram-design]] [[hkuds-cli-anything]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

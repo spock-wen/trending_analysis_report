@@ -35,7 +35,7 @@ No description
 
 ## 相关项目
 
-[[conardli-garden-skills]] [[nvidia-auto-ontology]] [[nvidia-skillevaluator]] [[ntdevlabs-tiny11builder]] [[k1tbyte-wand-enhancer]]
+[[ntdevlabs-tiny11builder]] [[k1tbyte-wand-enhancer]] [[conardli-garden-skills]] [[sonarr-sonarr]] [[nvidia-skillevaluator]]
 
 **所属领域**: [[image-gen]]
 

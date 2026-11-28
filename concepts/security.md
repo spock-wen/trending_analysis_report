@@ -1,7 +1,7 @@
 ---
 title: "security"
 created: 2026-05-26
-updated: 2026-11-28
+updated: 2026-11-29
 type: concept
 tags: [security]
 confidence: medium

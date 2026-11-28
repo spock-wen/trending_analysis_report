@@ -35,7 +35,7 @@ Open source, privacy-first web analytics. Lightweight, cookie-free Google Analyt
 
 ## 相关项目
 
-[[martin-olivier-airgorah]] [[hkuds-cli-anything]] [[toeverything-affine]] [[appwrite-appwrite]] [[teslamate-org-teslamate]]
+[[toeverything-affine]] [[teslamate-org-teslamate]] [[appwrite-appwrite]] [[sveltejs-svelte]] [[cathrynlavery-diagram-design]]
 
 **所属领域**: [[web]] [[data]] [[security]]
 

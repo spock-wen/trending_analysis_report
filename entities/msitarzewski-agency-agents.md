@@ -38,7 +38,7 @@ A complete AI agency at your fingertips - From frontend wizards to Reddit commun
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[obra-superpowers]] [[mattpocock-skills]] [[mjmirza-app-store-compliance]] [[zhouxiaoka-autoclip]]
+[[google-labs-code-stitch-skills]] [[mattpocock-skills]] [[sveltejs-svelte]] [[cathrynlavery-diagram-design]] [[zhouxiaoka-autoclip]]
 
 **所属领域**: [[ai-agent]] [[web]] [[cli]]
 

@@ -38,7 +38,7 @@ Graph-Native Infrastructure for Context and Accountable AI Systems
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[jingyaogong-minimind]] [[obra-superpowers]] [[openvinotoolkit-openvino]] [[zhouxiaoka-autoclip]]
+[[elementalsouls-claude-bughunter]] [[zhouxiaoka-autoclip]] [[hkuds-cli-anything]] [[openvinotoolkit-openvino]] [[tracer-cloud-opensre]]
 
 **所属领域**: [[ai-agent]] [[devops]]
 

@@ -37,7 +37,7 @@ Fast, easy and reliable testing for anything that runs in a browser.
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[toeverything-affine]] [[cursor-plugins]] [[mvanhorn-last30days-skill]] [[firecrawl-firecrawl]]
+[[toeverything-affine]] [[google-labs-code-stitch-skills]] [[sveltejs-svelte]] [[cathrynlavery-diagram-design]] [[hkuds-cli-anything]]
 
 **所属领域**: [[web]]
 

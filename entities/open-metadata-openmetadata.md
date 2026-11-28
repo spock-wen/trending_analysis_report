@@ -34,7 +34,7 @@ OpenMetadata is a unified metadata platform for data discovery, data observabili
 
 ## 相关项目
 
-[[toeverything-affine]] [[openvinotoolkit-openvino]] [[appwrite-appwrite]] [[mjmirza-app-store-compliance]] [[cursor-plugins]]
+[[toeverything-affine]] [[elementalsouls-claude-bughunter]] [[google-labs-code-stitch-skills]] [[appwrite-appwrite]] [[mjmirza-app-store-compliance]]
 
 **所属领域**: [[data]] [[devops]]
 

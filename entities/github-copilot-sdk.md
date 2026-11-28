@@ -38,7 +38,7 @@ Multi-platform SDK for integrating GitHub Copilot Agent into apps and services
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[obra-superpowers]] [[thealgorithms-java]] [[floci-io-floci]] [[nationalsecurityagency-ghidra]]
+[[yuliskov-smarttube]] [[floci-io-floci]] [[hkuds-cli-anything]] [[nationalsecurityagency-ghidra]] [[mvanhorn-last30days-skill]]
 
 **所属领域**: [[ai-agent]]
 

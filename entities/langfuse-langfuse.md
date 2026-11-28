@@ -34,7 +34,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[obra-superpowers]] [[toeverything-affine]] [[openvinotoolkit-openvino]] [[appwrite-appwrite]]
+[[toeverything-affine]] [[elementalsouls-claude-bughunter]] [[google-labs-code-stitch-skills]] [[appwrite-appwrite]] [[hkuds-cli-anything]]
 
 **所属领域**: [[ai-agent]] [[data]] [[devops]]
 

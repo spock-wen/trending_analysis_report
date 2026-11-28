@@ -34,7 +34,7 @@ Free, open-source Windows optimization tool for performance, privacy, and simpli
 
 ## 相关项目
 
-[[jiafeimiao-k-cat-discimagestudio]] [[martin-olivier-airgorah]] [[toeverything-affine]] [[mjmirza-app-store-compliance]] [[ntdevlabs-tiny11builder]]
+[[toeverything-affine]] [[ntdevlabs-tiny11builder]] [[k1tbyte-wand-enhancer]] [[mjmirza-app-store-compliance]] [[sonarr-sonarr]]
 
 **所属领域**: [[security]]
 

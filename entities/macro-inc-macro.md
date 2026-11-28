@@ -38,7 +38,7 @@ Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls,
 
 ## 相关项目
 
-[[martin-olivier-airgorah]] [[hkuds-cli-anything]] [[obra-superpowers]] [[block-buzz]] [[astral-sh-uv]]
+[[block-buzz]] [[hkuds-cli-anything]] [[astral-sh-uv]] [[vercel-labs-agent-browser]] [[martin-olivier-airgorah]]
 
 **所属领域**: [[ai-agent]]
 

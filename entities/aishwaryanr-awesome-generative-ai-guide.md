@@ -34,7 +34,7 @@ A one stop repository for generative AI research updates, interview resources, n
 
 ## 相关项目
 
-[[sveltejs-svelte]] [[hkuds-cli-anything]] [[paperclipai-paperclip]] [[obra-superpowers]] [[alchaincyf-huashu-design]]
+[[google-research-paper-orchestra]] [[ripienaar-free-for-dev]] [[alchaincyf-huashu-design]] [[paperclipai-paperclip]] [[sveltejs-svelte]]
 
 **所属领域**: [[ai-agent]] [[web]] [[science]]
 

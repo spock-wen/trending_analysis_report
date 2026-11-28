@@ -34,7 +34,7 @@ AI coding assistant skill (Claude Code, Codex, OpenCode, Cursor, Gemini CLI, and
 
 ## 相关项目
 
-[[conardli-garden-skills]] [[hkuds-cli-anything]] [[jingyaogong-minimind]] [[mvanhorn-last30days-skill]] [[google-research-paper-orchestra]]
+[[elementalsouls-claude-bughunter]] [[google-labs-code-stitch-skills]] [[conardli-garden-skills]] [[openvinotoolkit-openvino]] [[nvidia-skillevaluator]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]] [[devops]] [[image-gen]] [[science]]
 

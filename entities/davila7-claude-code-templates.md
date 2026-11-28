@@ -38,7 +38,7 @@ CLI tool for configuring and monitoring Claude Code
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[jingyaogong-minimind]] [[obra-superpowers]] [[openvinotoolkit-openvino]] [[zhouxiaoka-autoclip]]
+[[elementalsouls-claude-bughunter]] [[google-labs-code-stitch-skills]] [[zhouxiaoka-autoclip]] [[hkuds-cli-anything]] [[openvinotoolkit-openvino]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[devops]]
 

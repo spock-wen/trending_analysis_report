@@ -36,7 +36,7 @@ Suite of reference architectures for building GPU-accelerated vision agents and 
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[jingyaogong-minimind]] [[obra-superpowers]] [[appwrite-appwrite]] [[mjmirza-app-store-compliance]]
+[[appwrite-appwrite]] [[zhouxiaoka-autoclip]] [[hkuds-cli-anything]] [[mjmirza-app-store-compliance]] [[nvidia-skillevaluator]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

@@ -35,7 +35,7 @@ ONNX Runtime: cross-platform, high performance ML inferencing and training accel
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[obra-superpowers]] [[openvinotoolkit-openvino]] [[ggml-org-ggml]] [[ggml-org-llama.cpp]]
+[[ggml-org-ggml]] [[hkuds-cli-anything]] [[openvinotoolkit-openvino]] [[ggml-org-llama.cpp]] [[mvanhorn-last30days-skill]]
 
 **所属领域**: [[ai-agent]]
 

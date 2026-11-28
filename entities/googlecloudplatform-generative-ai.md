@@ -36,7 +36,7 @@ Sample code and notebooks for Generative AI on Google Cloud, with Gemini on Vert
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[obra-superpowers]] [[lyogavin-airllm]] [[xiaolai-the-craft-of-selfteaching]] [[mvanhorn-last30days-skill]]
+[[hkuds-cli-anything]] [[patchy631-ai-engineering-hub]] [[higgsfield-ai-higgsfield]] [[xiaolai-the-craft-of-selfteaching]] [[mvanhorn-last30days-skill]]
 
 **所属领域**: [[ai-agent]]
 

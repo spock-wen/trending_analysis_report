@@ -36,7 +36,7 @@ A coding agent for open models like Kimi K3
 
 ## 相关项目
 
-[[martin-olivier-airgorah]] [[hkuds-cli-anything]] [[obra-superpowers]] [[agricidaniel-claude-seo]] [[block-buzz]]
+[[block-buzz]] [[elementalsouls-claude-bughunter]] [[hkuds-cli-anything]] [[agricidaniel-claude-seo]] [[astral-sh-uv]]
 
 **所属领域**: [[ai-agent]] [[erp]]
 

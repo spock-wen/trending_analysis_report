@@ -38,7 +38,7 @@ The fastest browser for AI agents to run browser automation, built for sharing y
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[obra-superpowers]] [[jquery-jquery]] [[mvanhorn-last30days-skill]] [[firecrawl-firecrawl]]
+[[sveltejs-svelte]] [[cathrynlavery-diagram-design]] [[jquery-jquery]] [[hkuds-cli-anything]] [[deanchensj-jiangshan-map]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

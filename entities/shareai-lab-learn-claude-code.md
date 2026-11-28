@@ -37,7 +37,7 @@ Bash is all you need - A nano claude code–like 「agent harness」, built from
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[obra-superpowers]] [[toeverything-affine]] [[thu-maic-openmaic]] [[cursor-plugins]]
+[[toeverything-affine]] [[thu-maic-openmaic]] [[google-labs-code-stitch-skills]] [[ggml-org-ggml]] [[hkuds-cli-anything]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

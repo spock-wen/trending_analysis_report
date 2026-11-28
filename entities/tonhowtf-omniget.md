@@ -35,7 +35,7 @@ Download Udemy and Hotmart courses, YouTube videos, music and books — 1,800+ s
 
 ## 相关项目
 
-[[martin-olivier-airgorah]] [[hkuds-cli-anything]] [[obra-superpowers]] [[microsoft-vibevoice]] [[thu-maic-openmaic]]
+[[block-buzz]] [[thu-maic-openmaic]] [[google-labs-code-stitch-skills]] [[ggml-org-ggml]] [[microsoft-vibevoice]]
 
 **所属领域**: [[cli]] [[education]] [[audio]]
 

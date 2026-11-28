@@ -34,7 +34,7 @@ language: "Kotlin"
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[android-skills]] [[bannedbook-fanqiang]] [[mahlernim-google-timeline-visualizer]] [[mvanhorn-last30days-skill]]
+[[sveltejs-svelte]] [[cathrynlavery-diagram-design]] [[mahlernim-google-timeline-visualizer]] [[hkuds-cli-anything]] [[embabel-embabel-agent]]
 
 **所属领域**: [[web]]
 

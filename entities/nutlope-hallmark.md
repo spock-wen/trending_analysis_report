@@ -38,7 +38,7 @@ Anti-AI-slop design skill for Claude Code, Cursor, and Codex.
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[obra-superpowers]] [[diolinux-photogimp]] [[mvanhorn-last30days-skill]] [[firecrawl-firecrawl]]
+[[sveltejs-svelte]] [[cathrynlavery-diagram-design]] [[diolinux-photogimp]] [[hkuds-cli-anything]] [[mvanhorn-last30days-skill]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

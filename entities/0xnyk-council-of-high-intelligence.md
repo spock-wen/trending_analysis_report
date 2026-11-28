@@ -35,7 +35,7 @@ language: "Shell"
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[obra-superpowers]] [[mattpocock-skills]] [[mjmirza-app-store-compliance]] [[zhouxiaoka-autoclip]]
+[[google-labs-code-stitch-skills]] [[mattpocock-skills]] [[zhouxiaoka-autoclip]] [[hkuds-cli-anything]] [[mjmirza-app-store-compliance]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

@@ -35,7 +35,7 @@ The Prometheus monitoring system and time series database.
 
 ## 相关项目
 
-[[getarcaneapp-arcane]] [[openvinotoolkit-openvino]] [[appwrite-appwrite]] [[mjmirza-app-store-compliance]] [[tencent-loopforge]]
+[[elementalsouls-claude-bughunter]] [[appwrite-appwrite]] [[juliusbrussee-caveman]] [[alibaba-open-code-review]] [[tencent-loopforge]]
 
 **所属领域**: [[data]] [[devops]]
 

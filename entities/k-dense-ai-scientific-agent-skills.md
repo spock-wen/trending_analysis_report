@@ -38,7 +38,7 @@ Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science,
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[jingyaogong-minimind]] [[obra-superpowers]] [[paperclipai-paperclip]] [[appwrite-appwrite]]
+[[google-research-paper-orchestra]] [[appwrite-appwrite]] [[paperclipai-paperclip]] [[zhouxiaoka-autoclip]] [[hkuds-cli-anything]]
 
 **所属领域**: [[ai-agent]] [[data]] [[science]]
 

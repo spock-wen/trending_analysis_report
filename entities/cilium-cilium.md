@@ -34,7 +34,7 @@ eBPF-based Networking, Security, and Observability
 
 ## 相关项目
 
-[[martin-olivier-airgorah]] [[getarcaneapp-arcane]] [[toeverything-affine]] [[openvinotoolkit-openvino]] [[mjmirza-app-store-compliance]]
+[[toeverything-affine]] [[elementalsouls-claude-bughunter]] [[juliusbrussee-caveman]] [[alibaba-open-code-review]] [[tencent-loopforge]]
 
 **所属领域**: [[devops]] [[security]]
 

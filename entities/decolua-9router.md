@@ -38,7 +38,7 @@ Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor, Cline, Copilot, An
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[obra-superpowers]] [[jquery-jquery]] [[zhouxiaoka-autoclip]] [[mvanhorn-last30days-skill]]
+[[google-labs-code-stitch-skills]] [[sveltejs-svelte]] [[zhouxiaoka-autoclip]] [[jquery-jquery]] [[hkuds-cli-anything]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

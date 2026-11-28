@@ -35,7 +35,7 @@ An Open Source Machine Learning Framework for Everyone
 
 ## 相关项目
 
-[[thu-maic-openmaic]] [[openvinotoolkit-openvino]] [[ggml-org-ggml]] [[ggml-org-llama.cpp]] [[michaelcade-90daysofdevops]]
+[[thu-maic-openmaic]] [[ggml-org-ggml]] [[michaelcade-90daysofdevops]] [[openvinotoolkit-openvino]] [[ggml-org-llama.cpp]]
 
 **所属领域**: [[education]]
 

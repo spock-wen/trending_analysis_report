@@ -35,7 +35,7 @@ A curated list of Artificial Intelligence (AI) courses, books, video lectures an
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[paperclipai-paperclip]] [[obra-superpowers]] [[thu-maic-openmaic]] [[ggml-org-ggml]]
+[[google-research-paper-orchestra]] [[thu-maic-openmaic]] [[ggml-org-ggml]] [[paperclipai-paperclip]] [[hkuds-cli-anything]]
 
 **所属领域**: [[ai-agent]] [[education]] [[science]]
 

@@ -36,7 +36,7 @@ Developer-first error tracking and performance monitoring
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[jingyaogong-minimind]] [[openvinotoolkit-openvino]] [[zhouxiaoka-autoclip]] [[mvanhorn-last30days-skill]]
+[[elementalsouls-claude-bughunter]] [[zhouxiaoka-autoclip]] [[hkuds-cli-anything]] [[openvinotoolkit-openvino]] [[tracer-cloud-opensre]]
 
 **所属领域**: [[devops]]
 

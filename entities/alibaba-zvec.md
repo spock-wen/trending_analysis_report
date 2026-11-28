@@ -37,7 +37,7 @@ A lightweight, lightning-fast, in-process vector database
 
 ## 相关项目
 
-[[openvinotoolkit-openvino]] [[appwrite-appwrite]] [[mjmirza-app-store-compliance]] [[ggml-org-ggml]] [[ggml-org-llama.cpp]]
+[[ggml-org-ggml]] [[appwrite-appwrite]] [[mjmirza-app-store-compliance]] [[openvinotoolkit-openvino]] [[nvidia-skillevaluator]]
 
 **所属领域**: [[data]]
 

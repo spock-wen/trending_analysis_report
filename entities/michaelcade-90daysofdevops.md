@@ -34,7 +34,7 @@ This repository started out as a learning in public project for myself and has n
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[obra-superpowers]] [[mattpocock-skills]] [[thu-maic-openmaic]] [[openvinotoolkit-openvino]]
+[[elementalsouls-claude-bughunter]] [[thu-maic-openmaic]] [[google-labs-code-stitch-skills]] [[mattpocock-skills]] [[ggml-org-ggml]]
 
 **所属领域**: [[cli]] [[devops]] [[education]]
 

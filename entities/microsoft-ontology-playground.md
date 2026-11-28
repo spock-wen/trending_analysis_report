@@ -35,7 +35,7 @@ Free, open-source web app for learning about ontologies and Microsoft Fabric IQ.
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[toeverything-affine]] [[thu-maic-openmaic]] [[cursor-plugins]] [[ggml-org-ggml]]
+[[toeverything-affine]] [[thu-maic-openmaic]] [[google-labs-code-stitch-skills]] [[ggml-org-ggml]] [[sveltejs-svelte]]
 
 **所属领域**: [[web]] [[education]]
 

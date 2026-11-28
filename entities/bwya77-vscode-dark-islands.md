@@ -34,7 +34,7 @@ VSCode theme based off the easemate IDE and Jetbrains islands theme
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[obra-superpowers]] [[zhaoxuya520-reverse-skill]] [[actions-runner-images]] [[zhouxiaoka-autoclip]]
+[[google-labs-code-stitch-skills]] [[zhaoxuya520-reverse-skill]] [[zhouxiaoka-autoclip]] [[hkuds-cli-anything]] [[actions-runner-images]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

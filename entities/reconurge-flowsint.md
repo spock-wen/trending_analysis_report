@@ -37,7 +37,7 @@ A modern platform for visual, flexible, and extensible graph-based investigation
 
 ## 相关项目
 
-[[martin-olivier-airgorah]] [[toeverything-affine]] [[mjmirza-app-store-compliance]] [[cursor-plugins]] [[firecrawl-firecrawl]]
+[[toeverything-affine]] [[google-labs-code-stitch-skills]] [[mjmirza-app-store-compliance]] [[martin-olivier-airgorah]] [[affaan-m-ecc]]
 
 **所属领域**: [[security]]
 

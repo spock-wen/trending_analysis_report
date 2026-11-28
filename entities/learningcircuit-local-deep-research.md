@@ -34,7 +34,7 @@ language: "Python"
 
 ## 相关项目
 
-[[martin-olivier-airgorah]] [[hkuds-cli-anything]] [[jingyaogong-minimind]] [[obra-superpowers]] [[toeverything-affine]]
+[[toeverything-affine]] [[google-research-paper-orchestra]] [[thu-maic-openmaic]] [[ggml-org-ggml]] [[paperclipai-paperclip]]
 
 **所属领域**: [[ai-agent]] [[security]] [[education]] [[science]]
 

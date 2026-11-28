@@ -37,7 +37,7 @@ A Claude Code plugin that shows what's happening - context usage, active tools, 
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[obra-superpowers]] [[microsoft-vibevoice]] [[jquery-jquery]] [[alishahryar1-free-claude-code]]
+[[sveltejs-svelte]] [[microsoft-vibevoice]] [[jquery-jquery]] [[hkuds-cli-anything]] [[alishahryar1-free-claude-code]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

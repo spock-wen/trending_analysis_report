@@ -34,7 +34,7 @@ language: "HTML"
 
 ## 相关项目
 
-[[sveltejs-svelte]] [[hkuds-cli-anything]] [[conardli-garden-skills]] [[nvidia-auto-ontology]] [[alchaincyf-huashu-design]]
+[[ripienaar-free-for-dev]] [[alchaincyf-huashu-design]] [[nvidia-auto-ontology]] [[sveltejs-svelte]] [[cathrynlavery-diagram-design]]
 
 **所属领域**: [[web]] [[image-gen]]
 

@@ -38,7 +38,7 @@ language: "Python"
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[jingyaogong-minimind]] [[paperclipai-paperclip]] [[appwrite-appwrite]] [[mjmirza-app-store-compliance]]
+[[google-research-paper-orchestra]] [[appwrite-appwrite]] [[paperclipai-paperclip]] [[zhouxiaoka-autoclip]] [[hkuds-cli-anything]]
 
 **所属领域**: [[data]] [[science]]
 

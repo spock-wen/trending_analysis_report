@@ -34,7 +34,7 @@ No description
 
 ## 相关项目
 
-[[mvanhorn-last30days-skill]] [[hkuds-cli-anything]] [[obra-superpowers]] [[firecrawl-firecrawl]]
+[[hkuds-cli-anything]] [[mvanhorn-last30days-skill]] [[obra-superpowers]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[ai-agent]]
 

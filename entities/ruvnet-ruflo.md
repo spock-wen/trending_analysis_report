@@ -38,7 +38,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[obra-superpowers]] [[toeverything-affine]] [[thu-maic-openmaic]] [[openvinotoolkit-openvino]]
+[[toeverything-affine]] [[elementalsouls-claude-bughunter]] [[thu-maic-openmaic]] [[google-labs-code-stitch-skills]] [[ggml-org-ggml]]
 
 **所属领域**: [[ai-agent]] [[devops]] [[education]]
 

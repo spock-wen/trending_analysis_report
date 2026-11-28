@@ -36,7 +36,7 @@ language: "JavaScript"
 
 ## 相关项目
 
-[[thu-maic-openmaic]] [[appwrite-appwrite]] [[mjmirza-app-store-compliance]] [[jquery-jquery]] [[ggml-org-ggml]]
+[[thu-maic-openmaic]] [[appwrite-appwrite]] [[sveltejs-svelte]] [[ggml-org-ggml]] [[jquery-jquery]]
 
 **所属领域**: [[data]] [[education]]
 

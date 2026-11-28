@@ -34,5 +34,5 @@ language: "JavaScript"
 
 ## 相关项目
 
-[[deanchensj-jiangshan-map]] [[affaan-m-ecc]] [[jquery-jquery]] [[sveltejs-svelte]]
+[[jquery-jquery]] [[deanchensj-jiangshan-map]] [[affaan-m-ecc]] [[sveltejs-svelte]]
 

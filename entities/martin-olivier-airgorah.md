@@ -34,7 +34,7 @@ A WiFi security auditing software
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[obra-superpowers]] [[toeverything-affine]] [[block-buzz]] [[astral-sh-uv]]
+[[block-buzz]] [[toeverything-affine]] [[hkuds-cli-anything]] [[mjmirza-app-store-compliance]] [[astral-sh-uv]]
 
 **所属领域**: [[ai-agent]] [[security]]
 

@@ -34,5 +34,5 @@ TypeScript-to-Native Compiler
 
 ## 相关项目
 
-[[toeverything-affine]] [[firecrawl-firecrawl]] [[cursor-plugins]] [[google-labs-code-stitch-skills]]
+[[toeverything-affine]] [[google-labs-code-stitch-skills]] [[cursor-plugins]] [[firecrawl-firecrawl]]
 

@@ -35,7 +35,7 @@ Fullstack app framework for web, desktop, and mobile.
 
 ## 相关项目
 
-[[martin-olivier-airgorah]] [[hkuds-cli-anything]] [[cathrynlavery-diagram-design]] [[block-buzz]] [[astral-sh-uv]]
+[[block-buzz]] [[sveltejs-svelte]] [[cathrynlavery-diagram-design]] [[hkuds-cli-anything]] [[astral-sh-uv]]
 
 **所属领域**: [[web]]
 

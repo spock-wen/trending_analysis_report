@@ -38,7 +38,7 @@ A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devo
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[openvinotoolkit-openvino]] [[alchaincyf-huashu-design]] [[mvanhorn-last30days-skill]] [[firecrawl-firecrawl]]
+[[elementalsouls-claude-bughunter]] [[alchaincyf-huashu-design]] [[sveltejs-svelte]] [[cathrynlavery-diagram-design]] [[hkuds-cli-anything]]
 
 **所属领域**: [[web]] [[devops]]
 

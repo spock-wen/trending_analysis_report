@@ -34,7 +34,7 @@ language: "HTML"
 
 ## 相关项目
 
-[[sveltejs-svelte]] [[hkuds-cli-anything]] [[thu-maic-openmaic]] [[alchaincyf-huashu-design]] [[ggml-org-ggml]]
+[[ripienaar-free-for-dev]] [[alchaincyf-huashu-design]] [[ggml-org-ggml]] [[sveltejs-svelte]] [[cathrynlavery-diagram-design]]
 
 **所属领域**: [[web]] [[education]]
 

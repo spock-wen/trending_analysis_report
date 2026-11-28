@@ -34,7 +34,7 @@ language: "Python"
 
 ## 相关项目
 
-[[conardli-garden-skills]] [[hkuds-cli-anything]] [[jingyaogong-minimind]] [[nvidia-auto-ontology]] [[zhouxiaoka-autoclip]]
+[[zhouxiaoka-autoclip]] [[hkuds-cli-anything]] [[conardli-garden-skills]] [[nvidia-skillevaluator]] [[mvanhorn-last30days-skill]]
 
 **所属领域**: [[image-gen]]
 

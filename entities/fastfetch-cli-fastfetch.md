@@ -35,7 +35,7 @@ A maintained, feature-rich and performance oriented, neofetch like system inform
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[obra-superpowers]] [[nginx-nginx]] [[mpv-player-mpv]] [[zhouxiaoka-autoclip]]
+[[google-labs-code-stitch-skills]] [[zhouxiaoka-autoclip]] [[hkuds-cli-anything]] [[mpv-player-mpv]] [[nginx-nginx]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

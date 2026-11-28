@@ -36,7 +36,7 @@ Become a cracked AI/ML Research Engineer
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[paperclipai-paperclip]] [[obra-superpowers]] [[toeverything-affine]] [[cursor-plugins]]
+[[toeverything-affine]] [[google-research-paper-orchestra]] [[google-labs-code-stitch-skills]] [[paperclipai-paperclip]] [[hkuds-cli-anything]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

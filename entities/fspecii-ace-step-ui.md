@@ -35,7 +35,7 @@ language: "JavaScript"
 
 ## 相关项目
 
-[[conardli-garden-skills]] [[hkuds-cli-anything]] [[obra-superpowers]] [[microsoft-vibevoice]] [[nvidia-auto-ontology]]
+[[sveltejs-svelte]] [[microsoft-vibevoice]] [[jquery-jquery]] [[hkuds-cli-anything]] [[alishahryar1-free-claude-code]]
 
 **所属领域**: [[ai-agent]] [[image-gen]] [[audio]]
 

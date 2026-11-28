@@ -34,7 +34,7 @@ Free, open-source Sidecar/Duet alternative — use your iPhone or iPad as a true
 
 ## 相关项目
 
-[[openvinotoolkit-openvino]] [[vorssaint-vorssaint-utils]] [[abue-ammar-tinycast]] [[firecrawl-firecrawl]] [[elementalsouls-claude-bughunter]]
+[[elementalsouls-claude-bughunter]] [[vorssaint-vorssaint-utils]] [[openvinotoolkit-openvino]] [[tracer-cloud-opensre]] [[abue-ammar-tinycast]]
 
 **所属领域**: [[devops]]
 

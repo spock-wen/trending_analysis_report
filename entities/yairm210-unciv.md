@@ -34,7 +34,7 @@ Open-source Android/Desktop remake of Civ V
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[obra-superpowers]] [[android-skills]] [[bannedbook-fanqiang]] [[mahlernim-google-timeline-visualizer]]
+[[mahlernim-google-timeline-visualizer]] [[embabel-embabel-agent]] [[hkuds-cli-anything]] [[android-skills]] [[bannedbook-fanqiang]]
 
 **所属领域**: [[ai-agent]]
 

@@ -35,7 +35,7 @@ language: "Java"
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[obra-superpowers]] [[appwrite-appwrite]] [[mjmirza-app-store-compliance]] [[thealgorithms-java]]
+[[yuliskov-smarttube]] [[google-labs-code-stitch-skills]] [[appwrite-appwrite]] [[zhouxiaoka-autoclip]] [[floci-io-floci]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]]
 

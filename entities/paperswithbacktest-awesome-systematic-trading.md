@@ -38,7 +38,7 @@ A curated list of awesome libraries, packages, strategies, books, blogs, tutoria
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[jingyaogong-minimind]] [[paperclipai-paperclip]] [[thu-maic-openmaic]] [[ggml-org-ggml]]
+[[google-research-paper-orchestra]] [[thu-maic-openmaic]] [[ggml-org-ggml]] [[paperclipai-paperclip]] [[zhouxiaoka-autoclip]]
 
 **所属领域**: [[education]] [[science]]
 

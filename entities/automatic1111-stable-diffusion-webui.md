@@ -34,7 +34,7 @@ Stable Diffusion web UI
 
 ## 相关项目
 
-[[conardli-garden-skills]] [[hkuds-cli-anything]] [[jingyaogong-minimind]] [[nvidia-auto-ontology]] [[zhouxiaoka-autoclip]]
+[[sveltejs-svelte]] [[zhouxiaoka-autoclip]] [[cathrynlavery-diagram-design]] [[hkuds-cli-anything]] [[conardli-garden-skills]]
 
 **所属领域**: [[web]] [[image-gen]]
 

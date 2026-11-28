@@ -38,7 +38,7 @@ Your Personal AI super intelligence. A brain that builds a local-first memory of
 
 ## 相关项目
 
-[[martin-olivier-airgorah]] [[hkuds-cli-anything]] [[paperclipai-paperclip]] [[obra-superpowers]] [[block-buzz]]
+[[block-buzz]] [[google-research-paper-orchestra]] [[paperclipai-paperclip]] [[hkuds-cli-anything]] [[astral-sh-uv]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

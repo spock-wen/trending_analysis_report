@@ -36,7 +36,7 @@ Truly independent web browser
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[openvinotoolkit-openvino]] [[ggml-org-ggml]] [[ggml-org-llama.cpp]] [[mvanhorn-last30days-skill]]
+[[ggml-org-ggml]] [[sveltejs-svelte]] [[cathrynlavery-diagram-design]] [[hkuds-cli-anything]] [[openvinotoolkit-openvino]]
 
 **所属领域**: [[web]]
 

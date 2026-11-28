@@ -34,7 +34,7 @@ GitHub Actions runner images
 
 ## 相关项目
 
-[[conardli-garden-skills]] [[hkuds-cli-anything]] [[obra-superpowers]] [[nvidia-auto-ontology]] [[zhaoxuya520-reverse-skill]]
+[[google-labs-code-stitch-skills]] [[zhaoxuya520-reverse-skill]] [[zhouxiaoka-autoclip]] [[bwya77-vscode-dark-islands]] [[hkuds-cli-anything]]
 
 **所属领域**: [[cli]] [[image-gen]]
 

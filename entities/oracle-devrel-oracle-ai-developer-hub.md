@@ -34,7 +34,7 @@ Technical resources for AI developers to build applications, agents, and systems
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[obra-superpowers]] [[appwrite-appwrite]] [[lyogavin-airllm]] [[xiaolai-the-craft-of-selfteaching]]
+[[appwrite-appwrite]] [[hkuds-cli-anything]] [[mjmirza-app-store-compliance]] [[patchy631-ai-engineering-hub]] [[higgsfield-ai-higgsfield]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

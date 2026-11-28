@@ -38,7 +38,7 @@ Fastest and only macOS Dictation app with on-device STT and custom trained AI en
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[obra-superpowers]] [[cathrynlavery-diagram-design]] [[microsoft-vibevoice]] [[vorssaint-vorssaint-utils]]
+[[vorssaint-vorssaint-utils]] [[sveltejs-svelte]] [[cathrynlavery-diagram-design]] [[microsoft-vibevoice]] [[alishahryar1-free-claude-code]]
 
 **所属领域**: [[ai-agent]] [[web]] [[audio]]
 

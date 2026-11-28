@@ -38,7 +38,7 @@ A spy satellite simulator in your browser, except the data is real. Live open so
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[appwrite-appwrite]] [[mjmirza-app-store-compliance]] [[jquery-jquery]] [[mvanhorn-last30days-skill]]
+[[appwrite-appwrite]] [[sveltejs-svelte]] [[cathrynlavery-diagram-design]] [[jquery-jquery]] [[hkuds-cli-anything]]
 
 **所属领域**: [[web]] [[data]]
 

@@ -1,7 +1,7 @@
 ---
 title: "ai-agent"
 created: 2026-05-20
-updated: 2026-11-28
+updated: 2026-11-29
 type: concept
 tags: [ai-agent]
 confidence: medium

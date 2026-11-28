@@ -34,7 +34,7 @@ An advanced Web Panel • Built for SagerNet/Sing-Box
 
 ## 相关项目
 
-[[getarcaneapp-arcane]] [[hkuds-cli-anything]] [[tencent-loopforge]] [[alibaba-open-code-review]] [[mvanhorn-last30days-skill]]
+[[sveltejs-svelte]] [[cathrynlavery-diagram-design]] [[juliusbrussee-caveman]] [[alibaba-open-code-review]] [[hkuds-cli-anything]]
 
 **所属领域**: [[web]]
 

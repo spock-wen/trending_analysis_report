@@ -34,7 +34,7 @@ Declarative Continuous Deployment for Kubernetes
 
 ## 相关项目
 
-[[getarcaneapp-arcane]] [[openvinotoolkit-openvino]] [[tencent-loopforge]] [[alibaba-open-code-review]] [[firecrawl-firecrawl]]
+[[elementalsouls-claude-bughunter]] [[juliusbrussee-caveman]] [[alibaba-open-code-review]] [[tencent-loopforge]] [[getarcaneapp-arcane]]
 
 **所属领域**: [[devops]]
 

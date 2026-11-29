@@ -37,7 +37,7 @@ Agent for collecting, processing, aggregating, and writing metrics, logs, and ot
 
 ## 相关项目
 
-[[appwrite-appwrite]] [[juliusbrussee-caveman]] [[alibaba-open-code-review]] [[hkuds-cli-anything]] [[tencent-loopforge]]
+[[mjmirza-app-store-compliance]] [[appwrite-appwrite]] [[getarcaneapp-arcane]] [[firecrawl-firecrawl]] [[alibaba-open-code-review]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

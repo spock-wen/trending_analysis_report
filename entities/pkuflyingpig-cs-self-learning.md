@@ -34,7 +34,7 @@ language: "HTML"
 
 ## 相关项目
 
-[[ripienaar-free-for-dev]] [[alchaincyf-huashu-design]] [[ggml-org-ggml]] [[sveltejs-svelte]] [[cathrynlavery-diagram-design]]
+[[patchy631-ai-engineering-hub]] [[thu-maic-openmaic]] [[michaelcade-90daysofdevops]] [[alchaincyf-huashu-design]] [[ripienaar-free-for-dev]]
 
 **所属领域**: [[web]] [[education]]
 

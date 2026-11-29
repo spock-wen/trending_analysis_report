@@ -38,7 +38,7 @@ The Postgres development platform. Supabase gives you a dedicated Postgres datab
 
 ## 相关项目
 
-[[toeverything-affine]] [[google-labs-code-stitch-skills]] [[appwrite-appwrite]] [[sveltejs-svelte]] [[cathrynlavery-diagram-design]]
+[[mjmirza-app-store-compliance]] [[firecrawl-firecrawl]] [[cursor-plugins]] [[google-labs-code-stitch-skills]] [[toeverything-affine]]
 
 **所属领域**: [[ai-agent]] [[web]] [[data]]
 

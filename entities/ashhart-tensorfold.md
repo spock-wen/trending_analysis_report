@@ -35,7 +35,7 @@ LLM Inference Engine for Metal, CUDA and Vulkan.
 
 ## 相关项目
 
-[[lightpanda-io-browser]] [[hkuds-cli-anything]] [[ghostty-org-ghostty]] [[mvanhorn-last30days-skill]] [[obra-superpowers]]
+[[firecrawl-firecrawl]] [[lightpanda-io-browser]] [[mvanhorn-last30days-skill]] [[ghostty-org-ghostty]] [[hkuds-cli-anything]]
 
 **所属领域**: [[ai-agent]]
 

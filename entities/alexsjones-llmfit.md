@@ -36,7 +36,7 @@ Hundreds of models & providers. One command to find what runs on your hardware.
 
 ## 相关项目
 
-[[block-buzz]] [[google-labs-code-stitch-skills]] [[zhouxiaoka-autoclip]] [[hkuds-cli-anything]] [[astral-sh-uv]]
+[[block-buzz]] [[zhouxiaoka-autoclip]] [[firecrawl-firecrawl]] [[google-labs-code-stitch-skills]] [[mvanhorn-last30days-skill]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

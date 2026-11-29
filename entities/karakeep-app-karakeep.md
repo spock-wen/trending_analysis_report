@@ -34,7 +34,7 @@ A self-hostable bookmark-everything app (links, notes and images) with AI-based 
 
 ## 相关项目
 
-[[toeverything-affine]] [[google-labs-code-stitch-skills]] [[hkuds-cli-anything]] [[conardli-garden-skills]] [[nvidia-skillevaluator]]
+[[conardli-garden-skills]] [[firecrawl-firecrawl]] [[cursor-plugins]] [[google-labs-code-stitch-skills]] [[toeverything-affine]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
 

@@ -34,7 +34,7 @@ Amnezia VPN Client (Desktop+Mobile)
 
 ## 相关项目
 
-[[toeverything-affine]] [[google-labs-code-stitch-skills]] [[ggml-org-ggml]] [[zhouxiaoka-autoclip]] [[hkuds-cli-anything]]
+[[mjmirza-app-store-compliance]] [[martin-olivier-airgorah]] [[zhouxiaoka-autoclip]] [[google-labs-code-stitch-skills]] [[toeverything-affine]]
 
 **所属领域**: [[cli]] [[security]]
 

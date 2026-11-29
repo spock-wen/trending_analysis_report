@@ -37,7 +37,7 @@ LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、�
 
 ## 相关项目
 
-[[appwrite-appwrite]] [[zhouxiaoka-autoclip]] [[hkuds-cli-anything]] [[mjmirza-app-store-compliance]] [[nvidia-skillevaluator]]
+[[mjmirza-app-store-compliance]] [[jingyaogong-minimind]] [[zhouxiaoka-autoclip]] [[firecrawl-firecrawl]] [[mvanhorn-last30days-skill]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

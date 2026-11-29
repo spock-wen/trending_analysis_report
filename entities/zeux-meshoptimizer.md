@@ -35,7 +35,7 @@ Mesh optimization library that makes meshes smaller and faster to render
 
 ## 相关项目
 
-[[elementalsouls-claude-bughunter]] [[ggml-org-ggml]] [[agricidaniel-claude-seo]] [[openvinotoolkit-openvino]] [[php-php-src]]
+[[php-php-src]] [[agricidaniel-claude-seo]] [[likely7-veyra-nrvideo]] [[openvinotoolkit-openvino]] [[ggml-org-ggml]]
 
 **所属领域**: [[erp]]
 

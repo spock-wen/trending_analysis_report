@@ -38,7 +38,7 @@ freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming,
 
 ## 相关项目
 
-[[toeverything-affine]] [[thu-maic-openmaic]] [[google-labs-code-stitch-skills]] [[ggml-org-ggml]] [[michaelcade-90daysofdevops]]
+[[patchy631-ai-engineering-hub]] [[firecrawl-firecrawl]] [[cursor-plugins]] [[google-labs-code-stitch-skills]] [[toeverything-affine]]
 
 **所属领域**: [[education]]
 

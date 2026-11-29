@@ -34,7 +34,7 @@ Dopamine is a semi-untethered jailbreak for iOS 15 to 26(.0.1)
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[mpv-player-mpv]] [[nginx-nginx]] [[openssl-openssl]] [[mvanhorn-last30days-skill]]
+[[nginx-nginx]] [[firecrawl-firecrawl]] [[openssl-openssl]] [[mvanhorn-last30days-skill]] [[mpv-player-mpv]]
 
 **所属领域**: [[ai-agent]]
 

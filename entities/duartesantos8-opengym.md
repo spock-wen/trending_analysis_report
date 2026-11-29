@@ -36,7 +36,7 @@ Self-hosted gym & body-weight tracker — plan routines, log workouts (supersets
 
 ## 相关项目
 
-[[appwrite-appwrite]] [[sveltejs-svelte]] [[jquery-jquery]] [[hkuds-cli-anything]] [[mjmirza-app-store-compliance]]
+[[mjmirza-app-store-compliance]] [[deanchensj-jiangshan-map]] [[firecrawl-firecrawl]] [[jquery-jquery]] [[affaan-m-ecc]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

@@ -38,7 +38,7 @@ A coding-agent skill for multi-phase security audits with independently verified
 
 ## 相关项目
 
-[[toeverything-affine]] [[sveltejs-svelte]] [[jquery-jquery]] [[hkuds-cli-anything]] [[mjmirza-app-store-compliance]]
+[[mjmirza-app-store-compliance]] [[martin-olivier-airgorah]] [[deanchensj-jiangshan-map]] [[firecrawl-firecrawl]] [[jquery-jquery]]
 
 **所属领域**: [[ai-agent]] [[security]]
 

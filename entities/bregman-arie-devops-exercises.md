@@ -34,7 +34,7 @@ Linux, Jenkins, AWS, SRE, Prometheus, Docker, Python, Ansible, Git, Kubernetes, 
 
 ## 相关项目
 
-[[elementalsouls-claude-bughunter]] [[appwrite-appwrite]] [[zhouxiaoka-autoclip]] [[hkuds-cli-anything]] [[mjmirza-app-store-compliance]]
+[[tracer-cloud-opensre]] [[mjmirza-app-store-compliance]] [[jingyaogong-minimind]] [[zhouxiaoka-autoclip]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[data]] [[devops]]
 

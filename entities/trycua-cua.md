@@ -38,7 +38,7 @@ Scale computer-use 2.0 with open-source drivers, cross-OS fleets, and benchmarks
 
 ## 相关项目
 
-[[block-buzz]] [[appwrite-appwrite]] [[hkuds-cli-anything]] [[mjmirza-app-store-compliance]] [[astral-sh-uv]]
+[[conardli-garden-skills]] [[block-buzz]] [[mjmirza-app-store-compliance]] [[firecrawl-firecrawl]] [[nvidia-auto-ontology]]
 
 **所属领域**: [[ai-agent]] [[data]] [[image-gen]]
 

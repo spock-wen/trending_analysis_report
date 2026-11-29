@@ -38,7 +38,7 @@ Open-Source Frontier Voice AI
 
 ## 相关项目
 
-[[zhouxiaoka-autoclip]] [[alishahryar1-free-claude-code]] [[hkuds-cli-anything]] [[scenario-labs-skills]] [[anomalyco-hex]]
+[[jingyaogong-minimind]] [[zhouxiaoka-autoclip]] [[firecrawl-firecrawl]] [[anomalyco-hex]] [[mvanhorn-last30days-skill]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

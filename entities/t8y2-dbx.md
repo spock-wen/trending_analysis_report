@@ -35,7 +35,7 @@ language: "Rust"
 
 ## 相关项目
 
-[[block-buzz]] [[google-labs-code-stitch-skills]] [[appwrite-appwrite]] [[zhouxiaoka-autoclip]] [[hkuds-cli-anything]]
+[[block-buzz]] [[mjmirza-app-store-compliance]] [[zhouxiaoka-autoclip]] [[firecrawl-firecrawl]] [[google-labs-code-stitch-skills]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]]
 

@@ -35,7 +35,7 @@ A fancy self-hosted monitoring tool
 
 ## 相关项目
 
-[[elementalsouls-claude-bughunter]] [[sveltejs-svelte]] [[jquery-jquery]] [[deanchensj-jiangshan-map]] [[openvinotoolkit-openvino]]
+[[tracer-cloud-opensre]] [[deanchensj-jiangshan-map]] [[firecrawl-firecrawl]] [[jquery-jquery]] [[affaan-m-ecc]]
 
 **所属领域**: [[devops]]
 

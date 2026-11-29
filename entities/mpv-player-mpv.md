@@ -34,7 +34,7 @@ language: "C"
 
 ## 相关项目
 
-[[google-labs-code-stitch-skills]] [[zhouxiaoka-autoclip]] [[hkuds-cli-anything]] [[nginx-nginx]] [[openssl-openssl]]
+[[zhouxiaoka-autoclip]] [[nginx-nginx]] [[google-labs-code-stitch-skills]] [[openssl-openssl]] [[hkuds-cli-anything]]
 
 **所属领域**: [[cli]]
 

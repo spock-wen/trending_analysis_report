@@ -16,7 +16,7 @@ db = sqlite3.connect('/srv/www/github-trending-wiki/data/github_trending.db')
 rows = db.execute("SELECT repo_full_name, weekly_stars FROM weekly_trending WHERE week_end=? ORDER BY weekly_stars DESC", (week_end,)).fetchall()
 
 def cat(name):
-    # 口径（2026-11-22 起，与周报速览/复盘表一致）：Agent 工具链 / Agent 应用与协议 / 非 Agent 项目
+    # 口径（2026-11-29 起，与周报速览/复盘表一致）：Agent 工具链 / Agent 应用与协议 / 非 Agent 项目
     toolchain = {'backnotprop/plannotator','google-labs-code/stitch-skills',
                  'GoogleChrome/modern-web-guidance-src','alibaba/open-code-review',
                  'mvanhorn/last30days-skill','ChromeDevTools/chrome-devtools-mcp',
@@ -27,10 +27,10 @@ def cat(name):
                  'Leonxlnx/taste-skill','multica-ai/andrej-karpathy-skills',
                  'addyosmani/agent-skills','Donchitos/Claude-Code-Game-Studios',
                  'vercel-labs/agent-browser','google/elephant-goldfish-model',
-                 'anthropics/claude-quickstarts'}
+                 'anthropics/claude-quickstarts','obsidianmd/obsidian-skills'}
     if name in toolchain:
         return 'Agent 工具链'
-    app = {'ag-ui-protocol/ag-ui','meta/astryx','dream-num/univer',
+    app = {'ag-ui-protocol/ag-ui','meta/astryx','dream-num/univer','n8n-io/nod',
            'milind-soni/OpenMausBot','shiyu-coder/Kronos','TauricResearch/TradingAgents',
            'AstrBotDevs/AstrBot','YuJunZhiXue/dsh-purge','ZhuLinsen/daily_stock_analysis'}
     if name in app:

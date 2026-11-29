@@ -35,7 +35,7 @@ Download Udemy and Hotmart courses, YouTube videos, music and books — 1,800+ s
 
 ## 相关项目
 
-[[block-buzz]] [[thu-maic-openmaic]] [[google-labs-code-stitch-skills]] [[ggml-org-ggml]] [[microsoft-vibevoice]]
+[[microsoft-vibevoice]] [[patchy631-ai-engineering-hub]] [[block-buzz]] [[zhouxiaoka-autoclip]] [[thu-maic-openmaic]]
 
 **所属领域**: [[cli]] [[education]] [[audio]]
 

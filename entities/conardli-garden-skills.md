@@ -36,7 +36,7 @@ ConardLi's open-source Skills collection, featuring web design, knowledge retrie
 
 ## 相关项目
 
-[[sveltejs-svelte]] [[cathrynlavery-diagram-design]] [[jquery-jquery]] [[hkuds-cli-anything]] [[deanchensj-jiangshan-map]]
+[[deanchensj-jiangshan-map]] [[firecrawl-firecrawl]] [[nvidia-auto-ontology]] [[jquery-jquery]] [[likely7-veyra-nrvideo]]
 
 **所属领域**: [[ai-agent]] [[web]] [[image-gen]]
 

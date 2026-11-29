@@ -34,7 +34,7 @@ Ruby on Rails
 
 ## 相关项目
 
-[[docusealco-docuseal]] [[hkuds-cli-anything]] [[we-promise-sure]] [[mvanhorn-last30days-skill]] [[chatwoot-chatwoot]]
+[[chatwoot-chatwoot]] [[we-promise-sure]] [[firecrawl-firecrawl]] [[docusealco-docuseal]] [[mvanhorn-last30days-skill]]
 
 **所属领域**: [[ai-agent]]
 

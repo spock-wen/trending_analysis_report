@@ -37,7 +37,7 @@ language: "Python"
 
 ## 相关项目
 
-[[thu-maic-openmaic]] [[ggml-org-ggml]] [[microsoft-vibevoice]] [[zhouxiaoka-autoclip]] [[alishahryar1-free-claude-code]]
+[[microsoft-vibevoice]] [[patchy631-ai-engineering-hub]] [[jingyaogong-minimind]] [[zhouxiaoka-autoclip]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[ai-agent]] [[education]] [[audio]]
 

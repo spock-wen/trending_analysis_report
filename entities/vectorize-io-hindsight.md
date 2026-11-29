@@ -38,7 +38,7 @@ Hindsight: Agent Memory That Learns
 
 ## 相关项目
 
-[[thu-maic-openmaic]] [[ggml-org-ggml]] [[zhouxiaoka-autoclip]] [[hkuds-cli-anything]] [[michaelcade-90daysofdevops]]
+[[patchy631-ai-engineering-hub]] [[jingyaogong-minimind]] [[zhouxiaoka-autoclip]] [[firecrawl-firecrawl]] [[thu-maic-openmaic]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

@@ -36,7 +36,7 @@ A simple, lightweight PowerShell script that allows you to remove pre-installed 
 
 ## 相关项目
 
-[[google-labs-code-stitch-skills]] [[zhaoxuya520-reverse-skill]] [[zhouxiaoka-autoclip]] [[bwya77-vscode-dark-islands]] [[hkuds-cli-anything]]
+[[bwya77-vscode-dark-islands]] [[actions-runner-images]] [[zhouxiaoka-autoclip]] [[zhaoxuya520-reverse-skill]] [[google-labs-code-stitch-skills]]
 
 **所属领域**: [[cli]]
 

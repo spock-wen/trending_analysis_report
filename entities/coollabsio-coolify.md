@@ -34,7 +34,7 @@ An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that 
 
 ## 相关项目
 
-[[elementalsouls-claude-bughunter]] [[google-labs-code-stitch-skills]] [[appwrite-appwrite]] [[swoole-typephp]] [[zhouxiaoka-autoclip]]
+[[tracer-cloud-opensre]] [[conardli-garden-skills]] [[mjmirza-app-store-compliance]] [[zhouxiaoka-autoclip]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[cli]] [[data]] [[devops]] [[image-gen]]
 

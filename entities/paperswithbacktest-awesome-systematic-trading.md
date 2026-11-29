@@ -38,7 +38,7 @@ A curated list of awesome libraries, packages, strategies, books, blogs, tutoria
 
 ## 相关项目
 
-[[google-research-paper-orchestra]] [[thu-maic-openmaic]] [[ggml-org-ggml]] [[paperclipai-paperclip]] [[zhouxiaoka-autoclip]]
+[[patchy631-ai-engineering-hub]] [[jingyaogong-minimind]] [[zhouxiaoka-autoclip]] [[thu-maic-openmaic]] [[google-research-paper-orchestra]]
 
 **所属领域**: [[education]] [[science]]
 

@@ -38,7 +38,7 @@ Beautiful, Modern & Opinionated Linux
 
 ## 相关项目
 
-[[google-labs-code-stitch-skills]] [[mattpocock-skills]] [[zhouxiaoka-autoclip]] [[hkuds-cli-anything]] [[mjmirza-app-store-compliance]]
+[[mjmirza-app-store-compliance]] [[nvm-sh-nvm]] [[zhouxiaoka-autoclip]] [[google-labs-code-stitch-skills]] [[mattpocock-skills]]
 
 **所属领域**: [[cli]]
 

@@ -38,7 +38,7 @@ Makes your AI agent think like the laziest senior dev in the room. The best code
 
 ## 相关项目
 
-[[sveltejs-svelte]] [[jquery-jquery]] [[hkuds-cli-anything]] [[deanchensj-jiangshan-map]] [[affaan-m-ecc]]
+[[deanchensj-jiangshan-map]] [[firecrawl-firecrawl]] [[jquery-jquery]] [[affaan-m-ecc]] [[mvanhorn-last30days-skill]]
 
 **所属领域**: [[ai-agent]]
 

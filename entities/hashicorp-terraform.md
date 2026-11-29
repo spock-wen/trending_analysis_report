@@ -35,7 +35,7 @@ Terraform enables you to safely and predictably create, change, and improve infr
 
 ## 相关项目
 
-[[elementalsouls-claude-bughunter]] [[juliusbrussee-caveman]] [[alibaba-open-code-review]] [[hkuds-cli-anything]] [[tencent-loopforge]]
+[[tracer-cloud-opensre]] [[getarcaneapp-arcane]] [[firecrawl-firecrawl]] [[alibaba-open-code-review]] [[mvanhorn-last30days-skill]]
 
 **所属领域**: [[ai-agent]] [[devops]]
 

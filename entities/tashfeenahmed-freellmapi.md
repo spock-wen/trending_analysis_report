@@ -36,7 +36,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[toeverything-affine]] [[google-labs-code-stitch-skills]] [[hkuds-cli-anything]] [[mjmirza-app-store-compliance]] [[martin-olivier-airgorah]]
+[[mjmirza-app-store-compliance]] [[martin-olivier-airgorah]] [[firecrawl-firecrawl]] [[cursor-plugins]] [[google-labs-code-stitch-skills]]
 
 **所属领域**: [[ai-agent]] [[security]]
 

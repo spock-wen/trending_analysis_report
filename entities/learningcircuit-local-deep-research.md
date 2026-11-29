@@ -34,7 +34,7 @@ language: "Python"
 
 ## 相关项目
 
-[[toeverything-affine]] [[google-research-paper-orchestra]] [[thu-maic-openmaic]] [[ggml-org-ggml]] [[paperclipai-paperclip]]
+[[patchy631-ai-engineering-hub]] [[mjmirza-app-store-compliance]] [[martin-olivier-airgorah]] [[jingyaogong-minimind]] [[zhouxiaoka-autoclip]]
 
 **所属领域**: [[ai-agent]] [[security]] [[education]] [[science]]
 

@@ -35,7 +35,7 @@ An open-source cross-platform alternative to AirDrop
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[chen08209-flclash]] [[flutter-skills]] [[flutter-flutter]] [[mvanhorn-last30days-skill]]
+[[firecrawl-firecrawl]] [[flutter-flutter]] [[mvanhorn-last30days-skill]] [[flutter-skills]] [[chen08209-flclash]]
 
 **所属领域**: [[ai-agent]]
 

@@ -35,7 +35,7 @@ A multi-platform proxy client based on ClashMeta,simple and easy to use, open-so
 
 ## 相关项目
 
-[[google-labs-code-stitch-skills]] [[zhouxiaoka-autoclip]] [[hkuds-cli-anything]] [[flutter-skills]] [[flutter-flutter]]
+[[localsend-localsend]] [[zhouxiaoka-autoclip]] [[google-labs-code-stitch-skills]] [[flutter-flutter]] [[flutter-skills]]
 
 **所属领域**: [[cli]]
 

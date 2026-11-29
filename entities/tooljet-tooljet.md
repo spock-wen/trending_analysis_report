@@ -36,7 +36,7 @@ ToolJet is the open-source foundation of ToolJet AI - the enterprise app generat
 
 ## 相关项目
 
-[[elementalsouls-claude-bughunter]] [[sveltejs-svelte]] [[jquery-jquery]] [[hkuds-cli-anything]] [[agricidaniel-claude-seo]]
+[[conardli-garden-skills]] [[nvidia-skillevaluator]] [[deanchensj-jiangshan-map]] [[firecrawl-firecrawl]] [[nvidia-auto-ontology]]
 
 **所属领域**: [[ai-agent]] [[erp]] [[image-gen]]
 

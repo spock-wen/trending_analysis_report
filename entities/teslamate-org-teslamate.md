@@ -35,7 +35,7 @@ A self-hosted data logger for your Tesla 🚘 [main maintainer=@JakobLichterfeld
 
 ## 相关项目
 
-[[plausible-analytics]] [[appwrite-appwrite]] [[obra-superpowers]] [[hkuds-cli-anything]] [[mjmirza-app-store-compliance]]
+[[agentjido-jido]] [[mjmirza-app-store-compliance]] [[firecrawl-firecrawl]] [[plausible-analytics]] [[mvanhorn-last30days-skill]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

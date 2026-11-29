@@ -34,7 +34,7 @@ Course to get into Large Language Models (LLMs) with roadmaps and Colab notebook
 
 ## 相关项目
 
-[[thu-maic-openmaic]] [[ggml-org-ggml]] [[hkuds-cli-anything]] [[michaelcade-90daysofdevops]] [[patchy631-ai-engineering-hub]]
+[[patchy631-ai-engineering-hub]] [[firecrawl-firecrawl]] [[thu-maic-openmaic]] [[michaelcade-90daysofdevops]] [[mvanhorn-last30days-skill]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

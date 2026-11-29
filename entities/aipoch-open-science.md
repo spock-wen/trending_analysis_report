@@ -34,7 +34,7 @@ Open Science by AIPOCH is an open-source, local-first, model-agnostic AI researc
 
 ## 相关项目
 
-[[toeverything-affine]] [[google-research-paper-orchestra]] [[google-labs-code-stitch-skills]] [[appwrite-appwrite]] [[paperclipai-paperclip]]
+[[mjmirza-app-store-compliance]] [[firecrawl-firecrawl]] [[cursor-plugins]] [[google-labs-code-stitch-skills]] [[toeverything-affine]]
 
 **所属领域**: [[ai-agent]] [[data]] [[science]]
 

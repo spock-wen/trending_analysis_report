@@ -35,5 +35,5 @@ a code review TUI with vim keybindings
 
 ## 相关项目
 
-[[block-buzz]] [[martin-olivier-airgorah]] [[astral-sh-uv]] [[vercel-labs-agent-browser]]
+[[astral-sh-uv]] [[block-buzz]] [[vercel-labs-agent-browser]] [[martin-olivier-airgorah]]
 

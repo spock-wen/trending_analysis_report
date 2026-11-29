@@ -38,7 +38,7 @@ An autonomous agent for deep financial research
 
 ## 相关项目
 
-[[toeverything-affine]] [[google-research-paper-orchestra]] [[google-labs-code-stitch-skills]] [[paperclipai-paperclip]] [[hkuds-cli-anything]]
+[[firecrawl-firecrawl]] [[cursor-plugins]] [[google-labs-code-stitch-skills]] [[toeverything-affine]] [[google-research-paper-orchestra]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

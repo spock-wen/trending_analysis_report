@@ -34,7 +34,7 @@ AI that sees your screen, listens to your conversations and tells you what to do
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[chen08209-flclash]] [[flutter-skills]] [[flutter-flutter]] [[mvanhorn-last30days-skill]]
+[[localsend-localsend]] [[firecrawl-firecrawl]] [[flutter-flutter]] [[mvanhorn-last30days-skill]] [[flutter-skills]]
 
 **所属领域**: [[ai-agent]]
 

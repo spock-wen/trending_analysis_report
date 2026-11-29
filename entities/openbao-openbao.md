@@ -35,7 +35,7 @@ OpenBao is a software solution to manage, store, and distribute sensitive data i
 
 ## 相关项目
 
-[[appwrite-appwrite]] [[juliusbrussee-caveman]] [[alibaba-open-code-review]] [[tencent-loopforge]] [[mjmirza-app-store-compliance]]
+[[mjmirza-app-store-compliance]] [[appwrite-appwrite]] [[getarcaneapp-arcane]] [[firecrawl-firecrawl]] [[alibaba-open-code-review]]
 
 **所属领域**: [[data]]
 

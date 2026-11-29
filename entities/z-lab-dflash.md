@@ -36,7 +36,7 @@ DFlash: Block Diffusion for Flash Speculative Decoding
 
 ## 相关项目
 
-[[zhouxiaoka-autoclip]] [[hkuds-cli-anything]] [[conardli-garden-skills]] [[nvidia-skillevaluator]] [[mvanhorn-last30days-skill]]
+[[conardli-garden-skills]] [[jingyaogong-minimind]] [[zhouxiaoka-autoclip]] [[nvidia-auto-ontology]] [[likely7-veyra-nrvideo]]
 
 **所属领域**: [[image-gen]]
 

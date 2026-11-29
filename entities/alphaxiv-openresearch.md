@@ -38,7 +38,7 @@ Turn your coding agents into research agents
 
 ## 相关项目
 
-[[block-buzz]] [[google-research-paper-orchestra]] [[paperclipai-paperclip]] [[hkuds-cli-anything]] [[astral-sh-uv]]
+[[block-buzz]] [[firecrawl-firecrawl]] [[google-research-paper-orchestra]] [[mvanhorn-last30days-skill]] [[affaan-m-ecc]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

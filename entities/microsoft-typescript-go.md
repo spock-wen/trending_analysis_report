@@ -35,5 +35,5 @@ Staging repo for development of native port of TypeScript
 
 ## 相关项目
 
-[[getarcaneapp-arcane]] [[tencent-loopforge]] [[juliusbrussee-caveman]] [[alibaba-open-code-review]]
+[[tencent-loopforge]] [[getarcaneapp-arcane]] [[juliusbrussee-caveman]] [[alibaba-open-code-review]]
 

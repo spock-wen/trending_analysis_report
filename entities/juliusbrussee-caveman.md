@@ -38,7 +38,7 @@ language: "Go"
 
 ## 相关项目
 
-[[alibaba-open-code-review]] [[hkuds-cli-anything]] [[tencent-loopforge]] [[getarcaneapp-arcane]] [[mvanhorn-last30days-skill]]
+[[getarcaneapp-arcane]] [[firecrawl-firecrawl]] [[alibaba-open-code-review]] [[mvanhorn-last30days-skill]] [[hkuds-cli-anything]]
 
 **所属领域**: [[ai-agent]]
 

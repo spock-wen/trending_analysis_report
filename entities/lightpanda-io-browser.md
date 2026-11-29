@@ -38,7 +38,7 @@ Lightpanda: the headless browser designed for AI and automation
 
 ## 相关项目
 
-[[sveltejs-svelte]] [[cathrynlavery-diagram-design]] [[hkuds-cli-anything]] [[ghostty-org-ghostty]] [[ashhart-tensorfold]]
+[[firecrawl-firecrawl]] [[mvanhorn-last30days-skill]] [[ghostty-org-ghostty]] [[sveltejs-svelte]] [[hkuds-cli-anything]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

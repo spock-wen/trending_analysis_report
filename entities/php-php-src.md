@@ -35,7 +35,7 @@ The PHP Interpreter
 
 ## 相关项目
 
-[[elementalsouls-claude-bughunter]] [[agricidaniel-claude-seo]] [[mpv-player-mpv]] [[nginx-nginx]] [[openssl-openssl]]
+[[nginx-nginx]] [[openssl-openssl]] [[mpv-player-mpv]] [[lz4-lz4]] [[elementalsouls-claude-bughunter]]
 
 **所属领域**: [[erp]]
 

@@ -37,7 +37,7 @@ Unrestricted Open-source alternative to AI video platforms — Free AI image & v
 
 ## 相关项目
 
-[[sveltejs-svelte]] [[jquery-jquery]] [[hkuds-cli-anything]] [[deanchensj-jiangshan-map]] [[conardli-garden-skills]]
+[[conardli-garden-skills]] [[deanchensj-jiangshan-map]] [[firecrawl-firecrawl]] [[nvidia-auto-ontology]] [[jquery-jquery]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
 

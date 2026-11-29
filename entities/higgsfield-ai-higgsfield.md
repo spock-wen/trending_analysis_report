@@ -35,7 +35,7 @@ Fault-tolerant, highly scalable GPU orchestration, and a machine learning framew
 
 ## 相关项目
 
-[[thu-maic-openmaic]] [[ggml-org-ggml]] [[obra-superpowers]] [[hkuds-cli-anything]] [[michaelcade-90daysofdevops]]
+[[patchy631-ai-engineering-hub]] [[firecrawl-firecrawl]] [[thu-maic-openmaic]] [[lyogavin-airllm]] [[michaelcade-90daysofdevops]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

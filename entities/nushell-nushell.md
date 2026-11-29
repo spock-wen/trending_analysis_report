@@ -34,7 +34,7 @@ A new type of shell
 
 ## 相关项目
 
-[[block-buzz]] [[google-labs-code-stitch-skills]] [[zhouxiaoka-autoclip]] [[hkuds-cli-anything]] [[astral-sh-uv]]
+[[block-buzz]] [[zhouxiaoka-autoclip]] [[google-labs-code-stitch-skills]] [[martin-olivier-airgorah]] [[astral-sh-uv]]
 
 **所属领域**: [[cli]]
 

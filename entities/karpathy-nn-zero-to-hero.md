@@ -34,5 +34,5 @@ Neural Networks: Zero to Hero
 
 ## 相关项目
 
-[[xiaolai-the-craft-of-selfteaching]] [[lyogavin-airllm]] [[patchy631-ai-engineering-hub]] [[higgsfield-ai-higgsfield]]
+[[patchy631-ai-engineering-hub]] [[xiaolai-the-craft-of-selfteaching]] [[lyogavin-airllm]] [[higgsfield-ai-higgsfield]]
 

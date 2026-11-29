@@ -35,5 +35,5 @@ A cross-platform Electron Desktop App to stream and download any Movie, TV Serie
 
 ## 相关项目
 
-[[jquery-jquery]] [[deanchensj-jiangshan-map]] [[affaan-m-ecc]] [[sveltejs-svelte]]
+[[deanchensj-jiangshan-map]] [[affaan-m-ecc]] [[jquery-jquery]] [[sveltejs-svelte]]
 

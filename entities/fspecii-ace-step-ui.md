@@ -35,7 +35,7 @@ language: "JavaScript"
 
 ## 相关项目
 
-[[sveltejs-svelte]] [[microsoft-vibevoice]] [[jquery-jquery]] [[hkuds-cli-anything]] [[alishahryar1-free-claude-code]]
+[[microsoft-vibevoice]] [[conardli-garden-skills]] [[deanchensj-jiangshan-map]] [[firecrawl-firecrawl]] [[nvidia-auto-ontology]]
 
 **所属领域**: [[ai-agent]] [[image-gen]] [[audio]]
 

@@ -36,7 +36,7 @@ Rust-based platform for the Web
 
 ## 相关项目
 
-[[block-buzz]] [[sveltejs-svelte]] [[cathrynlavery-diagram-design]] [[hkuds-cli-anything]] [[astral-sh-uv]]
+[[block-buzz]] [[martin-olivier-airgorah]] [[mvanhorn-last30days-skill]] [[cathrynlavery-diagram-design]] [[sveltejs-svelte]]
 
 **所属领域**: [[web]]
 

@@ -36,7 +36,7 @@ Pretty fancy and modern terminal file manager
 
 ## 相关项目
 
-[[google-labs-code-stitch-skills]] [[zhouxiaoka-autoclip]] [[juliusbrussee-caveman]] [[alibaba-open-code-review]] [[hkuds-cli-anything]]
+[[zhouxiaoka-autoclip]] [[getarcaneapp-arcane]] [[google-labs-code-stitch-skills]] [[alibaba-open-code-review]] [[hkuds-cli-anything]]
 
 **所属领域**: [[cli]]
 

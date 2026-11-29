@@ -34,7 +34,7 @@ A feature-rich command-line audio/video downloader
 
 ## 相关项目
 
-[[google-labs-code-stitch-skills]] [[microsoft-vibevoice]] [[zhouxiaoka-autoclip]] [[alishahryar1-free-claude-code]] [[hkuds-cli-anything]]
+[[microsoft-vibevoice]] [[jingyaogong-minimind]] [[zhouxiaoka-autoclip]] [[google-labs-code-stitch-skills]] [[anomalyco-hex]]
 
 **所属领域**: [[cli]] [[audio]]
 

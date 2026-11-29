@@ -34,7 +34,7 @@ This repository started out as a learning in public project for myself and has n
 
 ## 相关项目
 
-[[elementalsouls-claude-bughunter]] [[thu-maic-openmaic]] [[google-labs-code-stitch-skills]] [[mattpocock-skills]] [[ggml-org-ggml]]
+[[tracer-cloud-opensre]] [[patchy631-ai-engineering-hub]] [[mjmirza-app-store-compliance]] [[nvm-sh-nvm]] [[zhouxiaoka-autoclip]]
 
 **所属领域**: [[cli]] [[devops]] [[education]]
 

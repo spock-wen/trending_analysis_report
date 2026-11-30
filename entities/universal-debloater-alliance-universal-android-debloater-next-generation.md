@@ -36,7 +36,7 @@ Cross-platform GUI written in Rust using ADB to debloat non-rooted Android devic
 
 ## 相关项目
 
-[[conardli-garden-skills]] [[mjmirza-app-store-compliance]] [[block-buzz]] [[nvidia-auto-ontology]] [[toeverything-affine]]
+[[vercel-labs-agent-browser]] [[likely7-veyra-nrvideo]] [[mjmirza-app-store-compliance]] [[block-buzz]] [[affaan-m-ecc]]
 
 **所属领域**: [[security]] [[image-gen]]
 

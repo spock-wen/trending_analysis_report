@@ -38,7 +38,7 @@ claude-red is a curated library of offensive security skills designed for the Cl
 
 ## 相关项目
 
-[[mjmirza-app-store-compliance]] [[martin-olivier-airgorah]] [[jingyaogong-minimind]] [[zhouxiaoka-autoclip]] [[firecrawl-firecrawl]]
+[[zhouxiaoka-autoclip]] [[google-labs-code-stitch-skills]] [[obra-superpowers]] [[mjmirza-app-store-compliance]] [[mvanhorn-last30days-skill]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]] [[security]]
 

@@ -35,7 +35,7 @@ Apache Superset is a Data Visualization and Data Exploration Platform
 
 ## 相关项目
 
-[[mjmirza-app-store-compliance]] [[firecrawl-firecrawl]] [[cursor-plugins]] [[google-labs-code-stitch-skills]] [[toeverything-affine]]
+[[google-labs-code-stitch-skills]] [[mjmirza-app-store-compliance]] [[nvidia-skillevaluator]] [[firecrawl-firecrawl]] [[appwrite-appwrite]]
 
 **所属领域**: [[data]]
 

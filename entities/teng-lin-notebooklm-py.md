@@ -35,7 +35,7 @@ Unofficial Python API and agentic skill for Google NotebookLM. Full programmatic
 
 ## 相关项目
 
-[[jingyaogong-minimind]] [[zhouxiaoka-autoclip]] [[firecrawl-firecrawl]] [[google-labs-code-stitch-skills]] [[mvanhorn-last30days-skill]]
+[[zhouxiaoka-autoclip]] [[google-labs-code-stitch-skills]] [[obra-superpowers]] [[sveltejs-svelte]] [[mvanhorn-last30days-skill]]
 
 **所属领域**: [[ai-agent]] [[web]] [[cli]]
 

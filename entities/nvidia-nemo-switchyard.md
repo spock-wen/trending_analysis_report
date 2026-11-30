@@ -35,7 +35,7 @@ Switchyard lets LLM applications route traffic across models and providers while
 
 ## 相关项目
 
-[[block-buzz]] [[firecrawl-firecrawl]] [[mvanhorn-last30days-skill]] [[martin-olivier-airgorah]] [[astral-sh-uv]]
+[[vercel-labs-agent-browser]] [[obra-superpowers]] [[block-buzz]] [[hkuds-cli-anything]] [[mvanhorn-last30days-skill]]
 
 **所属领域**: [[ai-agent]]
 

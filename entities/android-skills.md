@@ -36,7 +36,7 @@ No description
 
 ## 相关项目
 
-[[bannedbook-fanqiang]] [[embabel-embabel-agent]] [[firecrawl-firecrawl]] [[mahlernim-google-timeline-visualizer]] [[mvanhorn-last30days-skill]]
+[[embabel-embabel-agent]] [[mahlernim-google-timeline-visualizer]] [[obra-superpowers]] [[hkuds-cli-anything]] [[mvanhorn-last30days-skill]]
 
 **所属领域**: [[ai-agent]]
 

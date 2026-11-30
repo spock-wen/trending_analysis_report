@@ -35,7 +35,7 @@ LLM inference in C/C++
 
 ## 相关项目
 
-[[firecrawl-firecrawl]] [[likely7-veyra-nrvideo]] [[mvanhorn-last30days-skill]] [[openvinotoolkit-openvino]] [[ggml-org-ggml]]
+[[likely7-veyra-nrvideo]] [[obra-superpowers]] [[hkuds-cli-anything]] [[ggml-org-ggml]] [[mvanhorn-last30days-skill]]
 
 **所属领域**: [[ai-agent]]
 

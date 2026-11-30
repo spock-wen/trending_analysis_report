@@ -37,7 +37,7 @@ Turn any PDF or image document into structured data for your AI. A powerful, lig
 
 ## 相关项目
 
-[[conardli-garden-skills]] [[mjmirza-app-store-compliance]] [[jingyaogong-minimind]] [[zhouxiaoka-autoclip]] [[firecrawl-firecrawl]]
+[[zhouxiaoka-autoclip]] [[obra-superpowers]] [[mjmirza-app-store-compliance]] [[likely7-veyra-nrvideo]] [[mvanhorn-last30days-skill]]
 
 **所属领域**: [[ai-agent]] [[data]] [[image-gen]]
 

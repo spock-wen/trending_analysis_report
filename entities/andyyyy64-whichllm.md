@@ -35,7 +35,7 @@ Find the local LLM that actually runs and performs best on your hardware. Ranked
 
 ## 相关项目
 
-[[jingyaogong-minimind]] [[zhouxiaoka-autoclip]] [[firecrawl-firecrawl]] [[google-labs-code-stitch-skills]] [[mvanhorn-last30days-skill]]
+[[zhouxiaoka-autoclip]] [[google-labs-code-stitch-skills]] [[obra-superpowers]] [[mvanhorn-last30days-skill]] [[hkuds-cli-anything]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

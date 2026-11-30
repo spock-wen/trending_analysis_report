@@ -38,7 +38,7 @@ Fully autonomous AI Agents system capable of performing complex penetration test
 
 ## 相关项目
 
-[[getarcaneapp-arcane]] [[firecrawl-firecrawl]] [[alibaba-open-code-review]] [[mvanhorn-last30days-skill]] [[hkuds-cli-anything]]
+[[tencent-loopforge]] [[obra-superpowers]] [[hkuds-cli-anything]] [[juliusbrussee-caveman]] [[alibaba-open-code-review]]
 
 **所属领域**: [[ai-agent]]
 

@@ -34,7 +34,7 @@ A practical Douyin downloader for both single-item and profile batch downloads, 
 
 ## 相关项目
 
-[[mjmirza-app-store-compliance]] [[jingyaogong-minimind]] [[zhouxiaoka-autoclip]] [[firecrawl-firecrawl]] [[mvanhorn-last30days-skill]]
+[[zhouxiaoka-autoclip]] [[mjmirza-app-store-compliance]] [[sveltejs-svelte]] [[mvanhorn-last30days-skill]] [[hkuds-cli-anything]]
 
 **所属领域**: [[web]] [[data]]
 

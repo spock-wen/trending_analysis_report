@@ -38,7 +38,7 @@ Open-source AI job search: scan job portals, evaluate listings with a structured
 
 ## 相关项目
 
-[[deanchensj-jiangshan-map]] [[zhouxiaoka-autoclip]] [[firecrawl-firecrawl]] [[jquery-jquery]] [[google-labs-code-stitch-skills]]
+[[jquery-jquery]] [[zhouxiaoka-autoclip]] [[google-labs-code-stitch-skills]] [[obra-superpowers]] [[sveltejs-svelte]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

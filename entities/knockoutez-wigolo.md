@@ -37,7 +37,7 @@ The go-to web for your AI coding agent — local-first search, fetch, crawl & re
 
 ## 相关项目
 
-[[firecrawl-firecrawl]] [[cursor-plugins]] [[google-labs-code-stitch-skills]] [[toeverything-affine]] [[google-research-paper-orchestra]]
+[[cathrynlavery-diagram-design]] [[google-research-paper-orchestra]] [[paperclipai-paperclip]] [[google-labs-code-stitch-skills]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]] [[web]] [[science]]
 

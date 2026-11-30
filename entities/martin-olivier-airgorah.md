@@ -34,7 +34,7 @@ A WiFi security auditing software
 
 ## 相关项目
 
-[[block-buzz]] [[mjmirza-app-store-compliance]] [[firecrawl-firecrawl]] [[toeverything-affine]] [[mvanhorn-last30days-skill]]
+[[vercel-labs-agent-browser]] [[obra-superpowers]] [[mjmirza-app-store-compliance]] [[block-buzz]] [[hkuds-cli-anything]]
 
 **所属领域**: [[ai-agent]] [[security]]
 

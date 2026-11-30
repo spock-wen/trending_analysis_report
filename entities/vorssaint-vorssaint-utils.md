@@ -34,7 +34,7 @@ Free and open-source macOS menu bar toolkit.
 
 ## 相关项目
 
-[[xtool-org-xtool]] [[abue-ammar-tinycast]] [[firecrawl-firecrawl]] [[manaflow-ai-cmux]] [[mvanhorn-last30days-skill]]
+[[obra-superpowers]] [[xtool-org-xtool]] [[hkuds-cli-anything]] [[mvanhorn-last30days-skill]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[ai-agent]]
 

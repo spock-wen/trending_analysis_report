@@ -35,7 +35,7 @@ A collection of AI agent skills for working with Expo projects and Expo Applicat
 
 ## 相关项目
 
-[[mjmirza-app-store-compliance]] [[nvm-sh-nvm]] [[zhouxiaoka-autoclip]] [[firecrawl-firecrawl]] [[google-labs-code-stitch-skills]]
+[[zhouxiaoka-autoclip]] [[google-labs-code-stitch-skills]] [[obra-superpowers]] [[mjmirza-app-store-compliance]] [[mattpocock-skills]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

@@ -35,7 +35,7 @@ language: "Python"
 
 ## 相关项目
 
-[[mjmirza-app-store-compliance]] [[martin-olivier-airgorah]] [[jingyaogong-minimind]] [[zhouxiaoka-autoclip]] [[firecrawl-firecrawl]]
+[[google-research-paper-orchestra]] [[zhouxiaoka-autoclip]] [[paperclipai-paperclip]] [[obra-superpowers]] [[mjmirza-app-store-compliance]]
 
 **所属领域**: [[ai-agent]] [[data]] [[security]] [[science]]
 

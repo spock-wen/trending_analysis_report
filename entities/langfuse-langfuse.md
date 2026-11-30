@@ -34,7 +34,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[tracer-cloud-opensre]] [[mjmirza-app-store-compliance]] [[firecrawl-firecrawl]] [[cursor-plugins]] [[google-labs-code-stitch-skills]]
+[[elementalsouls-claude-bughunter]] [[google-labs-code-stitch-skills]] [[obra-superpowers]] [[mjmirza-app-store-compliance]] [[hkuds-cli-anything]]
 
 **所属领域**: [[ai-agent]] [[data]] [[devops]]
 

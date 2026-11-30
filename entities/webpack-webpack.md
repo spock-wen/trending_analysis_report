@@ -34,7 +34,7 @@ A bundler for javascript and friends. Packs many modules into a few bundled asse
 
 ## 相关项目
 
-[[conardli-garden-skills]] [[deanchensj-jiangshan-map]] [[nvidia-auto-ontology]] [[jquery-jquery]] [[likely7-veyra-nrvideo]]
+[[jquery-jquery]] [[likely7-veyra-nrvideo]] [[sveltejs-svelte]] [[hkuds-cli-anything]] [[affaan-m-ecc]]
 
 **所属领域**: [[web]] [[image-gen]]
 

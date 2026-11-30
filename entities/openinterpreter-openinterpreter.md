@@ -36,7 +36,7 @@ A coding agent for open models like Kimi K3
 
 ## 相关项目
 
-[[block-buzz]] [[firecrawl-firecrawl]] [[php-php-src]] [[mvanhorn-last30days-skill]] [[martin-olivier-airgorah]]
+[[elementalsouls-claude-bughunter]] [[vercel-labs-agent-browser]] [[php-php-src]] [[obra-superpowers]] [[block-buzz]]
 
 **所属领域**: [[ai-agent]] [[erp]]
 

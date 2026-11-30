@@ -38,7 +38,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[tracer-cloud-opensre]] [[patchy631-ai-engineering-hub]] [[firecrawl-firecrawl]] [[cursor-plugins]] [[google-labs-code-stitch-skills]]
+[[patchy631-ai-engineering-hub]] [[elementalsouls-claude-bughunter]] [[thu-maic-openmaic]] [[google-labs-code-stitch-skills]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]] [[devops]] [[education]]
 

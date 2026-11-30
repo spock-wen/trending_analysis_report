@@ -34,7 +34,7 @@ A free, open source, and extensible speech-to-text application that works comple
 
 ## 相关项目
 
-[[microsoft-vibevoice]] [[block-buzz]] [[firecrawl-firecrawl]] [[alishahryar1-free-claude-code]] [[anomalyco-hex]]
+[[vercel-labs-agent-browser]] [[anomalyco-hex]] [[obra-superpowers]] [[block-buzz]] [[microsoft-vibevoice]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

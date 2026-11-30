@@ -34,7 +34,7 @@ Technical resources for AI developers to build applications, agents, and systems
 
 ## 相关项目
 
-[[patchy631-ai-engineering-hub]] [[mjmirza-app-store-compliance]] [[nvidia-skillevaluator]] [[firecrawl-firecrawl]] [[lyogavin-airllm]]
+[[lyogavin-airllm]] [[patchy631-ai-engineering-hub]] [[obra-superpowers]] [[mjmirza-app-store-compliance]] [[higgsfield-ai-higgsfield]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

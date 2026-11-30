@@ -35,7 +35,7 @@ language: "Rust"
 
 ## 相关项目
 
-[[block-buzz]] [[martin-olivier-airgorah]] [[zhouxiaoka-autoclip]] [[google-labs-code-stitch-skills]] [[mvanhorn-last30days-skill]]
+[[vercel-labs-agent-browser]] [[zhouxiaoka-autoclip]] [[google-labs-code-stitch-skills]] [[obra-superpowers]] [[block-buzz]]
 
 **所属领域**: [[web]] [[cli]]
 

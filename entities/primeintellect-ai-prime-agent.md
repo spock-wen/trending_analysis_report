@@ -38,7 +38,7 @@ A self-improving RLM agent for coding workflows and long-running autonomous task
 
 ## 相关项目
 
-[[firecrawl-firecrawl]] [[cursor-plugins]] [[google-labs-code-stitch-skills]] [[toeverything-affine]] [[mvanhorn-last30days-skill]]
+[[google-labs-code-stitch-skills]] [[obra-superpowers]] [[hkuds-cli-anything]] [[mvanhorn-last30days-skill]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[ai-agent]]
 

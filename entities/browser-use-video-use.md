@@ -38,7 +38,7 @@ Edit videos with coding agents
 
 ## 相关项目
 
-[[jingyaogong-minimind]] [[zhouxiaoka-autoclip]] [[firecrawl-firecrawl]] [[mvanhorn-last30days-skill]] [[sveltejs-svelte]]
+[[zhouxiaoka-autoclip]] [[obra-superpowers]] [[sveltejs-svelte]] [[mvanhorn-last30days-skill]] [[hkuds-cli-anything]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

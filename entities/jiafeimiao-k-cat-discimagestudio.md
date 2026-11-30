@@ -35,7 +35,7 @@ No description
 
 ## 相关项目
 
-[[k1tbyte-wand-enhancer]] [[ntdevlabs-tiny11builder]] [[nvidia-auto-ontology]] [[likely7-veyra-nrvideo]] [[sonarr-sonarr]]
+[[likely7-veyra-nrvideo]] [[ntdevlabs-tiny11builder]] [[sonarr-sonarr]] [[nvidia-skillevaluator]] [[nvidia-auto-ontology]]
 
 **所属领域**: [[image-gen]]
 

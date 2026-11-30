@@ -34,7 +34,7 @@ Miles is an enterprise-facing reinforcement learning framework for LLM and VLM p
 
 ## 相关项目
 
-[[patchy631-ai-engineering-hub]] [[jingyaogong-minimind]] [[zhouxiaoka-autoclip]] [[firecrawl-firecrawl]] [[thu-maic-openmaic]]
+[[patchy631-ai-engineering-hub]] [[elementalsouls-claude-bughunter]] [[zhouxiaoka-autoclip]] [[thu-maic-openmaic]] [[php-php-src]]
 
 **所属领域**: [[ai-agent]] [[education]] [[erp]]
 

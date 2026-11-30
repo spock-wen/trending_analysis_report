@@ -34,7 +34,7 @@ A one stop repository for generative AI research updates, interview resources, n
 
 ## 相关项目
 
-[[firecrawl-firecrawl]] [[google-research-paper-orchestra]] [[alchaincyf-huashu-design]] [[ripienaar-free-for-dev]] [[mvanhorn-last30days-skill]]
+[[google-research-paper-orchestra]] [[alchaincyf-huashu-design]] [[paperclipai-paperclip]] [[obra-superpowers]] [[averygan-reclip]]
 
 **所属领域**: [[ai-agent]] [[web]] [[science]]
 

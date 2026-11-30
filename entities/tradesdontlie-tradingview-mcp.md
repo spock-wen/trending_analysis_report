@@ -35,7 +35,7 @@ AI-assisted TradingView chart analysis — connect Claude Code to your TradingVi
 
 ## 相关项目
 
-[[deanchensj-jiangshan-map]] [[firecrawl-firecrawl]] [[jquery-jquery]] [[affaan-m-ecc]] [[mvanhorn-last30days-skill]]
+[[jquery-jquery]] [[obra-superpowers]] [[sveltejs-svelte]] [[affaan-m-ecc]] [[hkuds-cli-anything]]
 
 **所属领域**: [[ai-agent]]
 

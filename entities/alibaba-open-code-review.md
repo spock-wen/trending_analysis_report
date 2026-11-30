@@ -38,7 +38,7 @@ Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture c
 
 ## 相关项目
 
-[[mjmirza-app-store-compliance]] [[appwrite-appwrite]] [[getarcaneapp-arcane]] [[firecrawl-firecrawl]] [[mvanhorn-last30days-skill]]
+[[tencent-loopforge]] [[obra-superpowers]] [[mjmirza-app-store-compliance]] [[hkuds-cli-anything]] [[juliusbrussee-caveman]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

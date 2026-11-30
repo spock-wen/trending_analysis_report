@@ -35,7 +35,7 @@ No description
 
 ## 相关项目
 
-[[xtool-org-xtool]] [[abue-ammar-tinycast]] [[zhouxiaoka-autoclip]] [[google-labs-code-stitch-skills]] [[manaflow-ai-cmux]]
+[[vorssaint-vorssaint-utils]] [[zhouxiaoka-autoclip]] [[google-labs-code-stitch-skills]] [[obra-superpowers]] [[xtool-org-xtool]]
 
 **所属领域**: [[cli]]
 

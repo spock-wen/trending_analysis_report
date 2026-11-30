@@ -35,7 +35,7 @@ language: "Rust"
 
 ## 相关项目
 
-[[block-buzz]] [[martin-olivier-airgorah]] [[mvanhorn-last30days-skill]] [[cathrynlavery-diagram-design]] [[sveltejs-svelte]]
+[[vercel-labs-agent-browser]] [[block-buzz]] [[sveltejs-svelte]] [[hkuds-cli-anything]] [[mvanhorn-last30days-skill]]
 
 **所属领域**: [[web]]
 

@@ -36,7 +36,7 @@ language: "JavaScript"
 
 ## 相关项目
 
-[[patchy631-ai-engineering-hub]] [[mjmirza-app-store-compliance]] [[deanchensj-jiangshan-map]] [[firecrawl-firecrawl]] [[thu-maic-openmaic]]
+[[jquery-jquery]] [[patchy631-ai-engineering-hub]] [[thu-maic-openmaic]] [[mjmirza-app-store-compliance]] [[sveltejs-svelte]]
 
 **所属领域**: [[data]] [[education]]
 

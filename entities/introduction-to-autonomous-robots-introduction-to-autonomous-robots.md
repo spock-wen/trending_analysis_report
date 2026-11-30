@@ -35,7 +35,7 @@ Introduction to Autonomous Robots
 
 ## 相关项目
 
-[[firecrawl-firecrawl]] [[mvanhorn-last30days-skill]] [[hkuds-cli-anything]] [[cs341-illinois-coursebook]] [[obra-superpowers]]
+[[obra-superpowers]] [[mvanhorn-last30days-skill]] [[hkuds-cli-anything]] [[cs341-illinois-coursebook]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[ai-agent]]
 

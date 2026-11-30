@@ -36,7 +36,7 @@ Offline, privacy-first grammar checker. Fast, open-source, Rust-powered
 
 ## 相关项目
 
-[[mjmirza-app-store-compliance]] [[block-buzz]] [[toeverything-affine]] [[affaan-m-ecc]] [[martin-olivier-airgorah]]
+[[vercel-labs-agent-browser]] [[mjmirza-app-store-compliance]] [[block-buzz]] [[affaan-m-ecc]] [[martin-olivier-airgorah]]
 
 **所属领域**: [[security]]
 

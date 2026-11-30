@@ -38,7 +38,7 @@ Node Version Manager - POSIX-compliant bash script to manage multiple active nod
 
 ## 相关项目
 
-[[mjmirza-app-store-compliance]] [[zhouxiaoka-autoclip]] [[google-labs-code-stitch-skills]] [[mattpocock-skills]] [[hkuds-cli-anything]]
+[[zhouxiaoka-autoclip]] [[google-labs-code-stitch-skills]] [[obra-superpowers]] [[mjmirza-app-store-compliance]] [[mattpocock-skills]]
 
 **所属领域**: [[cli]]
 

@@ -37,7 +37,7 @@ Privacy first, AI meeting assistant with 4x faster Parakeet/Whisper live transcr
 
 ## 相关项目
 
-[[block-buzz]] [[mjmirza-app-store-compliance]] [[firecrawl-firecrawl]] [[toeverything-affine]] [[mvanhorn-last30days-skill]]
+[[vercel-labs-agent-browser]] [[obra-superpowers]] [[mjmirza-app-store-compliance]] [[block-buzz]] [[sveltejs-svelte]]
 
 **所属领域**: [[ai-agent]] [[web]] [[data]] [[security]]
 

@@ -38,7 +38,7 @@ language: "HTML"
 
 ## 相关项目
 
-[[mjmirza-app-store-compliance]] [[nvidia-skillevaluator]] [[firecrawl-firecrawl]] [[alchaincyf-huashu-design]] [[ripienaar-free-for-dev]]
+[[alchaincyf-huashu-design]] [[obra-superpowers]] [[mjmirza-app-store-compliance]] [[averygan-reclip]] [[sveltejs-svelte]]
 
 **所属领域**: [[ai-agent]] [[web]] [[data]]
 

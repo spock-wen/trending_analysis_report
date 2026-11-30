@@ -35,7 +35,7 @@ Generate any location from the real world in Minecraft with a high level of deta
 
 ## 相关项目
 
-[[block-buzz]] [[firecrawl-firecrawl]] [[mvanhorn-last30days-skill]] [[martin-olivier-airgorah]] [[astral-sh-uv]]
+[[vercel-labs-agent-browser]] [[obra-superpowers]] [[block-buzz]] [[hkuds-cli-anything]] [[mvanhorn-last30days-skill]]
 
 **所属领域**: [[ai-agent]]
 

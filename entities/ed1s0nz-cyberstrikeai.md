@@ -34,7 +34,7 @@ CyberStrikeAI is an AI-native security testing platform built in Go. It integrat
 
 ## 相关项目
 
-[[mjmirza-app-store-compliance]] [[martin-olivier-airgorah]] [[getarcaneapp-arcane]] [[firecrawl-firecrawl]] [[toeverything-affine]]
+[[tencent-loopforge]] [[obra-superpowers]] [[mjmirza-app-store-compliance]] [[hkuds-cli-anything]] [[juliusbrussee-caveman]]
 
 **所属领域**: [[ai-agent]] [[security]]
 

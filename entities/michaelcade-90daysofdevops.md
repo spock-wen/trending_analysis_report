@@ -34,7 +34,7 @@ This repository started out as a learning in public project for myself and has n
 
 ## 相关项目
 
-[[tracer-cloud-opensre]] [[patchy631-ai-engineering-hub]] [[mjmirza-app-store-compliance]] [[nvm-sh-nvm]] [[zhouxiaoka-autoclip]]
+[[patchy631-ai-engineering-hub]] [[elementalsouls-claude-bughunter]] [[zhouxiaoka-autoclip]] [[thu-maic-openmaic]] [[google-labs-code-stitch-skills]]
 
 **所属领域**: [[cli]] [[devops]] [[education]]
 

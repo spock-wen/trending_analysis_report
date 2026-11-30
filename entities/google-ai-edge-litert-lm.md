@@ -37,7 +37,7 @@ No description
 
 ## 相关项目
 
-[[firecrawl-firecrawl]] [[likely7-veyra-nrvideo]] [[mvanhorn-last30days-skill]] [[openvinotoolkit-openvino]] [[ggml-org-ggml]]
+[[ggml-org-llama.cpp]] [[likely7-veyra-nrvideo]] [[obra-superpowers]] [[ggml-org-ggml]] [[hkuds-cli-anything]]
 
 **所属领域**: [[ai-agent]]
 

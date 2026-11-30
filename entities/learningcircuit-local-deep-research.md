@@ -34,7 +34,7 @@ language: "Python"
 
 ## 相关项目
 
-[[patchy631-ai-engineering-hub]] [[mjmirza-app-store-compliance]] [[martin-olivier-airgorah]] [[jingyaogong-minimind]] [[zhouxiaoka-autoclip]]
+[[patchy631-ai-engineering-hub]] [[google-research-paper-orchestra]] [[zhouxiaoka-autoclip]] [[thu-maic-openmaic]] [[paperclipai-paperclip]]
 
 **所属领域**: [[ai-agent]] [[security]] [[education]] [[science]]
 

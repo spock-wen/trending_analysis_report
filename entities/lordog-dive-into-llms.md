@@ -38,7 +38,7 @@ language: "Jupyter Notebook"
 
 ## 相关项目
 
-[[patchy631-ai-engineering-hub]] [[firecrawl-firecrawl]] [[lyogavin-airllm]] [[mvanhorn-last30days-skill]] [[xiaolai-the-craft-of-selfteaching]]
+[[lyogavin-airllm]] [[patchy631-ai-engineering-hub]] [[obra-superpowers]] [[higgsfield-ai-higgsfield]] [[hkuds-cli-anything]]
 
 **所属领域**: [[ai-agent]]
 

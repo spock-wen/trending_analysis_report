@@ -38,7 +38,7 @@ Scale computer-use 2.0 with open-source drivers, cross-OS fleets, and benchmarks
 
 ## 相关项目
 
-[[conardli-garden-skills]] [[block-buzz]] [[mjmirza-app-store-compliance]] [[firecrawl-firecrawl]] [[nvidia-auto-ontology]]
+[[vercel-labs-agent-browser]] [[obra-superpowers]] [[mjmirza-app-store-compliance]] [[block-buzz]] [[likely7-veyra-nrvideo]]
 
 **所属领域**: [[ai-agent]] [[data]] [[image-gen]]
 

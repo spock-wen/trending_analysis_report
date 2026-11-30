@@ -34,7 +34,7 @@ No description
 
 ## 相关项目
 
-[[localsend-localsend]] [[firecrawl-firecrawl]] [[flutter-flutter]] [[mvanhorn-last30days-skill]] [[chen08209-flclash]]
+[[localsend-localsend]] [[chen08209-flclash]] [[obra-superpowers]] [[hkuds-cli-anything]] [[mvanhorn-last30days-skill]]
 
 **所属领域**: [[ai-agent]]
 

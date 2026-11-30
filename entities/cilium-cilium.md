@@ -34,7 +34,7 @@ eBPF-based Networking, Security, and Observability
 
 ## 相关项目
 
-[[tracer-cloud-opensre]] [[mjmirza-app-store-compliance]] [[getarcaneapp-arcane]] [[firecrawl-firecrawl]] [[toeverything-affine]]
+[[elementalsouls-claude-bughunter]] [[tencent-loopforge]] [[mjmirza-app-store-compliance]] [[affaan-m-ecc]] [[juliusbrussee-caveman]]
 
 **所属领域**: [[devops]] [[security]]
 

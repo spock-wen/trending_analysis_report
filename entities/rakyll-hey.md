@@ -34,7 +34,7 @@ HTTP load generator, ApacheBench (ab) replacement
 
 ## 相关项目
 
-[[getarcaneapp-arcane]] [[alibaba-open-code-review]] [[mvanhorn-last30days-skill]] [[sveltejs-svelte]] [[hkuds-cli-anything]]
+[[tencent-loopforge]] [[sveltejs-svelte]] [[hkuds-cli-anything]] [[juliusbrussee-caveman]] [[alibaba-open-code-review]]
 
 **所属领域**: [[web]]
 

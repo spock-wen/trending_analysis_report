@@ -38,7 +38,7 @@ Lightning-Fast, On-Device, Multilingual TTS running natively via ONNX.
 
 ## 相关项目
 
-[[microsoft-vibevoice]] [[abue-ammar-tinycast]] [[anomalyco-hex]] [[manaflow-ai-cmux]] [[vorssaint-vorssaint-utils]]
+[[vorssaint-vorssaint-utils]] [[anomalyco-hex]] [[xtool-org-xtool]] [[microsoft-vibevoice]] [[scenario-labs-skills]]
 
 **所属领域**: [[audio]]
 

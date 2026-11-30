@@ -34,5 +34,5 @@ Clean Code concepts adapted for JavaScript
 
 ## 相关项目
 
-[[deanchensj-jiangshan-map]] [[affaan-m-ecc]] [[jquery-jquery]] [[sveltejs-svelte]]
+[[jquery-jquery]] [[sveltejs-svelte]] [[deanchensj-jiangshan-map]] [[affaan-m-ecc]]
 

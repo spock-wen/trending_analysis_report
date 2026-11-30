@@ -34,7 +34,7 @@ In-depth tutorials on LLMs, RAGs and real-world AI agent applications.
 
 ## 相关项目
 
-[[firecrawl-firecrawl]] [[thu-maic-openmaic]] [[lyogavin-airllm]] [[michaelcade-90daysofdevops]] [[mvanhorn-last30days-skill]]
+[[lyogavin-airllm]] [[thu-maic-openmaic]] [[obra-superpowers]] [[higgsfield-ai-higgsfield]] [[hkuds-cli-anything]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

@@ -35,7 +35,7 @@ Multi-account API gateway for Grok Build, Grok Web, and Grok Console
 
 ## 相关项目
 
-[[zhouxiaoka-autoclip]] [[getarcaneapp-arcane]] [[google-labs-code-stitch-skills]] [[alibaba-open-code-review]] [[mvanhorn-last30days-skill]]
+[[zhouxiaoka-autoclip]] [[google-labs-code-stitch-skills]] [[tencent-loopforge]] [[obra-superpowers]] [[sveltejs-svelte]]
 
 **所属领域**: [[web]] [[cli]]
 

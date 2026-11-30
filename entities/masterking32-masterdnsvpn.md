@@ -36,7 +36,7 @@ Advanced DNS tunneling VPN for censorship bypass, optimized beyond DNSTT and Sli
 
 ## 相关项目
 
-[[mjmirza-app-store-compliance]] [[getarcaneapp-arcane]] [[toeverything-affine]] [[alibaba-open-code-review]] [[affaan-m-ecc]]
+[[tencent-loopforge]] [[mjmirza-app-store-compliance]] [[affaan-m-ecc]] [[juliusbrussee-caveman]] [[alibaba-open-code-review]]
 
 **所属领域**: [[security]]
 

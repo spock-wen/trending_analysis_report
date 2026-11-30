@@ -34,7 +34,7 @@ The library for web and native user interfaces.
 
 ## 相关项目
 
-[[deanchensj-jiangshan-map]] [[jquery-jquery]] [[affaan-m-ecc]] [[mvanhorn-last30days-skill]] [[sveltejs-svelte]]
+[[jquery-jquery]] [[sveltejs-svelte]] [[hkuds-cli-anything]] [[affaan-m-ecc]] [[mvanhorn-last30days-skill]]
 
 **所属领域**: [[web]]
 

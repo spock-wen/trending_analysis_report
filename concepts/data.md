@@ -1,7 +1,7 @@
 ---
 title: "data"
 created: 2026-05-31
-updated: 2026-11-30
+updated: 2026-12-01
 type: concept
 tags: [data]
 confidence: medium

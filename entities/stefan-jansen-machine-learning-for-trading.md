@@ -35,7 +35,7 @@ Code for Machine Learning for Algorithmic Trading, 2nd edition.
 
 ## 相关项目
 
-[[patchy631-ai-engineering-hub]] [[thu-maic-openmaic]] [[lyogavin-airllm]] [[xiaolai-the-craft-of-selfteaching]] [[ggml-org-ggml]]
+[[lyogavin-airllm]] [[patchy631-ai-engineering-hub]] [[thu-maic-openmaic]] [[higgsfield-ai-higgsfield]] [[ggml-org-ggml]]
 
 **所属领域**: [[education]]
 

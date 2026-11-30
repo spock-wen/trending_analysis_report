@@ -1,20 +1,20 @@
 ---
 title: "cathrynlavery/diagram-design"
 created: 2026-08-13
-updated: 2026-11-30
-last_active: 2026-11-30
+updated: 2026-12-01
+last_active: 2026-12-01
 type: tool
 tags: [ai-agent, web, rising]
-sources: [raw/trending/2026-11-30.json]
+sources: [raw/trending/2026-12-01.json]
 confidence: high
-trending_count_daily: 29
+trending_count_daily: 30
 trending_count_weekly: 4
 trending_count_monthly: 0
-consecutive_days: 11
+consecutive_days: 12
 first_trending: 2026-08-13
-last_trending: 2026-11-30
+last_trending: 2026-12-01
 peak_rank: 1
-total_stars: 75450
+total_stars: 76175
 language: "HTML"
 ---
 
@@ -23,22 +23,22 @@ language: "HTML"
 Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.
 
 - 语言: HTML
-- 上榜次数: 29 次
-- 连续上榜: 11 天
+- 上榜次数: 30 次
+- 连续上榜: 12 天
 - 最高排名: #1
 - 链接: [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design)
 
 ## 上榜历史
 
+  - 2026-12-01: #9, +685⭐
   - 2026-11-30: #9, +532⭐
   - 2026-11-29: #9, +499⭐
   - 2026-11-28: #9, +731⭐
   - 2026-11-27: #9, +951⭐
-  - 2026-11-26: #9, +1133⭐
 
 ## 相关项目
 
-[[firecrawl-firecrawl]] [[alchaincyf-huashu-design]] [[ripienaar-free-for-dev]] [[mvanhorn-last30days-skill]] [[sveltejs-svelte]]
+[[alchaincyf-huashu-design]] [[obra-superpowers]] [[averygan-reclip]] [[sveltejs-svelte]] [[hkuds-cli-anything]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

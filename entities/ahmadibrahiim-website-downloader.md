@@ -34,7 +34,7 @@ language: "HTML"
 
 ## 相关项目
 
-[[conardli-garden-skills]] [[nvidia-auto-ontology]] [[likely7-veyra-nrvideo]] [[alchaincyf-huashu-design]] [[ripienaar-free-for-dev]]
+[[alchaincyf-huashu-design]] [[likely7-veyra-nrvideo]] [[averygan-reclip]] [[sveltejs-svelte]] [[hkuds-cli-anything]]
 
 **所属领域**: [[web]] [[image-gen]]
 

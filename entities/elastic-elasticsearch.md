@@ -34,5 +34,5 @@ Free and Open Source, Distributed, RESTful Search Engine
 
 ## 相关项目
 
-[[floci-io-floci]] [[nationalsecurityagency-ghidra]] [[thealgorithms-java]] [[yuliskov-smarttube]]
+[[thealgorithms-java]] [[floci-io-floci]] [[nationalsecurityagency-ghidra]] [[yuliskov-smarttube]]
 

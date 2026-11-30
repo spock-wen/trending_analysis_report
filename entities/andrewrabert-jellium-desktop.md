@@ -34,7 +34,7 @@ An unofficial desktop client for Jellyfin
 
 ## 相关项目
 
-[[block-buzz]] [[zhouxiaoka-autoclip]] [[google-labs-code-stitch-skills]] [[martin-olivier-airgorah]] [[astral-sh-uv]]
+[[vercel-labs-agent-browser]] [[zhouxiaoka-autoclip]] [[google-labs-code-stitch-skills]] [[obra-superpowers]] [[block-buzz]]
 
 **所属领域**: [[cli]]
 

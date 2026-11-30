@@ -38,7 +38,7 @@ High-performance code intelligence MCP server. Indexes codebases into a persiste
 
 ## 相关项目
 
-[[mjmirza-app-store-compliance]] [[nginx-nginx]] [[firecrawl-firecrawl]] [[openssl-openssl]] [[mvanhorn-last30days-skill]]
+[[mpv-player-mpv]] [[obra-superpowers]] [[mjmirza-app-store-compliance]] [[hkuds-cli-anything]] [[mvanhorn-last30days-skill]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

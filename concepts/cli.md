@@ -1,7 +1,7 @@
 ---
 title: "cli"
 created: 2026-05-20
-updated: 2026-11-30
+updated: 2026-12-01
 type: concept
 tags: [cli]
 confidence: medium

@@ -34,7 +34,7 @@ Agent-driven research knowledge base. Agents collect, search, and synthesize web
 
 ## 相关项目
 
-[[cathrynlavery-diagram-design]] [[firecrawl-firecrawl]] [[affaan-m-ecc]] [[obra-superpowers]] [[hkuds-cli-anything]]
+[[zhouxiaoka-autoclip]] [[firecrawl-firecrawl]] [[obra-superpowers]] [[cathrynlavery-diagram-design]] [[affaan-m-ecc]]
 
 **所属领域**: [[ai-agent]] [[web]] [[science]]
 

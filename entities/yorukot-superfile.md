@@ -36,7 +36,7 @@ Pretty fancy and modern terminal file manager
 
 ## 相关项目
 
-[[obra-superpowers]] [[hkuds-cli-anything]] [[google-labs-code-stitch-skills]] [[alibaba-open-code-review]] [[zhouxiaoka-autoclip]]
+[[google-labs-code-stitch-skills]] [[alibaba-open-code-review]] [[zhouxiaoka-autoclip]] [[juliusbrussee-caveman]] [[obra-superpowers]]
 
 **所属领域**: [[cli]]
 

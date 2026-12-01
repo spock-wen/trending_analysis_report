@@ -35,5 +35,5 @@ git push no-mistakes
 
 ## 相关项目
 
-[[tencent-loopforge]] [[alibaba-open-code-review]] [[juliusbrussee-caveman]] [[getarcaneapp-arcane]]
+[[juliusbrussee-caveman]] [[alibaba-open-code-review]] [[getarcaneapp-arcane]] [[tencent-loopforge]]
 

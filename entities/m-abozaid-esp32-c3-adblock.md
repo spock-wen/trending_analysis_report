@@ -34,7 +34,7 @@ Pi-hole-class DNS ad-blocker on a $2 ESP32-C3 (no PSRAM): 537k domains as 40-bit
 
 ## 相关项目
 
-[[cathrynlavery-diagram-design]] [[firecrawl-firecrawl]] [[obra-superpowers]] [[hkuds-cli-anything]] [[ggml-org-ggml]]
+[[likely7-veyra-nrvideo]] [[firecrawl-firecrawl]] [[ggml-org-ggml]] [[obra-superpowers]] [[cathrynlavery-diagram-design]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

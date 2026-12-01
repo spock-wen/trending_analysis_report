@@ -36,7 +36,7 @@ Multi-tier framework for evaluating AI agent skills and plugins with quality gat
 
 ## 相关项目
 
-[[firecrawl-firecrawl]] [[mjmirza-app-store-compliance]] [[obra-superpowers]] [[hkuds-cli-anything]] [[nvidia-auto-ontology]]
+[[appwrite-appwrite]] [[likely7-veyra-nrvideo]] [[alibaba-open-code-review]] [[zhouxiaoka-autoclip]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[ai-agent]] [[data]] [[image-gen]]
 

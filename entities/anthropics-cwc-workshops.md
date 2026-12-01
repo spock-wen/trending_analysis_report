@@ -34,7 +34,7 @@ No description
 
 ## 相关项目
 
-[[cursor-plugins]] [[firecrawl-firecrawl]] [[php-php-src]] [[elementalsouls-claude-bughunter]] [[obra-superpowers]]
+[[toeverything-affine]] [[google-labs-code-stitch-skills]] [[cursor-plugins]] [[elementalsouls-claude-bughunter]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[erp]]
 

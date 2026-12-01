@@ -34,7 +34,7 @@ Fix X/Twitter and Bluesky embeds! Use multiple images, videos, polls, translatio
 
 ## 相关项目
 
-[[nvidia-skillevaluator]] [[cursor-plugins]] [[firecrawl-firecrawl]] [[nvidia-auto-ontology]] [[toeverything-affine]]
+[[likely7-veyra-nrvideo]] [[nvidia-skillevaluator]] [[toeverything-affine]] [[google-labs-code-stitch-skills]] [[cursor-plugins]]
 
 **所属领域**: [[image-gen]]
 

@@ -38,7 +38,7 @@ Chrome DevTools for coding agents
 
 ## 相关项目
 
-[[cathrynlavery-diagram-design]] [[cursor-plugins]] [[firecrawl-firecrawl]] [[obra-superpowers]] [[hkuds-cli-anything]]
+[[toeverything-affine]] [[google-labs-code-stitch-skills]] [[cursor-plugins]] [[firecrawl-firecrawl]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

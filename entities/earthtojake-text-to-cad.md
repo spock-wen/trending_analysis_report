@@ -38,7 +38,7 @@ Give your agent CAD superpowers.
 
 ## 相关项目
 
-[[firecrawl-firecrawl]] [[php-php-src]] [[elementalsouls-claude-bughunter]] [[obra-superpowers]] [[hkuds-cli-anything]]
+[[php-php-src]] [[zhouxiaoka-autoclip]] [[firecrawl-firecrawl]] [[elementalsouls-claude-bughunter]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]] [[erp]]
 

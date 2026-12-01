@@ -38,7 +38,7 @@ Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 60
 
 ## 相关项目
 
-[[firecrawl-firecrawl]] [[obra-superpowers]] [[hkuds-cli-anything]] [[mvanhorn-last30days-skill]] [[jingyaogong-minimind]]
+[[zhouxiaoka-autoclip]] [[firecrawl-firecrawl]] [[obra-superpowers]] [[hkuds-cli-anything]] [[jingyaogong-minimind]]
 
 **所属领域**: [[ai-agent]]
 

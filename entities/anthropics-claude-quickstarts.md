@@ -36,7 +36,7 @@ A collection of projects designed to help developers quickly get started with bu
 
 ## 相关项目
 
-[[firecrawl-firecrawl]] [[elementalsouls-claude-bughunter]] [[obra-superpowers]] [[hkuds-cli-anything]] [[tracer-cloud-opensre]]
+[[tracer-cloud-opensre]] [[zhouxiaoka-autoclip]] [[firecrawl-firecrawl]] [[elementalsouls-claude-bughunter]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]] [[devops]]
 

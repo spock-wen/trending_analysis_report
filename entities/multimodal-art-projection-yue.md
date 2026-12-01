@@ -37,7 +37,7 @@ YuE2: frontier music generation with symbolic planning, zero-shot covers, and ag
 
 ## 相关项目
 
-[[nvidia-skillevaluator]] [[scenario-labs-skills]] [[firecrawl-firecrawl]] [[microsoft-vibevoice]] [[anomalyco-hex]]
+[[alishahryar1-free-claude-code]] [[likely7-veyra-nrvideo]] [[nvidia-skillevaluator]] [[zhouxiaoka-autoclip]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[ai-agent]] [[image-gen]] [[audio]]
 

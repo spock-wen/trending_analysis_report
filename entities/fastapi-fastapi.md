@@ -34,7 +34,7 @@ FastAPI framework, high performance, easy to learn, fast to code, ready for prod
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[ggml-org-ggml]] [[patchy631-ai-engineering-hub]] [[michaelcade-90daysofdevops]] [[mvanhorn-last30days-skill]]
+[[patchy631-ai-engineering-hub]] [[zhouxiaoka-autoclip]] [[ggml-org-ggml]] [[michaelcade-90daysofdevops]] [[thu-maic-openmaic]]
 
 **所属领域**: [[education]]
 

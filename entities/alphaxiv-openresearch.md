@@ -38,7 +38,7 @@ Turn your coding agents into research agents
 
 ## 相关项目
 
-[[firecrawl-firecrawl]] [[affaan-m-ecc]] [[obra-superpowers]] [[hkuds-cli-anything]] [[vercel-labs-agent-browser]]
+[[block-buzz]] [[vercel-labs-agent-browser]] [[firecrawl-firecrawl]] [[astral-sh-uv]] [[martin-olivier-airgorah]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

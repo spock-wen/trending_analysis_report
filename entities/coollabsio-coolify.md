@@ -34,7 +34,7 @@ An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that 
 
 ## 相关项目
 
-[[nvidia-skillevaluator]] [[firecrawl-firecrawl]] [[symfony-symfony]] [[mjmirza-app-store-compliance]] [[elementalsouls-claude-bughunter]]
+[[appwrite-appwrite]] [[likely7-veyra-nrvideo]] [[nvidia-skillevaluator]] [[symfony-symfony]] [[grokability-snipe-it]]
 
 **所属领域**: [[cli]] [[data]] [[devops]] [[image-gen]]
 

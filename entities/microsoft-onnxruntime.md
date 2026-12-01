@@ -35,7 +35,7 @@ ONNX Runtime: cross-platform, high performance ML inferencing and training accel
 
 ## 相关项目
 
-[[firecrawl-firecrawl]] [[obra-superpowers]] [[hkuds-cli-anything]] [[ggml-org-ggml]] [[openvinotoolkit-openvino]]
+[[likely7-veyra-nrvideo]] [[firecrawl-firecrawl]] [[ggml-org-ggml]] [[obra-superpowers]] [[openvinotoolkit-openvino]]
 
 **所属领域**: [[ai-agent]]
 

@@ -34,7 +34,7 @@ Ruby on Rails
 
 ## 相关项目
 
-[[firecrawl-firecrawl]] [[chatwoot-chatwoot]] [[obra-superpowers]] [[hkuds-cli-anything]] [[we-promise-sure]]
+[[we-promise-sure]] [[firecrawl-firecrawl]] [[chatwoot-chatwoot]] [[obra-superpowers]] [[docusealco-docuseal]]
 
 **所属领域**: [[ai-agent]]
 

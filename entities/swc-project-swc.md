@@ -36,7 +36,7 @@ Rust-based platform for the Web
 
 ## 相关项目
 
-[[cathrynlavery-diagram-design]] [[hkuds-cli-anything]] [[vercel-labs-agent-browser]] [[martin-olivier-airgorah]] [[mvanhorn-last30days-skill]]
+[[block-buzz]] [[vercel-labs-agent-browser]] [[firecrawl-firecrawl]] [[astral-sh-uv]] [[martin-olivier-airgorah]]
 
 **所属领域**: [[web]]
 

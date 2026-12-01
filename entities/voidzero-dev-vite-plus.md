@@ -35,7 +35,7 @@ Vite+ is the unified toolchain and entry point for web development. It manages y
 
 ## 相关项目
 
-[[cathrynlavery-diagram-design]] [[firecrawl-firecrawl]] [[obra-superpowers]] [[hkuds-cli-anything]] [[vercel-labs-agent-browser]]
+[[block-buzz]] [[vercel-labs-agent-browser]] [[firecrawl-firecrawl]] [[astral-sh-uv]] [[martin-olivier-airgorah]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

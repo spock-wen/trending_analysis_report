@@ -35,7 +35,7 @@ No description
 
 ## 相关项目
 
-[[abue-ammar-tinycast]] [[obra-superpowers]] [[hkuds-cli-anything]] [[google-labs-code-stitch-skills]] [[vorssaint-vorssaint-utils]]
+[[abue-ammar-tinycast]] [[google-labs-code-stitch-skills]] [[zhouxiaoka-autoclip]] [[obra-superpowers]] [[vorssaint-vorssaint-utils]]
 
 **所属领域**: [[cli]]
 

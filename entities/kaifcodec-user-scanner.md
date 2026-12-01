@@ -35,7 +35,7 @@ language: "Python"
 
 ## 相关项目
 
-[[nvidia-skillevaluator]] [[firecrawl-firecrawl]] [[mjmirza-app-store-compliance]] [[affaan-m-ecc]] [[obra-superpowers]]
+[[appwrite-appwrite]] [[paperclipai-paperclip]] [[nvidia-skillevaluator]] [[toeverything-affine]] [[alibaba-open-code-review]]
 
 **所属领域**: [[ai-agent]] [[data]] [[security]] [[science]]
 

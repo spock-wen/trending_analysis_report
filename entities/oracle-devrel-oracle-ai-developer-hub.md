@@ -34,7 +34,7 @@ Technical resources for AI developers to build applications, agents, and systems
 
 ## 相关项目
 
-[[nvidia-skillevaluator]] [[firecrawl-firecrawl]] [[mjmirza-app-store-compliance]] [[obra-superpowers]] [[hkuds-cli-anything]]
+[[appwrite-appwrite]] [[nvidia-skillevaluator]] [[lyogavin-airllm]] [[patchy631-ai-engineering-hub]] [[alibaba-open-code-review]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

@@ -34,7 +34,7 @@ AI You Control: Choose your models. Own your data. Eliminate vendor lock-in.
 
 ## 相关项目
 
-[[nvidia-skillevaluator]] [[cursor-plugins]] [[firecrawl-firecrawl]] [[mjmirza-app-store-compliance]] [[obra-superpowers]]
+[[appwrite-appwrite]] [[nvidia-skillevaluator]] [[toeverything-affine]] [[google-labs-code-stitch-skills]] [[cursor-plugins]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

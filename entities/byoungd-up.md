@@ -35,7 +35,7 @@ An advanced guide which might benefit you a lot 🎉 . 韩先凯的人生进阶�
 
 ## 相关项目
 
-[[firecrawl-firecrawl]] [[deanchensj-jiangshan-map]] [[affaan-m-ecc]] [[obra-superpowers]] [[hkuds-cli-anything]]
+[[sveltejs-svelte]] [[mvanhorn-last30days-skill]] [[firecrawl-firecrawl]] [[deanchensj-jiangshan-map]] [[jquery-jquery]]
 
 **所属领域**: [[ai-agent]]
 

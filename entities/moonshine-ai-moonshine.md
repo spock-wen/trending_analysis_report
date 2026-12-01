@@ -34,7 +34,7 @@ Very low latency speech to text, intent recognition, and text to speech, for bui
 
 ## 相关项目
 
-[[scenario-labs-skills]] [[firecrawl-firecrawl]] [[microsoft-vibevoice]] [[anomalyco-hex]] [[obra-superpowers]]
+[[alishahryar1-free-claude-code]] [[likely7-veyra-nrvideo]] [[anomalyco-hex]] [[firecrawl-firecrawl]] [[ggml-org-ggml]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

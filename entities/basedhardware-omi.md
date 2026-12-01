@@ -34,7 +34,7 @@ AI that sees your screen, listens to your conversations and tells you what to do
 
 ## 相关项目
 
-[[localsend-localsend]] [[firecrawl-firecrawl]] [[obra-superpowers]] [[hkuds-cli-anything]] [[chen08209-flclash]]
+[[flutter-skills]] [[chen08209-flclash]] [[localsend-localsend]] [[firecrawl-firecrawl]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]]
 

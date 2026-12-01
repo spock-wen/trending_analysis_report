@@ -34,7 +34,7 @@ Miles is an enterprise-facing reinforcement learning framework for LLM and VLM p
 
 ## 相关项目
 
-[[firecrawl-firecrawl]] [[php-php-src]] [[elementalsouls-claude-bughunter]] [[obra-superpowers]] [[hkuds-cli-anything]]
+[[php-php-src]] [[patchy631-ai-engineering-hub]] [[zhouxiaoka-autoclip]] [[firecrawl-firecrawl]] [[ggml-org-ggml]]
 
 **所属领域**: [[ai-agent]] [[education]] [[erp]]
 

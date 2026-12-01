@@ -34,7 +34,7 @@ An unofficial desktop client for Jellyfin
 
 ## 相关项目
 
-[[obra-superpowers]] [[hkuds-cli-anything]] [[vercel-labs-agent-browser]] [[martin-olivier-airgorah]] [[google-labs-code-stitch-skills]]
+[[block-buzz]] [[vercel-labs-agent-browser]] [[google-labs-code-stitch-skills]] [[zhouxiaoka-autoclip]] [[astral-sh-uv]]
 
 **所属领域**: [[cli]]
 

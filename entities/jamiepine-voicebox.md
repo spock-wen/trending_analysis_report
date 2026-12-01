@@ -38,7 +38,7 @@ The open-source AI voice studio. Clone, dictate, create.
 
 ## 相关项目
 
-[[scenario-labs-skills]] [[cursor-plugins]] [[firecrawl-firecrawl]] [[microsoft-vibevoice]] [[anomalyco-hex]]
+[[alishahryar1-free-claude-code]] [[toeverything-affine]] [[google-labs-code-stitch-skills]] [[cursor-plugins]] [[anomalyco-hex]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

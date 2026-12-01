@@ -34,7 +34,7 @@ Agent framework for the JVM. Pronounced Em-BAY-bel /ɛmˈbeɪbəl/
 
 ## 相关项目
 
-[[firecrawl-firecrawl]] [[bannedbook-fanqiang]] [[obra-superpowers]] [[hkuds-cli-anything]] [[mahlernim-google-timeline-visualizer]]
+[[android-skills]] [[firecrawl-firecrawl]] [[mahlernim-google-timeline-visualizer]] [[obra-superpowers]] [[bannedbook-fanqiang]]
 
 **所属领域**: [[ai-agent]]
 

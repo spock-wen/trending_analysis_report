@@ -38,7 +38,7 @@ language: "Python"
 
 ## 相关项目
 
-[[nvidia-skillevaluator]] [[firecrawl-firecrawl]] [[mjmirza-app-store-compliance]] [[affaan-m-ecc]] [[hkuds-cli-anything]]
+[[appwrite-appwrite]] [[paperclipai-paperclip]] [[nvidia-skillevaluator]] [[alibaba-open-code-review]] [[zhouxiaoka-autoclip]]
 
 **所属领域**: [[data]] [[science]]
 

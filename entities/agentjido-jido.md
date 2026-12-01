@@ -34,7 +34,7 @@ language: "Elixir"
 
 ## 相关项目
 
-[[plausible-analytics]] [[firecrawl-firecrawl]] [[teslamate-org-teslamate]] [[obra-superpowers]] [[hkuds-cli-anything]]
+[[teslamate-org-teslamate]] [[plausible-analytics]] [[firecrawl-firecrawl]] [[obra-superpowers]] [[hkuds-cli-anything]]
 
 **所属领域**: [[ai-agent]]
 

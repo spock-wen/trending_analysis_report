@@ -35,7 +35,7 @@ A Patch for GIMP 3+ for Photoshop Users
 
 ## 相关项目
 
-[[cathrynlavery-diagram-design]] [[php-php-src]] [[elementalsouls-claude-bughunter]] [[obra-superpowers]] [[hkuds-cli-anything]]
+[[php-php-src]] [[nutlope-hallmark]] [[elementalsouls-claude-bughunter]] [[firecrawl-firecrawl]] [[cathrynlavery-diagram-design]]
 
 **所属领域**: [[web]] [[erp]]
 

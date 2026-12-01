@@ -36,7 +36,7 @@ language: "JavaScript"
 
 ## 相关项目
 
-[[nvidia-skillevaluator]] [[firecrawl-firecrawl]] [[mjmirza-app-store-compliance]] [[deanchensj-jiangshan-map]] [[affaan-m-ecc]]
+[[appwrite-appwrite]] [[nvidia-skillevaluator]] [[sveltejs-svelte]] [[patchy631-ai-engineering-hub]] [[alibaba-open-code-review]]
 
 **所属领域**: [[data]] [[education]]
 

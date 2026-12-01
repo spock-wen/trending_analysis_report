@@ -34,7 +34,7 @@ WinUI app for building smaller, customized Windows 11 images.
 
 ## 相关项目
 
-[[nvidia-skillevaluator]] [[sonarr-sonarr]] [[nvidia-auto-ontology]] [[k1tbyte-wand-enhancer]] [[jiafeimiao-k-cat-discimagestudio]]
+[[jiafeimiao-k-cat-discimagestudio]] [[nvidia-skillevaluator]] [[k1tbyte-wand-enhancer]] [[likely7-veyra-nrvideo]] [[sonarr-sonarr]]
 
 **所属领域**: [[image-gen]]
 

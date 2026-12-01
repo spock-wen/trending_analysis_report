@@ -36,7 +36,7 @@ Show usage stats for OpenAI Codex and Claude Code, without having to login.
 
 ## 相关项目
 
-[[firecrawl-firecrawl]] [[abue-ammar-tinycast]] [[obra-superpowers]] [[hkuds-cli-anything]] [[vorssaint-vorssaint-utils]]
+[[abue-ammar-tinycast]] [[firecrawl-firecrawl]] [[obra-superpowers]] [[vorssaint-vorssaint-utils]] [[hkuds-cli-anything]]
 
 **所属领域**: [[ai-agent]]
 

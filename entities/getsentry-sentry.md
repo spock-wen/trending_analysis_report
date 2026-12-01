@@ -36,7 +36,7 @@ Developer-first error tracking and performance monitoring
 
 ## 相关项目
 
-[[firecrawl-firecrawl]] [[elementalsouls-claude-bughunter]] [[tracer-cloud-opensre]] [[hkuds-cli-anything]] [[openvinotoolkit-openvino]]
+[[tracer-cloud-opensre]] [[zhouxiaoka-autoclip]] [[firecrawl-firecrawl]] [[elementalsouls-claude-bughunter]] [[openvinotoolkit-openvino]]
 
 **所属领域**: [[devops]]
 

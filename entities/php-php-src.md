@@ -35,7 +35,7 @@ The PHP Interpreter
 
 ## 相关项目
 
-[[elementalsouls-claude-bughunter]] [[obra-superpowers]] [[nginx-nginx]] [[mpv-player-mpv]] [[lz4-lz4]]
+[[elementalsouls-claude-bughunter]] [[obra-superpowers]] [[openssl-openssl]] [[nginx-nginx]] [[agricidaniel-claude-seo]]
 
 **所属领域**: [[erp]]
 

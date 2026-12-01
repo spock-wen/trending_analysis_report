@@ -34,7 +34,7 @@ A Hardware Hacking Tool with Web-Based CLI That Speaks Every Protocol
 
 ## 相关项目
 
-[[cathrynlavery-diagram-design]] [[obra-superpowers]] [[hkuds-cli-anything]] [[ggml-org-ggml]] [[google-labs-code-stitch-skills]]
+[[likely7-veyra-nrvideo]] [[google-labs-code-stitch-skills]] [[zhouxiaoka-autoclip]] [[firecrawl-firecrawl]] [[ggml-org-ggml]]
 
 **所属领域**: [[web]] [[cli]]
 

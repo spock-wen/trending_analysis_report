@@ -35,7 +35,7 @@ A high-throughput and memory-efficient inference and serving engine for LLMs
 
 ## 相关项目
 
-[[firecrawl-firecrawl]] [[obra-superpowers]] [[hkuds-cli-anything]] [[mvanhorn-last30days-skill]] [[jingyaogong-minimind]]
+[[zhouxiaoka-autoclip]] [[firecrawl-firecrawl]] [[obra-superpowers]] [[hkuds-cli-anything]] [[jingyaogong-minimind]]
 
 **所属领域**: [[ai-agent]]
 

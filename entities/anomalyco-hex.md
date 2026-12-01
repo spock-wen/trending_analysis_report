@@ -35,7 +35,7 @@ Local voice dictation for mac, windows and linux
 
 ## 相关项目
 
-[[scenario-labs-skills]] [[microsoft-vibevoice]] [[vercel-labs-agent-browser]] [[martin-olivier-airgorah]] [[alishahryar1-free-claude-code]]
+[[alishahryar1-free-claude-code]] [[block-buzz]] [[vercel-labs-agent-browser]] [[astral-sh-uv]] [[martin-olivier-airgorah]]
 
 **所属领域**: [[audio]]
 

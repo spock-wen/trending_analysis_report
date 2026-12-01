@@ -35,7 +35,7 @@ language: "JavaScript"
 
 ## 相关项目
 
-[[nvidia-skillevaluator]] [[scenario-labs-skills]] [[firecrawl-firecrawl]] [[microsoft-vibevoice]] [[anomalyco-hex]]
+[[alishahryar1-free-claude-code]] [[likely7-veyra-nrvideo]] [[nvidia-skillevaluator]] [[sveltejs-svelte]] [[anomalyco-hex]]
 
 **所属领域**: [[ai-agent]] [[image-gen]] [[audio]]
 

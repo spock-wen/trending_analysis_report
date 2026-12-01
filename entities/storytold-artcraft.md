@@ -38,5 +38,5 @@ ArtCraft is an intentional crafting engine for artists, designers, and filmmaker
 
 ## 相关项目
 
-[[vercel-labs-agent-browser]] [[block-buzz]] [[astral-sh-uv]] [[martin-olivier-airgorah]]
+[[astral-sh-uv]] [[block-buzz]] [[vercel-labs-agent-browser]] [[martin-olivier-airgorah]]
 

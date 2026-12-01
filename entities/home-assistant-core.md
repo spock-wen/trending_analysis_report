@@ -36,7 +36,7 @@ language: "Python"
 
 ## 相关项目
 
-[[mjmirza-app-store-compliance]] [[affaan-m-ecc]] [[hkuds-cli-anything]] [[toeverything-affine]] [[martin-olivier-airgorah]]
+[[toeverything-affine]] [[zhouxiaoka-autoclip]] [[martin-olivier-airgorah]] [[affaan-m-ecc]] [[hkuds-cli-anything]]
 
 **所属领域**: [[security]]
 

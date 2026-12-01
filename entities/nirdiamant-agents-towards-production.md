@@ -34,7 +34,7 @@ End-to-end, code-first tutorials for building production-grade GenAI agents. Fro
 
 ## 相关项目
 
-[[firecrawl-firecrawl]] [[php-php-src]] [[elementalsouls-claude-bughunter]] [[agricidaniel-claude-seo]] [[obra-superpowers]]
+[[agricidaniel-claude-seo]] [[lyogavin-airllm]] [[tracer-cloud-opensre]] [[php-php-src]] [[patchy631-ai-engineering-hub]]
 
 **所属领域**: [[ai-agent]] [[devops]] [[education]] [[erp]]
 

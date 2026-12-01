@@ -38,7 +38,7 @@ language: "Python"
 
 ## 相关项目
 
-[[cathrynlavery-diagram-design]] [[nvidia-skillevaluator]] [[firecrawl-firecrawl]] [[mjmirza-app-store-compliance]] [[elementalsouls-claude-bughunter]]
+[[appwrite-appwrite]] [[nvidia-skillevaluator]] [[tracer-cloud-opensre]] [[alibaba-open-code-review]] [[zhouxiaoka-autoclip]]
 
 **所属领域**: [[ai-agent]] [[web]] [[data]] [[devops]]
 

@@ -36,7 +36,7 @@ OpenRAG is a comprehensive, single package Retrieval-Augmented Generation platfo
 
 ## 相关项目
 
-[[nvidia-skillevaluator]] [[firecrawl-firecrawl]] [[obra-superpowers]] [[hkuds-cli-anything]] [[nvidia-auto-ontology]]
+[[likely7-veyra-nrvideo]] [[nvidia-skillevaluator]] [[google-labs-code-stitch-skills]] [[zhouxiaoka-autoclip]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[image-gen]]
 

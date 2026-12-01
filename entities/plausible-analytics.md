@@ -35,7 +35,7 @@ Open source, privacy-first web analytics. Lightweight, cookie-free Google Analyt
 
 ## 相关项目
 
-[[cathrynlavery-diagram-design]] [[nvidia-skillevaluator]] [[firecrawl-firecrawl]] [[mjmirza-app-store-compliance]] [[affaan-m-ecc]]
+[[appwrite-appwrite]] [[nvidia-skillevaluator]] [[teslamate-org-teslamate]] [[toeverything-affine]] [[agentjido-jido]]
 
 **所属领域**: [[web]] [[data]] [[security]]
 

@@ -34,7 +34,7 @@ The new Windows Terminal and the original Windows console host, all in the same 
 
 ## 相关项目
 
-[[obra-superpowers]] [[hkuds-cli-anything]] [[ggml-org-ggml]] [[google-labs-code-stitch-skills]] [[openvinotoolkit-openvino]]
+[[likely7-veyra-nrvideo]] [[google-labs-code-stitch-skills]] [[zhouxiaoka-autoclip]] [[ggml-org-ggml]] [[obra-superpowers]]
 
 **所属领域**: [[cli]]
 

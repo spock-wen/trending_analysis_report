@@ -34,7 +34,7 @@ Local video editor for coding agents: 42 FFmpeg tools with a machine-readable co
 
 ## 相关项目
 
-[[firecrawl-firecrawl]] [[obra-superpowers]] [[hkuds-cli-anything]] [[mvanhorn-last30days-skill]] [[jingyaogong-minimind]]
+[[zhouxiaoka-autoclip]] [[firecrawl-firecrawl]] [[obra-superpowers]] [[hkuds-cli-anything]] [[jingyaogong-minimind]]
 
 **所属领域**: [[ai-agent]]
 

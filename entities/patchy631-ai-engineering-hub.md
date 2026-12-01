@@ -34,7 +34,7 @@ In-depth tutorials on LLMs, RAGs and real-world AI agent applications.
 
 ## 相关项目
 
-[[firecrawl-firecrawl]] [[obra-superpowers]] [[hkuds-cli-anything]] [[xiaolai-the-craft-of-selfteaching]] [[ggml-org-ggml]]
+[[lyogavin-airllm]] [[mvanhorn-last30days-skill]] [[firecrawl-firecrawl]] [[xiaolai-the-craft-of-selfteaching]] [[ggml-org-ggml]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

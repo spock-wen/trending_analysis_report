@@ -34,5 +34,5 @@ Free, simple, fast interactive diagrams for any GitHub repository
 
 ## 相关项目
 
-[[cursor-plugins]] [[firecrawl-firecrawl]] [[toeverything-affine]] [[google-labs-code-stitch-skills]]
+[[toeverything-affine]] [[google-labs-code-stitch-skills]] [[cursor-plugins]] [[firecrawl-firecrawl]]
 

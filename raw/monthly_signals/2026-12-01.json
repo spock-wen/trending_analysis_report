@@ -1,0 +1,233 @@
+{
+  "month": "2026-12",
+  "date_range": "2026-12-01 ~ 2026-12-31",
+  "overview": {
+    "total_repos": 16,
+    "total_stars": 10134,
+    "days_with_data": 1,
+    "date_range": "2026-12-01 ~ 2026-12-31",
+    "avg_daily_repos": 16.0
+  },
+  "retention": {
+    "bucket_1day": {
+      "count": 16,
+      "ratio": 1.0
+    },
+    "bucket_2_3days": {
+      "count": 0,
+      "ratio": 0.0
+    },
+    "bucket_4_7days": {
+      "count": 0,
+      "ratio": 0.0
+    },
+    "bucket_8plus": {
+      "count": 0,
+      "ratio": 0.0
+    }
+  },
+  "weekly_domains": {
+    "week_1": {
+      "Python": 7,
+      "TypeScript": 4,
+      "Shell": 2,
+      "HTML": 1,
+      "C": 1,
+      "C++": 1
+    }
+  },
+  "top_repos": {
+    "endurance": [
+      {
+        "repo": "HKUDS/CLI-Anything",
+        "days_on_chart": 1,
+        "language": "Python",
+        "total_monthly_stars": 724,
+        "best_rank": 3,
+        "peak_daily_stars": 724
+      },
+      {
+        "repo": "Tracer-Cloud/opensre",
+        "days_on_chart": 1,
+        "language": "Python",
+        "total_monthly_stars": 319,
+        "best_rank": 13,
+        "peak_daily_stars": 319
+      },
+      {
+        "repo": "XiaoYouChR/Ghost-Downloader-3",
+        "days_on_chart": 1,
+        "language": "Python",
+        "total_monthly_stars": 815,
+        "best_rank": 15,
+        "peak_daily_stars": 815
+      },
+      {
+        "repo": "cathrynlavery/diagram-design",
+        "days_on_chart": 1,
+        "language": "HTML",
+        "total_monthly_stars": 685,
+        "best_rank": 9,
+        "peak_daily_stars": 685
+      },
+      {
+        "repo": "cursor/plugins",
+        "days_on_chart": 1,
+        "language": "TypeScript",
+        "total_monthly_stars": 249,
+        "best_rank": 5,
+        "peak_daily_stars": 249
+      },
+      {
+        "repo": "elementalsouls/Claude-BugHunter",
+        "days_on_chart": 1,
+        "language": "Python",
+        "total_monthly_stars": 1514,
+        "best_rank": 1,
+        "peak_daily_stars": 1514
+      },
+      {
+        "repo": "firecrawl/firecrawl",
+        "days_on_chart": 1,
+        "language": "TypeScript",
+        "total_monthly_stars": 796,
+        "best_rank": 6,
+        "peak_daily_stars": 796
+      },
+      {
+        "repo": "google-labs-code/stitch-skills",
+        "days_on_chart": 1,
+        "language": "TypeScript",
+        "total_monthly_stars": 571,
+        "best_rank": 11,
+        "peak_daily_stars": 571
+      }
+    ],
+    "explosiveness": [
+      {
+        "repo": "elementalsouls/Claude-BugHunter",
+        "peak_daily_stars": 1514,
+        "peak_date": "2026-12-01",
+        "language": "Python"
+      },
+      {
+        "repo": "obra/superpowers",
+        "peak_daily_stars": 910,
+        "peak_date": "2026-12-01",
+        "language": "Shell"
+      },
+      {
+        "repo": "XiaoYouChR/Ghost-Downloader-3",
+        "peak_daily_stars": 815,
+        "peak_date": "2026-12-01",
+        "language": "Python"
+      },
+      {
+        "repo": "firecrawl/firecrawl",
+        "peak_daily_stars": 796,
+        "peak_date": "2026-12-01",
+        "language": "TypeScript"
+      },
+      {
+        "repo": "mvanhorn/last30days-skill",
+        "peak_daily_stars": 768,
+        "peak_date": "2026-12-01",
+        "language": "Python"
+      },
+      {
+        "repo": "zhouxiaoka/autoclip",
+        "peak_daily_stars": 737,
+        "peak_date": "2026-12-01",
+        "language": "Python"
+      },
+      {
+        "repo": "HKUDS/CLI-Anything",
+        "peak_daily_stars": 724,
+        "peak_date": "2026-12-01",
+        "language": "Python"
+      },
+      {
+        "repo": "cathrynlavery/diagram-design",
+        "peak_daily_stars": 685,
+        "peak_date": "2026-12-01",
+        "language": "HTML"
+      }
+    ],
+    "newcomer": [],
+    "veteran": [
+      {
+        "repo": "HKUDS/CLI-Anything",
+        "total_daily_count": 26,
+        "max_consecutive_days": 13,
+        "this_month_days": 1,
+        "this_month_stars": 724,
+        "peak_stars": 1094
+      },
+      {
+        "repo": "Tracer-Cloud/opensre",
+        "total_daily_count": 13,
+        "max_consecutive_days": 12,
+        "this_month_days": 1,
+        "this_month_stars": 319,
+        "peak_stars": 465
+      },
+      {
+        "repo": "XiaoYouChR/Ghost-Downloader-3",
+        "total_daily_count": 12,
+        "max_consecutive_days": 12,
+        "this_month_days": 1,
+        "this_month_stars": 815,
+        "peak_stars": 1102
+      },
+      {
+        "repo": "cathrynlavery/diagram-design",
+        "total_daily_count": 30,
+        "max_consecutive_days": 12,
+        "this_month_days": 1,
+        "this_month_stars": 685,
+        "peak_stars": 4504
+      },
+      {
+        "repo": "cursor/plugins",
+        "total_daily_count": 26,
+        "max_consecutive_days": 14,
+        "this_month_days": 1,
+        "this_month_stars": 249,
+        "peak_stars": 473
+      },
+      {
+        "repo": "elementalsouls/Claude-BugHunter",
+        "total_daily_count": 16,
+        "max_consecutive_days": 16,
+        "this_month_days": 1,
+        "this_month_stars": 1514,
+        "peak_stars": 2322
+      },
+      {
+        "repo": "firecrawl/firecrawl",
+        "total_daily_count": 15,
+        "max_consecutive_days": 12,
+        "this_month_days": 1,
+        "this_month_stars": 796,
+        "peak_stars": 1226
+      },
+      {
+        "repo": "google-labs-code/stitch-skills",
+        "total_daily_count": 18,
+        "max_consecutive_days": 16,
+        "this_month_days": 1,
+        "this_month_stars": 571,
+        "peak_stars": 571
+      }
+    ]
+  },
+  "month_over_month": {
+    "prev_month_days": 30,
+    "prev_month_repos": 133,
+    "prev_month_stars": 314289,
+    "repo_change": -117,
+    "stars_change": -304155,
+    "repo_change_pct": -88.0,
+    "stars_change_pct": -96.8
+  }
+}

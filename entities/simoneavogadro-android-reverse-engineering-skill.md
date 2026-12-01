@@ -35,7 +35,7 @@ Claude Code skill to support Android app's reverse engineering
 
 ## 相关项目
 
-[[firecrawl-firecrawl]] [[mattpocock-skills]] [[nvm-sh-nvm]] [[mjmirza-app-store-compliance]] [[obra-superpowers]]
+[[hkuds-cli-anything]] [[mattpocock-skills]] [[google-labs-code-stitch-skills]] [[zhouxiaoka-autoclip]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

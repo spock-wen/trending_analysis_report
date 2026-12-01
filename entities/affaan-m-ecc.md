@@ -38,7 +38,7 @@ The agent harness performance optimization system. Skills, instincts, memory, se
 
 ## 相关项目
 
-[[firecrawl-firecrawl]] [[mjmirza-app-store-compliance]] [[deanchensj-jiangshan-map]] [[obra-superpowers]] [[hkuds-cli-anything]]
+[[paperclipai-paperclip]] [[sveltejs-svelte]] [[toeverything-affine]] [[firecrawl-firecrawl]] [[martin-olivier-airgorah]]
 
 **所属领域**: [[ai-agent]] [[security]] [[science]]
 

@@ -1,7 +1,7 @@
 # GitHub Trending Wiki Index
 
 > 内容目录。所有 wiki 页面按类型分组，每条一行：wikilink + 摘要。
-> 最后更新：2026-12-01 | 总页面：923
+> 最后更新：2026-12-02 | 总页面：923
 
 ## Entities
 
@@ -276,7 +276,7 @@
 - [[fastfetch-cli-fastfetch|fastfetch]] — A maintained, feature-rich and performance oriented, neofetc... 🆕
 - [[fincept-corporation-finceptterminal|FinceptTerminal]] — FinceptTerminal is a modern finance application offering adv...
 - [[firebase-firebase-ios-sdk|firebase-ios-sdk]] — Firebase SDK for Apple App Development 🆕
-- [[firecrawl-firecrawl|firecrawl]] — Knowledge infrastructure to make your agents smarter. Search... 🔥
+- [[firecrawl-firecrawl|firecrawl]] — Firecrawl is the knowledge infrastructure to make your agent... 🔥
 - [[firecrawl-pdf-inspector|pdf-inspector]] — Fast Rust library for PDF inspection, classification, and te... 🔥
 - [[fishaudio-fish-speech|fish-speech]] — SOTA Open Source TTS 🔥
 - [[fission-ai-openspec|OpenSpec]] — Spec-driven development (SDD) for AI coding assistants.

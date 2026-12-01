@@ -34,7 +34,7 @@ language: "HTML"
 
 ## 相关项目
 
-[[cathrynlavery-diagram-design]] [[hkuds-cli-anything]] [[alchaincyf-huashu-design]] [[averygan-reclip]] [[mvanhorn-last30days-skill]]
+[[alchaincyf-huashu-design]] [[firecrawl-firecrawl]] [[ripienaar-free-for-dev]] [[averygan-reclip]] [[cathrynlavery-diagram-design]]
 
 **所属领域**: [[web]]
 

@@ -34,7 +34,7 @@ language: "C"
 
 ## 相关项目
 
-[[obra-superpowers]] [[hkuds-cli-anything]] [[google-labs-code-stitch-skills]] [[nginx-nginx]] [[lz4-lz4]]
+[[google-labs-code-stitch-skills]] [[zhouxiaoka-autoclip]] [[obra-superpowers]] [[openssl-openssl]] [[nginx-nginx]]
 
 **所属领域**: [[cli]]
 

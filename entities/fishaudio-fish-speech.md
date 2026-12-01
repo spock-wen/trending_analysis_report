@@ -37,7 +37,7 @@ SOTA Open Source TTS
 
 ## 相关项目
 
-[[scenario-labs-skills]] [[microsoft-vibevoice]] [[anomalyco-hex]] [[hkuds-cli-anything]] [[alishahryar1-free-claude-code]]
+[[alishahryar1-free-claude-code]] [[zhouxiaoka-autoclip]] [[anomalyco-hex]] [[scenario-labs-skills]] [[microsoft-vibevoice]]
 
 **所属领域**: [[audio]]
 

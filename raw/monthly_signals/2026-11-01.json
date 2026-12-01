@@ -1,0 +1,342 @@
+{
+  "month": "2026-11",
+  "date_range": "2026-11-01 ~ 2026-11-30",
+  "overview": {
+    "total_repos": 133,
+    "total_stars": 314289,
+    "days_with_data": 30,
+    "date_range": "2026-11-01 ~ 2026-11-30",
+    "avg_daily_repos": 4.4
+  },
+  "retention": {
+    "bucket_1day": {
+      "count": 56,
+      "ratio": 0.421
+    },
+    "bucket_2_3days": {
+      "count": 42,
+      "ratio": 0.316
+    },
+    "bucket_4_7days": {
+      "count": 18,
+      "ratio": 0.135
+    },
+    "bucket_8plus": {
+      "count": 17,
+      "ratio": 0.128
+    }
+  },
+  "weekly_domains": {
+    "week_1": {
+      "Python": 19,
+      "TypeScript": 11,
+      "Rust": 10,
+      "C": 5,
+      "Shell": 4,
+      "JavaScript": 4,
+      "Go": 2,
+      "Zig": 1,
+      "Swift": 1,
+      "C++": 1
+    },
+    "week_2": {
+      "TypeScript": 11,
+      "Python": 9,
+      "Rust": 6,
+      "JavaScript": 4,
+      "Go": 4,
+      "C++": 3,
+      "Shell": 2,
+      "Ruby": 1,
+      "Java": 1,
+      "unknown": 1
+    },
+    "week_3": {
+      "TypeScript": 13,
+      "Python": 11,
+      "JavaScript": 5,
+      "Go": 4,
+      "C++": 3,
+      "Shell": 3,
+      "Rust": 2,
+      "Zig": 1,
+      "Ruby": 1,
+      "unknown": 1
+    },
+    "week_4": {
+      "Python": 7,
+      "TypeScript": 4,
+      "Shell": 2,
+      "HTML": 1,
+      "C": 1,
+      "C++": 1
+    },
+    "week_5": {
+      "Python": 7,
+      "TypeScript": 4,
+      "Shell": 2,
+      "HTML": 1,
+      "C": 1,
+      "C++": 1
+    }
+  },
+  "top_repos": {
+    "endurance": [
+      {
+        "repo": "elementalsouls/Claude-BugHunter",
+        "days_on_chart": 15,
+        "language": "Python",
+        "total_monthly_stars": 22455,
+        "best_rank": 1,
+        "peak_daily_stars": 2322
+      },
+      {
+        "repo": "google-labs-code/stitch-skills",
+        "days_on_chart": 15,
+        "language": "TypeScript",
+        "total_monthly_stars": 5384,
+        "best_rank": 3,
+        "peak_daily_stars": 540
+      },
+      {
+        "repo": "mvanhorn/last30days-skill",
+        "days_on_chart": 14,
+        "language": "Python",
+        "total_monthly_stars": 9761,
+        "best_rank": 2,
+        "peak_daily_stars": 1062
+      },
+      {
+        "repo": "obra/superpowers",
+        "days_on_chart": 14,
+        "language": "Shell",
+        "total_monthly_stars": 12819,
+        "best_rank": 2,
+        "peak_daily_stars": 2029
+      },
+      {
+        "repo": "cursor/plugins",
+        "days_on_chart": 13,
+        "language": "TypeScript",
+        "total_monthly_stars": 3811,
+        "best_rank": 2,
+        "peak_daily_stars": 408
+      },
+      {
+        "repo": "HKUDS/CLI-Anything",
+        "days_on_chart": 12,
+        "language": "Python",
+        "total_monthly_stars": 9053,
+        "best_rank": 3,
+        "peak_daily_stars": 1094
+      },
+      {
+        "repo": "jingyaogong/minimind",
+        "days_on_chart": 12,
+        "language": "Python",
+        "total_monthly_stars": 6788,
+        "best_rank": 4,
+        "peak_daily_stars": 841
+      },
+      {
+        "repo": "openvinotoolkit/openvino",
+        "days_on_chart": 12,
+        "language": "C++",
+        "total_monthly_stars": 1937,
+        "best_rank": 8,
+        "peak_daily_stars": 246
+      }
+    ],
+    "explosiveness": [
+      {
+        "repo": "sherlock-project/sherlock",
+        "peak_daily_stars": 4294,
+        "peak_date": "2026-11-10",
+        "language": "Python"
+      },
+      {
+        "repo": "vercel-labs/agent-desktop",
+        "peak_daily_stars": 3792,
+        "peak_date": "2026-11-04",
+        "language": "Rust"
+      },
+      {
+        "repo": "meta/astryx",
+        "peak_daily_stars": 3324,
+        "peak_date": "2026-11-10",
+        "language": "TypeScript"
+      },
+      {
+        "repo": "pingdotgg/t3code",
+        "peak_daily_stars": 3216,
+        "peak_date": "2026-11-03",
+        "language": "TypeScript"
+      },
+      {
+        "repo": "NVIDIA/auto-ontology",
+        "peak_daily_stars": 2707,
+        "peak_date": "2026-11-06",
+        "language": "Python"
+      },
+      {
+        "repo": "cloudflare/security-audit-skill",
+        "peak_daily_stars": 2524,
+        "peak_date": "2026-11-07",
+        "language": "JavaScript"
+      },
+      {
+        "repo": "elementalsouls/Claude-BugHunter",
+        "peak_daily_stars": 2322,
+        "peak_date": "2026-11-19",
+        "language": "Python"
+      },
+      {
+        "repo": "mattpocock/skills",
+        "peak_daily_stars": 2058,
+        "peak_date": "2026-11-07",
+        "language": "Shell"
+      }
+    ],
+    "newcomer": [
+      {
+        "repo": "vercel-labs/agent-desktop",
+        "days_on_chart": 4,
+        "peak_daily_stars": 3792,
+        "best_rank": 1,
+        "first_appearance": "2026-11-03",
+        "language": "Rust"
+      },
+      {
+        "repo": "meta/astryx",
+        "days_on_chart": 6,
+        "peak_daily_stars": 3324,
+        "best_rank": 1,
+        "first_appearance": "2026-11-08",
+        "language": "TypeScript"
+      },
+      {
+        "repo": "NVIDIA/auto-ontology",
+        "days_on_chart": 3,
+        "peak_daily_stars": 2707,
+        "best_rank": 1,
+        "first_appearance": "2026-11-05",
+        "language": "Python"
+      },
+      {
+        "repo": "elementalsouls/Claude-BugHunter",
+        "days_on_chart": 15,
+        "peak_daily_stars": 2322,
+        "best_rank": 1,
+        "first_appearance": "2026-11-16",
+        "language": "Python"
+      },
+      {
+        "repo": "GoogleChrome/modern-web-guidance-src",
+        "days_on_chart": 5,
+        "peak_daily_stars": 1875,
+        "best_rank": 1,
+        "first_appearance": "2026-11-12",
+        "language": "TypeScript"
+      },
+      {
+        "repo": "JiaFeiMiao-K-Cat/DiscImageStudio",
+        "days_on_chart": 2,
+        "peak_daily_stars": 1792,
+        "best_rank": 12,
+        "first_appearance": "2026-11-05",
+        "language": "C#"
+      },
+      {
+        "repo": "google-research/paper-orchestra",
+        "days_on_chart": 3,
+        "peak_daily_stars": 1529,
+        "best_rank": 9,
+        "first_appearance": "2026-11-17",
+        "language": "Python"
+      },
+      {
+        "repo": "ag-ui-protocol/ag-ui",
+        "days_on_chart": 4,
+        "peak_daily_stars": 1444,
+        "best_rank": 1,
+        "first_appearance": "2026-11-15",
+        "language": "TypeScript"
+      }
+    ],
+    "veteran": [
+      {
+        "repo": "obra/superpowers",
+        "total_daily_count": 66,
+        "max_consecutive_days": 14,
+        "this_month_days": 14,
+        "this_month_stars": 12819,
+        "peak_stars": 2293
+      },
+      {
+        "repo": "cursor/plugins",
+        "total_daily_count": 26,
+        "max_consecutive_days": 14,
+        "this_month_days": 13,
+        "this_month_stars": 3811,
+        "peak_stars": 473
+      },
+      {
+        "repo": "HKUDS/CLI-Anything",
+        "total_daily_count": 26,
+        "max_consecutive_days": 13,
+        "this_month_days": 12,
+        "this_month_stars": 9053,
+        "peak_stars": 1094
+      },
+      {
+        "repo": "cathrynlavery/diagram-design",
+        "total_daily_count": 30,
+        "max_consecutive_days": 12,
+        "this_month_days": 11,
+        "this_month_stars": 7395,
+        "peak_stars": 4504
+      },
+      {
+        "repo": "mattpocock/skills",
+        "total_daily_count": 47,
+        "max_consecutive_days": 6,
+        "this_month_days": 8,
+        "this_month_stars": 10835,
+        "peak_stars": 3886
+      },
+      {
+        "repo": "alibaba/open-code-review",
+        "total_daily_count": 16,
+        "max_consecutive_days": 6,
+        "this_month_days": 5,
+        "this_month_stars": 3501,
+        "peak_stars": 3290
+      },
+      {
+        "repo": "milind-soni/OpenMausBot",
+        "total_daily_count": 7,
+        "max_consecutive_days": 4,
+        "this_month_days": 5,
+        "this_month_stars": 7235,
+        "peak_stars": 1986
+      },
+      {
+        "repo": "thedotmack/claude-mem",
+        "total_daily_count": 16,
+        "max_consecutive_days": 7,
+        "this_month_days": 5,
+        "this_month_stars": 7352,
+        "peak_stars": 1799
+      }
+    ]
+  },
+  "month_over_month": {
+    "prev_month_days": 31,
+    "prev_month_repos": 142,
+    "prev_month_stars": 598824,
+    "repo_change": -9,
+    "stars_change": -284535,
+    "repo_change_pct": -6.3,
+    "stars_change_pct": -47.5
+  }
+}

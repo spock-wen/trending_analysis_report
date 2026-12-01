@@ -36,7 +36,7 @@ AI turns documents or topics into real, native PowerPoint decks—with native sh
 
 ## 相关项目
 
-[[nvidia-skillevaluator]] [[scenario-labs-skills]] [[firecrawl-firecrawl]] [[php-php-src]] [[mjmirza-app-store-compliance]]
+[[alishahryar1-free-claude-code]] [[appwrite-appwrite]] [[nvidia-skillevaluator]] [[php-php-src]] [[alibaba-open-code-review]]
 
 **所属领域**: [[ai-agent]] [[data]] [[erp]] [[audio]]
 

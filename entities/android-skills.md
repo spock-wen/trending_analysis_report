@@ -36,7 +36,7 @@ No description
 
 ## 相关项目
 
-[[firecrawl-firecrawl]] [[bannedbook-fanqiang]] [[obra-superpowers]] [[hkuds-cli-anything]] [[mahlernim-google-timeline-visualizer]]
+[[firecrawl-firecrawl]] [[mahlernim-google-timeline-visualizer]] [[obra-superpowers]] [[bannedbook-fanqiang]] [[hkuds-cli-anything]]
 
 **所属领域**: [[ai-agent]]
 

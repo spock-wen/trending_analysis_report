@@ -34,7 +34,7 @@ This repository started out as a learning in public project for myself and has n
 
 ## 相关项目
 
-[[firecrawl-firecrawl]] [[mattpocock-skills]] [[nvm-sh-nvm]] [[mjmirza-app-store-compliance]] [[elementalsouls-claude-bughunter]]
+[[hkuds-cli-anything]] [[mattpocock-skills]] [[tracer-cloud-opensre]] [[google-labs-code-stitch-skills]] [[patchy631-ai-engineering-hub]]
 
 **所属领域**: [[cli]] [[devops]] [[education]]
 

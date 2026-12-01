@@ -38,7 +38,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[cathrynlavery-diagram-design]] [[cursor-plugins]] [[firecrawl-firecrawl]] [[microsoft-vibevoice]] [[scenario-labs-skills]]
+[[alishahryar1-free-claude-code]] [[toeverything-affine]] [[google-labs-code-stitch-skills]] [[cursor-plugins]] [[anomalyco-hex]]
 
 **所属领域**: [[ai-agent]] [[web]] [[audio]]
 

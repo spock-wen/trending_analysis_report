@@ -38,7 +38,7 @@ TradingAgents: Multi-Agents LLM Financial Trading Framework
 
 ## 相关项目
 
-[[google-research-paper-orchestra]] [[zhouxiaoka-autoclip]] [[paperclipai-paperclip]] [[obra-superpowers]] [[mvanhorn-last30days-skill]]
+[[firecrawl-firecrawl]] [[affaan-m-ecc]] [[obra-superpowers]] [[hkuds-cli-anything]] [[google-research-paper-orchestra]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

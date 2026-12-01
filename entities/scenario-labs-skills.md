@@ -35,7 +35,7 @@ Get production-ready images, video, audio, and 3D from any AI agent: skills that
 
 ## 相关项目
 
-[[zhouxiaoka-autoclip]] [[anomalyco-hex]] [[obra-superpowers]] [[likely7-veyra-nrvideo]] [[microsoft-vibevoice]]
+[[nvidia-skillevaluator]] [[firecrawl-firecrawl]] [[microsoft-vibevoice]] [[anomalyco-hex]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]] [[image-gen]] [[audio]]
 

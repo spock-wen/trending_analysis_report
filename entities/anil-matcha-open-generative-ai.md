@@ -37,7 +37,7 @@ Unrestricted Open-source alternative to AI video platforms — Free AI image & v
 
 ## 相关项目
 
-[[jquery-jquery]] [[obra-superpowers]] [[likely7-veyra-nrvideo]] [[sveltejs-svelte]] [[affaan-m-ecc]]
+[[nvidia-skillevaluator]] [[firecrawl-firecrawl]] [[deanchensj-jiangshan-map]] [[affaan-m-ecc]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
 

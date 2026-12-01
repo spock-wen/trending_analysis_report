@@ -34,7 +34,7 @@ The open and composable observability and data visualization platform. Visualize
 
 ## 相关项目
 
-[[elementalsouls-claude-bughunter]] [[google-labs-code-stitch-skills]] [[mjmirza-app-store-compliance]] [[nvidia-skillevaluator]] [[firecrawl-firecrawl]]
+[[nvidia-skillevaluator]] [[cursor-plugins]] [[firecrawl-firecrawl]] [[mjmirza-app-store-compliance]] [[elementalsouls-claude-bughunter]]
 
 **所属领域**: [[data]] [[devops]]
 

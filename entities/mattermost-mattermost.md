@@ -35,5 +35,5 @@ Mattermost is an open source platform for secure collaboration across the entire
 
 ## 相关项目
 
-[[cursor-plugins]] [[firecrawl-firecrawl]] [[google-labs-code-stitch-skills]] [[toeverything-affine]]
+[[cursor-plugins]] [[firecrawl-firecrawl]] [[toeverything-affine]] [[google-labs-code-stitch-skills]]
 

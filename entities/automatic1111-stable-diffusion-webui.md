@@ -34,7 +34,7 @@ Stable Diffusion web UI
 
 ## 相关项目
 
-[[zhouxiaoka-autoclip]] [[likely7-veyra-nrvideo]] [[sveltejs-svelte]] [[mvanhorn-last30days-skill]] [[hkuds-cli-anything]]
+[[cathrynlavery-diagram-design]] [[nvidia-skillevaluator]] [[hkuds-cli-anything]] [[nvidia-auto-ontology]] [[conardli-garden-skills]]
 
 **所属领域**: [[web]] [[image-gen]]
 

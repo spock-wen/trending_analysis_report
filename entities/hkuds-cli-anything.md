@@ -38,7 +38,7 @@ language: "Python"
 
 ## 相关项目
 
-[[zhouxiaoka-autoclip]] [[google-labs-code-stitch-skills]] [[obra-superpowers]] [[sveltejs-svelte]] [[mvanhorn-last30days-skill]]
+[[cathrynlavery-diagram-design]] [[firecrawl-firecrawl]] [[obra-superpowers]] [[google-labs-code-stitch-skills]] [[mvanhorn-last30days-skill]]
 
 **所属领域**: [[ai-agent]] [[web]] [[cli]]
 

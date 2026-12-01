@@ -36,7 +36,7 @@ Rust-based platform for the Web
 
 ## 相关项目
 
-[[vercel-labs-agent-browser]] [[block-buzz]] [[sveltejs-svelte]] [[hkuds-cli-anything]] [[mvanhorn-last30days-skill]]
+[[cathrynlavery-diagram-design]] [[hkuds-cli-anything]] [[vercel-labs-agent-browser]] [[martin-olivier-airgorah]] [[mvanhorn-last30days-skill]]
 
 **所属领域**: [[web]]
 

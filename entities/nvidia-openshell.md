@@ -38,7 +38,7 @@ OpenShell is the safe, private runtime for autonomous AI agents.
 
 ## 相关项目
 
-[[vercel-labs-agent-browser]] [[zhouxiaoka-autoclip]] [[google-labs-code-stitch-skills]] [[obra-superpowers]] [[block-buzz]]
+[[firecrawl-firecrawl]] [[obra-superpowers]] [[hkuds-cli-anything]] [[vercel-labs-agent-browser]] [[martin-olivier-airgorah]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

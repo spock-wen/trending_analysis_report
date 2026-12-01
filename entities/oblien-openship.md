@@ -37,7 +37,7 @@ Self-hosted deployment platform
 
 ## 相关项目
 
-[[elementalsouls-claude-bughunter]] [[google-labs-code-stitch-skills]] [[firecrawl-firecrawl]] [[cursor-plugins]] [[tracer-cloud-opensre]]
+[[cursor-plugins]] [[firecrawl-firecrawl]] [[elementalsouls-claude-bughunter]] [[tracer-cloud-opensre]] [[toeverything-affine]]
 
 **所属领域**: [[devops]]
 

@@ -35,7 +35,7 @@ language: "Python"
 
 ## 相关项目
 
-[[google-research-paper-orchestra]] [[zhouxiaoka-autoclip]] [[paperclipai-paperclip]] [[obra-superpowers]] [[mjmirza-app-store-compliance]]
+[[nvidia-skillevaluator]] [[firecrawl-firecrawl]] [[mjmirza-app-store-compliance]] [[affaan-m-ecc]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]] [[data]] [[security]] [[science]]
 

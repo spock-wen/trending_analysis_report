@@ -34,7 +34,7 @@ Free, open-source Sidecar/Duet alternative — use your iPhone or iPad as a true
 
 ## 相关项目
 
-[[elementalsouls-claude-bughunter]] [[vorssaint-vorssaint-utils]] [[xtool-org-xtool]] [[firecrawl-firecrawl]] [[tracer-cloud-opensre]]
+[[firecrawl-firecrawl]] [[abue-ammar-tinycast]] [[elementalsouls-claude-bughunter]] [[tracer-cloud-opensre]] [[vorssaint-vorssaint-utils]]
 
 **所属领域**: [[devops]]
 

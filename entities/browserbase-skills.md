@@ -38,7 +38,7 @@ Claude Agent SDK with a web browsing tool
 
 ## 相关项目
 
-[[jquery-jquery]] [[obra-superpowers]] [[sveltejs-svelte]] [[affaan-m-ecc]] [[hkuds-cli-anything]]
+[[cathrynlavery-diagram-design]] [[firecrawl-firecrawl]] [[deanchensj-jiangshan-map]] [[affaan-m-ecc]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

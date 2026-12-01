@@ -38,5 +38,5 @@ Cursor plugin specification and official plugins
 
 ## 相关项目
 
-[[firecrawl-firecrawl]] [[google-labs-code-stitch-skills]] [[toeverything-affine]]
+[[google-labs-code-stitch-skills]] [[firecrawl-firecrawl]] [[toeverything-affine]]
 

@@ -35,7 +35,7 @@ Desktop app to generate 3D models from images or prompt using local AI — runs 
 
 ## 相关项目
 
-[[google-labs-code-stitch-skills]] [[obra-superpowers]] [[likely7-veyra-nrvideo]] [[hkuds-cli-anything]] [[mvanhorn-last30days-skill]]
+[[nvidia-skillevaluator]] [[cursor-plugins]] [[firecrawl-firecrawl]] [[obra-superpowers]] [[hkuds-cli-anything]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
 

@@ -34,7 +34,7 @@ Free and Open Source Enterprise Resource Planning (ERP)
 
 ## 相关项目
 
-[[elementalsouls-claude-bughunter]] [[zhouxiaoka-autoclip]] [[php-php-src]] [[obra-superpowers]] [[mvanhorn-last30days-skill]]
+[[php-php-src]] [[elementalsouls-claude-bughunter]] [[obra-superpowers]] [[hkuds-cli-anything]] [[mvanhorn-last30days-skill]]
 
 **所属领域**: [[erp]]
 

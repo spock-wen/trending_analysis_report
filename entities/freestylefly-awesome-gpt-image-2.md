@@ -38,7 +38,7 @@ Prompt as Code | GPT Image 2 / 2.5 提示词与案例库，530+ 个案例、20+ 
 
 ## 相关项目
 
-[[jquery-jquery]] [[obra-superpowers]] [[likely7-veyra-nrvideo]] [[sveltejs-svelte]] [[affaan-m-ecc]]
+[[nvidia-skillevaluator]] [[firecrawl-firecrawl]] [[deanchensj-jiangshan-map]] [[affaan-m-ecc]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
 

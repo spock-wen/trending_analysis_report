@@ -38,7 +38,7 @@ language: "HTML"
 
 ## 相关项目
 
-[[alchaincyf-huashu-design]] [[obra-superpowers]] [[mjmirza-app-store-compliance]] [[averygan-reclip]] [[sveltejs-svelte]]
+[[cathrynlavery-diagram-design]] [[nvidia-skillevaluator]] [[firecrawl-firecrawl]] [[mjmirza-app-store-compliance]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]] [[web]] [[data]]
 

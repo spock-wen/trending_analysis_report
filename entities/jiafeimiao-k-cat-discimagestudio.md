@@ -35,7 +35,7 @@ No description
 
 ## 相关项目
 
-[[likely7-veyra-nrvideo]] [[ntdevlabs-tiny11builder]] [[sonarr-sonarr]] [[nvidia-skillevaluator]] [[nvidia-auto-ontology]]
+[[nvidia-skillevaluator]] [[sonarr-sonarr]] [[nvidia-auto-ontology]] [[k1tbyte-wand-enhancer]] [[conardli-garden-skills]]
 
 **所属领域**: [[image-gen]]
 

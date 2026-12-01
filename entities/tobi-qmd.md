@@ -35,7 +35,7 @@ mini cli search engine for your docs, knowledge bases, meeting notes, whatever. 
 
 ## 相关项目
 
-[[zhouxiaoka-autoclip]] [[google-labs-code-stitch-skills]] [[obra-superpowers]] [[hkuds-cli-anything]] [[firecrawl-firecrawl]]
+[[cursor-plugins]] [[firecrawl-firecrawl]] [[obra-superpowers]] [[hkuds-cli-anything]] [[toeverything-affine]]
 
 **所属领域**: [[cli]]
 

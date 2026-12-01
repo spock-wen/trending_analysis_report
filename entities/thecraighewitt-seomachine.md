@@ -38,7 +38,7 @@ A specialized Claude Code workspace for creating long-form, SEO-optimized blog c
 
 ## 相关项目
 
-[[elementalsouls-claude-bughunter]] [[google-research-paper-orchestra]] [[zhouxiaoka-autoclip]] [[php-php-src]] [[paperclipai-paperclip]]
+[[firecrawl-firecrawl]] [[php-php-src]] [[elementalsouls-claude-bughunter]] [[affaan-m-ecc]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]] [[erp]] [[science]]
 

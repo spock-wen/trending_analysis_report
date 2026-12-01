@@ -38,7 +38,7 @@ Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory
 
 ## 相关项目
 
-[[alchaincyf-huashu-design]] [[obra-superpowers]] [[averygan-reclip]] [[sveltejs-svelte]] [[hkuds-cli-anything]]
+[[firecrawl-firecrawl]] [[obra-superpowers]] [[hkuds-cli-anything]] [[alchaincyf-huashu-design]] [[averygan-reclip]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

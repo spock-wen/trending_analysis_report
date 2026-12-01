@@ -38,7 +38,7 @@ Agent skill for beautiful, verifiable architecture, workflow, sequence, data-flo
 
 ## 相关项目
 
-[[jquery-jquery]] [[obra-superpowers]] [[mjmirza-app-store-compliance]] [[sveltejs-svelte]] [[affaan-m-ecc]]
+[[cathrynlavery-diagram-design]] [[nvidia-skillevaluator]] [[firecrawl-firecrawl]] [[mjmirza-app-store-compliance]] [[deanchensj-jiangshan-map]]
 
 **所属领域**: [[ai-agent]] [[web]] [[data]]
 

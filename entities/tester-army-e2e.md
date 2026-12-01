@@ -37,7 +37,7 @@ Next generation e2e testing framework for web and mobile apps.
 
 ## 相关项目
 
-[[cathrynlavery-diagram-design]] [[google-labs-code-stitch-skills]] [[likely7-veyra-nrvideo]] [[sveltejs-svelte]] [[hkuds-cli-anything]]
+[[cathrynlavery-diagram-design]] [[cursor-plugins]] [[firecrawl-firecrawl]] [[nvidia-skillevaluator]] [[hkuds-cli-anything]]
 
 **所属领域**: [[web]] [[image-gen]]
 

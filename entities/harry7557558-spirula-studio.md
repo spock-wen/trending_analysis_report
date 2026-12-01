@@ -34,7 +34,7 @@ Cross-vendor 3D Gaussian Splatting trainer - video to splat to mesh, Vulkan or C
 
 ## 相关项目
 
-[[ggml-org-llama.cpp]] [[likely7-veyra-nrvideo]] [[obra-superpowers]] [[ggml-org-ggml]] [[hkuds-cli-anything]]
+[[firecrawl-firecrawl]] [[obra-superpowers]] [[hkuds-cli-anything]] [[ggml-org-ggml]] [[openvinotoolkit-openvino]]
 
 **所属领域**: [[ai-agent]]
 

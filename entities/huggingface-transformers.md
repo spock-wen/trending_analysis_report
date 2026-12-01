@@ -37,7 +37,7 @@ language: "Python"
 
 ## 相关项目
 
-[[patchy631-ai-engineering-hub]] [[zhouxiaoka-autoclip]] [[thu-maic-openmaic]] [[alishahryar1-free-claude-code]] [[anomalyco-hex]]
+[[scenario-labs-skills]] [[firecrawl-firecrawl]] [[microsoft-vibevoice]] [[anomalyco-hex]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]] [[education]] [[audio]]
 

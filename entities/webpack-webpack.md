@@ -34,7 +34,7 @@ A bundler for javascript and friends. Packs many modules into a few bundled asse
 
 ## 相关项目
 
-[[jquery-jquery]] [[likely7-veyra-nrvideo]] [[sveltejs-svelte]] [[hkuds-cli-anything]] [[affaan-m-ecc]]
+[[cathrynlavery-diagram-design]] [[nvidia-skillevaluator]] [[deanchensj-jiangshan-map]] [[affaan-m-ecc]] [[hkuds-cli-anything]]
 
 **所属领域**: [[web]] [[image-gen]]
 

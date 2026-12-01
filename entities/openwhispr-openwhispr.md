@@ -34,7 +34,7 @@ Voice-to-text dictation app with local (Nvidia Parakeet/Whisper) and cloud model
 
 ## 相关项目
 
-[[jquery-jquery]] [[alishahryar1-free-claude-code]] [[anomalyco-hex]] [[obra-superpowers]] [[mjmirza-app-store-compliance]]
+[[scenario-labs-skills]] [[firecrawl-firecrawl]] [[microsoft-vibevoice]] [[mjmirza-app-store-compliance]] [[anomalyco-hex]]
 
 **所属领域**: [[ai-agent]] [[security]] [[audio]]
 

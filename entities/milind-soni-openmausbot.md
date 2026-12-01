@@ -38,5 +38,5 @@ Open-source Grok Bot alternative with a virtual machine that bots can use
 
 ## 相关项目
 
-[[cursor-plugins]] [[firecrawl-firecrawl]] [[google-labs-code-stitch-skills]] [[toeverything-affine]]
+[[cursor-plugins]] [[firecrawl-firecrawl]] [[toeverything-affine]] [[google-labs-code-stitch-skills]]
 

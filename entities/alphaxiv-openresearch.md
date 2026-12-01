@@ -38,7 +38,7 @@ Turn your coding agents into research agents
 
 ## 相关项目
 
-[[google-research-paper-orchestra]] [[vercel-labs-agent-browser]] [[paperclipai-paperclip]] [[obra-superpowers]] [[block-buzz]]
+[[firecrawl-firecrawl]] [[affaan-m-ecc]] [[obra-superpowers]] [[hkuds-cli-anything]] [[vercel-labs-agent-browser]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

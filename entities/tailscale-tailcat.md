@@ -36,7 +36,7 @@ like netcat, but over Tailscale's data plane, without Tailscale's control plane
 
 ## 相关项目
 
-[[tencent-loopforge]] [[obra-superpowers]] [[mjmirza-app-store-compliance]] [[hkuds-cli-anything]] [[juliusbrussee-caveman]]
+[[nvidia-skillevaluator]] [[firecrawl-firecrawl]] [[mjmirza-app-store-compliance]] [[obra-superpowers]] [[hkuds-cli-anything]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

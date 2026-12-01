@@ -35,5 +35,5 @@ Independent technology for modern publishing, memberships, subscriptions and new
 
 ## 相关项目
 
-[[jquery-jquery]] [[sveltejs-svelte]] [[deanchensj-jiangshan-map]] [[affaan-m-ecc]]
+[[deanchensj-jiangshan-map]] [[jquery-jquery]] [[affaan-m-ecc]] [[sveltejs-svelte]]
 

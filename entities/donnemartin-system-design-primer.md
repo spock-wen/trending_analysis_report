@@ -36,7 +36,7 @@ Learn how to design large-scale systems. Prep for the system design interview. I
 
 ## 相关项目
 
-[[patchy631-ai-engineering-hub]] [[zhouxiaoka-autoclip]] [[thu-maic-openmaic]] [[mvanhorn-last30days-skill]] [[ggml-org-ggml]]
+[[hkuds-cli-anything]] [[ggml-org-ggml]] [[patchy631-ai-engineering-hub]] [[michaelcade-90daysofdevops]] [[mvanhorn-last30days-skill]]
 
 **所属领域**: [[education]]
 

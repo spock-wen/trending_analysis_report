@@ -36,7 +36,7 @@ A lightweight, cloud-native GIS platform for visualizing, exploring, and analyzi
 
 ## 相关项目
 
-[[cathrynlavery-diagram-design]] [[google-labs-code-stitch-skills]] [[mjmirza-app-store-compliance]] [[sveltejs-svelte]] [[hkuds-cli-anything]]
+[[cathrynlavery-diagram-design]] [[cursor-plugins]] [[firecrawl-firecrawl]] [[nvidia-skillevaluator]] [[mjmirza-app-store-compliance]]
 
 **所属领域**: [[web]] [[data]]
 

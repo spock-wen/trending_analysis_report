@@ -37,7 +37,7 @@ Local UI to run and train LLMs and diffusion models, including Qwen3.8, Kimi K3,
 
 ## 相关项目
 
-[[zhouxiaoka-autoclip]] [[obra-superpowers]] [[likely7-veyra-nrvideo]] [[mvanhorn-last30days-skill]] [[hkuds-cli-anything]]
+[[nvidia-skillevaluator]] [[firecrawl-firecrawl]] [[obra-superpowers]] [[hkuds-cli-anything]] [[nvidia-auto-ontology]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
 

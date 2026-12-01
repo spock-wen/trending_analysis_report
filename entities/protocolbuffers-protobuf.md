@@ -37,7 +37,7 @@ Protocol Buffers - Google's data interchange format
 
 ## 相关项目
 
-[[ggml-org-llama.cpp]] [[likely7-veyra-nrvideo]] [[mjmirza-app-store-compliance]] [[ggml-org-ggml]] [[nvidia-skillevaluator]]
+[[nvidia-skillevaluator]] [[firecrawl-firecrawl]] [[mjmirza-app-store-compliance]] [[ggml-org-ggml]] [[openvinotoolkit-openvino]]
 
 **所属领域**: [[data]]
 

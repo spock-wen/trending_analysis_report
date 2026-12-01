@@ -35,7 +35,7 @@ The Prometheus monitoring system and time series database.
 
 ## 相关项目
 
-[[elementalsouls-claude-bughunter]] [[tencent-loopforge]] [[mjmirza-app-store-compliance]] [[nvidia-skillevaluator]] [[juliusbrussee-caveman]]
+[[nvidia-skillevaluator]] [[firecrawl-firecrawl]] [[mjmirza-app-store-compliance]] [[elementalsouls-claude-bughunter]] [[tracer-cloud-opensre]]
 
 **所属领域**: [[data]] [[devops]]
 

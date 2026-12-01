@@ -35,7 +35,7 @@ Free, open-source web app for learning about ontologies and Microsoft Fabric IQ.
 
 ## 相关项目
 
-[[cathrynlavery-diagram-design]] [[patchy631-ai-engineering-hub]] [[thu-maic-openmaic]] [[google-labs-code-stitch-skills]] [[sveltejs-svelte]]
+[[cathrynlavery-diagram-design]] [[cursor-plugins]] [[firecrawl-firecrawl]] [[hkuds-cli-anything]] [[toeverything-affine]]
 
 **所属领域**: [[web]] [[education]]
 

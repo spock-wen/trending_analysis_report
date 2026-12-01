@@ -35,7 +35,7 @@ Command-line tool that allows searching and downloading app packages (known as i
 
 ## 相关项目
 
-[[zhouxiaoka-autoclip]] [[google-labs-code-stitch-skills]] [[tencent-loopforge]] [[obra-superpowers]] [[hkuds-cli-anything]]
+[[obra-superpowers]] [[hkuds-cli-anything]] [[google-labs-code-stitch-skills]] [[alibaba-open-code-review]] [[zhouxiaoka-autoclip]]
 
 **所属领域**: [[cli]]
 

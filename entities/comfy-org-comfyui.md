@@ -38,7 +38,7 @@ The most powerful and modular diffusion model GUI, api and backend with a graph/
 
 ## 相关项目
 
-[[zhouxiaoka-autoclip]] [[likely7-veyra-nrvideo]] [[mvanhorn-last30days-skill]] [[nvidia-skillevaluator]] [[hkuds-cli-anything]]
+[[nvidia-skillevaluator]] [[hkuds-cli-anything]] [[nvidia-auto-ontology]] [[conardli-garden-skills]] [[mvanhorn-last30days-skill]]
 
 **所属领域**: [[image-gen]]
 

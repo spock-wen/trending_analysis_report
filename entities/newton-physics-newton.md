@@ -36,7 +36,7 @@ An open-source, GPU-accelerated physics simulation engine built upon NVIDIA Warp
 
 ## 相关项目
 
-[[google-research-paper-orchestra]] [[zhouxiaoka-autoclip]] [[paperclipai-paperclip]] [[affaan-m-ecc]] [[mvanhorn-last30days-skill]]
+[[affaan-m-ecc]] [[hkuds-cli-anything]] [[google-research-paper-orchestra]] [[paperclipai-paperclip]] [[mvanhorn-last30days-skill]]
 
 **所属领域**: [[science]]
 

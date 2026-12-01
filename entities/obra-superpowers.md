@@ -38,7 +38,7 @@ An agentic skills framework & software development methodology that works.
 
 ## 相关项目
 
-[[elementalsouls-claude-bughunter]] [[zhouxiaoka-autoclip]] [[php-php-src]] [[google-labs-code-stitch-skills]] [[mjmirza-app-store-compliance]]
+[[firecrawl-firecrawl]] [[mattpocock-skills]] [[nvm-sh-nvm]] [[mjmirza-app-store-compliance]] [[elementalsouls-claude-bughunter]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[erp]]
 

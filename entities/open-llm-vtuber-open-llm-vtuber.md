@@ -37,7 +37,7 @@ Talk to any LLM with hands-free voice interaction, voice interruption, and Live2
 
 ## 相关项目
 
-[[zhouxiaoka-autoclip]] [[anomalyco-hex]] [[obra-superpowers]] [[microsoft-vibevoice]] [[mvanhorn-last30days-skill]]
+[[scenario-labs-skills]] [[firecrawl-firecrawl]] [[microsoft-vibevoice]] [[anomalyco-hex]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

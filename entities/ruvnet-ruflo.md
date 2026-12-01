@@ -38,7 +38,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[patchy631-ai-engineering-hub]] [[elementalsouls-claude-bughunter]] [[thu-maic-openmaic]] [[google-labs-code-stitch-skills]] [[obra-superpowers]]
+[[cursor-plugins]] [[firecrawl-firecrawl]] [[elementalsouls-claude-bughunter]] [[obra-superpowers]] [[hkuds-cli-anything]]
 
 **所属领域**: [[ai-agent]] [[devops]] [[education]]
 

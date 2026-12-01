@@ -35,7 +35,7 @@ A curated list of Artificial Intelligence (AI) courses, books, video lectures an
 
 ## 相关项目
 
-[[patchy631-ai-engineering-hub]] [[google-research-paper-orchestra]] [[thu-maic-openmaic]] [[paperclipai-paperclip]] [[obra-superpowers]]
+[[firecrawl-firecrawl]] [[affaan-m-ecc]] [[obra-superpowers]] [[hkuds-cli-anything]] [[ggml-org-ggml]]
 
 **所属领域**: [[ai-agent]] [[education]] [[science]]
 

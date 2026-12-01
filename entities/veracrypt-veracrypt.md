@@ -34,7 +34,7 @@ Disk encryption with strong security based on TrueCrypt
 
 ## 相关项目
 
-[[mpv-player-mpv]] [[mjmirza-app-store-compliance]] [[affaan-m-ecc]] [[openssl-openssl]] [[martin-olivier-airgorah]]
+[[mjmirza-app-store-compliance]] [[affaan-m-ecc]] [[toeverything-affine]] [[martin-olivier-airgorah]] [[nginx-nginx]]
 
 **所属领域**: [[security]]
 

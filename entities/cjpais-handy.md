@@ -34,7 +34,7 @@ A free, open source, and extensible speech-to-text application that works comple
 
 ## 相关项目
 
-[[vercel-labs-agent-browser]] [[anomalyco-hex]] [[obra-superpowers]] [[block-buzz]] [[microsoft-vibevoice]]
+[[scenario-labs-skills]] [[firecrawl-firecrawl]] [[microsoft-vibevoice]] [[anomalyco-hex]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

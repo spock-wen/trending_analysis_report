@@ -38,7 +38,7 @@ A Claude Code skill bundle for bug hunting and external red-team work - 85 skill
 
 ## 相关项目
 
-[[zhouxiaoka-autoclip]] [[php-php-src]] [[google-labs-code-stitch-skills]] [[obra-superpowers]] [[mvanhorn-last30days-skill]]
+[[firecrawl-firecrawl]] [[php-php-src]] [[obra-superpowers]] [[hkuds-cli-anything]] [[tracer-cloud-opensre]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[devops]] [[erp]]
 

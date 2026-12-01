@@ -35,7 +35,7 @@ language: "Java"
 
 ## 相关项目
 
-[[thealgorithms-java]] [[nationalsecurityagency-ghidra]] [[zhouxiaoka-autoclip]] [[google-labs-code-stitch-skills]] [[obra-superpowers]]
+[[nvidia-skillevaluator]] [[firecrawl-firecrawl]] [[mjmirza-app-store-compliance]] [[obra-superpowers]] [[thealgorithms-java]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]]
 

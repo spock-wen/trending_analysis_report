@@ -34,7 +34,7 @@ Painless E2E Automation for Mobile and Web
 
 ## 相关项目
 
-[[embabel-embabel-agent]] [[mahlernim-google-timeline-visualizer]] [[obra-superpowers]] [[android-skills]] [[sveltejs-svelte]]
+[[cathrynlavery-diagram-design]] [[firecrawl-firecrawl]] [[bannedbook-fanqiang]] [[obra-superpowers]] [[hkuds-cli-anything]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

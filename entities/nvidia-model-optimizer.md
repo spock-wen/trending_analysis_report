@@ -36,7 +36,7 @@ A unified library of SOTA model optimization techniques like quantization, disti
 
 ## 相关项目
 
-[[patchy631-ai-engineering-hub]] [[elementalsouls-claude-bughunter]] [[zhouxiaoka-autoclip]] [[thu-maic-openmaic]] [[obra-superpowers]]
+[[firecrawl-firecrawl]] [[elementalsouls-claude-bughunter]] [[obra-superpowers]] [[hkuds-cli-anything]] [[tracer-cloud-opensre]]
 
 **所属领域**: [[ai-agent]] [[devops]] [[education]]
 

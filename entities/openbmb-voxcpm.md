@@ -38,7 +38,7 @@ VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice D
 
 ## 相关项目
 
-[[zhouxiaoka-autoclip]] [[anomalyco-hex]] [[likely7-veyra-nrvideo]] [[microsoft-vibevoice]] [[mvanhorn-last30days-skill]]
+[[nvidia-skillevaluator]] [[scenario-labs-skills]] [[microsoft-vibevoice]] [[anomalyco-hex]] [[hkuds-cli-anything]]
 
 **所属领域**: [[image-gen]] [[audio]]
 

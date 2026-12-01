@@ -34,7 +34,7 @@ One has no future if one couldn't teach themself.
 
 ## 相关项目
 
-[[lyogavin-airllm]] [[patchy631-ai-engineering-hub]] [[thu-maic-openmaic]] [[obra-superpowers]] [[higgsfield-ai-higgsfield]]
+[[firecrawl-firecrawl]] [[obra-superpowers]] [[hkuds-cli-anything]] [[patchy631-ai-engineering-hub]] [[ggml-org-ggml]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

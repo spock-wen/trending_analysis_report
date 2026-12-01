@@ -36,7 +36,7 @@ Turso is an in-process SQL database, compatible with SQLite.
 
 ## 相关项目
 
-[[vercel-labs-agent-browser]] [[mjmirza-app-store-compliance]] [[block-buzz]] [[nvidia-skillevaluator]] [[appwrite-appwrite]]
+[[nvidia-skillevaluator]] [[firecrawl-firecrawl]] [[mjmirza-app-store-compliance]] [[vercel-labs-agent-browser]] [[martin-olivier-airgorah]]
 
 **所属领域**: [[data]]
 

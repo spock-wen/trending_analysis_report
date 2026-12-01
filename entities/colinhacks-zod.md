@@ -34,5 +34,5 @@ TypeScript-first schema validation with static type inference
 
 ## 相关项目
 
-[[cursor-plugins]] [[firecrawl-firecrawl]] [[google-labs-code-stitch-skills]] [[toeverything-affine]]
+[[cursor-plugins]] [[firecrawl-firecrawl]] [[toeverything-affine]] [[google-labs-code-stitch-skills]]
 

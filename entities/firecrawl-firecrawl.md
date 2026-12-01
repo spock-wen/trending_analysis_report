@@ -38,7 +38,7 @@ Knowledge infrastructure to make your agents smarter. Search, scrape and access 
 
 ## 相关项目
 
-[[elementalsouls-claude-bughunter]] [[google-labs-code-stitch-skills]] [[obra-superpowers]] [[mjmirza-app-store-compliance]] [[hkuds-cli-anything]]
+[[nvidia-skillevaluator]] [[cursor-plugins]] [[mjmirza-app-store-compliance]] [[elementalsouls-claude-bughunter]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]] [[data]] [[devops]]
 

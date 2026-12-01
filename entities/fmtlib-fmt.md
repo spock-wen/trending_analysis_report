@@ -37,5 +37,5 @@ A modern formatting library
 
 ## 相关项目
 
-[[ggml-org-llama.cpp]] [[likely7-veyra-nrvideo]] [[openvinotoolkit-openvino]] [[ggml-org-ggml]]
+[[likely7-veyra-nrvideo]] [[openvinotoolkit-openvino]] [[ggml-org-llama.cpp]] [[ggml-org-ggml]]
 

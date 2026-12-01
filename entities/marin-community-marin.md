@@ -37,7 +37,7 @@ Open-source framework for the research and development of foundation models.
 
 ## 相关项目
 
-[[google-research-paper-orchestra]] [[zhouxiaoka-autoclip]] [[paperclipai-paperclip]] [[affaan-m-ecc]] [[mvanhorn-last30days-skill]]
+[[affaan-m-ecc]] [[hkuds-cli-anything]] [[google-research-paper-orchestra]] [[paperclipai-paperclip]] [[mvanhorn-last30days-skill]]
 
 **所属领域**: [[science]]
 

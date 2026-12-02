@@ -35,7 +35,7 @@ Agent framework and applications built upon Qwen>=3.0, featuring Function Callin
 
 ## 相关项目
 
-[[php-php-src]] [[zhouxiaoka-autoclip]] [[firecrawl-firecrawl]] [[elementalsouls-claude-bughunter]] [[obra-superpowers]]
+[[hkuds-cli-anything]] [[cathrynlavery-diagram-design]] [[sveltejs-svelte]] [[zhouxiaoka-autoclip]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[ai-agent]] [[web]] [[erp]]
 

@@ -35,5 +35,5 @@ Empowering everyone to build reliable and efficient software.
 
 ## 相关项目
 
-[[astral-sh-uv]] [[block-buzz]] [[vercel-labs-agent-browser]] [[martin-olivier-airgorah]]
+[[astral-sh-uv]] [[martin-olivier-airgorah]] [[vercel-labs-agent-browser]] [[block-buzz]]
 

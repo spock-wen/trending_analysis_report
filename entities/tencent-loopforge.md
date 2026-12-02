@@ -36,7 +36,7 @@ Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex an
 
 ## 相关项目
 
-[[alibaba-open-code-review]] [[firecrawl-firecrawl]] [[juliusbrussee-caveman]] [[obra-superpowers]] [[hkuds-cli-anything]]
+[[hkuds-cli-anything]] [[firecrawl-firecrawl]] [[obra-superpowers]] [[getarcaneapp-arcane]] [[mvanhorn-last30days-skill]]
 
 **所属领域**: [[ai-agent]]
 

@@ -34,7 +34,7 @@ language: "Python"
 
 ## 相关项目
 
-[[paperclipai-paperclip]] [[toeverything-affine]] [[patchy631-ai-engineering-hub]] [[zhouxiaoka-autoclip]] [[firecrawl-firecrawl]]
+[[hkuds-cli-anything]] [[mjmirza-app-store-compliance]] [[ggml-org-ggml]] [[michaelcade-90daysofdevops]] [[zhouxiaoka-autoclip]]
 
 **所属领域**: [[ai-agent]] [[security]] [[education]] [[science]]
 

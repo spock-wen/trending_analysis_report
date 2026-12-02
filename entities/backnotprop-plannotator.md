@@ -38,7 +38,7 @@ The workspace to stay in the loop and on top of agents - shape, decide, plan, an
 
 ## 相关项目
 
-[[toeverything-affine]] [[google-labs-code-stitch-skills]] [[cursor-plugins]] [[zhouxiaoka-autoclip]] [[firecrawl-firecrawl]]
+[[hkuds-cli-anything]] [[cursor-plugins]] [[firecrawl-firecrawl]] [[google-labs-code-stitch-skills]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

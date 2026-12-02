@@ -36,5 +36,5 @@ TypeScript is a superset of JavaScript that compiles to clean JavaScript output.
 
 ## 相关项目
 
-[[juliusbrussee-caveman]] [[alibaba-open-code-review]] [[getarcaneapp-arcane]] [[tencent-loopforge]]
+[[tencent-loopforge]] [[alibaba-open-code-review]] [[getarcaneapp-arcane]] [[juliusbrussee-caveman]]
 

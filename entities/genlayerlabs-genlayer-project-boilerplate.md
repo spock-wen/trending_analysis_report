@@ -35,7 +35,7 @@ No description
 
 ## 相关项目
 
-[[toeverything-affine]] [[google-labs-code-stitch-skills]] [[cursor-plugins]] [[elementalsouls-claude-bughunter]] [[firecrawl-firecrawl]]
+[[cursor-plugins]] [[firecrawl-firecrawl]] [[google-labs-code-stitch-skills]] [[obra-superpowers]] [[toeverything-affine]]
 
 **所属领域**: [[erp]]
 

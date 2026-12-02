@@ -37,7 +37,7 @@ language: "Python"
 
 ## 相关项目
 
-[[alishahryar1-free-claude-code]] [[patchy631-ai-engineering-hub]] [[zhouxiaoka-autoclip]] [[firecrawl-firecrawl]] [[ggml-org-ggml]]
+[[hkuds-cli-anything]] [[michaelcade-90daysofdevops]] [[ggml-org-ggml]] [[alishahryar1-free-claude-code]] [[zhouxiaoka-autoclip]]
 
 **所属领域**: [[ai-agent]] [[education]] [[audio]]
 

@@ -35,7 +35,7 @@ The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic T
 
 ## 相关项目
 
-[[php-php-src]] [[zhouxiaoka-autoclip]] [[firecrawl-firecrawl]] [[elementalsouls-claude-bughunter]] [[obra-superpowers]]
+[[hkuds-cli-anything]] [[zhouxiaoka-autoclip]] [[google-research-paper-orchestra]] [[firecrawl-firecrawl]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]] [[erp]] [[science]]
 

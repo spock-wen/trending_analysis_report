@@ -34,7 +34,7 @@ real time face swap and one-click video deepfake with only a single image
 
 ## 相关项目
 
-[[likely7-veyra-nrvideo]] [[nvidia-skillevaluator]] [[google-labs-code-stitch-skills]] [[zhouxiaoka-autoclip]] [[obra-superpowers]]
+[[hkuds-cli-anything]] [[zhouxiaoka-autoclip]] [[google-labs-code-stitch-skills]] [[obra-superpowers]] [[likely7-veyra-nrvideo]]
 
 **所属领域**: [[cli]] [[image-gen]]
 

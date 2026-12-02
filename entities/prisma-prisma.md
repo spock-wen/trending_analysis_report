@@ -36,7 +36,7 @@ Next-generation ORM for Node.js & TypeScript | PostgreSQL, MySQL, MariaDB, SQL S
 
 ## 相关项目
 
-[[appwrite-appwrite]] [[likely7-veyra-nrvideo]] [[nvidia-skillevaluator]] [[toeverything-affine]] [[google-labs-code-stitch-skills]]
+[[mjmirza-app-store-compliance]] [[cursor-plugins]] [[firecrawl-firecrawl]] [[google-labs-code-stitch-skills]] [[appwrite-appwrite]]
 
 **所属领域**: [[data]] [[image-gen]]
 

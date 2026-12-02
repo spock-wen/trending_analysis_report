@@ -38,7 +38,7 @@ Fastest and only macOS Dictation app with on-device STT and custom trained AI en
 
 ## 相关项目
 
-[[alishahryar1-free-claude-code]] [[abue-ammar-tinycast]] [[anomalyco-hex]] [[firecrawl-firecrawl]] [[microsoft-vibevoice]]
+[[abue-ammar-tinycast]] [[hkuds-cli-anything]] [[manaflow-ai-cmux]] [[cathrynlavery-diagram-design]] [[sveltejs-svelte]]
 
 **所属领域**: [[ai-agent]] [[web]] [[audio]]
 

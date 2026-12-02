@@ -35,5 +35,5 @@ Hysteria is a powerful, lightning fast and censorship resistant proxy.
 
 ## 相关项目
 
-[[juliusbrussee-caveman]] [[alibaba-open-code-review]] [[getarcaneapp-arcane]] [[tencent-loopforge]]
+[[tencent-loopforge]] [[alibaba-open-code-review]] [[getarcaneapp-arcane]] [[juliusbrussee-caveman]]
 

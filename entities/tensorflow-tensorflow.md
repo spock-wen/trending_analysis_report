@@ -35,7 +35,7 @@ An Open Source Machine Learning Framework for Everyone
 
 ## 相关项目
 
-[[likely7-veyra-nrvideo]] [[patchy631-ai-engineering-hub]] [[ggml-org-ggml]] [[michaelcade-90daysofdevops]] [[thu-maic-openmaic]]
+[[michaelcade-90daysofdevops]] [[ggml-org-ggml]] [[patchy631-ai-engineering-hub]] [[likely7-veyra-nrvideo]] [[ggml-org-llama.cpp]]
 
 **所属领域**: [[education]]
 

@@ -38,7 +38,7 @@ Learn it. Build it. Ship it for others.
 
 ## 相关项目
 
-[[patchy631-ai-engineering-hub]] [[zhouxiaoka-autoclip]] [[firecrawl-firecrawl]] [[ggml-org-ggml]] [[obra-superpowers]]
+[[hkuds-cli-anything]] [[michaelcade-90daysofdevops]] [[ggml-org-ggml]] [[zhouxiaoka-autoclip]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

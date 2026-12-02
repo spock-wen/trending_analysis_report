@@ -34,7 +34,7 @@ Huashu Design 3.0 · 在 agent 里打一句话，拿回能交付的设计：网�
 
 ## 相关项目
 
-[[firecrawl-firecrawl]] [[ripienaar-free-for-dev]] [[averygan-reclip]] [[cathrynlavery-diagram-design]] [[obra-superpowers]]
+[[ripienaar-free-for-dev]] [[hkuds-cli-anything]] [[cathrynlavery-diagram-design]] [[sveltejs-svelte]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

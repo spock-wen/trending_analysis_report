@@ -36,7 +36,7 @@ Graphics Creation Tools
 
 ## 相关项目
 
-[[firecrawl-firecrawl]] [[obra-superpowers]] [[openssl-openssl]] [[nginx-nginx]] [[hkuds-cli-anything]]
+[[hkuds-cli-anything]] [[lz4-lz4]] [[openssl-openssl]] [[firecrawl-firecrawl]] [[mpv-player-mpv]]
 
 **所属领域**: [[ai-agent]]
 

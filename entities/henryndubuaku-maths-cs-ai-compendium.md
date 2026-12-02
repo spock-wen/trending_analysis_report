@@ -36,7 +36,7 @@ Become a cracked AI/ML Research Engineer
 
 ## 相关项目
 
-[[toeverything-affine]] [[google-labs-code-stitch-skills]] [[cursor-plugins]] [[firecrawl-firecrawl]] [[obra-superpowers]]
+[[hkuds-cli-anything]] [[cursor-plugins]] [[google-research-paper-orchestra]] [[firecrawl-firecrawl]] [[google-labs-code-stitch-skills]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

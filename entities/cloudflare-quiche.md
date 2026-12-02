@@ -35,7 +35,7 @@ language: "Rust"
 
 ## 相关项目
 
-[[block-buzz]] [[vercel-labs-agent-browser]] [[firecrawl-firecrawl]] [[astral-sh-uv]] [[martin-olivier-airgorah]]
+[[hkuds-cli-anything]] [[cathrynlavery-diagram-design]] [[sveltejs-svelte]] [[block-buzz]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[web]]
 

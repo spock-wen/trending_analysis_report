@@ -38,7 +38,7 @@ language: "HTML"
 
 ## 相关项目
 
-[[appwrite-appwrite]] [[nvidia-skillevaluator]] [[alchaincyf-huashu-design]] [[alibaba-open-code-review]] [[firecrawl-firecrawl]]
+[[ripienaar-free-for-dev]] [[hkuds-cli-anything]] [[cathrynlavery-diagram-design]] [[sveltejs-svelte]] [[mjmirza-app-store-compliance]]
 
 **所属领域**: [[ai-agent]] [[web]] [[data]]
 

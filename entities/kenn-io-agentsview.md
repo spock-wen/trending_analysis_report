@@ -35,7 +35,7 @@ Local-first session intelligence and analytics for coding agents, supporting Cla
 
 ## 相关项目
 
-[[appwrite-appwrite]] [[nvidia-skillevaluator]] [[alibaba-open-code-review]] [[firecrawl-firecrawl]] [[mjmirza-app-store-compliance]]
+[[hkuds-cli-anything]] [[mjmirza-app-store-compliance]] [[firecrawl-firecrawl]] [[juliusbrussee-caveman]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

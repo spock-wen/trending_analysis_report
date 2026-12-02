@@ -36,7 +36,7 @@ Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanni
 
 ## 相关项目
 
-[[toeverything-affine]] [[tracer-cloud-opensre]] [[google-labs-code-stitch-skills]] [[cursor-plugins]] [[zhouxiaoka-autoclip]]
+[[hkuds-cli-anything]] [[cursor-plugins]] [[openvinotoolkit-openvino]] [[firecrawl-firecrawl]] [[google-labs-code-stitch-skills]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[devops]]
 

@@ -35,7 +35,7 @@ Stremio - Freedom to Stream
 
 ## 相关项目
 
-[[sveltejs-svelte]] [[mvanhorn-last30days-skill]] [[firecrawl-firecrawl]] [[deanchensj-jiangshan-map]] [[jquery-jquery]]
+[[hkuds-cli-anything]] [[cathrynlavery-diagram-design]] [[sveltejs-svelte]] [[jquery-jquery]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[web]]
 

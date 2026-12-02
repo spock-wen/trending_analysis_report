@@ -35,7 +35,7 @@ A curated collection of 1000+ agent skills from official dev teams and the commu
 
 ## 相关项目
 
-[[google-labs-code-stitch-skills]] [[zhouxiaoka-autoclip]] [[firecrawl-firecrawl]] [[obra-superpowers]] [[hkuds-cli-anything]]
+[[hkuds-cli-anything]] [[firecrawl-firecrawl]] [[google-labs-code-stitch-skills]] [[obra-superpowers]] [[mvanhorn-last30days-skill]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

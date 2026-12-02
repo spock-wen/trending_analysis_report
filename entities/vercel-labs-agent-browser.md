@@ -38,7 +38,7 @@ Browser automation CLI for AI agents
 
 ## 相关项目
 
-[[block-buzz]] [[google-labs-code-stitch-skills]] [[zhouxiaoka-autoclip]] [[firecrawl-firecrawl]] [[astral-sh-uv]]
+[[hkuds-cli-anything]] [[cathrynlavery-diagram-design]] [[sveltejs-svelte]] [[block-buzz]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[ai-agent]] [[web]] [[cli]]
 

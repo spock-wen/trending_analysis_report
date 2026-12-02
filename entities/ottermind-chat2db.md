@@ -35,7 +35,7 @@ language: "Java"
 
 ## 相关项目
 
-[[appwrite-appwrite]] [[nvidia-skillevaluator]] [[google-labs-code-stitch-skills]] [[floci-io-floci]] [[zhouxiaoka-autoclip]]
+[[nationalsecurityagency-ghidra]] [[hkuds-cli-anything]] [[mjmirza-app-store-compliance]] [[firecrawl-firecrawl]] [[floci-io-floci]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]]
 

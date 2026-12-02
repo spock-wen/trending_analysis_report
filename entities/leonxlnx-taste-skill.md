@@ -38,7 +38,7 @@ Taste-Skill - gives your AI good taste. stops the AI from generating boring, gen
 
 ## 相关项目
 
-[[sveltejs-svelte]] [[mvanhorn-last30days-skill]] [[firecrawl-firecrawl]] [[deanchensj-jiangshan-map]] [[jquery-jquery]]
+[[hkuds-cli-anything]] [[sveltejs-svelte]] [[jquery-jquery]] [[firecrawl-firecrawl]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]]
 

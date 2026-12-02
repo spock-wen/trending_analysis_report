@@ -34,7 +34,7 @@ dbt enables data analysts and engineers to transform their data using the same p
 
 ## 相关项目
 
-[[block-buzz]] [[vercel-labs-agent-browser]] [[appwrite-appwrite]] [[nvidia-skillevaluator]] [[alibaba-open-code-review]]
+[[mjmirza-app-store-compliance]] [[block-buzz]] [[astral-sh-uv]] [[vercel-labs-agent-browser]] [[alibaba-open-code-review]]
 
 **所属领域**: [[data]]
 

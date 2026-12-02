@@ -37,7 +37,7 @@ Ansible is a radically simple IT automation platform that makes your application
 
 ## 相关项目
 
-[[tracer-cloud-opensre]] [[zhouxiaoka-autoclip]] [[firecrawl-firecrawl]] [[elementalsouls-claude-bughunter]] [[obra-superpowers]]
+[[hkuds-cli-anything]] [[cathrynlavery-diagram-design]] [[sveltejs-svelte]] [[zhouxiaoka-autoclip]] [[openvinotoolkit-openvino]]
 
 **所属领域**: [[ai-agent]] [[web]] [[devops]]
 

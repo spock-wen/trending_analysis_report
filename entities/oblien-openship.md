@@ -37,7 +37,7 @@ Self-hosted deployment platform
 
 ## 相关项目
 
-[[toeverything-affine]] [[tracer-cloud-opensre]] [[google-labs-code-stitch-skills]] [[cursor-plugins]] [[elementalsouls-claude-bughunter]]
+[[cursor-plugins]] [[openvinotoolkit-openvino]] [[firecrawl-firecrawl]] [[google-labs-code-stitch-skills]] [[toeverything-affine]]
 
 **所属领域**: [[devops]]
 

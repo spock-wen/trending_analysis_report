@@ -37,7 +37,7 @@ Deepseek to API: A lightweight, high-performance full-stack middleware convertin
 
 ## 相关项目
 
-[[google-labs-code-stitch-skills]] [[alibaba-open-code-review]] [[zhouxiaoka-autoclip]] [[firecrawl-firecrawl]] [[juliusbrussee-caveman]]
+[[hkuds-cli-anything]] [[firecrawl-firecrawl]] [[juliusbrussee-caveman]] [[google-labs-code-stitch-skills]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

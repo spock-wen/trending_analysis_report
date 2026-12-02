@@ -34,7 +34,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[appwrite-appwrite]] [[nvidia-skillevaluator]] [[toeverything-affine]] [[tracer-cloud-opensre]] [[google-labs-code-stitch-skills]]
+[[hkuds-cli-anything]] [[cursor-plugins]] [[mjmirza-app-store-compliance]] [[openvinotoolkit-openvino]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[ai-agent]] [[data]] [[devops]]
 

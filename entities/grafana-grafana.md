@@ -34,7 +34,7 @@ The open and composable observability and data visualization platform. Visualize
 
 ## 相关项目
 
-[[appwrite-appwrite]] [[nvidia-skillevaluator]] [[toeverything-affine]] [[tracer-cloud-opensre]] [[google-labs-code-stitch-skills]]
+[[mjmirza-app-store-compliance]] [[cursor-plugins]] [[openvinotoolkit-openvino]] [[firecrawl-firecrawl]] [[google-labs-code-stitch-skills]]
 
 **所属领域**: [[data]] [[devops]]
 

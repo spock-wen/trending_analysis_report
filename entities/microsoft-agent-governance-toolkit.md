@@ -34,7 +34,7 @@ AI Agent Governance Toolkit — Policy enforcement, zero-trust identity, executi
 
 ## 相关项目
 
-[[zhouxiaoka-autoclip]] [[firecrawl-firecrawl]] [[obra-superpowers]] [[hkuds-cli-anything]] [[jingyaogong-minimind]]
+[[hkuds-cli-anything]] [[zhouxiaoka-autoclip]] [[firecrawl-firecrawl]] [[obra-superpowers]] [[mvanhorn-last30days-skill]]
 
 **所属领域**: [[ai-agent]]
 

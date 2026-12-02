@@ -34,7 +34,7 @@ Enterprise Architecture Governance & Vendor Procurement Toolkit
 
 ## 相关项目
 
-[[alchaincyf-huashu-design]] [[php-php-src]] [[elementalsouls-claude-bughunter]] [[firecrawl-firecrawl]] [[ripienaar-free-for-dev]]
+[[ripienaar-free-for-dev]] [[hkuds-cli-anything]] [[cathrynlavery-diagram-design]] [[sveltejs-svelte]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[web]] [[erp]]
 

@@ -37,7 +37,7 @@ language: "Python"
 
 ## 相关项目
 
-[[php-php-src]] [[google-labs-code-stitch-skills]] [[zhouxiaoka-autoclip]] [[firecrawl-firecrawl]] [[elementalsouls-claude-bughunter]]
+[[hkuds-cli-anything]] [[zhouxiaoka-autoclip]] [[google-research-paper-orchestra]] [[firecrawl-firecrawl]] [[google-labs-code-stitch-skills]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[erp]] [[science]]
 

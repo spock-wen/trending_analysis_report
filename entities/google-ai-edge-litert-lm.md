@@ -37,7 +37,7 @@ No description
 
 ## 相关项目
 
-[[likely7-veyra-nrvideo]] [[firecrawl-firecrawl]] [[ggml-org-ggml]] [[obra-superpowers]] [[openvinotoolkit-openvino]]
+[[hkuds-cli-anything]] [[ggml-org-ggml]] [[firecrawl-firecrawl]] [[likely7-veyra-nrvideo]] [[ggml-org-llama.cpp]]
 
 **所属领域**: [[ai-agent]]
 

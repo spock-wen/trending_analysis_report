@@ -36,7 +36,7 @@ language: "JavaScript"
 
 ## 相关项目
 
-[[appwrite-appwrite]] [[nvidia-skillevaluator]] [[sveltejs-svelte]] [[patchy631-ai-engineering-hub]] [[alibaba-open-code-review]]
+[[mjmirza-app-store-compliance]] [[michaelcade-90daysofdevops]] [[ggml-org-ggml]] [[sveltejs-svelte]] [[jquery-jquery]]
 
 **所属领域**: [[data]] [[education]]
 

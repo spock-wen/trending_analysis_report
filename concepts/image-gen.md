@@ -1,7 +1,7 @@
 ---
 title: "image-gen"
 created: 2026-05-31
-updated: 2026-12-02
+updated: 2026-12-03
 type: concept
 tags: [image-gen]
 confidence: medium

@@ -38,7 +38,7 @@ Agent skill for beautiful, verifiable architecture, workflow, sequence, data-flo
 
 ## 相关项目
 
-[[appwrite-appwrite]] [[nvidia-skillevaluator]] [[sveltejs-svelte]] [[alibaba-open-code-review]] [[mvanhorn-last30days-skill]]
+[[hkuds-cli-anything]] [[mjmirza-app-store-compliance]] [[cathrynlavery-diagram-design]] [[sveltejs-svelte]] [[jquery-jquery]]
 
 **所属领域**: [[ai-agent]] [[web]] [[data]]
 

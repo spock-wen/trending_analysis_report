@@ -34,7 +34,7 @@ An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that 
 
 ## 相关项目
 
-[[appwrite-appwrite]] [[likely7-veyra-nrvideo]] [[nvidia-skillevaluator]] [[symfony-symfony]] [[grokability-snipe-it]]
+[[hkuds-cli-anything]] [[mjmirza-app-store-compliance]] [[symfony-symfony]] [[openvinotoolkit-openvino]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[cli]] [[data]] [[devops]] [[image-gen]]
 

@@ -38,7 +38,7 @@ An open-source long-horizon SuperAgent harness that researches, codes, and creat
 
 ## 相关项目
 
-[[zhouxiaoka-autoclip]] [[firecrawl-firecrawl]] [[obra-superpowers]] [[affaan-m-ecc]] [[google-research-paper-orchestra]]
+[[hkuds-cli-anything]] [[zhouxiaoka-autoclip]] [[google-research-paper-orchestra]] [[firecrawl-firecrawl]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

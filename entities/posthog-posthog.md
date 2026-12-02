@@ -38,7 +38,7 @@ language: "Python"
 
 ## 相关项目
 
-[[appwrite-appwrite]] [[nvidia-skillevaluator]] [[tracer-cloud-opensre]] [[alibaba-open-code-review]] [[zhouxiaoka-autoclip]]
+[[hkuds-cli-anything]] [[mjmirza-app-store-compliance]] [[cathrynlavery-diagram-design]] [[sveltejs-svelte]] [[zhouxiaoka-autoclip]]
 
 **所属领域**: [[ai-agent]] [[web]] [[data]] [[devops]]
 

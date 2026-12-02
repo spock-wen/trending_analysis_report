@@ -36,7 +36,7 @@ Help AI coding agents write modern Go
 
 ## 相关项目
 
-[[alibaba-open-code-review]] [[firecrawl-firecrawl]] [[juliusbrussee-caveman]] [[obra-superpowers]] [[hkuds-cli-anything]]
+[[hkuds-cli-anything]] [[firecrawl-firecrawl]] [[juliusbrussee-caveman]] [[obra-superpowers]] [[getarcaneapp-arcane]]
 
 **所属领域**: [[ai-agent]]
 

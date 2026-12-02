@@ -35,7 +35,7 @@ language: "Python"
 
 ## 相关项目
 
-[[appwrite-appwrite]] [[paperclipai-paperclip]] [[nvidia-skillevaluator]] [[toeverything-affine]] [[alibaba-open-code-review]]
+[[hkuds-cli-anything]] [[mjmirza-app-store-compliance]] [[zhouxiaoka-autoclip]] [[google-research-paper-orchestra]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[ai-agent]] [[data]] [[security]] [[science]]
 

@@ -35,7 +35,7 @@ language: "JavaScript"
 
 ## 相关项目
 
-[[alishahryar1-free-claude-code]] [[likely7-veyra-nrvideo]] [[nvidia-skillevaluator]] [[sveltejs-svelte]] [[anomalyco-hex]]
+[[hkuds-cli-anything]] [[sveltejs-svelte]] [[alishahryar1-free-claude-code]] [[microsoft-vibevoice]] [[jquery-jquery]]
 
 **所属领域**: [[ai-agent]] [[image-gen]] [[audio]]
 

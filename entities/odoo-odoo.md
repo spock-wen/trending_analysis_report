@@ -35,7 +35,7 @@ Odoo. Open Source Apps To Grow Your Business.
 
 ## 相关项目
 
-[[php-php-src]] [[zhouxiaoka-autoclip]] [[elementalsouls-claude-bughunter]] [[obra-superpowers]] [[agricidaniel-claude-seo]]
+[[hkuds-cli-anything]] [[zhouxiaoka-autoclip]] [[obra-superpowers]] [[mvanhorn-last30days-skill]] [[agricidaniel-claude-seo]]
 
 **所属领域**: [[erp]]
 

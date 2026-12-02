@@ -36,7 +36,7 @@ A refined collection of Hypervelocity Engineering components (instructions, prom
 
 ## 相关项目
 
-[[zhaoxuya520-reverse-skill]] [[bwya77-vscode-dark-islands]] [[raphire-win11debloat]] [[google-labs-code-stitch-skills]] [[zhouxiaoka-autoclip]]
+[[zhaoxuya520-reverse-skill]] [[bwya77-vscode-dark-islands]] [[hkuds-cli-anything]] [[raphire-win11debloat]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

@@ -34,7 +34,7 @@ language: "HTML"
 
 ## 相关项目
 
-[[alchaincyf-huashu-design]] [[patchy631-ai-engineering-hub]] [[firecrawl-firecrawl]] [[ripienaar-free-for-dev]] [[averygan-reclip]]
+[[ripienaar-free-for-dev]] [[hkuds-cli-anything]] [[cathrynlavery-diagram-design]] [[sveltejs-svelte]] [[ggml-org-ggml]]
 
 **所属领域**: [[web]] [[education]]
 

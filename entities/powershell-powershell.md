@@ -34,7 +34,7 @@ PowerShell for every system!
 
 ## 相关项目
 
-[[jiafeimiao-k-cat-discimagestudio]] [[k1tbyte-wand-enhancer]] [[google-labs-code-stitch-skills]] [[zhouxiaoka-autoclip]] [[ntdevlabs-tiny11builder]]
+[[hkuds-cli-anything]] [[k1tbyte-wand-enhancer]] [[sonarr-sonarr]] [[google-labs-code-stitch-skills]] [[obra-superpowers]]
 
 **所属领域**: [[cli]]
 

@@ -37,7 +37,7 @@ Instant, Concurrent, Secure & Lightweight Sandbox for AI Agents.
 
 ## 相关项目
 
-[[block-buzz]] [[vercel-labs-agent-browser]] [[firecrawl-firecrawl]] [[astral-sh-uv]] [[martin-olivier-airgorah]]
+[[hkuds-cli-anything]] [[block-buzz]] [[firecrawl-firecrawl]] [[astral-sh-uv]] [[vercel-labs-agent-browser]]
 
 **所属领域**: [[ai-agent]]
 

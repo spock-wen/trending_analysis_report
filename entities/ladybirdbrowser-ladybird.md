@@ -36,7 +36,7 @@ Truly independent web browser
 
 ## 相关项目
 
-[[likely7-veyra-nrvideo]] [[firecrawl-firecrawl]] [[ggml-org-ggml]] [[cathrynlavery-diagram-design]] [[openvinotoolkit-openvino]]
+[[hkuds-cli-anything]] [[ggml-org-ggml]] [[cathrynlavery-diagram-design]] [[sveltejs-svelte]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[web]]
 

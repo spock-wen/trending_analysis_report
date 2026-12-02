@@ -35,7 +35,7 @@ Download Udemy and Hotmart courses, YouTube videos, music and books — 1,800+ s
 
 ## 相关项目
 
-[[alishahryar1-free-claude-code]] [[block-buzz]] [[vercel-labs-agent-browser]] [[google-labs-code-stitch-skills]] [[patchy631-ai-engineering-hub]]
+[[hkuds-cli-anything]] [[michaelcade-90daysofdevops]] [[ggml-org-ggml]] [[alishahryar1-free-claude-code]] [[microsoft-vibevoice]]
 
 **所属领域**: [[cli]] [[education]] [[audio]]
 

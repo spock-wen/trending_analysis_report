@@ -38,7 +38,7 @@ Reverse Engineering / Authorized Penetration Testing / Security Research Skill R
 
 ## 相关项目
 
-[[bwya77-vscode-dark-islands]] [[paperclipai-paperclip]] [[raphire-win11debloat]] [[toeverything-affine]] [[google-labs-code-stitch-skills]]
+[[bwya77-vscode-dark-islands]] [[hkuds-cli-anything]] [[mjmirza-app-store-compliance]] [[google-research-paper-orchestra]] [[raphire-win11debloat]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[security]] [[science]]
 

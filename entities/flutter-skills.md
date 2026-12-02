@@ -34,7 +34,7 @@ No description
 
 ## 相关项目
 
-[[chen08209-flclash]] [[localsend-localsend]] [[firecrawl-firecrawl]] [[obra-superpowers]] [[flutter-flutter]]
+[[localsend-localsend]] [[hkuds-cli-anything]] [[firecrawl-firecrawl]] [[obra-superpowers]] [[flutter-flutter]]
 
 **所属领域**: [[ai-agent]]
 

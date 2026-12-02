@@ -34,7 +34,7 @@ A WiFi security auditing software
 
 ## 相关项目
 
-[[block-buzz]] [[vercel-labs-agent-browser]] [[toeverything-affine]] [[firecrawl-firecrawl]] [[astral-sh-uv]]
+[[hkuds-cli-anything]] [[mjmirza-app-store-compliance]] [[block-buzz]] [[firecrawl-firecrawl]] [[astral-sh-uv]]
 
 **所属领域**: [[ai-agent]] [[security]]
 

@@ -38,7 +38,7 @@ AirLLM 2.8T LLM inference with single 4GB GPU
 
 ## 相关项目
 
-[[patchy631-ai-engineering-hub]] [[mvanhorn-last30days-skill]] [[firecrawl-firecrawl]] [[xiaolai-the-craft-of-selfteaching]] [[obra-superpowers]]
+[[hkuds-cli-anything]] [[higgsfield-ai-higgsfield]] [[patchy631-ai-engineering-hub]] [[firecrawl-firecrawl]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]]
 

@@ -38,7 +38,7 @@ A tool for creating and running Linux containers using lightweight virtual machi
 
 ## 相关项目
 
-[[abue-ammar-tinycast]] [[firecrawl-firecrawl]] [[obra-superpowers]] [[vorssaint-vorssaint-utils]] [[hkuds-cli-anything]]
+[[abue-ammar-tinycast]] [[hkuds-cli-anything]] [[manaflow-ai-cmux]] [[firecrawl-firecrawl]] [[vorssaint-vorssaint-utils]]
 
 **所属领域**: [[ai-agent]]
 

@@ -38,7 +38,7 @@ language: "Python"
 
 ## 相关项目
 
-[[appwrite-appwrite]] [[paperclipai-paperclip]] [[nvidia-skillevaluator]] [[alibaba-open-code-review]] [[zhouxiaoka-autoclip]]
+[[hkuds-cli-anything]] [[mjmirza-app-store-compliance]] [[zhouxiaoka-autoclip]] [[google-research-paper-orchestra]] [[appwrite-appwrite]]
 
 **所属领域**: [[data]] [[science]]
 

@@ -35,7 +35,7 @@ Agent skills for Obsidian. Teach your agent to use Obsidian CLI and open formats
 
 ## 相关项目
 
-[[google-labs-code-stitch-skills]] [[patchy631-ai-engineering-hub]] [[zhouxiaoka-autoclip]] [[firecrawl-firecrawl]] [[ggml-org-ggml]]
+[[hkuds-cli-anything]] [[michaelcade-90daysofdevops]] [[ggml-org-ggml]] [[firecrawl-firecrawl]] [[patchy631-ai-engineering-hub]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[education]]
 

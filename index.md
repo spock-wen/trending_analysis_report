@@ -1,7 +1,7 @@
 # GitHub Trending Wiki Index
 
 > 内容目录。所有 wiki 页面按类型分组，每条一行：wikilink + 摘要。
-> 最后更新：2026-12-02 | 总页面：923
+> 最后更新：2026-12-03 | 总页面：923
 
 ## Entities
 
@@ -567,7 +567,7 @@
 - [[multica-ai-multica|multica]] — The open-source managed agents platform. Turn coding agents ... 🆕
 - [[multimodal-art-projection-yue|YuE]] — YuE2: frontier music generation with symbolic planning, zero...
 - [[music-assistant-server|server]] — Music Assistant is a free, opensource Media library manager ... 🔥
-- [[mvanhorn-last30days-skill|last30days-skill]] — AI agent skill that researches any topic across Reddit, X, Y... 🔥
+- [[mvanhorn-last30days-skill|last30days-skill]] — The #1 agentic social search engine. AI agent skill that res... 🔥
 - [[mvschwarz-openrig|openrig]] — Build your own network of agents from Claude Code, Codex and... 🔥
 - [[mvt-project-mvt|mvt]] — MVT (Mobile Verification Toolkit) helps with conducting fore... 🔥
 - [[n0-computer-iroh|iroh]] — IP addresses break, dial keys instead. Modular networking st... 🔥

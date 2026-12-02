@@ -37,7 +37,7 @@ A gallery that showcases on-device ML/GenAI use cases and allows people to try a
 
 ## 相关项目
 
-[[android-skills]] [[firecrawl-firecrawl]] [[mahlernim-google-timeline-visualizer]] [[obra-superpowers]] [[bannedbook-fanqiang]]
+[[hkuds-cli-anything]] [[embabel-embabel-agent]] [[firecrawl-firecrawl]] [[bannedbook-fanqiang]] [[android-skills]]
 
 **所属领域**: [[ai-agent]]
 

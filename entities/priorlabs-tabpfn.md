@@ -36,7 +36,7 @@ language: "Python"
 
 ## 相关项目
 
-[[appwrite-appwrite]] [[nvidia-skillevaluator]] [[alibaba-open-code-review]] [[zhouxiaoka-autoclip]] [[hkuds-cli-anything]]
+[[hkuds-cli-anything]] [[mjmirza-app-store-compliance]] [[zhouxiaoka-autoclip]] [[appwrite-appwrite]] [[mvanhorn-last30days-skill]]
 
 **所属领域**: [[data]]
 

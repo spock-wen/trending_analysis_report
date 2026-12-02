@@ -38,7 +38,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[toeverything-affine]] [[tracer-cloud-opensre]] [[google-labs-code-stitch-skills]] [[cursor-plugins]] [[elementalsouls-claude-bughunter]]
+[[hkuds-cli-anything]] [[cursor-plugins]] [[ggml-org-ggml]] [[michaelcade-90daysofdevops]] [[openvinotoolkit-openvino]]
 
 **所属领域**: [[ai-agent]] [[devops]] [[education]]
 

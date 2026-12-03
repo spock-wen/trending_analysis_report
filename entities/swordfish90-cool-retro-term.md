@@ -34,7 +34,7 @@ A good looking terminal emulator which mimics the old cathode display...
 
 ## 相关项目
 
-[[obra-superpowers]] [[hkuds-cli-anything]] [[google-labs-code-stitch-skills]] [[zhouxiaoka-autoclip]]
+[[zhouxiaoka-autoclip]] [[hkuds-cli-anything]] [[google-labs-code-stitch-skills]] [[obra-superpowers]]
 
 **所属领域**: [[cli]]
 

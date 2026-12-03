@@ -38,7 +38,7 @@ Fastest and only macOS Dictation app with on-device STT and custom trained AI en
 
 ## 相关项目
 
-[[abue-ammar-tinycast]] [[hkuds-cli-anything]] [[manaflow-ai-cmux]] [[cathrynlavery-diagram-design]] [[sveltejs-svelte]]
+[[xtool-org-xtool]] [[hkuds-cli-anything]] [[cathrynlavery-diagram-design]] [[obra-superpowers]] [[mvanhorn-last30days-skill]]
 
 **所属领域**: [[ai-agent]] [[web]] [[audio]]
 

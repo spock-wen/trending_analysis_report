@@ -38,7 +38,7 @@ OpenAI Plugins
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[sveltejs-svelte]] [[jquery-jquery]] [[firecrawl-firecrawl]] [[obra-superpowers]]
+[[hkuds-cli-anything]] [[obra-superpowers]] [[mvanhorn-last30days-skill]] [[deanchensj-jiangshan-map]] [[sveltejs-svelte]]
 
 **所属领域**: [[ai-agent]]
 

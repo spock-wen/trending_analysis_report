@@ -34,7 +34,7 @@ The fastest and the most accurate file search toolkit for AI agents, Neovim, Rus
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[block-buzz]] [[firecrawl-firecrawl]] [[astral-sh-uv]] [[vercel-labs-agent-browser]]
+[[hkuds-cli-anything]] [[martin-olivier-airgorah]] [[obra-superpowers]] [[mvanhorn-last30days-skill]] [[vercel-labs-agent-browser]]
 
 **所属领域**: [[ai-agent]]
 

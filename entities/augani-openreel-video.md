@@ -34,7 +34,7 @@ OpenReel Video - Professional browser-based video editor. Open source CapCut alt
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[cursor-plugins]] [[cathrynlavery-diagram-design]] [[sveltejs-svelte]] [[firecrawl-firecrawl]]
+[[cursor-plugins]] [[hkuds-cli-anything]] [[cathrynlavery-diagram-design]] [[toeverything-affine]] [[sveltejs-svelte]]
 
 **所属领域**: [[web]]
 

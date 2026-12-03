@@ -38,7 +38,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[cursor-plugins]] [[ggml-org-ggml]] [[michaelcade-90daysofdevops]] [[openvinotoolkit-openvino]]
+[[cursor-plugins]] [[hkuds-cli-anything]] [[ggml-org-ggml]] [[toeverything-affine]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]] [[devops]] [[education]]
 

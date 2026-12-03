@@ -34,7 +34,7 @@ The open-source cloud for agents & devs. Including Auth, Databases, Storage, Fun
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[cursor-plugins]] [[mjmirza-app-store-compliance]] [[firecrawl-firecrawl]] [[google-labs-code-stitch-skills]]
+[[cursor-plugins]] [[hkuds-cli-anything]] [[alibaba-open-code-review]] [[toeverything-affine]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

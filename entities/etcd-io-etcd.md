@@ -34,7 +34,7 @@ Distributed reliable key-value store for the most critical data of a distributed
 
 ## 相关项目
 
-[[mjmirza-app-store-compliance]] [[juliusbrussee-caveman]] [[appwrite-appwrite]] [[getarcaneapp-arcane]] [[tencent-loopforge]]
+[[alibaba-open-code-review]] [[appwrite-appwrite]] [[nvidia-skillevaluator]] [[mjmirza-app-store-compliance]] [[juliusbrussee-caveman]]
 
 **所属领域**: [[data]]
 

@@ -34,7 +34,7 @@ A self-hostable bookmark-everything app (links, notes and images) with AI-based 
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[cursor-plugins]] [[firecrawl-firecrawl]] [[google-labs-code-stitch-skills]] [[obra-superpowers]]
+[[cursor-plugins]] [[hkuds-cli-anything]] [[nvidia-auto-ontology]] [[conardli-garden-skills]] [[toeverything-affine]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
 

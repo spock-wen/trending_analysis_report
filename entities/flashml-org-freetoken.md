@@ -35,7 +35,7 @@ FreeToken brings datacenter-scale model serving to your desktop. Run massive mod
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[mjmirza-app-store-compliance]] [[zhouxiaoka-autoclip]] [[appwrite-appwrite]] [[mvanhorn-last30days-skill]]
+[[hkuds-cli-anything]] [[alibaba-open-code-review]] [[mvanhorn-last30days-skill]] [[zhouxiaoka-autoclip]] [[jingyaogong-minimind]]
 
 **所属领域**: [[data]]
 

@@ -38,7 +38,7 @@ Stealth Chromium that passes every bot detection test. Drop-in Playwright replac
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[mjmirza-app-store-compliance]] [[cathrynlavery-diagram-design]] [[sveltejs-svelte]] [[zhouxiaoka-autoclip]]
+[[hkuds-cli-anything]] [[cathrynlavery-diagram-design]] [[agricidaniel-claude-seo]] [[toeverything-affine]] [[martin-olivier-airgorah]]
 
 **所属领域**: [[web]] [[security]] [[erp]]
 

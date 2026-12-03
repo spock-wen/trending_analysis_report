@@ -35,7 +35,7 @@ Get production-ready images, video, audio, and 3D from any AI agent: skills that
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[alishahryar1-free-claude-code]] [[zhouxiaoka-autoclip]] [[microsoft-vibevoice]] [[firecrawl-firecrawl]]
+[[hkuds-cli-anything]] [[nvidia-auto-ontology]] [[conardli-garden-skills]] [[obra-superpowers]] [[mvanhorn-last30days-skill]]
 
 **所属领域**: [[ai-agent]] [[image-gen]] [[audio]]
 

@@ -34,7 +34,7 @@ This repository started out as a learning in public project for myself and has n
 
 ## 相关项目
 
-[[mjmirza-app-store-compliance]] [[nvm-sh-nvm]] [[hkuds-cli-anything]] [[ggml-org-ggml]] [[openvinotoolkit-openvino]]
+[[hkuds-cli-anything]] [[ggml-org-ggml]] [[obra-superpowers]] [[zhouxiaoka-autoclip]] [[openvinotoolkit-openvino]]
 
 **所属领域**: [[cli]] [[devops]] [[education]]
 

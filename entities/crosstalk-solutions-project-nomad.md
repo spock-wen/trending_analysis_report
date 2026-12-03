@@ -38,7 +38,7 @@ Project NOMAD is an offline-first knowledge and education server. Wikipedia, tho
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[cursor-plugins]] [[ggml-org-ggml]] [[michaelcade-90daysofdevops]] [[firecrawl-firecrawl]]
+[[cursor-plugins]] [[hkuds-cli-anything]] [[ggml-org-ggml]] [[toeverything-affine]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

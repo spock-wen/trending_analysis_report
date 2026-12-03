@@ -1,20 +1,20 @@
 ---
 title: "Tracer-Cloud/opensre"
 created: 2026-04-18
-updated: 2026-12-03
-last_active: 2026-12-03
+updated: 2026-12-04
+last_active: 2026-12-04
 type: tool
 tags: [python, ai-agent, devops, rising]
-sources: [raw/trending/2026-12-03.json]
+sources: [raw/trending/2026-12-04.json]
 confidence: high
-trending_count_daily: 15
+trending_count_daily: 16
 trending_count_weekly: 0
 trending_count_monthly: 0
-consecutive_days: 14
+consecutive_days: 15
 first_trending: 2026-04-18
-last_trending: 2026-12-03
+last_trending: 2026-12-04
 peak_rank: 5
-total_stars: 17577
+total_stars: 18000
 language: "Python"
 ---
 
@@ -23,22 +23,22 @@ language: "Python"
 The open-source agent for CI/CD reliability.
 
 - 语言: Python
-- 上榜次数: 15 次
-- 连续上榜: 14 天
+- 上榜次数: 16 次
+- 连续上榜: 15 天
 - 最高排名: #5
 - 链接: [Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre)
 
 ## 上榜历史
 
+  - 2026-12-04: #13, +366⭐
   - 2026-12-03: #13, +303⭐
   - 2026-12-02: #13, +316⭐
   - 2026-12-01: #13, +319⭐
   - 2026-11-30: #13, +308⭐
-  - 2026-11-29: #13, +270⭐
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[zhouxiaoka-autoclip]] [[firecrawl-firecrawl]] [[obra-superpowers]] [[mvanhorn-last30days-skill]]
+[[hkuds-cli-anything]] [[obra-superpowers]] [[mvanhorn-last30days-skill]] [[zhouxiaoka-autoclip]] [[elementalsouls-claude-bughunter]]
 
 **所属领域**: [[ai-agent]] [[devops]]
 

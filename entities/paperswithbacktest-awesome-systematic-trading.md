@@ -38,7 +38,7 @@ A curated list of awesome libraries, packages, strategies, books, blogs, tutoria
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[michaelcade-90daysofdevops]] [[ggml-org-ggml]] [[zhouxiaoka-autoclip]] [[google-research-paper-orchestra]]
+[[hkuds-cli-anything]] [[ggml-org-ggml]] [[mvanhorn-last30days-skill]] [[zhouxiaoka-autoclip]] [[paperclipai-paperclip]]
 
 **所属领域**: [[education]] [[science]]
 

@@ -38,7 +38,7 @@ language: "HTML"
 
 ## 相关项目
 
-[[ripienaar-free-for-dev]] [[hkuds-cli-anything]] [[cathrynlavery-diagram-design]] [[sveltejs-svelte]] [[mjmirza-app-store-compliance]]
+[[cathrynlavery-diagram-design]] [[averygan-reclip]] [[hkuds-cli-anything]] [[alibaba-open-code-review]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]] [[web]] [[data]]
 

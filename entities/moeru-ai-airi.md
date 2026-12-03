@@ -38,7 +38,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[cursor-plugins]] [[cathrynlavery-diagram-design]] [[sveltejs-svelte]] [[alishahryar1-free-claude-code]]
+[[cursor-plugins]] [[hkuds-cli-anything]] [[cathrynlavery-diagram-design]] [[toeverything-affine]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]] [[web]] [[audio]]
 

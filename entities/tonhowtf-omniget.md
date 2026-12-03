@@ -35,7 +35,7 @@ Download Udemy and Hotmart courses, YouTube videos, music and books — 1,800+ s
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[michaelcade-90daysofdevops]] [[ggml-org-ggml]] [[alishahryar1-free-claude-code]] [[microsoft-vibevoice]]
+[[hkuds-cli-anything]] [[ggml-org-ggml]] [[scenario-labs-skills]] [[martin-olivier-airgorah]] [[obra-superpowers]]
 
 **所属领域**: [[cli]] [[education]] [[audio]]
 

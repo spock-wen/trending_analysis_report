@@ -35,7 +35,7 @@ Terraform enables you to safely and predictably create, change, and improve infr
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[openvinotoolkit-openvino]] [[firecrawl-firecrawl]] [[juliusbrussee-caveman]] [[obra-superpowers]]
+[[hkuds-cli-anything]] [[alibaba-open-code-review]] [[obra-superpowers]] [[mvanhorn-last30days-skill]] [[openvinotoolkit-openvino]]
 
 **所属领域**: [[ai-agent]] [[devops]]
 

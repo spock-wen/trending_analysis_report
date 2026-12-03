@@ -34,7 +34,7 @@ Claude Desktop for Debian-based Linux distributions
 
 ## 相关项目
 
-[[mjmirza-app-store-compliance]] [[nvm-sh-nvm]] [[hkuds-cli-anything]] [[mattpocock-skills]] [[firecrawl-firecrawl]]
+[[hkuds-cli-anything]] [[obra-superpowers]] [[mvanhorn-last30days-skill]] [[zhouxiaoka-autoclip]] [[mattpocock-skills]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

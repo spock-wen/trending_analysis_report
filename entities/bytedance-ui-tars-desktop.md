@@ -37,7 +37,7 @@ The Open-Source Multimodal AI Agent Stack: Connecting Cutting-Edge AI Models and
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[cursor-plugins]] [[openvinotoolkit-openvino]] [[firecrawl-firecrawl]] [[google-labs-code-stitch-skills]]
+[[cursor-plugins]] [[hkuds-cli-anything]] [[toeverything-affine]] [[obra-superpowers]] [[mvanhorn-last30days-skill]]
 
 **所属领域**: [[ai-agent]] [[devops]]
 

@@ -34,7 +34,7 @@ language: "Python"
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[mjmirza-app-store-compliance]] [[ggml-org-ggml]] [[michaelcade-90daysofdevops]] [[zhouxiaoka-autoclip]]
+[[hkuds-cli-anything]] [[ggml-org-ggml]] [[toeverything-affine]] [[obra-superpowers]] [[mvanhorn-last30days-skill]]
 
 **所属领域**: [[ai-agent]] [[security]] [[education]] [[science]]
 

@@ -34,5 +34,5 @@ dev tools, env vars, task runner
 
 ## 相关项目
 
-[[astral-sh-uv]] [[martin-olivier-airgorah]] [[vercel-labs-agent-browser]] [[block-buzz]]
+[[astral-sh-uv]] [[vercel-labs-agent-browser]] [[martin-olivier-airgorah]] [[block-buzz]]
 

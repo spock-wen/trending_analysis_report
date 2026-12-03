@@ -34,7 +34,7 @@ AI coding assistant skill (Claude Code, Codex, OpenCode, Cursor, Gemini CLI, and
 
 ## 相关项目
 
-[[paperclipai-paperclip]] [[mvanhorn-last30days-skill]] [[conardli-garden-skills]] [[elementalsouls-claude-bughunter]] [[hkuds-cli-anything]]
+[[openvinotoolkit-openvino]] [[paperclipai-paperclip]] [[likely7-veyra-nrvideo]] [[alibaba-open-code-review]] [[mvanhorn-last30days-skill]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]] [[devops]] [[image-gen]] [[science]]
 

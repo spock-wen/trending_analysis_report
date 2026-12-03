@@ -35,7 +35,7 @@ A maintained, feature-rich and performance oriented, neofetch like system inform
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[lz4-lz4]] [[openssl-openssl]] [[firecrawl-firecrawl]] [[mpv-player-mpv]]
+[[hkuds-cli-anything]] [[nginx-nginx]] [[obra-superpowers]] [[mvanhorn-last30days-skill]] [[zhouxiaoka-autoclip]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

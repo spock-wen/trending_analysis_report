@@ -38,7 +38,7 @@ Reverse Engineering / Authorized Penetration Testing / Security Research Skill R
 
 ## 相关项目
 
-[[bwya77-vscode-dark-islands]] [[hkuds-cli-anything]] [[mjmirza-app-store-compliance]] [[google-research-paper-orchestra]] [[raphire-win11debloat]]
+[[hkuds-cli-anything]] [[toeverything-affine]] [[obra-superpowers]] [[mvanhorn-last30days-skill]] [[zhouxiaoka-autoclip]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[security]] [[science]]
 

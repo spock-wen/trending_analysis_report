@@ -35,7 +35,7 @@ A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners,
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[cathrynlavery-diagram-design]] [[sveltejs-svelte]] [[firecrawl-firecrawl]] [[google-labs-code-stitch-skills]]
+[[hkuds-cli-anything]] [[cathrynlavery-diagram-design]] [[obra-superpowers]] [[zhouxiaoka-autoclip]] [[sveltejs-svelte]]
 
 **所属领域**: [[web]] [[cli]]
 

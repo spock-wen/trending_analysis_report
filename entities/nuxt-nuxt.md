@@ -34,5 +34,5 @@ the full-stack Vue framework
 
 ## 相关项目
 
-[[firecrawl-firecrawl]] [[cursor-plugins]] [[google-labs-code-stitch-skills]] [[toeverything-affine]]
+[[cursor-plugins]] [[google-labs-code-stitch-skills]] [[firecrawl-firecrawl]] [[toeverything-affine]]
 

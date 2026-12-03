@@ -34,7 +34,7 @@ qBittorrent BitTorrent client
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[ggml-org-ggml]] [[google-labs-code-stitch-skills]] [[likely7-veyra-nrvideo]] [[ggml-org-llama.cpp]]
+[[hkuds-cli-anything]] [[ggml-org-ggml]] [[obra-superpowers]] [[openvinotoolkit-openvino]] [[zhouxiaoka-autoclip]]
 
 **所属领域**: [[cli]]
 

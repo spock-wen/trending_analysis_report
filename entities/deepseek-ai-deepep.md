@@ -35,7 +35,7 @@ DeepEP: an efficient expert-parallel communication library
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[firecrawl-firecrawl]] [[moonshotai-flashkda]] [[obra-superpowers]] [[mvanhorn-last30days-skill]]
+[[hkuds-cli-anything]] [[obra-superpowers]] [[mvanhorn-last30days-skill]] [[deepseek-ai-deepgemm]] [[moonshotai-flashkda]]
 
 **所属领域**: [[ai-agent]]
 

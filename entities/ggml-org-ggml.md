@@ -34,7 +34,7 @@ Tensor library for machine learning
 
 ## 相关项目
 
-[[michaelcade-90daysofdevops]] [[patchy631-ai-engineering-hub]] [[likely7-veyra-nrvideo]] [[ggml-org-llama.cpp]] [[openvinotoolkit-openvino]]
+[[openvinotoolkit-openvino]] [[thu-maic-openmaic]] [[patchy631-ai-engineering-hub]] [[michaelcade-90daysofdevops]] [[likely7-veyra-nrvideo]]
 
 **所属领域**: [[education]]
 

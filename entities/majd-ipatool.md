@@ -35,7 +35,7 @@ Command-line tool that allows searching and downloading app packages (known as i
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[juliusbrussee-caveman]] [[google-labs-code-stitch-skills]] [[obra-superpowers]] [[getarcaneapp-arcane]]
+[[hkuds-cli-anything]] [[alibaba-open-code-review]] [[obra-superpowers]] [[zhouxiaoka-autoclip]] [[google-labs-code-stitch-skills]]
 
 **所属领域**: [[cli]]
 

@@ -34,7 +34,7 @@ Curated list of project-based tutorials
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[michaelcade-90daysofdevops]] [[ggml-org-ggml]] [[zhouxiaoka-autoclip]] [[patchy631-ai-engineering-hub]]
+[[hkuds-cli-anything]] [[ggml-org-ggml]] [[mvanhorn-last30days-skill]] [[zhouxiaoka-autoclip]] [[jingyaogong-minimind]]
 
 **所属领域**: [[education]]
 

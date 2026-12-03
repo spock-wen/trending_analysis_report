@@ -37,7 +37,7 @@ language: "Python"
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[michaelcade-90daysofdevops]] [[ggml-org-ggml]] [[alishahryar1-free-claude-code]] [[zhouxiaoka-autoclip]]
+[[hkuds-cli-anything]] [[ggml-org-ggml]] [[scenario-labs-skills]] [[obra-superpowers]] [[mvanhorn-last30days-skill]]
 
 **所属领域**: [[ai-agent]] [[education]] [[audio]]
 

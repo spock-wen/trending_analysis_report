@@ -37,5 +37,5 @@ Tensors and Dynamic neural networks in Python with strong GPU acceleration
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[jingyaogong-minimind]] [[mvanhorn-last30days-skill]] [[zhouxiaoka-autoclip]]
+[[mvanhorn-last30days-skill]] [[hkuds-cli-anything]] [[zhouxiaoka-autoclip]] [[jingyaogong-minimind]]
 

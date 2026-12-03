@@ -35,7 +35,7 @@ yoink any video from your terminal. no shady ads.
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[cursor-plugins]] [[firecrawl-firecrawl]] [[google-labs-code-stitch-skills]] [[obra-superpowers]]
+[[cursor-plugins]] [[hkuds-cli-anything]] [[toeverything-affine]] [[obra-superpowers]] [[zhouxiaoka-autoclip]]
 
 **所属领域**: [[cli]]
 

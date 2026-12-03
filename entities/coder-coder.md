@@ -38,7 +38,7 @@ Secure environments for developers and their agents
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[firecrawl-firecrawl]] [[juliusbrussee-caveman]] [[obra-superpowers]] [[getarcaneapp-arcane]]
+[[hkuds-cli-anything]] [[alibaba-open-code-review]] [[obra-superpowers]] [[mvanhorn-last30days-skill]] [[juliusbrussee-caveman]]
 
 **所属领域**: [[ai-agent]]
 

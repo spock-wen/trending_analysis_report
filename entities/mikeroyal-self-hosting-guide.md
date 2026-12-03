@@ -34,7 +34,7 @@ Self-Hosting Guide. Learn all about locally hosting (on premises & private web s
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[michaelcade-90daysofdevops]] [[cathrynlavery-diagram-design]] [[sveltejs-svelte]] [[ggml-org-ggml]]
+[[hkuds-cli-anything]] [[cathrynlavery-diagram-design]] [[ggml-org-ggml]] [[obra-superpowers]] [[mvanhorn-last30days-skill]]
 
 **所属领域**: [[ai-agent]] [[web]] [[education]]
 

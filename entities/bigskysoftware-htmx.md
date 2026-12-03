@@ -34,7 +34,7 @@ language: "JavaScript"
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[cathrynlavery-diagram-design]] [[sveltejs-svelte]] [[jquery-jquery]] [[firecrawl-firecrawl]]
+[[hkuds-cli-anything]] [[cathrynlavery-diagram-design]] [[deanchensj-jiangshan-map]] [[sveltejs-svelte]] [[jquery-jquery]]
 
 **所属领域**: [[web]]
 

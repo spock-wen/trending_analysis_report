@@ -36,7 +36,7 @@ Official inference framework for 1-bit LLMs
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[ggml-org-ggml]] [[firecrawl-firecrawl]] [[likely7-veyra-nrvideo]] [[ggml-org-llama.cpp]]
+[[hkuds-cli-anything]] [[ggml-org-ggml]] [[obra-superpowers]] [[openvinotoolkit-openvino]] [[mvanhorn-last30days-skill]]
 
 **所属领域**: [[ai-agent]]
 

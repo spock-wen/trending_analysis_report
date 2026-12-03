@@ -34,7 +34,7 @@ End-to-end, code-first tutorials for building production-grade GenAI agents. Fro
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[michaelcade-90daysofdevops]] [[higgsfield-ai-higgsfield]] [[ggml-org-ggml]] [[agricidaniel-claude-seo]]
+[[hkuds-cli-anything]] [[ggml-org-ggml]] [[agricidaniel-claude-seo]] [[obra-superpowers]] [[mvanhorn-last30days-skill]]
 
 **所属领域**: [[ai-agent]] [[devops]] [[education]] [[erp]]
 

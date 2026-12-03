@@ -34,7 +34,7 @@ SANA: Efficient High-Resolution Image Synthesis with Linear Diffusion Transforme
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[zhouxiaoka-autoclip]] [[likely7-veyra-nrvideo]] [[nvidia-auto-ontology]] [[mvanhorn-last30days-skill]]
+[[hkuds-cli-anything]] [[nvidia-auto-ontology]] [[conardli-garden-skills]] [[mvanhorn-last30days-skill]] [[zhouxiaoka-autoclip]]
 
 **所属领域**: [[image-gen]]
 

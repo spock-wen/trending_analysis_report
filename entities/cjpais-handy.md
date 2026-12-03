@@ -34,7 +34,7 @@ A free, open source, and extensible speech-to-text application that works comple
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[alishahryar1-free-claude-code]] [[microsoft-vibevoice]] [[block-buzz]] [[firecrawl-firecrawl]]
+[[hkuds-cli-anything]] [[martin-olivier-airgorah]] [[obra-superpowers]] [[mvanhorn-last30days-skill]] [[anomalyco-hex]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

@@ -38,7 +38,7 @@ PDF Parser for AI-ready data. Automate PDF accessibility. Open-source.
 
 ## 相关项目
 
-[[nationalsecurityagency-ghidra]] [[hkuds-cli-anything]] [[mjmirza-app-store-compliance]] [[firecrawl-firecrawl]] [[floci-io-floci]]
+[[hkuds-cli-anything]] [[yuliskov-smarttube]] [[alibaba-open-code-review]] [[floci-io-floci]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

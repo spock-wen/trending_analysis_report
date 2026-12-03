@@ -1,20 +1,20 @@
 ---
 title: "obra/superpowers"
 created: 2026-03-29
-updated: 2026-12-03
-last_active: 2026-12-03
+updated: 2026-12-04
+last_active: 2026-12-04
 type: framework
 tags: [shell, ai-agent, cli, erp, rising]
-sources: [raw/trending/2026-12-03.json]
+sources: [raw/trending/2026-12-04.json]
 confidence: high
-trending_count_daily: 68
+trending_count_daily: 69
 trending_count_weekly: 1
 trending_count_monthly: 0
-consecutive_days: 16
+consecutive_days: 17
 first_trending: 2026-03-29
-last_trending: 2026-12-03
+last_trending: 2026-12-04
 peak_rank: 1
-total_stars: 331391
+total_stars: 332227
 language: "Shell"
 ---
 
@@ -23,22 +23,22 @@ language: "Shell"
 An agentic skills framework & software development methodology that works.
 
 - 语言: Shell
-- 上榜次数: 68 次
-- 连续上榜: 16 天
+- 上榜次数: 69 次
+- 连续上榜: 17 天
 - 最高排名: #1
 - 链接: [obra/superpowers](https://github.com/obra/superpowers)
 
 ## 上榜历史
 
+  - 2026-12-04: #2, +906⭐
   - 2026-12-03: #2, +975⭐
   - 2026-12-02: #2, +1020⭐
   - 2026-12-01: #2, +910⭐
   - 2026-11-30: #2, +825⭐
-  - 2026-11-29: #2, +809⭐
 
 ## 相关项目
 
-[[mjmirza-app-store-compliance]] [[nvm-sh-nvm]] [[hkuds-cli-anything]] [[mattpocock-skills]] [[firecrawl-firecrawl]]
+[[hkuds-cli-anything]] [[agricidaniel-claude-seo]] [[mvanhorn-last30days-skill]] [[zhouxiaoka-autoclip]] [[mattpocock-skills]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[erp]]
 

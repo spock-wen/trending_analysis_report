@@ -34,7 +34,7 @@ Painless E2E Automation for Mobile and Web
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[embabel-embabel-agent]] [[cathrynlavery-diagram-design]] [[sveltejs-svelte]] [[firecrawl-firecrawl]]
+[[mahlernim-google-timeline-visualizer]] [[hkuds-cli-anything]] [[cathrynlavery-diagram-design]] [[bannedbook-fanqiang]] [[android-skills]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

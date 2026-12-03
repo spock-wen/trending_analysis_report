@@ -35,7 +35,7 @@ language: "Rust"
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[cathrynlavery-diagram-design]] [[sveltejs-svelte]] [[block-buzz]] [[firecrawl-firecrawl]]
+[[hkuds-cli-anything]] [[cathrynlavery-diagram-design]] [[martin-olivier-airgorah]] [[obra-superpowers]] [[zhouxiaoka-autoclip]]
 
 **所属领域**: [[web]] [[cli]]
 

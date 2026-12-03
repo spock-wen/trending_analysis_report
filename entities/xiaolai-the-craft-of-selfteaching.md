@@ -34,7 +34,7 @@ One has no future if one couldn't teach themself.
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[michaelcade-90daysofdevops]] [[higgsfield-ai-higgsfield]] [[ggml-org-ggml]] [[patchy631-ai-engineering-hub]]
+[[hkuds-cli-anything]] [[ggml-org-ggml]] [[obra-superpowers]] [[mvanhorn-last30days-skill]] [[thu-maic-openmaic]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

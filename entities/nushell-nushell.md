@@ -34,7 +34,7 @@ A new type of shell
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[block-buzz]] [[astral-sh-uv]] [[vercel-labs-agent-browser]] [[google-labs-code-stitch-skills]]
+[[hkuds-cli-anything]] [[martin-olivier-airgorah]] [[obra-superpowers]] [[zhouxiaoka-autoclip]] [[vercel-labs-agent-browser]]
 
 **所属领域**: [[cli]]
 

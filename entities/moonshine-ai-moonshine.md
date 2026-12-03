@@ -34,7 +34,7 @@ Very low latency speech to text, intent recognition, and text to speech, for bui
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[ggml-org-ggml]] [[alishahryar1-free-claude-code]] [[microsoft-vibevoice]] [[firecrawl-firecrawl]]
+[[hkuds-cli-anything]] [[ggml-org-ggml]] [[scenario-labs-skills]] [[obra-superpowers]] [[openvinotoolkit-openvino]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

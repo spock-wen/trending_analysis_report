@@ -38,7 +38,7 @@ A collection of notebooks/recipes showcasing some fun and effective ways of usin
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[higgsfield-ai-higgsfield]] [[patchy631-ai-engineering-hub]] [[firecrawl-firecrawl]] [[obra-superpowers]]
+[[hkuds-cli-anything]] [[obra-superpowers]] [[mvanhorn-last30days-skill]] [[xiaolai-the-craft-of-selfteaching]] [[patchy631-ai-engineering-hub]]
 
 **所属领域**: [[ai-agent]]
 

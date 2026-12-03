@@ -38,7 +38,7 @@ Prompt as Code | GPT Image 2 / 2.5 提示词与案例库，530+ 个案例、20+ 
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[sveltejs-svelte]] [[jquery-jquery]] [[firecrawl-firecrawl]] [[obra-superpowers]]
+[[likely7-veyra-nrvideo]] [[hkuds-cli-anything]] [[nvidia-auto-ontology]] [[conardli-garden-skills]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
 

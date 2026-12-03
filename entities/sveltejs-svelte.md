@@ -37,7 +37,7 @@ web development for the rest of us
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[cathrynlavery-diagram-design]] [[jquery-jquery]] [[firecrawl-firecrawl]] [[affaan-m-ecc]]
+[[hkuds-cli-anything]] [[cathrynlavery-diagram-design]] [[deanchensj-jiangshan-map]] [[jquery-jquery]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[web]]
 

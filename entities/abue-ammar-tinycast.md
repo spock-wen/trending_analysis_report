@@ -35,7 +35,7 @@ Tinycast — a tiny, fully native macOS launcher, hotkeys, and clipboard history
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[manaflow-ai-cmux]] [[google-labs-code-stitch-skills]] [[vorssaint-vorssaint-utils]] [[xtool-org-xtool]]
+[[xtool-org-xtool]] [[hkuds-cli-anything]] [[obra-superpowers]] [[zhouxiaoka-autoclip]] [[google-labs-code-stitch-skills]]
 
 **所属领域**: [[cli]]
 

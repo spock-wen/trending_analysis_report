@@ -38,7 +38,7 @@ macOS video editor built for AI
 
 ## 相关项目
 
-[[xtool-org-xtool]] [[hkuds-cli-anything]] [[obra-superpowers]] [[mvanhorn-last30days-skill]] [[manaflow-ai-cmux]]
+[[tauricresearch-tradingagents]] [[xtool-org-xtool]] [[abue-ammar-tinycast]] [[chromedevtools-chrome-devtools-mcp]] [[manaflow-ai-cmux]]
 
 **所属领域**: [[ai-agent]]
 

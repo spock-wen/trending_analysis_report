@@ -34,7 +34,7 @@ language: "Kotlin"
 
 ## 相关项目
 
-[[mahlernim-google-timeline-visualizer]] [[hkuds-cli-anything]] [[cathrynlavery-diagram-design]] [[bannedbook-fanqiang]] [[android-skills]]
+[[mahlernim-google-timeline-visualizer]] [[chromedevtools-chrome-devtools-mcp]] [[bannedbook-fanqiang]] [[firecrawl-firecrawl]] [[android-skills]]
 
 **所属领域**: [[web]]
 

@@ -34,5 +34,5 @@ GitHub Stacked PRs
 
 ## 相关项目
 
-[[getarcaneapp-arcane]] [[alibaba-open-code-review]] [[juliusbrussee-caveman]] [[tencent-loopforge]]
+[[getarcaneapp-arcane]] [[tencent-loopforge]] [[alibaba-open-code-review]] [[juliusbrussee-caveman]]
 

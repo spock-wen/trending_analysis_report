@@ -34,7 +34,7 @@ HTTP load generator, ApacheBench (ab) replacement
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[cathrynlavery-diagram-design]] [[alibaba-open-code-review]] [[sveltejs-svelte]] [[juliusbrussee-caveman]]
+[[chromedevtools-chrome-devtools-mcp]] [[firecrawl-firecrawl]] [[juliusbrussee-caveman]] [[tencent-loopforge]] [[alibaba-open-code-review]]
 
 **所属领域**: [[web]]
 

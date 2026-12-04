@@ -38,7 +38,7 @@ language: "Rust"
 
 ## 相关项目
 
-[[martin-olivier-airgorah]] [[openvinotoolkit-openvino]] [[vercel-labs-agent-browser]] [[tracer-cloud-opensre]] [[elementalsouls-claude-bughunter]]
+[[elementalsouls-claude-bughunter]] [[firecrawl-firecrawl]] [[vercel-labs-agent-browser]] [[astral-sh-uv]] [[tracer-cloud-opensre]]
 
 **所属领域**: [[devops]]
 

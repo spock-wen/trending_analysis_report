@@ -34,7 +34,7 @@ A one stop repository for generative AI research updates, interview resources, n
 
 ## 相关项目
 
-[[cathrynlavery-diagram-design]] [[averygan-reclip]] [[hkuds-cli-anything]] [[obra-superpowers]] [[mvanhorn-last30days-skill]]
+[[tauricresearch-tradingagents]] [[chromedevtools-chrome-devtools-mcp]] [[averygan-reclip]] [[firecrawl-firecrawl]] [[mvanhorn-last30days-skill]]
 
 **所属领域**: [[ai-agent]] [[web]] [[science]]
 

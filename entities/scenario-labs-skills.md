@@ -35,7 +35,7 @@ Get production-ready images, video, audio, and 3D from any AI agent: skills that
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[nvidia-auto-ontology]] [[conardli-garden-skills]] [[obra-superpowers]] [[mvanhorn-last30days-skill]]
+[[tauricresearch-tradingagents]] [[likely7-veyra-nrvideo]] [[anomalyco-hex]] [[chromedevtools-chrome-devtools-mcp]] [[andrewyng-openworker]]
 
 **所属领域**: [[ai-agent]] [[image-gen]] [[audio]]
 

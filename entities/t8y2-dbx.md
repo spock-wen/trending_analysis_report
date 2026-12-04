@@ -35,7 +35,7 @@ language: "Rust"
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[alibaba-open-code-review]] [[martin-olivier-airgorah]] [[obra-superpowers]] [[mvanhorn-last30days-skill]]
+[[tauricresearch-tradingagents]] [[mjmirza-app-store-compliance]] [[chromedevtools-chrome-devtools-mcp]] [[universidade-livre-ciencia-da-computacao]] [[appwrite-appwrite]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]]
 

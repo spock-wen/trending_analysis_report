@@ -34,7 +34,7 @@ The library for web and native user interfaces.
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[cathrynlavery-diagram-design]] [[deanchensj-jiangshan-map]] [[sveltejs-svelte]] [[jquery-jquery]]
+[[chromedevtools-chrome-devtools-mcp]] [[firecrawl-firecrawl]] [[deanchensj-jiangshan-map]] [[jquery-jquery]] [[affaan-m-ecc]]
 
 **所属领域**: [[web]]
 

@@ -35,7 +35,7 @@ Claude Skill: Multi-source content processor for NotebookLM.
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[obra-superpowers]] [[mvanhorn-last30days-skill]] [[zhouxiaoka-autoclip]] [[jingyaogong-minimind]]
+[[tauricresearch-tradingagents]] [[chromedevtools-chrome-devtools-mcp]] [[andrewyng-openworker]] [[jingyaogong-minimind]] [[mattpocock-skills]]
 
 **所属领域**: [[ai-agent]]
 

@@ -34,7 +34,7 @@ The world's most flexible commerce platform.
 
 ## 相关项目
 
-[[cursor-plugins]] [[agricidaniel-claude-seo]] [[toeverything-affine]] [[obra-superpowers]] [[elementalsouls-claude-bughunter]]
+[[tauricresearch-tradingagents]] [[elementalsouls-claude-bughunter]] [[thesysdev-openui]] [[cursor-plugins]] [[chromedevtools-chrome-devtools-mcp]]
 
 **所属领域**: [[erp]]
 

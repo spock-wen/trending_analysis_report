@@ -34,7 +34,7 @@ Declarative Continuous Deployment for Kubernetes
 
 ## 相关项目
 
-[[alibaba-open-code-review]] [[openvinotoolkit-openvino]] [[tracer-cloud-opensre]] [[elementalsouls-claude-bughunter]] [[juliusbrussee-caveman]]
+[[elementalsouls-claude-bughunter]] [[firecrawl-firecrawl]] [[juliusbrussee-caveman]] [[tencent-loopforge]] [[alibaba-open-code-review]]
 
 **所属领域**: [[devops]]
 

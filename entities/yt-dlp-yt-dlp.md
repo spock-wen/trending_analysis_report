@@ -34,7 +34,7 @@ A feature-rich command-line audio/video downloader
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[obra-superpowers]] [[mvanhorn-last30days-skill]] [[zhouxiaoka-autoclip]] [[anomalyco-hex]]
+[[anomalyco-hex]] [[microsoft-vibevoice]] [[andrewyng-openworker]] [[scenario-labs-skills]] [[alishahryar1-free-claude-code]]
 
 **所属领域**: [[cli]] [[audio]]
 

@@ -38,7 +38,7 @@ Open-source AI job search: scan job portals, evaluate listings with a structured
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[obra-superpowers]] [[mvanhorn-last30days-skill]] [[zhouxiaoka-autoclip]] [[deanchensj-jiangshan-map]]
+[[tauricresearch-tradingagents]] [[chromedevtools-chrome-devtools-mcp]] [[deanchensj-jiangshan-map]] [[jquery-jquery]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

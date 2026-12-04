@@ -34,7 +34,7 @@ This open-source curriculum introduces the fundamentals of Model Context Protoco
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[ggml-org-ggml]] [[obra-superpowers]] [[mvanhorn-last30days-skill]] [[xiaolai-the-craft-of-selfteaching]]
+[[tauricresearch-tradingagents]] [[patchy631-ai-engineering-hub]] [[chromedevtools-chrome-devtools-mcp]] [[ggml-org-ggml]] [[thu-maic-openmaic]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

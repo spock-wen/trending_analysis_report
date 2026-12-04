@@ -37,7 +37,7 @@ A modern platform for visual, flexible, and extensible graph-based investigation
 
 ## 相关项目
 
-[[cursor-plugins]] [[toeverything-affine]] [[martin-olivier-airgorah]] [[google-labs-code-stitch-skills]] [[mjmirza-app-store-compliance]]
+[[tauricresearch-tradingagents]] [[mjmirza-app-store-compliance]] [[thesysdev-openui]] [[cursor-plugins]] [[chromedevtools-chrome-devtools-mcp]]
 
 **所属领域**: [[security]]
 

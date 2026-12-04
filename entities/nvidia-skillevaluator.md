@@ -36,7 +36,7 @@ Multi-tier framework for evaluating AI agent skills and plugins with quality gat
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[nvidia-auto-ontology]] [[alibaba-open-code-review]] [[conardli-garden-skills]] [[obra-superpowers]]
+[[tauricresearch-tradingagents]] [[likely7-veyra-nrvideo]] [[mjmirza-app-store-compliance]] [[chromedevtools-chrome-devtools-mcp]] [[andrewyng-openworker]]
 
 **所属领域**: [[ai-agent]] [[data]] [[image-gen]]
 

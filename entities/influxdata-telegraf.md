@@ -37,7 +37,7 @@ Agent for collecting, processing, aggregating, and writing metrics, logs, and ot
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[alibaba-open-code-review]] [[obra-superpowers]] [[mvanhorn-last30days-skill]] [[appwrite-appwrite]]
+[[tauricresearch-tradingagents]] [[mjmirza-app-store-compliance]] [[chromedevtools-chrome-devtools-mcp]] [[appwrite-appwrite]] [[juliusbrussee-caveman]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

@@ -35,7 +35,7 @@ Network stack research tool. TCP tunnel with pluggable transports.
 
 ## 相关项目
 
-[[alibaba-open-code-review]] [[mvanhorn-last30days-skill]] [[paperclipai-paperclip]] [[google-research-paper-orchestra]] [[juliusbrussee-caveman]]
+[[tauricresearch-tradingagents]] [[juliusbrussee-caveman]] [[tencent-loopforge]] [[alibaba-open-code-review]] [[getarcaneapp-arcane]]
 
 **所属领域**: [[science]]
 

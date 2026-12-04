@@ -34,5 +34,5 @@ Japanese Input Method System for Linux, macOS, Neural Kana-Kanji Conversion Engi
 
 ## 相关项目
 
-[[astral-sh-uv]] [[vercel-labs-agent-browser]] [[martin-olivier-airgorah]] [[block-buzz]]
+[[vercel-labs-agent-browser]] [[astral-sh-uv]] [[block-buzz]] [[martin-olivier-airgorah]]
 

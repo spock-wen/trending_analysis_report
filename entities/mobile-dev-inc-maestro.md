@@ -34,7 +34,7 @@ Painless E2E Automation for Mobile and Web
 
 ## 相关项目
 
-[[mahlernim-google-timeline-visualizer]] [[hkuds-cli-anything]] [[cathrynlavery-diagram-design]] [[bannedbook-fanqiang]] [[android-skills]]
+[[mahlernim-google-timeline-visualizer]] [[tauricresearch-tradingagents]] [[chromedevtools-chrome-devtools-mcp]] [[bannedbook-fanqiang]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

@@ -35,7 +35,7 @@ Create Reddit Videos with just✨ one command ✨
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[obra-superpowers]] [[mvanhorn-last30days-skill]] [[zhouxiaoka-autoclip]] [[jingyaogong-minimind]]
+[[andrewyng-openworker]] [[jingyaogong-minimind]] [[obra-superpowers]] [[mattpocock-skills]] [[mvanhorn-last30days-skill]]
 
 **所属领域**: [[cli]]
 

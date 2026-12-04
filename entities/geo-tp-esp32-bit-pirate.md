@@ -34,7 +34,7 @@ A Hardware Hacking Tool with Web-Based CLI That Speaks Every Protocol
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[ggml-org-ggml]] [[cathrynlavery-diagram-design]] [[obra-superpowers]] [[openvinotoolkit-openvino]]
+[[bitcoin-bitcoin]] [[likely7-veyra-nrvideo]] [[chromedevtools-chrome-devtools-mcp]] [[firecrawl-firecrawl]] [[ggml-org-ggml]]
 
 **所属领域**: [[web]] [[cli]]
 

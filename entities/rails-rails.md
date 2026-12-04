@@ -34,7 +34,7 @@ Ruby on Rails
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[obra-superpowers]] [[mvanhorn-last30days-skill]] [[docusealco-docuseal]] [[chatwoot-chatwoot]]
+[[tauricresearch-tradingagents]] [[chromedevtools-chrome-devtools-mcp]] [[chatwoot-chatwoot]] [[docusealco-docuseal]] [[mattpocock-skills]]
 
 **所属领域**: [[ai-agent]]
 

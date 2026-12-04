@@ -36,7 +36,7 @@ No description
 
 ## 相关项目
 
-[[mahlernim-google-timeline-visualizer]] [[hkuds-cli-anything]] [[bannedbook-fanqiang]] [[obra-superpowers]] [[embabel-embabel-agent]]
+[[mahlernim-google-timeline-visualizer]] [[tauricresearch-tradingagents]] [[chromedevtools-chrome-devtools-mcp]] [[bannedbook-fanqiang]] [[mattpocock-skills]]
 
 **所属领域**: [[ai-agent]]
 

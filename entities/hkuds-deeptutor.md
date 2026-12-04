@@ -38,7 +38,7 @@ DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[cathrynlavery-diagram-design]] [[mvanhorn-last30days-skill]] [[zhouxiaoka-autoclip]] [[jingyaogong-minimind]]
+[[chromedevtools-chrome-devtools-mcp]] [[andrewyng-openworker]] [[firecrawl-firecrawl]] [[jingyaogong-minimind]] [[cathrynlavery-diagram-design]]
 
 **所属领域**: [[web]]
 

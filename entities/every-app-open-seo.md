@@ -38,5 +38,5 @@ Open source alternative to Semrush and Ahrefs
 
 ## 相关项目
 
-[[cursor-plugins]] [[google-labs-code-stitch-skills]] [[firecrawl-firecrawl]] [[toeverything-affine]]
+[[tauricresearch-tradingagents]] [[thesysdev-openui]] [[cursor-plugins]] [[chromedevtools-chrome-devtools-mcp]]
 

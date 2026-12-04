@@ -34,7 +34,7 @@ Orkas is an open-source (MIT), local-first AI team for your desktop: a Commander
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[obra-superpowers]] [[mvanhorn-last30days-skill]] [[zhouxiaoka-autoclip]] [[deanchensj-jiangshan-map]]
+[[tauricresearch-tradingagents]] [[chromedevtools-chrome-devtools-mcp]] [[deanchensj-jiangshan-map]] [[jquery-jquery]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

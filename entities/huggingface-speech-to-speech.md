@@ -37,7 +37,7 @@ Build local voice agents with open-source models
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[obra-superpowers]] [[mvanhorn-last30days-skill]] [[zhouxiaoka-autoclip]] [[anomalyco-hex]]
+[[tauricresearch-tradingagents]] [[anomalyco-hex]] [[chromedevtools-chrome-devtools-mcp]] [[andrewyng-openworker]] [[microsoft-vibevoice]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

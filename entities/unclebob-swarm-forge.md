@@ -34,7 +34,7 @@ A simple tool for coordinating several AI agents.
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[penpot-penpot]] [[obra-superpowers]] [[mvanhorn-last30days-skill]] [[firecrawl-firecrawl]]
+[[tauricresearch-tradingagents]] [[chromedevtools-chrome-devtools-mcp]] [[mattpocock-skills]] [[ravindu644-droidspaces-oss]] [[penpot-penpot]]
 
 **所属领域**: [[ai-agent]]
 

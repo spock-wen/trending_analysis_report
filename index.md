@@ -1,7 +1,7 @@
 # GitHub Trending Wiki Index
 
 > 内容目录。所有 wiki 页面按类型分组，每条一行：wikilink + 摘要。
-> 最后更新：2026-12-04 | 总页面：923
+> 最后更新：2026-12-05 | 总页面：929
 
 ## Entities
 
@@ -62,6 +62,7 @@
 - [[andreknieriem-headunit-revived|headunit-revived]] — Headunit App for displaying Android Auto
 - [[andrewrabert-jellium-desktop|jellium-desktop]] — An unofficial desktop client for Jellyfin
 - [[andrewyng-aisuite|aisuite]] — Simple, unified interface to multiple Generative AI provider...
+- [[andrewyng-openworker|openworker]] — No description 🆕
 - [[android-skills|skills]] — No description 🔥
 - [[androoagi-starnet|starnet]] — A living pixel-art station where real AI agents do real work...
 - [[andyyyy64-whichllm|whichllm]] — Find the local LLM that actually runs and performs best on y... 🆕
@@ -123,6 +124,7 @@
 - [[bikini-exploitarium|exploitarium]] — A single archive of public exploit PoCs and vulnerability re... 🆕
 - [[bilawalsidhu-gods-eye-view|gods-eye-view]] — A spy satellite simulator in your browser, except the data i... 🔥
 - [[biohub-esm|esm]] — No description
+- [[bitcoin-bitcoin|bitcoin]] — Bitcoin Core integration/staging tree 🆕
 - [[blader-humanizer|humanizer]] — Agent skill that removes signs of AI-generated writing from ... 🔥
 - [[blaizzy-mlx-vlm|mlx-vlm]] — MLX-VLM is a package for inference and fine-tuning of Vision...
 - [[blakeblackshear-frigate|frigate]] — NVR with realtime local object detection for IP cameras 🆕
@@ -162,7 +164,7 @@
 - [[chopratejas-headroom|headroom]] — Compress tool outputs, logs, files, and RAG chunks before th... 🔥
 - [[chriskohlhoff-asio|asio]] — Asio C++ Library 🆕
 - [[chrislgarry-apollo-11|Apollo-11]] — Original Apollo 11 Guidance Computer (AGC) source code for t...
-- [[chromedevtools-chrome-devtools-mcp|chrome-devtools-mcp]] — Chrome DevTools for coding agents 🔥
+- [[chromedevtools-chrome-devtools-mcp|chrome-devtools-mcp]] — Chrome DevTools for coding agents
 - [[chthollyphile-folia-major|folia-major]] — 专注于绚丽的歌词动画效果的本地音乐/navidrome/第三方网易云播放器
 - [[cilium-cilium|cilium]] — eBPF-based Networking, Security, and Observability
 - [[citrolabs-ego-lite|ego-lite]] — The fastest browser for AI agents to run browser automation,... 🆕
@@ -396,6 +398,7 @@
 - [[inclusionai-areal|AReaL]] — Lightning-Fast RL for LLM Reasoning and Agents. Made Simple ... 🆕
 - [[infiniflow-ragflow|ragflow]] — RAGFlow is a leading open-source Retrieval-Augmented Generat... 🔥
 - [[infinityloop1308-pipepipe|PipePipe]] — An open-source Android app to let you browse YouTube and oth...
+- [[infisical-infisical|infisical]] — Infisical is the open-source platform for securing secrets, ... 🆕
 - [[influxdata-telegraf|telegraf]] — Agent for collecting, processing, aggregating, and writing m... 🔥
 - [[interviewstreet-hiring-agent|hiring-agent]] — AI agent to evaluate and score resumes.
 - [[introduction-to-autonomous-robots-introduction-to-autonomous-robots|Introduction-to-Autonomous-Robots]] — Introduction to Autonomous Robots 🆕
@@ -698,6 +701,7 @@
 - [[ranxianglei-billion-context|billion-context]] — A context-compression plugin for month-long single sessions ...
 - [[raphire-win11debloat|Win11Debloat]] — A simple, lightweight PowerShell script that allows you to r... 🆕
 - [[rasbt-llms-from-scratch|LLMs-from-scratch]] — Implement a ChatGPT-like LLM in PyTorch from scratch, step b... 🔥
+- [[ravindu644-droidspaces-oss|Droidspaces-OSS]] — A lightweight, LXC-like container runtime for Android and Li... 🆕
 - [[react-react|react]] — The library for web and native user interfaces.
 - [[reconurge-flowsint|flowsint]] — A modern platform for visual, flexible, and extensible graph...
 - [[refactoringhq-tolaria|tolaria]] — Desktop app to manage markdown knowledge bases
@@ -784,7 +788,7 @@
 - [[tailwindlabs-tailwindcss|tailwindcss]] — A utility-first CSS framework for rapid UI development.
 - [[tapxworld-chinatextbook|ChinaTextbook]] — 所有小初高、大学PDF教材。
 - [[tashfeenahmed-freellmapi|freellmapi]] — 7.4 billion tokens per month. 34 free LLM providers. 635 fre...
-- [[tauricresearch-tradingagents|TradingAgents]] — TradingAgents: Multi-Agents LLM Financial Trading Framework 🆕
+- [[tauricresearch-tradingagents|TradingAgents]] — TradingAgents: Towards Agentic Finance Research
 - [[tech-leads-club-agent-skills|agent-skills]] — The secure, validated skill registry for professional AI cod... 🆕
 - [[telegramdesktop-tdesktop|tdesktop]] — Telegram Desktop messaging app 🆕
 - [[telegrammessenger-telegram-ios|Telegram-iOS]] — Telegram-iOS
@@ -805,6 +809,7 @@
 - [[thealgorithms-java|Java]] — All Algorithms implemented in Java
 - [[thecraighewitt-seomachine|seomachine]] — A specialized Claude Code workspace for creating long-form, ... 🔥
 - [[thedotmack-claude-mem|claude-mem]] — Persistent Context Across Sessions for Every Agent – Capture... 🔥
+- [[thesysdev-openui|openui]] — The Open Standard for Generative UI 🆕
 - [[thu-maic-openmaic|OpenMAIC]] — Open Multi-Agent Interactive Classroom — Get an immersive, m...
 - [[thunderbird-thunderbolt|thunderbolt]] — AI You Control: Choose your models. Own your data. Eliminate...
 - [[thysrael-horizon|Horizon]] — 📡 Your own AI-powered news radar. Generates daily briefings ...
@@ -840,6 +845,7 @@
 - [[unclecheng-li-vulnclaw|VulnClaw]] — 基于 AI Agent + MCP 工具链 + 渗透 Skill 编排， 配合大语言模型， 自然语言输入 → 自动完成「...
 - [[unclecode-crawl4ai|crawl4ai]] — 🚀🤖 Crawl4AI: Open-source LLM Friendly Web Crawler & Scraper....
 - [[universal-debloater-alliance-universal-android-debloater-next-generation|universal-android-debloater-next-generation]] — Cross-platform GUI written in Rust using ADB to debloat non-... 🔥
+- [[universidade-livre-ciencia-da-computacao|ciencia-da-computacao]] — 🎓 Um caminho para a educação autodidata em Ciência da Comput... 🆕
 - [[unslothai-unsloth|unsloth]] — Local UI to run and train LLMs and diffusion models, includi... 🔥
 - [[usagi-org-ai-goofish-monitor|ai-goofish-monitor]] — 基于 Playwright 和AI实现的闲鱼多任务实时/定时监控与智能分析系统，配备了功能完善的后台管理UI。帮助用户从...
 - [[usekaneo-kaneo|kaneo]] — 🎯 All you need. Nothing you don't. Open source project manag... 🔥

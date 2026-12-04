@@ -35,7 +35,7 @@ A curated collection of 1000+ agent skills from official dev teams and the commu
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[obra-superpowers]] [[mvanhorn-last30days-skill]] [[zhouxiaoka-autoclip]] [[google-labs-code-stitch-skills]]
+[[tauricresearch-tradingagents]] [[chromedevtools-chrome-devtools-mcp]] [[obra-superpowers]] [[mattpocock-skills]] [[ravindu644-droidspaces-oss]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

@@ -38,7 +38,7 @@ There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next
 
 ## 相关项目
 
-[[cursor-plugins]] [[hkuds-cli-anything]] [[martin-olivier-airgorah]] [[obra-superpowers]] [[mvanhorn-last30days-skill]]
+[[tauricresearch-tradingagents]] [[thesysdev-openui]] [[cursor-plugins]] [[chromedevtools-chrome-devtools-mcp]] [[mjmirza-app-store-compliance]]
 
 **所属领域**: [[ai-agent]] [[security]]
 

@@ -38,7 +38,7 @@ PM Skills Marketplace: 100+ agentic skills, commands, and plugins — from disco
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[obra-superpowers]] [[mvanhorn-last30days-skill]] [[zhouxiaoka-autoclip]] [[google-labs-code-stitch-skills]]
+[[tauricresearch-tradingagents]] [[chromedevtools-chrome-devtools-mcp]] [[obra-superpowers]] [[mattpocock-skills]] [[ravindu644-droidspaces-oss]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

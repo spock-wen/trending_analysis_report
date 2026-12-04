@@ -38,7 +38,7 @@ Repository for skills to assist AI coding agents with .NET and C#
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[ntdevlabs-tiny11builder]] [[obra-superpowers]] [[mvanhorn-last30days-skill]] [[jiafeimiao-k-cat-discimagestudio]]
+[[tauricresearch-tradingagents]] [[chromedevtools-chrome-devtools-mcp]] [[jiafeimiao-k-cat-discimagestudio]] [[sonarr-sonarr]] [[k1tbyte-wand-enhancer]]
 
 **所属领域**: [[ai-agent]]
 

@@ -34,7 +34,7 @@ CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. S
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[martin-olivier-airgorah]] [[obra-superpowers]] [[mvanhorn-last30days-skill]] [[zhouxiaoka-autoclip]]
+[[tauricresearch-tradingagents]] [[chromedevtools-chrome-devtools-mcp]] [[vercel-labs-agent-browser]] [[astral-sh-uv]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

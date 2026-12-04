@@ -35,7 +35,7 @@ GitNexus: The Zero-Server Code Intelligence Engine - GitNexus is a client-side k
 
 ## 相关项目
 
-[[cursor-plugins]] [[hkuds-cli-anything]] [[cathrynlavery-diagram-design]] [[toeverything-affine]] [[obra-superpowers]]
+[[tauricresearch-tradingagents]] [[thesysdev-openui]] [[cursor-plugins]] [[chromedevtools-chrome-devtools-mcp]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[ai-agent]] [[web]] [[cli]]
 

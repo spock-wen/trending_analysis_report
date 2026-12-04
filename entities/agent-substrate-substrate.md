@@ -36,7 +36,7 @@ Agent Substrate: the core system
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[alibaba-open-code-review]] [[obra-superpowers]] [[mvanhorn-last30days-skill]] [[juliusbrussee-caveman]]
+[[tauricresearch-tradingagents]] [[chromedevtools-chrome-devtools-mcp]] [[juliusbrussee-caveman]] [[tencent-loopforge]] [[alibaba-open-code-review]]
 
 **所属领域**: [[ai-agent]]
 

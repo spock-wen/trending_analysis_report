@@ -36,7 +36,7 @@ language: "Python"
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[toeverything-affine]] [[martin-olivier-airgorah]] [[mvanhorn-last30days-skill]] [[zhouxiaoka-autoclip]]
+[[mjmirza-app-store-compliance]] [[andrewyng-openworker]] [[jingyaogong-minimind]] [[affaan-m-ecc]] [[mvanhorn-last30days-skill]]
 
 **所属领域**: [[security]]
 

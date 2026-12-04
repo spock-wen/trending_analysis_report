@@ -35,7 +35,7 @@ ADR secures enterprise AI agents through observability, security benchmarking, a
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[agricidaniel-claude-seo]] [[toeverything-affine]] [[obra-superpowers]] [[mvanhorn-last30days-skill]]
+[[tauricresearch-tradingagents]] [[mjmirza-app-store-compliance]] [[php-php-src]] [[tracer-cloud-opensre]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]] [[devops]] [[security]] [[erp]]
 

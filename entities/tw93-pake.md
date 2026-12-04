@@ -35,7 +35,7 @@ language: "Rust"
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[cathrynlavery-diagram-design]] [[martin-olivier-airgorah]] [[obra-superpowers]] [[zhouxiaoka-autoclip]]
+[[chromedevtools-chrome-devtools-mcp]] [[firecrawl-firecrawl]] [[vercel-labs-agent-browser]] [[astral-sh-uv]] [[obra-superpowers]]
 
 **所属领域**: [[web]] [[cli]]
 

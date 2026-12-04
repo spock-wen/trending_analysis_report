@@ -38,7 +38,7 @@ AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MC
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[obra-superpowers]] [[mvanhorn-last30days-skill]] [[jingyaogong-minimind]] [[google-labs-code-stitch-skills]]
+[[tauricresearch-tradingagents]] [[chromedevtools-chrome-devtools-mcp]] [[andrewyng-openworker]] [[jingyaogong-minimind]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

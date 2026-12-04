@@ -38,7 +38,7 @@ Scale computer-use 2.0 with open-source drivers, cross-OS fleets, and benchmarks
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[nvidia-auto-ontology]] [[alibaba-open-code-review]] [[conardli-garden-skills]] [[martin-olivier-airgorah]]
+[[tauricresearch-tradingagents]] [[likely7-veyra-nrvideo]] [[mjmirza-app-store-compliance]] [[chromedevtools-chrome-devtools-mcp]] [[appwrite-appwrite]]
 
 **所属领域**: [[ai-agent]] [[data]] [[image-gen]]
 

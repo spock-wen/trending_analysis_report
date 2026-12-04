@@ -34,7 +34,7 @@ An open-source Android app to let you browse YouTube and other services freely.
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[obra-superpowers]] [[zhouxiaoka-autoclip]] [[mattpocock-skills]] [[google-labs-code-stitch-skills]]
+[[mjmirza-app-store-compliance]] [[nvm-sh-nvm]] [[obra-superpowers]] [[mattpocock-skills]] [[hkuds-cli-anything]]
 
 **所属领域**: [[cli]]
 

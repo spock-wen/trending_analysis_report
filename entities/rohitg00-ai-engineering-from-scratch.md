@@ -38,7 +38,7 @@ Learn it. Build it. Ship it for others.
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[ggml-org-ggml]] [[obra-superpowers]] [[mvanhorn-last30days-skill]] [[zhouxiaoka-autoclip]]
+[[tauricresearch-tradingagents]] [[patchy631-ai-engineering-hub]] [[chromedevtools-chrome-devtools-mcp]] [[andrewyng-openworker]] [[ggml-org-ggml]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

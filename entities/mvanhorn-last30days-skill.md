@@ -16,7 +16,6 @@ last_trending: 2026-12-04
 peak_rank: 1
 total_stars: 80197
 language: "Python"
-contested: true
 ---
 
 # mvanhorn/last30days-skill
@@ -39,17 +38,7 @@ The #1 agentic social search engine. AI agent skill that researches any topic ac
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[obra-superpowers]] [[zhouxiaoka-autoclip]] [[paperclipai-paperclip]] [[jingyaogong-minimind]]
+[[tauricresearch-tradingagents]] [[chromedevtools-chrome-devtools-mcp]] [[andrewyng-openworker]] [[jingyaogong-minimind]] [[affaan-m-ecc]]
 
 **所属领域**: [[ai-agent]] [[science]]
-
-
-## ⚠️ 描述变更（2026-12-03）
-
-该项目描述近期发生过重大变化，可能存在定位调整：
-
-- **旧描述**: AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary
-- **新描述**: The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
-
-> 此标记由 P1 Contradiction Detection 自动生成，需人工审核。
 

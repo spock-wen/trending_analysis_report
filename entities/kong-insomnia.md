@@ -36,7 +36,7 @@ The open-source, cross-platform API client for GraphQL, REST, WebSockets, SSE an
 
 ## 相关项目
 
-[[cursor-plugins]] [[hkuds-cli-anything]] [[cathrynlavery-diagram-design]] [[toeverything-affine]] [[obra-superpowers]]
+[[tauricresearch-tradingagents]] [[thesysdev-openui]] [[cursor-plugins]] [[chromedevtools-chrome-devtools-mcp]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[web]] [[cli]]
 

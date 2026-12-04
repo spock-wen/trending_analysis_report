@@ -37,7 +37,7 @@ Self-hosted deployment platform
 
 ## 相关项目
 
-[[cursor-plugins]] [[toeverything-affine]] [[openvinotoolkit-openvino]] [[tracer-cloud-opensre]] [[elementalsouls-claude-bughunter]]
+[[tauricresearch-tradingagents]] [[elementalsouls-claude-bughunter]] [[thesysdev-openui]] [[cursor-plugins]] [[chromedevtools-chrome-devtools-mcp]]
 
 **所属领域**: [[devops]]
 

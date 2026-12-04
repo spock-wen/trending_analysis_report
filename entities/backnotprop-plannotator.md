@@ -38,7 +38,7 @@ The workspace to stay in the loop and on top of agents - shape, decide, plan, an
 
 ## 相关项目
 
-[[cursor-plugins]] [[hkuds-cli-anything]] [[toeverything-affine]] [[obra-superpowers]] [[mvanhorn-last30days-skill]]
+[[tauricresearch-tradingagents]] [[thesysdev-openui]] [[cursor-plugins]] [[chromedevtools-chrome-devtools-mcp]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

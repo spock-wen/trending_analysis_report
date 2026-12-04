@@ -34,7 +34,7 @@ language: "Elixir"
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[obra-superpowers]] [[mvanhorn-last30days-skill]] [[plausible-analytics]] [[teslamate-org-teslamate]]
+[[tauricresearch-tradingagents]] [[chromedevtools-chrome-devtools-mcp]] [[teslamate-org-teslamate]] [[ravindu644-droidspaces-oss]] [[mattpocock-skills]]
 
 **所属领域**: [[ai-agent]]
 

@@ -38,7 +38,7 @@ A curated list of awesome libraries, packages, strategies, books, blogs, tutoria
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[ggml-org-ggml]] [[mvanhorn-last30days-skill]] [[zhouxiaoka-autoclip]] [[paperclipai-paperclip]]
+[[tauricresearch-tradingagents]] [[patchy631-ai-engineering-hub]] [[andrewyng-openworker]] [[ggml-org-ggml]] [[jingyaogong-minimind]]
 
 **所属领域**: [[education]] [[science]]
 

@@ -38,7 +38,7 @@ Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, C
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[nginx-nginx]] [[obra-superpowers]] [[mvanhorn-last30days-skill]] [[lz4-lz4]]
+[[tauricresearch-tradingagents]] [[chromedevtools-chrome-devtools-mcp]] [[lz4-lz4]] [[mpv-player-mpv]] [[mattpocock-skills]]
 
 **所属领域**: [[ai-agent]]
 

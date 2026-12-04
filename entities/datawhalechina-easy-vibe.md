@@ -36,7 +36,7 @@ language: "JavaScript"
 
 ## 相关项目
 
-[[ggml-org-ggml]] [[alibaba-open-code-review]] [[deanchensj-jiangshan-map]] [[sveltejs-svelte]] [[appwrite-appwrite]]
+[[patchy631-ai-engineering-hub]] [[mjmirza-app-store-compliance]] [[appwrite-appwrite]] [[ggml-org-ggml]] [[deanchensj-jiangshan-map]]
 
 **所属领域**: [[data]] [[education]]
 

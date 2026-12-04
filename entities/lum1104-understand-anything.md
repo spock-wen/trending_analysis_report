@@ -38,7 +38,7 @@ Graphs that teach > graphs that impress. Turn any code into an interactive knowl
 
 ## 相关项目
 
-[[cursor-plugins]] [[hkuds-cli-anything]] [[ggml-org-ggml]] [[toeverything-affine]] [[obra-superpowers]]
+[[tauricresearch-tradingagents]] [[patchy631-ai-engineering-hub]] [[thesysdev-openui]] [[cursor-plugins]] [[chromedevtools-chrome-devtools-mcp]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[education]]
 

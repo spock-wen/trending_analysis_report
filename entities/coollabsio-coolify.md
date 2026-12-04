@@ -34,7 +34,7 @@ An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that 
 
 ## 相关项目
 
-[[likely7-veyra-nrvideo]] [[hkuds-cli-anything]] [[nvidia-auto-ontology]] [[alibaba-open-code-review]] [[conardli-garden-skills]]
+[[likely7-veyra-nrvideo]] [[elementalsouls-claude-bughunter]] [[mjmirza-app-store-compliance]] [[universidade-livre-ciencia-da-computacao]] [[appwrite-appwrite]]
 
 **所属领域**: [[cli]] [[data]] [[devops]] [[image-gen]]
 

@@ -34,7 +34,7 @@ Technical resources for AI developers to build applications, agents, and systems
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[alibaba-open-code-review]] [[obra-superpowers]] [[mvanhorn-last30days-skill]] [[xiaolai-the-craft-of-selfteaching]]
+[[tauricresearch-tradingagents]] [[patchy631-ai-engineering-hub]] [[mjmirza-app-store-compliance]] [[chromedevtools-chrome-devtools-mcp]] [[appwrite-appwrite]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

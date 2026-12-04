@@ -34,7 +34,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[cursor-plugins]] [[hkuds-cli-anything]] [[alibaba-open-code-review]] [[toeverything-affine]] [[obra-superpowers]]
+[[tauricresearch-tradingagents]] [[elementalsouls-claude-bughunter]] [[thesysdev-openui]] [[cursor-plugins]] [[chromedevtools-chrome-devtools-mcp]]
 
 **所属领域**: [[ai-agent]] [[data]] [[devops]]
 

@@ -35,7 +35,7 @@ An open-source cross-platform alternative to AirDrop
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[obra-superpowers]] [[mvanhorn-last30days-skill]] [[flutter-skills]] [[firecrawl-firecrawl]]
+[[tauricresearch-tradingagents]] [[chromedevtools-chrome-devtools-mcp]] [[mattpocock-skills]] [[chen08209-flclash]] [[ravindu644-droidspaces-oss]]
 
 **所属领域**: [[ai-agent]]
 

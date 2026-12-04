@@ -35,7 +35,7 @@ MOSS‑TTS Family is an open‑source speech and sound generation model family f
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[nvidia-auto-ontology]] [[conardli-garden-skills]] [[scenario-labs-skills]] [[obra-superpowers]]
+[[tauricresearch-tradingagents]] [[likely7-veyra-nrvideo]] [[anomalyco-hex]] [[chromedevtools-chrome-devtools-mcp]] [[andrewyng-openworker]]
 
 **所属领域**: [[ai-agent]] [[image-gen]] [[audio]]
 

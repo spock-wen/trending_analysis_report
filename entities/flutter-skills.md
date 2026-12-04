@@ -34,7 +34,7 @@ No description
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[obra-superpowers]] [[mvanhorn-last30days-skill]] [[localsend-localsend]] [[firecrawl-firecrawl]]
+[[tauricresearch-tradingagents]] [[chromedevtools-chrome-devtools-mcp]] [[localsend-localsend]] [[mattpocock-skills]] [[ravindu644-droidspaces-oss]]
 
 **所属领域**: [[ai-agent]]
 

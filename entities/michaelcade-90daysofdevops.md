@@ -34,7 +34,7 @@ This repository started out as a learning in public project for myself and has n
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[ggml-org-ggml]] [[obra-superpowers]] [[zhouxiaoka-autoclip]] [[openvinotoolkit-openvino]]
+[[patchy631-ai-engineering-hub]] [[elementalsouls-claude-bughunter]] [[mjmirza-app-store-compliance]] [[nvm-sh-nvm]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[cli]] [[devops]] [[education]]
 

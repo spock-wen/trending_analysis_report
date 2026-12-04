@@ -36,7 +36,7 @@ Truly independent web browser
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[ggml-org-ggml]] [[cathrynlavery-diagram-design]] [[openvinotoolkit-openvino]] [[sveltejs-svelte]]
+[[bitcoin-bitcoin]] [[likely7-veyra-nrvideo]] [[chromedevtools-chrome-devtools-mcp]] [[firecrawl-firecrawl]] [[ggml-org-ggml]]
 
 **所属领域**: [[web]]
 

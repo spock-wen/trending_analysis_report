@@ -35,7 +35,7 @@ language: "Java"
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[yuliskov-smarttube]] [[alibaba-open-code-review]] [[floci-io-floci]] [[obra-superpowers]]
+[[tauricresearch-tradingagents]] [[thealgorithms-java]] [[nationalsecurityagency-ghidra]] [[chromedevtools-chrome-devtools-mcp]] [[universidade-livre-ciencia-da-computacao]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]]
 

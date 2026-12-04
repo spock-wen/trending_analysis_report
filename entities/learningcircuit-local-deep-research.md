@@ -34,7 +34,7 @@ language: "Python"
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[ggml-org-ggml]] [[toeverything-affine]] [[obra-superpowers]] [[mvanhorn-last30days-skill]]
+[[tauricresearch-tradingagents]] [[patchy631-ai-engineering-hub]] [[mjmirza-app-store-compliance]] [[chromedevtools-chrome-devtools-mcp]] [[andrewyng-openworker]]
 
 **所属领域**: [[ai-agent]] [[security]] [[education]] [[science]]
 

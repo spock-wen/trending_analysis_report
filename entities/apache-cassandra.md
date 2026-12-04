@@ -34,7 +34,7 @@ Open source transactional distributed database. Linear scalability and proven fa
 
 ## 相关项目
 
-[[yuliskov-smarttube]] [[alibaba-open-code-review]] [[floci-io-floci]] [[openvinotoolkit-openvino]] [[tracer-cloud-opensre]]
+[[thealgorithms-java]] [[nationalsecurityagency-ghidra]] [[mjmirza-app-store-compliance]] [[appwrite-appwrite]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[data]] [[devops]]
 

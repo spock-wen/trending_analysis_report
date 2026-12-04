@@ -38,7 +38,7 @@ An agentic skills framework & software development methodology that works.
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[agricidaniel-claude-seo]] [[mvanhorn-last30days-skill]] [[zhouxiaoka-autoclip]] [[mattpocock-skills]]
+[[tauricresearch-tradingagents]] [[elementalsouls-claude-bughunter]] [[mjmirza-app-store-compliance]] [[chromedevtools-chrome-devtools-mcp]] [[nvm-sh-nvm]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[erp]]
 

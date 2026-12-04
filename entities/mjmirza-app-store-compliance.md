@@ -38,7 +38,7 @@ Avoid common App Store and Google Play rejections. Open playbook and pre-submiss
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[alibaba-open-code-review]] [[toeverything-affine]] [[obra-superpowers]] [[mvanhorn-last30days-skill]]
+[[tauricresearch-tradingagents]] [[chromedevtools-chrome-devtools-mcp]] [[nvm-sh-nvm]] [[universidade-livre-ciencia-da-computacao]] [[appwrite-appwrite]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]] [[security]]
 

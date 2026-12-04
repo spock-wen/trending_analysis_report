@@ -35,7 +35,7 @@ No description
 
 ## 相关项目
 
-[[xtool-org-xtool]] [[hkuds-cli-anything]] [[obra-superpowers]] [[zhouxiaoka-autoclip]] [[manaflow-ai-cmux]]
+[[xtool-org-xtool]] [[hkuds-cli-anything]] [[abue-ammar-tinycast]] [[manaflow-ai-cmux]] [[obra-superpowers]]
 
 **所属领域**: [[cli]]
 

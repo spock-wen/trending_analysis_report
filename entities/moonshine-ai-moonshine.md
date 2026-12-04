@@ -34,7 +34,7 @@ Very low latency speech to text, intent recognition, and text to speech, for bui
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[ggml-org-ggml]] [[scenario-labs-skills]] [[obra-superpowers]] [[openvinotoolkit-openvino]]
+[[bitcoin-bitcoin]] [[likely7-veyra-nrvideo]] [[tauricresearch-tradingagents]] [[anomalyco-hex]] [[chromedevtools-chrome-devtools-mcp]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

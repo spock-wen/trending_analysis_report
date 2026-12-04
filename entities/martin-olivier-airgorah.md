@@ -34,7 +34,7 @@ A WiFi security auditing software
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[toeverything-affine]] [[obra-superpowers]] [[mvanhorn-last30days-skill]] [[vercel-labs-agent-browser]]
+[[tauricresearch-tradingagents]] [[mjmirza-app-store-compliance]] [[chromedevtools-chrome-devtools-mcp]] [[vercel-labs-agent-browser]] [[toeverything-affine]]
 
 **所属领域**: [[ai-agent]] [[security]]
 

@@ -35,7 +35,7 @@ Bring PS5 GTA6 to 120FPS with DLSS 5. An advanced Windows video player and captu
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[ggml-org-ggml]] [[nvidia-auto-ontology]] [[conardli-garden-skills]] [[obra-superpowers]]
+[[bitcoin-bitcoin]] [[tauricresearch-tradingagents]] [[chromedevtools-chrome-devtools-mcp]] [[ggml-org-ggml]] [[conardli-garden-skills]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
 

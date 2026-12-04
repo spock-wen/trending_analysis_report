@@ -35,7 +35,7 @@ language: "JavaScript"
 
 ## 相关项目
 
-[[likely7-veyra-nrvideo]] [[hkuds-cli-anything]] [[nvidia-auto-ontology]] [[conardli-garden-skills]] [[scenario-labs-skills]]
+[[tauricresearch-tradingagents]] [[likely7-veyra-nrvideo]] [[anomalyco-hex]] [[chromedevtools-chrome-devtools-mcp]] [[microsoft-vibevoice]]
 
 **所属领域**: [[ai-agent]] [[image-gen]] [[audio]]
 

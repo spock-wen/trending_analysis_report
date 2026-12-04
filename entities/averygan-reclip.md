@@ -36,7 +36,7 @@ Download videos from almost any website. Lightweight, self-hosted media download
 
 ## 相关项目
 
-[[cathrynlavery-diagram-design]] [[hkuds-cli-anything]] [[obra-superpowers]] [[zhouxiaoka-autoclip]] [[alchaincyf-huashu-design]]
+[[chromedevtools-chrome-devtools-mcp]] [[firecrawl-firecrawl]] [[alchaincyf-huashu-design]] [[obra-superpowers]] [[ripienaar-free-for-dev]]
 
 **所属领域**: [[web]] [[cli]]
 

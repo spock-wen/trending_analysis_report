@@ -35,7 +35,7 @@ A batteries-included framework for building web apps
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[cathrynlavery-diagram-design]] [[martin-olivier-airgorah]] [[vercel-labs-agent-browser]] [[block-buzz]]
+[[chromedevtools-chrome-devtools-mcp]] [[firecrawl-firecrawl]] [[vercel-labs-agent-browser]] [[astral-sh-uv]] [[cathrynlavery-diagram-design]]
 
 **所属领域**: [[web]]
 

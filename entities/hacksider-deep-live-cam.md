@@ -34,7 +34,7 @@ real time face swap and one-click video deepfake with only a single image
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[nvidia-auto-ontology]] [[conardli-garden-skills]] [[obra-superpowers]] [[mvanhorn-last30days-skill]]
+[[likely7-veyra-nrvideo]] [[andrewyng-openworker]] [[jingyaogong-minimind]] [[conardli-garden-skills]] [[nvidia-skillevaluator]]
 
 **所属领域**: [[cli]] [[image-gen]]
 

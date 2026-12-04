@@ -38,5 +38,5 @@ A collective list of free APIs
 
 ## 相关项目
 
-[[mvanhorn-last30days-skill]] [[hkuds-cli-anything]] [[zhouxiaoka-autoclip]] [[jingyaogong-minimind]]
+[[hkuds-cli-anything]] [[jingyaogong-minimind]] [[andrewyng-openworker]] [[mvanhorn-last30days-skill]]
 

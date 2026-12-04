@@ -36,7 +36,7 @@ Next-generation ORM for Node.js & TypeScript | PostgreSQL, MySQL, MariaDB, SQL S
 
 ## 相关项目
 
-[[cursor-plugins]] [[nvidia-auto-ontology]] [[conardli-garden-skills]] [[alibaba-open-code-review]] [[toeverything-affine]]
+[[tauricresearch-tradingagents]] [[likely7-veyra-nrvideo]] [[thesysdev-openui]] [[cursor-plugins]] [[chromedevtools-chrome-devtools-mcp]]
 
 **所属领域**: [[data]] [[image-gen]]
 

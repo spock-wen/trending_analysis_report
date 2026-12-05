@@ -35,7 +35,7 @@ Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[firecrawl-firecrawl]] [[juliusbrussee-caveman]] [[tencent-loopforge]] [[alibaba-open-code-review]]
+[[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[alibaba-open-code-review]] [[hkuds-cli-anything]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[web]]
 

@@ -34,7 +34,7 @@ language: "JavaScript"
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[firecrawl-firecrawl]] [[deanchensj-jiangshan-map]] [[jquery-jquery]] [[affaan-m-ecc]]
+[[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[hkuds-cli-anything]] [[jquery-jquery]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[web]]
 

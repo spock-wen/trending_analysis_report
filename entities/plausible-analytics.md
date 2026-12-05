@@ -35,7 +35,7 @@ Open source, privacy-first web analytics. Lightweight, cookie-free Google Analyt
 
 ## 相关项目
 
-[[mjmirza-app-store-compliance]] [[chromedevtools-chrome-devtools-mcp]] [[firecrawl-firecrawl]] [[teslamate-org-teslamate]] [[universidade-livre-ciencia-da-computacao]]
+[[alishahryar1-free-claude-code]] [[hkuds-cli-anything]] [[chromedevtools-chrome-devtools-mcp]] [[universidade-livre-ciencia-da-computacao]] [[teslamate-org-teslamate]]
 
 **所属领域**: [[web]] [[data]] [[security]]
 

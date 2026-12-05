@@ -38,7 +38,7 @@ Anti-AI-slop design skill for Claude Code, Cursor, and Codex.
 
 ## 相关项目
 
-[[tauricresearch-tradingagents]] [[chromedevtools-chrome-devtools-mcp]] [[firecrawl-firecrawl]] [[diolinux-photogimp]] [[mattpocock-skills]]
+[[chromedevtools-chrome-devtools-mcp]] [[alishahryar1-free-claude-code]] [[hkuds-cli-anything]] [[firecrawl-firecrawl]] [[mattpocock-skills]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

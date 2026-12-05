@@ -34,5 +34,5 @@ the full-stack Vue framework
 
 ## 相关项目
 
-[[tauricresearch-tradingagents]] [[thesysdev-openui]] [[cursor-plugins]] [[chromedevtools-chrome-devtools-mcp]]
+[[cursor-plugins]] [[infisical-infisical]] [[thesysdev-openui]] [[chromedevtools-chrome-devtools-mcp]]
 

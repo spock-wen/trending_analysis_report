@@ -34,7 +34,7 @@ Technical resources for AI developers to build applications, agents, and systems
 
 ## 相关项目
 
-[[tauricresearch-tradingagents]] [[patchy631-ai-engineering-hub]] [[mjmirza-app-store-compliance]] [[chromedevtools-chrome-devtools-mcp]] [[appwrite-appwrite]]
+[[xiaolai-the-craft-of-selfteaching]] [[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[universidade-livre-ciencia-da-computacao]] [[patchy631-ai-engineering-hub]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

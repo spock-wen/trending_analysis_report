@@ -38,7 +38,7 @@ Reverse Engineering / Authorized Penetration Testing / Security Research Skill R
 
 ## 相关项目
 
-[[tauricresearch-tradingagents]] [[mjmirza-app-store-compliance]] [[chromedevtools-chrome-devtools-mcp]] [[mvanhorn-last30days-skill]] [[toeverything-affine]]
+[[google-research-paper-orchestra]] [[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[niko1221-strata]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[security]] [[science]]
 

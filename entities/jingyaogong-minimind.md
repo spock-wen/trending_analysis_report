@@ -38,7 +38,7 @@ language: "Python"
 
 ## 相关项目
 
-[[tauricresearch-tradingagents]] [[chromedevtools-chrome-devtools-mcp]] [[andrewyng-openworker]] [[mattpocock-skills]] [[mvanhorn-last30days-skill]]
+[[figma-mcp-server-guide]] [[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[unslothai-unsloth]] [[mattpocock-skills]]
 
 **所属领域**: [[ai-agent]]
 

@@ -35,5 +35,5 @@ A self-hosted travel/trip planner with real-time collaboration, interactive maps
 
 ## 相关项目
 
-[[tauricresearch-tradingagents]] [[thesysdev-openui]] [[cursor-plugins]] [[chromedevtools-chrome-devtools-mcp]]
+[[cursor-plugins]] [[infisical-infisical]] [[thesysdev-openui]] [[chromedevtools-chrome-devtools-mcp]]
 

@@ -38,7 +38,7 @@ Firecrawl is the knowledge infrastructure to make your agents smarter. It connec
 
 ## 相关项目
 
-[[tauricresearch-tradingagents]] [[elementalsouls-claude-bughunter]] [[thesysdev-openui]] [[cursor-plugins]] [[chromedevtools-chrome-devtools-mcp]]
+[[cursor-plugins]] [[thesysdev-openui]] [[chromedevtools-chrome-devtools-mcp]] [[alishahryar1-free-claude-code]] [[hkuds-cli-anything]]
 
 **所属领域**: [[ai-agent]] [[web]] [[devops]]
 

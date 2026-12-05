@@ -38,7 +38,7 @@ Scale computer-use 2.0 with open-source drivers, cross-OS fleets, and benchmarks
 
 ## 相关项目
 
-[[tauricresearch-tradingagents]] [[likely7-veyra-nrvideo]] [[mjmirza-app-store-compliance]] [[chromedevtools-chrome-devtools-mcp]] [[appwrite-appwrite]]
+[[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[universidade-livre-ciencia-da-computacao]] [[block-buzz]] [[arnasdon-wacrm]]
 
 **所属领域**: [[ai-agent]] [[data]] [[image-gen]]
 

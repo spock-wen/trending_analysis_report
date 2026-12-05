@@ -38,7 +38,7 @@ language: "HTML"
 
 ## 相关项目
 
-[[tauricresearch-tradingagents]] [[mjmirza-app-store-compliance]] [[chromedevtools-chrome-devtools-mcp]] [[averygan-reclip]] [[firecrawl-firecrawl]]
+[[cathrynlavery-diagram-design]] [[alchaincyf-huashu-design]] [[alishahryar1-free-claude-code]] [[averygan-reclip]] [[chromedevtools-chrome-devtools-mcp]]
 
 **所属领域**: [[ai-agent]] [[web]] [[data]]
 

@@ -34,5 +34,5 @@ The JavaScript / Wasm runtime that powers Cloudflare Workers
 
 ## 相关项目
 
-[[bitcoin-bitcoin]] [[openvinotoolkit-openvino]] [[ggml-org-ggml]] [[likely7-veyra-nrvideo]]
+[[bitcoin-bitcoin]] [[ggml-org-llama.cpp]] [[openvinotoolkit-openvino]] [[niko1221-strata]]
 

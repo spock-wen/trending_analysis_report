@@ -35,7 +35,7 @@ Apache Superset is a Data Visualization and Data Exploration Platform
 
 ## 相关项目
 
-[[tauricresearch-tradingagents]] [[thesysdev-openui]] [[cursor-plugins]] [[chromedevtools-chrome-devtools-mcp]] [[mjmirza-app-store-compliance]]
+[[cursor-plugins]] [[thesysdev-openui]] [[chromedevtools-chrome-devtools-mcp]] [[universidade-livre-ciencia-da-computacao]] [[arnasdon-wacrm]]
 
 **所属领域**: [[data]]
 

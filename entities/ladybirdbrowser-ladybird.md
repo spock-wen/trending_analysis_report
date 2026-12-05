@@ -36,7 +36,7 @@ Truly independent web browser
 
 ## 相关项目
 
-[[bitcoin-bitcoin]] [[likely7-veyra-nrvideo]] [[chromedevtools-chrome-devtools-mcp]] [[firecrawl-firecrawl]] [[ggml-org-ggml]]
+[[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[niko1221-strata]] [[hkuds-cli-anything]] [[bitcoin-bitcoin]]
 
 **所属领域**: [[web]]
 

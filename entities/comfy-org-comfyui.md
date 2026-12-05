@@ -38,7 +38,7 @@ The most powerful and modular diffusion model GUI, api and backend with a graph/
 
 ## 相关项目
 
-[[likely7-veyra-nrvideo]] [[andrewyng-openworker]] [[jingyaogong-minimind]] [[conardli-garden-skills]] [[nvidia-skillevaluator]]
+[[figma-mcp-server-guide]] [[alishahryar1-free-claude-code]] [[arnasdon-wacrm]] [[unslothai-unsloth]] [[nvidia-skillevaluator]]
 
 **所属领域**: [[image-gen]]
 

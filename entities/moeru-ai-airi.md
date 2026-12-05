@@ -38,7 +38,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[tauricresearch-tradingagents]] [[thesysdev-openui]] [[cursor-plugins]] [[chromedevtools-chrome-devtools-mcp]] [[firecrawl-firecrawl]]
+[[cursor-plugins]] [[microsoft-vibevoice]] [[thesysdev-openui]] [[chromedevtools-chrome-devtools-mcp]] [[alishahryar1-free-claude-code]]
 
 **所属领域**: [[ai-agent]] [[web]] [[audio]]
 

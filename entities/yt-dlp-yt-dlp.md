@@ -34,7 +34,7 @@ A feature-rich command-line audio/video downloader
 
 ## 相关项目
 
-[[anomalyco-hex]] [[microsoft-vibevoice]] [[andrewyng-openworker]] [[scenario-labs-skills]] [[alishahryar1-free-claude-code]]
+[[microsoft-vibevoice]] [[figma-mcp-server-guide]] [[alishahryar1-free-claude-code]] [[niko1221-strata]] [[scenario-labs-skills]]
 
 **所属领域**: [[cli]] [[audio]]
 

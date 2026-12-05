@@ -34,7 +34,7 @@ language: "Python"
 
 ## 相关项目
 
-[[tauricresearch-tradingagents]] [[chromedevtools-chrome-devtools-mcp]] [[andrewyng-openworker]] [[firecrawl-firecrawl]] [[jingyaogong-minimind]]
+[[figma-mcp-server-guide]] [[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[hkuds-cli-anything]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

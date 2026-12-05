@@ -35,7 +35,7 @@ A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners,
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[firecrawl-firecrawl]] [[obra-superpowers]] [[cathrynlavery-diagram-design]] [[mattpocock-skills]]
+[[alishahryar1-free-claude-code]] [[hkuds-cli-anything]] [[chromedevtools-chrome-devtools-mcp]] [[niko1221-strata]] [[obra-superpowers]]
 
 **所属领域**: [[web]] [[cli]]
 

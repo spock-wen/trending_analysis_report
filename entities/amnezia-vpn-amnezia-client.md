@@ -34,7 +34,7 @@ Amnezia VPN Client (Desktop+Mobile)
 
 ## 相关项目
 
-[[bitcoin-bitcoin]] [[likely7-veyra-nrvideo]] [[mjmirza-app-store-compliance]] [[ggml-org-ggml]] [[toeverything-affine]]
+[[alishahryar1-free-claude-code]] [[niko1221-strata]] [[obra-superpowers]] [[affaan-m-ecc]] [[bitcoin-bitcoin]]
 
 **所属领域**: [[cli]] [[security]]
 

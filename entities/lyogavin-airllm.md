@@ -38,7 +38,7 @@ AirLLM 2.8T LLM inference with single 4GB GPU
 
 ## 相关项目
 
-[[tauricresearch-tradingagents]] [[patchy631-ai-engineering-hub]] [[chromedevtools-chrome-devtools-mcp]] [[mattpocock-skills]] [[ravindu644-droidspaces-oss]]
+[[xiaolai-the-craft-of-selfteaching]] [[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[patchy631-ai-engineering-hub]] [[higgsfield-ai-higgsfield]]
 
 **所属领域**: [[ai-agent]]
 

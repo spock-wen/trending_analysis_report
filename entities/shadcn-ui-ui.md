@@ -34,5 +34,5 @@ A set of beautifully-designed, accessible components and a code distribution pla
 
 ## 相关项目
 
-[[tauricresearch-tradingagents]] [[thesysdev-openui]] [[cursor-plugins]] [[chromedevtools-chrome-devtools-mcp]]
+[[cursor-plugins]] [[infisical-infisical]] [[thesysdev-openui]] [[chromedevtools-chrome-devtools-mcp]]
 

@@ -34,7 +34,7 @@ Stable Diffusion web UI
 
 ## 相关项目
 
-[[likely7-veyra-nrvideo]] [[chromedevtools-chrome-devtools-mcp]] [[andrewyng-openworker]] [[firecrawl-firecrawl]] [[jingyaogong-minimind]]
+[[figma-mcp-server-guide]] [[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[hkuds-cli-anything]] [[arnasdon-wacrm]]
 
 **所属领域**: [[web]] [[image-gen]]
 

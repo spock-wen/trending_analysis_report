@@ -36,7 +36,7 @@ Developer-first error tracking and performance monitoring
 
 ## 相关项目
 
-[[elementalsouls-claude-bughunter]] [[firecrawl-firecrawl]] [[andrewyng-openworker]] [[jingyaogong-minimind]] [[tracer-cloud-opensre]]
+[[figma-mcp-server-guide]] [[alishahryar1-free-claude-code]] [[tracer-cloud-opensre]] [[elementalsouls-claude-bughunter]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[devops]]
 

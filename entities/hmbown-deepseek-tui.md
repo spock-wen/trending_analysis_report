@@ -38,7 +38,7 @@ Coding agent for DeepSeek models that runs in your terminal
 
 ## 相关项目
 
-[[tauricresearch-tradingagents]] [[chromedevtools-chrome-devtools-mcp]] [[vercel-labs-agent-browser]] [[astral-sh-uv]] [[obra-superpowers]]
+[[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[niko1221-strata]] [[obra-superpowers]] [[block-buzz]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

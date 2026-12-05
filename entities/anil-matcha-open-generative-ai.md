@@ -37,7 +37,7 @@ Unrestricted Open-source alternative to AI video platforms — Free AI image & v
 
 ## 相关项目
 
-[[tauricresearch-tradingagents]] [[likely7-veyra-nrvideo]] [[chromedevtools-chrome-devtools-mcp]] [[deanchensj-jiangshan-map]] [[conardli-garden-skills]]
+[[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[jquery-jquery]] [[arnasdon-wacrm]] [[unslothai-unsloth]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
 

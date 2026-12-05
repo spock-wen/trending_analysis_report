@@ -34,7 +34,7 @@ Free and Open Source Enterprise Resource Planning (ERP)
 
 ## 相关项目
 
-[[elementalsouls-claude-bughunter]] [[andrewyng-openworker]] [[php-php-src]] [[agricidaniel-claude-seo]] [[jingyaogong-minimind]]
+[[figma-mcp-server-guide]] [[alishahryar1-free-claude-code]] [[elementalsouls-claude-bughunter]] [[agricidaniel-claude-seo]] [[obra-superpowers]]
 
 **所属领域**: [[erp]]
 

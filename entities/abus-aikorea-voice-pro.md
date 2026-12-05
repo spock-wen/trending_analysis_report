@@ -34,7 +34,7 @@ Gradio WebUI for creators and developers, featuring key TTS (Edge-TTS, kokoro) a
 
 ## 相关项目
 
-[[tauricresearch-tradingagents]] [[anomalyco-hex]] [[chromedevtools-chrome-devtools-mcp]] [[andrewyng-openworker]] [[firecrawl-firecrawl]]
+[[microsoft-vibevoice]] [[figma-mcp-server-guide]] [[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[hkuds-cli-anything]]
 
 **所属领域**: [[ai-agent]] [[web]] [[audio]]
 

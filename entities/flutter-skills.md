@@ -34,7 +34,7 @@ No description
 
 ## 相关项目
 
-[[tauricresearch-tradingagents]] [[chromedevtools-chrome-devtools-mcp]] [[localsend-localsend]] [[mattpocock-skills]] [[ravindu644-droidspaces-oss]]
+[[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[chen08209-flclash]] [[flutter-flutter]] [[mattpocock-skills]]
 
 **所属领域**: [[ai-agent]]
 

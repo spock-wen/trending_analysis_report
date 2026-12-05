@@ -38,7 +38,7 @@ The #1 agentic social search engine. AI agent skill that researches any topic ac
 
 ## 相关项目
 
-[[tauricresearch-tradingagents]] [[chromedevtools-chrome-devtools-mcp]] [[andrewyng-openworker]] [[jingyaogong-minimind]] [[affaan-m-ecc]]
+[[google-research-paper-orchestra]] [[figma-mcp-server-guide]] [[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[unslothai-unsloth]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

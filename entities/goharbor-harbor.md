@@ -34,5 +34,5 @@ An open source trusted cloud native registry project that stores, signs, and sca
 
 ## 相关项目
 
-[[getarcaneapp-arcane]] [[tencent-loopforge]] [[alibaba-open-code-review]] [[juliusbrussee-caveman]]
+[[tencent-loopforge]] [[getarcaneapp-arcane]] [[juliusbrussee-caveman]] [[alibaba-open-code-review]]
 

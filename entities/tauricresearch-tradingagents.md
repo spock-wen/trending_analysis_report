@@ -16,7 +16,6 @@ last_trending: 2026-12-05
 peak_rank: 1
 total_stars: 125063
 language: "TypeScript"
-contested: true
 ---
 
 # TauricResearch/TradingAgents
@@ -39,17 +38,7 @@ TradingAgents: Towards Agentic Finance Research
 
 ## 相关项目
 
-[[thesysdev-openui]] [[cursor-plugins]] [[chromedevtools-chrome-devtools-mcp]] [[affaan-m-ecc]] [[mattpocock-skills]]
+[[cursor-plugins]] [[google-research-paper-orchestra]] [[thesysdev-openui]] [[chromedevtools-chrome-devtools-mcp]] [[alishahryar1-free-claude-code]]
 
 **所属领域**: [[ai-agent]] [[science]]
-
-
-## ⚠️ 描述变更（2026-12-05）
-
-该项目描述近期发生过重大变化，可能存在定位调整：
-
-- **旧描述**: TradingAgents: Multi-Agents LLM Financial Trading Framework
-- **新描述**: TradingAgents: Towards Agentic Finance Research
-
-> 此标记由 P1 Contradiction Detection 自动生成，需人工审核。
 

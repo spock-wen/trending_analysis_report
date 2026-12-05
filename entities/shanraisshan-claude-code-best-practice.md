@@ -38,7 +38,7 @@ from vibe coding to agentic engineering - practice makes claude perfect
 
 ## 相关项目
 
-[[tauricresearch-tradingagents]] [[chromedevtools-chrome-devtools-mcp]] [[averygan-reclip]] [[firecrawl-firecrawl]] [[alchaincyf-huashu-design]]
+[[cathrynlavery-diagram-design]] [[alchaincyf-huashu-design]] [[alishahryar1-free-claude-code]] [[averygan-reclip]] [[chromedevtools-chrome-devtools-mcp]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

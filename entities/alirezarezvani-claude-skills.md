@@ -37,7 +37,7 @@ language: "Python"
 
 ## 相关项目
 
-[[tauricresearch-tradingagents]] [[elementalsouls-claude-bughunter]] [[chromedevtools-chrome-devtools-mcp]] [[andrewyng-openworker]] [[php-php-src]]
+[[google-research-paper-orchestra]] [[figma-mcp-server-guide]] [[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[niko1221-strata]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[erp]] [[science]]
 

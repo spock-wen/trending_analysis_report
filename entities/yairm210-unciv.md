@@ -34,7 +34,7 @@ Open-source Android/Desktop remake of Civ V
 
 ## 相关项目
 
-[[mahlernim-google-timeline-visualizer]] [[tauricresearch-tradingagents]] [[chromedevtools-chrome-devtools-mcp]] [[bannedbook-fanqiang]] [[android-skills]]
+[[android-skills]] [[mahlernim-google-timeline-visualizer]] [[alishahryar1-free-claude-code]] [[ravindu644-droidspaces-oss]] [[chromedevtools-chrome-devtools-mcp]]
 
 **所属领域**: [[ai-agent]]
 

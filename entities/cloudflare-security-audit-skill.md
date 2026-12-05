@@ -38,7 +38,7 @@ A coding-agent skill for multi-phase security audits with independently verified
 
 ## 相关项目
 
-[[tauricresearch-tradingagents]] [[mjmirza-app-store-compliance]] [[chromedevtools-chrome-devtools-mcp]] [[deanchensj-jiangshan-map]] [[jquery-jquery]]
+[[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[jquery-jquery]] [[toeverything-affine]] [[deanchensj-jiangshan-map]]
 
 **所属领域**: [[ai-agent]] [[security]]
 

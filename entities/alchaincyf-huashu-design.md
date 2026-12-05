@@ -34,7 +34,7 @@ Huashu Design 3.0 · 在 agent 里打一句话，拿回能交付的设计：网�
 
 ## 相关项目
 
-[[tauricresearch-tradingagents]] [[chromedevtools-chrome-devtools-mcp]] [[averygan-reclip]] [[firecrawl-firecrawl]] [[ripienaar-free-for-dev]]
+[[cathrynlavery-diagram-design]] [[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[averygan-reclip]] [[hkuds-cli-anything]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

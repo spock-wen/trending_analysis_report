@@ -34,7 +34,7 @@ AI that sees your screen, listens to your conversations and tells you what to do
 
 ## 相关项目
 
-[[tauricresearch-tradingagents]] [[chromedevtools-chrome-devtools-mcp]] [[localsend-localsend]] [[mattpocock-skills]] [[chen08209-flclash]]
+[[flutter-skills]] [[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[chen08209-flclash]] [[flutter-flutter]]
 
 **所属领域**: [[ai-agent]]
 

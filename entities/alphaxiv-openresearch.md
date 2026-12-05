@@ -38,7 +38,7 @@ Turn your coding agents into research agents
 
 ## 相关项目
 
-[[tauricresearch-tradingagents]] [[chromedevtools-chrome-devtools-mcp]] [[vercel-labs-agent-browser]] [[astral-sh-uv]] [[affaan-m-ecc]]
+[[google-research-paper-orchestra]] [[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[mvanhorn-last30days-skill]] [[block-buzz]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

@@ -36,7 +36,7 @@ Rust-based platform for the Web
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[firecrawl-firecrawl]] [[vercel-labs-agent-browser]] [[astral-sh-uv]] [[cathrynlavery-diagram-design]]
+[[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[hkuds-cli-anything]] [[block-buzz]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[web]]
 

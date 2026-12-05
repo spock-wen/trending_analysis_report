@@ -35,7 +35,7 @@ Introduction to Autonomous Robots
 
 ## 相关项目
 
-[[tauricresearch-tradingagents]] [[chromedevtools-chrome-devtools-mcp]] [[cs341-illinois-coursebook]] [[mattpocock-skills]] [[ravindu644-droidspaces-oss]]
+[[cs341-illinois-coursebook]] [[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[mattpocock-skills]] [[voltagent-awesome-design-md]]
 
 **所属领域**: [[ai-agent]]
 

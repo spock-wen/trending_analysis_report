@@ -38,7 +38,7 @@ A tool for creating and running Linux containers using lightweight virtual machi
 
 ## 相关项目
 
-[[tauricresearch-tradingagents]] [[xtool-org-xtool]] [[abue-ammar-tinycast]] [[chromedevtools-chrome-devtools-mcp]] [[manaflow-ai-cmux]]
+[[xtool-org-xtool]] [[abue-ammar-tinycast]] [[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[manaflow-ai-cmux]]
 
 **所属领域**: [[ai-agent]]
 

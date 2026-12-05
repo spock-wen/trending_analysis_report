@@ -35,7 +35,7 @@ Download Udemy and Hotmart courses, YouTube videos, music and books — 1,800+ s
 
 ## 相关项目
 
-[[patchy631-ai-engineering-hub]] [[anomalyco-hex]] [[microsoft-vibevoice]] [[scenario-labs-skills]] [[vercel-labs-agent-browser]]
+[[michaelcade-90daysofdevops]] [[microsoft-vibevoice]] [[alishahryar1-free-claude-code]] [[ggml-org-ggml]] [[niko1221-strata]]
 
 **所属领域**: [[cli]] [[education]] [[audio]]
 

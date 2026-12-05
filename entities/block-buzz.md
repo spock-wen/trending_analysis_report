@@ -38,5 +38,5 @@ A hive mind communication platform
 
 ## 相关项目
 
-[[vercel-labs-agent-browser]] [[astral-sh-uv]] [[martin-olivier-airgorah]]
+[[martin-olivier-airgorah]] [[astral-sh-uv]] [[vercel-labs-agent-browser]]
 

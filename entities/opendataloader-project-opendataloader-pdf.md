@@ -38,7 +38,7 @@ PDF Parser for AI-ready data. Automate PDF accessibility. Open-source.
 
 ## 相关项目
 
-[[tauricresearch-tradingagents]] [[thealgorithms-java]] [[nationalsecurityagency-ghidra]] [[chromedevtools-chrome-devtools-mcp]] [[mjmirza-app-store-compliance]]
+[[yuliskov-smarttube]] [[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[universidade-livre-ciencia-da-computacao]] [[floci-io-floci]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

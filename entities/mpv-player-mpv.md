@@ -34,7 +34,7 @@ language: "C"
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[lz4-lz4]] [[obra-superpowers]] [[mattpocock-skills]] [[openssl-openssl]]
+[[alishahryar1-free-claude-code]] [[niko1221-strata]] [[obra-superpowers]] [[openssl-openssl]] [[lz4-lz4]]
 
 **所属领域**: [[cli]]
 

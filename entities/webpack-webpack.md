@@ -34,7 +34,7 @@ A bundler for javascript and friends. Packs many modules into a few bundled asse
 
 ## 相关项目
 
-[[likely7-veyra-nrvideo]] [[chromedevtools-chrome-devtools-mcp]] [[firecrawl-firecrawl]] [[deanchensj-jiangshan-map]] [[conardli-garden-skills]]
+[[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[hkuds-cli-anything]] [[jquery-jquery]] [[arnasdon-wacrm]]
 
 **所属领域**: [[web]] [[image-gen]]
 

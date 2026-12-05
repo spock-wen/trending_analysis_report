@@ -34,7 +34,7 @@ A new type of shell
 
 ## 相关项目
 
-[[vercel-labs-agent-browser]] [[astral-sh-uv]] [[obra-superpowers]] [[mattpocock-skills]] [[martin-olivier-airgorah]]
+[[alishahryar1-free-claude-code]] [[niko1221-strata]] [[obra-superpowers]] [[block-buzz]] [[mattpocock-skills]]
 
 **所属领域**: [[cli]]
 

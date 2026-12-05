@@ -36,7 +36,7 @@ ConardLi's open-source Skills collection, featuring web design, knowledge retrie
 
 ## 相关项目
 
-[[tauricresearch-tradingagents]] [[likely7-veyra-nrvideo]] [[chromedevtools-chrome-devtools-mcp]] [[firecrawl-firecrawl]] [[deanchensj-jiangshan-map]]
+[[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[hkuds-cli-anything]] [[jquery-jquery]] [[arnasdon-wacrm]]
 
 **所属领域**: [[ai-agent]] [[web]] [[image-gen]]
 

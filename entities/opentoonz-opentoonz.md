@@ -34,5 +34,5 @@ OpenToonz - An open-source full-featured 2D animation creation software
 
 ## 相关项目
 
-[[bitcoin-bitcoin]] [[openvinotoolkit-openvino]] [[ggml-org-ggml]] [[likely7-veyra-nrvideo]]
+[[bitcoin-bitcoin]] [[ggml-org-llama.cpp]] [[openvinotoolkit-openvino]] [[niko1221-strata]]
 

@@ -37,7 +37,7 @@ Deepseek to API: A lightweight, high-performance full-stack middleware convertin
 
 ## 相关项目
 
-[[tauricresearch-tradingagents]] [[chromedevtools-chrome-devtools-mcp]] [[juliusbrussee-caveman]] [[tencent-loopforge]] [[alibaba-open-code-review]]
+[[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[alibaba-open-code-review]] [[niko1221-strata]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

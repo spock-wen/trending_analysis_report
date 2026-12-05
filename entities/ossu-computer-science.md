@@ -34,7 +34,7 @@ language: "HTML"
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[averygan-reclip]] [[firecrawl-firecrawl]] [[alchaincyf-huashu-design]] [[ripienaar-free-for-dev]]
+[[cathrynlavery-diagram-design]] [[alishahryar1-free-claude-code]] [[alchaincyf-huashu-design]] [[averygan-reclip]] [[chromedevtools-chrome-devtools-mcp]]
 
 **所属领域**: [[web]]
 

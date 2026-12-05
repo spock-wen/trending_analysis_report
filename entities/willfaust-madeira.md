@@ -35,7 +35,7 @@ Run x86-64 Windows PC games on jailed iOS via FEX-Emu + Wine + DXMT
 
 ## 相关项目
 
-[[tauricresearch-tradingagents]] [[chromedevtools-chrome-devtools-mcp]] [[lz4-lz4]] [[mpv-player-mpv]] [[mattpocock-skills]]
+[[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[openssl-openssl]] [[lz4-lz4]] [[mattpocock-skills]]
 
 **所属领域**: [[ai-agent]]
 

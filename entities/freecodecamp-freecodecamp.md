@@ -38,7 +38,7 @@ freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming,
 
 ## 相关项目
 
-[[tauricresearch-tradingagents]] [[patchy631-ai-engineering-hub]] [[thesysdev-openui]] [[cursor-plugins]] [[chromedevtools-chrome-devtools-mcp]]
+[[cursor-plugins]] [[michaelcade-90daysofdevops]] [[thesysdev-openui]] [[chromedevtools-chrome-devtools-mcp]] [[ggml-org-ggml]]
 
 **所属领域**: [[education]]
 

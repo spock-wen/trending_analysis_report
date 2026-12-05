@@ -34,7 +34,7 @@ Pi-hole-class DNS ad-blocker on a $2 ESP32-C3 (no PSRAM): 537k domains as 40-bit
 
 ## 相关项目
 
-[[bitcoin-bitcoin]] [[likely7-veyra-nrvideo]] [[tauricresearch-tradingagents]] [[chromedevtools-chrome-devtools-mcp]] [[firecrawl-firecrawl]]
+[[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[niko1221-strata]] [[hkuds-cli-anything]] [[bitcoin-bitcoin]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

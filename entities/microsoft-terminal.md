@@ -34,7 +34,7 @@ The new Windows Terminal and the original Windows console host, all in the same 
 
 ## 相关项目
 
-[[bitcoin-bitcoin]] [[likely7-veyra-nrvideo]] [[ggml-org-ggml]] [[obra-superpowers]] [[mattpocock-skills]]
+[[alishahryar1-free-claude-code]] [[niko1221-strata]] [[obra-superpowers]] [[bitcoin-bitcoin]] [[ggml-org-llama.cpp]]
 
 **所属领域**: [[cli]]
 

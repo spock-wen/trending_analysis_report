@@ -38,7 +38,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[tauricresearch-tradingagents]] [[patchy631-ai-engineering-hub]] [[elementalsouls-claude-bughunter]] [[thesysdev-openui]] [[cursor-plugins]]
+[[cursor-plugins]] [[michaelcade-90daysofdevops]] [[thesysdev-openui]] [[chromedevtools-chrome-devtools-mcp]] [[alishahryar1-free-claude-code]]
 
 **所属领域**: [[ai-agent]] [[devops]] [[education]]
 

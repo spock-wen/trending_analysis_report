@@ -38,7 +38,7 @@ Repository for skills to assist AI coding agents with .NET and C#
 
 ## 相关项目
 
-[[tauricresearch-tradingagents]] [[chromedevtools-chrome-devtools-mcp]] [[jiafeimiao-k-cat-discimagestudio]] [[sonarr-sonarr]] [[k1tbyte-wand-enhancer]]
+[[alishahryar1-free-claude-code]] [[sonarr-sonarr]] [[chromedevtools-chrome-devtools-mcp]] [[ntdevlabs-tiny11builder]] [[mattpocock-skills]]
 
 **所属领域**: [[ai-agent]]
 

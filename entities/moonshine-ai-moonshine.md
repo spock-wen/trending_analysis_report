@@ -34,7 +34,7 @@ Very low latency speech to text, intent recognition, and text to speech, for bui
 
 ## 相关项目
 
-[[bitcoin-bitcoin]] [[likely7-veyra-nrvideo]] [[tauricresearch-tradingagents]] [[anomalyco-hex]] [[chromedevtools-chrome-devtools-mcp]]
+[[microsoft-vibevoice]] [[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[niko1221-strata]] [[scenario-labs-skills]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

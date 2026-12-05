@@ -34,7 +34,7 @@ language: "Elixir"
 
 ## 相关项目
 
-[[tauricresearch-tradingagents]] [[chromedevtools-chrome-devtools-mcp]] [[teslamate-org-teslamate]] [[ravindu644-droidspaces-oss]] [[mattpocock-skills]]
+[[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[teslamate-org-teslamate]] [[plausible-analytics]] [[mattpocock-skills]]
 
 **所属领域**: [[ai-agent]]
 

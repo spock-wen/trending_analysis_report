@@ -34,7 +34,7 @@ Claude Code toolkit - agents, commands, skills, rules, and hooks for productive 
 
 ## 相关项目
 
-[[tauricresearch-tradingagents]] [[chromedevtools-chrome-devtools-mcp]] [[deanchensj-jiangshan-map]] [[jquery-jquery]] [[obra-superpowers]]
+[[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[niko1221-strata]] [[obra-superpowers]] [[jquery-jquery]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

@@ -34,7 +34,7 @@ This repository started out as a learning in public project for myself and has n
 
 ## 相关项目
 
-[[patchy631-ai-engineering-hub]] [[elementalsouls-claude-bughunter]] [[mjmirza-app-store-compliance]] [[nvm-sh-nvm]] [[firecrawl-firecrawl]]
+[[alishahryar1-free-claude-code]] [[ggml-org-ggml]] [[niko1221-strata]] [[elementalsouls-claude-bughunter]] [[openvinotoolkit-openvino]]
 
 **所属领域**: [[cli]] [[devops]] [[education]]
 

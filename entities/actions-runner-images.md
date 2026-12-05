@@ -34,7 +34,7 @@ GitHub Actions runner images
 
 ## 相关项目
 
-[[likely7-veyra-nrvideo]] [[zhaoxuya520-reverse-skill]] [[conardli-garden-skills]] [[nvidia-skillevaluator]] [[nvidia-auto-ontology]]
+[[zhaoxuya520-reverse-skill]] [[alishahryar1-free-claude-code]] [[niko1221-strata]] [[obra-superpowers]] [[arnasdon-wacrm]]
 
 **所属领域**: [[cli]] [[image-gen]]
 

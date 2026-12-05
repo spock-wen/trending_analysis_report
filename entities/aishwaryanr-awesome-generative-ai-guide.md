@@ -34,7 +34,7 @@ A one stop repository for generative AI research updates, interview resources, n
 
 ## 相关项目
 
-[[tauricresearch-tradingagents]] [[chromedevtools-chrome-devtools-mcp]] [[averygan-reclip]] [[firecrawl-firecrawl]] [[mvanhorn-last30days-skill]]
+[[google-research-paper-orchestra]] [[cathrynlavery-diagram-design]] [[alchaincyf-huashu-design]] [[alishahryar1-free-claude-code]] [[averygan-reclip]]
 
 **所属领域**: [[ai-agent]] [[web]] [[science]]
 

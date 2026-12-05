@@ -36,7 +36,7 @@ OCR model that handles complex tables, forms, handwriting with full layout.
 
 ## 相关项目
 
-[[mjmirza-app-store-compliance]] [[universidade-livre-ciencia-da-computacao]] [[andrewyng-openworker]] [[appwrite-appwrite]] [[jingyaogong-minimind]]
+[[figma-mcp-server-guide]] [[alishahryar1-free-claude-code]] [[universidade-livre-ciencia-da-computacao]] [[arnasdon-wacrm]] [[unslothai-unsloth]]
 
 **所属领域**: [[data]]
 

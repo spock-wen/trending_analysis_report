@@ -36,7 +36,7 @@ language: "Python"
 
 ## 相关项目
 
-[[mjmirza-app-store-compliance]] [[andrewyng-openworker]] [[jingyaogong-minimind]] [[affaan-m-ecc]] [[mvanhorn-last30days-skill]]
+[[figma-mcp-server-guide]] [[alishahryar1-free-claude-code]] [[martin-olivier-airgorah]] [[affaan-m-ecc]] [[toeverything-affine]]
 
 **所属领域**: [[security]]
 

@@ -36,7 +36,7 @@ Visualize your year in travel using your Google Location History (Timeline) data
 
 ## 相关项目
 
-[[mjmirza-app-store-compliance]] [[appwrite-appwrite]] [[bannedbook-fanqiang]] [[nvidia-skillevaluator]] [[android-skills]]
+[[android-skills]] [[ravindu644-droidspaces-oss]] [[universidade-livre-ciencia-da-computacao]] [[arnasdon-wacrm]] [[nvidia-skillevaluator]]
 
 **所属领域**: [[data]]
 

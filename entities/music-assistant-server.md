@@ -38,7 +38,7 @@ Music Assistant is a free, opensource Media library manager that connects to you
 
 ## 相关项目
 
-[[anomalyco-hex]] [[microsoft-vibevoice]] [[andrewyng-openworker]] [[scenario-labs-skills]] [[alishahryar1-free-claude-code]]
+[[microsoft-vibevoice]] [[figma-mcp-server-guide]] [[alishahryar1-free-claude-code]] [[scenario-labs-skills]] [[anomalyco-hex]]
 
 **所属领域**: [[audio]]
 

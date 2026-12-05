@@ -34,7 +34,7 @@ Tensor library for machine learning
 
 ## 相关项目
 
-[[bitcoin-bitcoin]] [[likely7-veyra-nrvideo]] [[patchy631-ai-engineering-hub]] [[thu-maic-openmaic]] [[michaelcade-90daysofdevops]]
+[[michaelcade-90daysofdevops]] [[niko1221-strata]] [[patchy631-ai-engineering-hub]] [[thu-maic-openmaic]] [[bitcoin-bitcoin]]
 
 **所属领域**: [[education]]
 

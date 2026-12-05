@@ -36,7 +36,7 @@ language: "JavaScript"
 
 ## 相关项目
 
-[[patchy631-ai-engineering-hub]] [[mjmirza-app-store-compliance]] [[appwrite-appwrite]] [[ggml-org-ggml]] [[deanchensj-jiangshan-map]]
+[[michaelcade-90daysofdevops]] [[ggml-org-ggml]] [[universidade-livre-ciencia-da-computacao]] [[patchy631-ai-engineering-hub]] [[thu-maic-openmaic]]
 
 **所属领域**: [[data]] [[education]]
 

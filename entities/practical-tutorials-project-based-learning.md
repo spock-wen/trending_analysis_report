@@ -34,7 +34,7 @@ Curated list of project-based tutorials
 
 ## 相关项目
 
-[[patchy631-ai-engineering-hub]] [[andrewyng-openworker]] [[ggml-org-ggml]] [[jingyaogong-minimind]] [[thu-maic-openmaic]]
+[[michaelcade-90daysofdevops]] [[figma-mcp-server-guide]] [[alishahryar1-free-claude-code]] [[ggml-org-ggml]] [[patchy631-ai-engineering-hub]]
 
 **所属领域**: [[education]]
 

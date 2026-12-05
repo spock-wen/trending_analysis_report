@@ -36,7 +36,7 @@ A refined collection of Hypervelocity Engineering components (instructions, prom
 
 ## 相关项目
 
-[[tauricresearch-tradingagents]] [[chromedevtools-chrome-devtools-mcp]] [[zhaoxuya520-reverse-skill]] [[raphire-win11debloat]] [[obra-superpowers]]
+[[zhaoxuya520-reverse-skill]] [[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[niko1221-strata]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

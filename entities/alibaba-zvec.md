@@ -37,7 +37,7 @@ A lightweight, lightning-fast, in-process vector database
 
 ## 相关项目
 
-[[bitcoin-bitcoin]] [[likely7-veyra-nrvideo]] [[mjmirza-app-store-compliance]] [[appwrite-appwrite]] [[ggml-org-ggml]]
+[[niko1221-strata]] [[universidade-livre-ciencia-da-computacao]] [[arnasdon-wacrm]] [[bitcoin-bitcoin]] [[ggml-org-llama.cpp]]
 
 **所属领域**: [[data]]
 

@@ -35,5 +35,5 @@ language: "JavaScript"
 
 ## 相关项目
 
-[[sveltejs-svelte]] [[affaan-m-ecc]] [[jquery-jquery]]
+[[jquery-jquery]] [[sveltejs-svelte]] [[affaan-m-ecc]]
 

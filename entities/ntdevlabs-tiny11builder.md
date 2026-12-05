@@ -34,7 +34,7 @@ WinUI app for building smaller, customized Windows 11 images.
 
 ## 相关项目
 
-[[likely7-veyra-nrvideo]] [[jiafeimiao-k-cat-discimagestudio]] [[conardli-garden-skills]] [[nvidia-skillevaluator]] [[sonarr-sonarr]]
+[[sonarr-sonarr]] [[arnasdon-wacrm]] [[unslothai-unsloth]] [[nvidia-skillevaluator]] [[likely7-veyra-nrvideo]]
 
 **所属领域**: [[image-gen]]
 

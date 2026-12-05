@@ -38,7 +38,7 @@ Learn it. Build it. Ship it for others.
 
 ## 相关项目
 
-[[tauricresearch-tradingagents]] [[patchy631-ai-engineering-hub]] [[chromedevtools-chrome-devtools-mcp]] [[andrewyng-openworker]] [[ggml-org-ggml]]
+[[michaelcade-90daysofdevops]] [[figma-mcp-server-guide]] [[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[ggml-org-ggml]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

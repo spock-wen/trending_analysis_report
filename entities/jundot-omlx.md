@@ -1,20 +1,20 @@
 ---
 title: "jundot/omlx"
 created: 2026-05-11
-updated: 2026-08-20
-last_active: 2026-08-20
+updated: 2026-12-06
+last_active: 2026-12-06
 type: tool
-tags: [python, ai-agent, rising]
-sources: [raw/trending/2026-08-20.json]
+tags: [python, ai-agent]
+sources: [raw/trending/2026-12-06.json]
 confidence: high
-trending_count_daily: 4
+trending_count_daily: 5
 trending_count_weekly: 1
 trending_count_monthly: 0
-consecutive_days: 3
+consecutive_days: 1
 first_trending: 2026-05-11
-last_trending: 2026-08-20
-peak_rank: 4
-total_stars: 19818
+last_trending: 2026-12-06
+peak_rank: 2
+total_stars: 24459
 language: "Python"
 ---
 
@@ -23,13 +23,14 @@ language: "Python"
 LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar
 
 - 语言: Python
-- 上榜次数: 4 次
-- 连续上榜: 3 天
-- 最高排名: #4
+- 上榜次数: 5 次
+- 连续上榜: 1 天
+- 最高排名: #2
 - 链接: [jundot/omlx](https://github.com/jundot/omlx)
 
 ## 上榜历史
 
+  - 2026-12-06: #2, +75⭐
   - 2026-08-20: #8, +467⭐
   - 2026-08-19: #10, +366⭐
   - 2026-08-18: #8, +96⭐
@@ -37,7 +38,7 @@ LLM inference server with continuous batching & SSD caching for Apple Silicon �
 
 ## 相关项目
 
-[[tauricresearch-tradingagents]] [[chromedevtools-chrome-devtools-mcp]] [[andrewyng-openworker]] [[jingyaogong-minimind]] [[mattpocock-skills]]
+[[figma-mcp-server-guide]] [[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[unslothai-unsloth]] [[mattpocock-skills]]
 
 **所属领域**: [[ai-agent]]
 

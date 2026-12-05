@@ -34,7 +34,7 @@ language: "HTML"
 
 ## 相关项目
 
-[[likely7-veyra-nrvideo]] [[chromedevtools-chrome-devtools-mcp]] [[averygan-reclip]] [[firecrawl-firecrawl]] [[alchaincyf-huashu-design]]
+[[cathrynlavery-diagram-design]] [[alishahryar1-free-claude-code]] [[alchaincyf-huashu-design]] [[averygan-reclip]] [[chromedevtools-chrome-devtools-mcp]]
 
 **所属领域**: [[web]] [[image-gen]]
 

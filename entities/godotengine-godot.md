@@ -34,5 +34,5 @@ Godot Engine – Multi-platform 2D and 3D game engine
 
 ## 相关项目
 
-[[bitcoin-bitcoin]] [[openvinotoolkit-openvino]] [[ggml-org-ggml]] [[likely7-veyra-nrvideo]]
+[[bitcoin-bitcoin]] [[ggml-org-llama.cpp]] [[openvinotoolkit-openvino]] [[niko1221-strata]]
 

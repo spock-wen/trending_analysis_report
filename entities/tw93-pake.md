@@ -35,7 +35,7 @@ language: "Rust"
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[firecrawl-firecrawl]] [[vercel-labs-agent-browser]] [[astral-sh-uv]] [[obra-superpowers]]
+[[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[hkuds-cli-anything]] [[niko1221-strata]] [[obra-superpowers]]
 
 **所属领域**: [[web]] [[cli]]
 

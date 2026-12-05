@@ -38,7 +38,7 @@ language: "Python"
 
 ## 相关项目
 
-[[tauricresearch-tradingagents]] [[mjmirza-app-store-compliance]] [[universidade-livre-ciencia-da-computacao]] [[andrewyng-openworker]] [[appwrite-appwrite]]
+[[google-research-paper-orchestra]] [[figma-mcp-server-guide]] [[alishahryar1-free-claude-code]] [[universidade-livre-ciencia-da-computacao]] [[mvanhorn-last30days-skill]]
 
 **所属领域**: [[data]] [[science]]
 

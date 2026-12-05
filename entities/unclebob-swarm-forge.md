@@ -34,7 +34,7 @@ A simple tool for coordinating several AI agents.
 
 ## 相关项目
 
-[[tauricresearch-tradingagents]] [[chromedevtools-chrome-devtools-mcp]] [[mattpocock-skills]] [[ravindu644-droidspaces-oss]] [[penpot-penpot]]
+[[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[mattpocock-skills]] [[voltagent-awesome-design-md]] [[penpot-penpot]]
 
 **所属领域**: [[ai-agent]]
 

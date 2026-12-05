@@ -38,7 +38,7 @@ Fastest and only macOS Dictation app with on-device STT and custom trained AI en
 
 ## 相关项目
 
-[[tauricresearch-tradingagents]] [[xtool-org-xtool]] [[hkuds-cli-anything]] [[abue-ammar-tinycast]] [[chromedevtools-chrome-devtools-mcp]]
+[[xtool-org-xtool]] [[abue-ammar-tinycast]] [[microsoft-vibevoice]] [[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]]
 
 **所属领域**: [[ai-agent]] [[web]] [[audio]]
 

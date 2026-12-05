@@ -38,7 +38,7 @@ Consider it done. The open-source AI agent that works out of the box · 想到�
 
 ## 相关项目
 
-[[tauricresearch-tradingagents]] [[thesysdev-openui]] [[cursor-plugins]] [[chromedevtools-chrome-devtools-mcp]] [[mattpocock-skills]]
+[[cursor-plugins]] [[thesysdev-openui]] [[chromedevtools-chrome-devtools-mcp]] [[alishahryar1-free-claude-code]] [[mattpocock-skills]]
 
 **所属领域**: [[ai-agent]]
 

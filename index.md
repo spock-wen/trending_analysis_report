@@ -1,7 +1,7 @@
 # GitHub Trending Wiki Index
 
 > 内容目录。所有 wiki 页面按类型分组，每条一行：wikilink + 摘要。
-> 最后更新：2026-12-05 | 总页面：929
+> 最后更新：2026-12-06 | 总页面：932
 
 ## Entities
 
@@ -62,7 +62,7 @@
 - [[andreknieriem-headunit-revived|headunit-revived]] — Headunit App for displaying Android Auto
 - [[andrewrabert-jellium-desktop|jellium-desktop]] — An unofficial desktop client for Jellyfin
 - [[andrewyng-aisuite|aisuite]] — Simple, unified interface to multiple Generative AI provider...
-- [[andrewyng-openworker|openworker]] — No description 🆕
+- [[andrewyng-openworker|openworker]] — No description
 - [[android-skills|skills]] — No description 🔥
 - [[androoagi-starnet|starnet]] — A living pixel-art station where real AI agents do real work...
 - [[andyyyy64-whichllm|whichllm]] — Find the local LLM that actually runs and performs best on y... 🆕
@@ -99,6 +99,7 @@
 - [[argoproj-argo-cd|argo-cd]] — Declarative Continuous Deployment for Kubernetes
 - [[arindam200-awesome-ai-apps|awesome-ai-apps]] — A collection of projects showcasing RAG, agents, workflows, ...
 - [[armory3d-armorpaint|armorpaint]] — Graphics Creation Tools 🔥
+- [[arnasdon-wacrm|wacrm]] — Self-hostable CRM template for WhatsApp — shared inbox, cont... 🆕
 - [[arthurbrussee-brush|brush]] — 3D Reconstruction for all
 - [[asciimoo-hister|hister]] — Your own search engine 🆕
 - [[ashhart-tensorfold|TensorFold]] — LLM Inference Engine for Metal, CUDA and Vulkan.
@@ -164,7 +165,7 @@
 - [[chopratejas-headroom|headroom]] — Compress tool outputs, logs, files, and RAG chunks before th... 🔥
 - [[chriskohlhoff-asio|asio]] — Asio C++ Library 🆕
 - [[chrislgarry-apollo-11|Apollo-11]] — Original Apollo 11 Guidance Computer (AGC) source code for t...
-- [[chromedevtools-chrome-devtools-mcp|chrome-devtools-mcp]] — Chrome DevTools for coding agents
+- [[chromedevtools-chrome-devtools-mcp|chrome-devtools-mcp]] — Chrome DevTools for coding agents 🆕
 - [[chthollyphile-folia-major|folia-major]] — 专注于绚丽的歌词动画效果的本地音乐/navidrome/第三方网易云播放器
 - [[cilium-cilium|cilium]] — eBPF-based Networking, Security, and Observability
 - [[citrolabs-ego-lite|ego-lite]] — The fastest browser for AI agents to run browser automation,... 🆕
@@ -276,6 +277,7 @@
 - [[fareedkhan-dev-train-llm-from-scratch|train-llm-from-scratch]] — A straightforward method for training your LLM, from downloa...
 - [[fastapi-fastapi|fastapi]] — FastAPI framework, high performance, easy to learn, fast to ...
 - [[fastfetch-cli-fastfetch|fastfetch]] — A maintained, feature-rich and performance oriented, neofetc... 🆕
+- [[figma-mcp-server-guide|mcp-server-guide]] — A guide on how to use the Figma MCP server 🆕
 - [[fincept-corporation-finceptterminal|FinceptTerminal]] — FinceptTerminal is a modern finance application offering adv...
 - [[firebase-firebase-ios-sdk|firebase-ios-sdk]] — Firebase SDK for Apple App Development 🆕
 - [[firecrawl-firecrawl|firecrawl]] — Firecrawl is the knowledge infrastructure to make your agent... 🔥
@@ -429,7 +431,7 @@
 - [[jquery-jquery|jquery]] — jQuery JavaScript Library
 - [[juliusbrussee-caveman|caveman]] — 🪨 why use many token when few token do trick. Viral skill + ...
 - [[julyx10-lap|lap]] — An offline-first photo manager for large local libraries
-- [[jundot-omlx|omlx]] — LLM inference server with continuous batching & SSD caching ... 🔥
+- [[jundot-omlx|omlx]] — LLM inference server with continuous batching & SSD caching ...
 - [[justvugg-colibri|colibri]] — A hierarchical inference engine for frontier MoE models: hot... 🆕
 - [[jwasham-coding-interview-university|coding-interview-university]] — A complete computer science study plan to become a software ...
 - [[k-dense-ai-claude-scientific-skills|claude-scientific-skills]] — A set of ready to use Agent Skills for research, science, en... 🆕
@@ -511,7 +513,7 @@
 - [[martin-olivier-airgorah|airgorah]] — A WiFi security auditing software
 - [[masterking32-masterdnsvpn|MasterDnsVPN]] — Advanced DNS tunneling VPN for censorship bypass, optimized ... 🔥
 - [[mattermost-mattermost|mattermost]] — Mattermost is an open source platform for secure collaborati... 🆕
-- [[mattpocock-skills|skills]] — Skills for Real Engineers. Straight from my .agents director...
+- [[mattpocock-skills|skills]] — Skills for Real Engineers. Straight from my .agents director... 🆕
 - [[mauriceboe-trek|TREK]] — A self-hosted travel/trip planner with real-time collaborati... 🆕
 - [[max-sixty-worktrunk|worktrunk]] — Worktrunk is a CLI for Git worktree management, designed for... 🔥
 - [[maziyarpanahi-openmed|openmed]] — open-source healthcare ai 🔥
@@ -585,6 +587,7 @@
 - [[nginx-nginx|nginx]] — The official NGINX Open Source repository. 🔥
 - [[nicobailon-pi-subagents|pi-subagents]] — Pi extension for async subagent delegation with truncation, ...
 - [[nightly-labs-openbot|openbot]] — A local-first desktop workspace for persistent AI teammates.... 🔥
+- [[niko1221-strata|Strata]] — Big AI models on any consumer hardware: one-click install fo... 🆕
 - [[nirdiamant-agents-towards-production|agents-towards-production]] — End-to-end, code-first tutorials for building production-gra...
 - [[nodejs-node|node]] — Node.js JavaScript runtime ✨🐢🚀✨
 - [[nomadamas-k-skill|k-skill]] — 한국인을 위한 스킬 모음집 - 에이전트를 한국인으로 🆕
@@ -701,7 +704,7 @@
 - [[ranxianglei-billion-context|billion-context]] — A context-compression plugin for month-long single sessions ...
 - [[raphire-win11debloat|Win11Debloat]] — A simple, lightweight PowerShell script that allows you to r... 🆕
 - [[rasbt-llms-from-scratch|LLMs-from-scratch]] — Implement a ChatGPT-like LLM in PyTorch from scratch, step b... 🔥
-- [[ravindu644-droidspaces-oss|Droidspaces-OSS]] — A lightweight, LXC-like container runtime for Android and Li... 🆕
+- [[ravindu644-droidspaces-oss|Droidspaces-OSS]] — A lightweight, LXC-like container runtime for Android and Li...
 - [[react-react|react]] — The library for web and native user interfaces.
 - [[reconurge-flowsint|flowsint]] — A modern platform for visual, flexible, and extensible graph...
 - [[refactoringhq-tolaria|tolaria]] — Desktop app to manage markdown knowledge bases
@@ -845,8 +848,8 @@
 - [[unclecheng-li-vulnclaw|VulnClaw]] — 基于 AI Agent + MCP 工具链 + 渗透 Skill 编排， 配合大语言模型， 自然语言输入 → 自动完成「...
 - [[unclecode-crawl4ai|crawl4ai]] — 🚀🤖 Crawl4AI: Open-source LLM Friendly Web Crawler & Scraper....
 - [[universal-debloater-alliance-universal-android-debloater-next-generation|universal-android-debloater-next-generation]] — Cross-platform GUI written in Rust using ADB to debloat non-... 🔥
-- [[universidade-livre-ciencia-da-computacao|ciencia-da-computacao]] — 🎓 Um caminho para a educação autodidata em Ciência da Comput... 🆕
-- [[unslothai-unsloth|unsloth]] — Local UI to run and train LLMs and diffusion models, includi... 🔥
+- [[universidade-livre-ciencia-da-computacao|ciencia-da-computacao]] — 🎓 Um caminho para a educação autodidata em Ciência da Comput...
+- [[unslothai-unsloth|unsloth]] — Local UI to run and train LLMs and diffusion models. Support...
 - [[usagi-org-ai-goofish-monitor|ai-goofish-monitor]] — 基于 Playwright 和AI实现的闲鱼多任务实时/定时监控与智能分析系统，配备了功能完善的后台管理UI。帮助用户从...
 - [[usekaneo-kaneo|kaneo]] — 🎯 All you need. Nothing you don't. Open source project manag... 🔥
 - [[usestrix-strix|strix]] — Open-source AI penetration testing tool to find and fix your...

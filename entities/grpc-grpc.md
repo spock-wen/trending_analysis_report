@@ -34,5 +34,5 @@ C++ based gRPC (C++, Python, Ruby, Objective-C, PHP, C#)
 
 ## 相关项目
 
-[[bitcoin-bitcoin]] [[openvinotoolkit-openvino]] [[ggml-org-ggml]] [[likely7-veyra-nrvideo]]
+[[bitcoin-bitcoin]] [[ggml-org-llama.cpp]] [[openvinotoolkit-openvino]] [[niko1221-strata]]
 

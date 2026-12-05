@@ -38,7 +38,7 @@ A spy satellite simulator in your browser, except the data is real. Live open so
 
 ## 相关项目
 
-[[mjmirza-app-store-compliance]] [[chromedevtools-chrome-devtools-mcp]] [[firecrawl-firecrawl]] [[universidade-livre-ciencia-da-computacao]] [[appwrite-appwrite]]
+[[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[hkuds-cli-anything]] [[universidade-livre-ciencia-da-computacao]] [[jquery-jquery]]
 
 **所属领域**: [[web]] [[data]]
 

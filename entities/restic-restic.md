@@ -34,5 +34,5 @@ Fast, secure, efficient backup program
 
 ## 相关项目
 
-[[getarcaneapp-arcane]] [[tencent-loopforge]] [[alibaba-open-code-review]] [[juliusbrussee-caveman]]
+[[tencent-loopforge]] [[getarcaneapp-arcane]] [[juliusbrussee-caveman]] [[alibaba-open-code-review]]
 

@@ -34,7 +34,7 @@ real time face swap and one-click video deepfake with only a single image
 
 ## 相关项目
 
-[[likely7-veyra-nrvideo]] [[andrewyng-openworker]] [[jingyaogong-minimind]] [[conardli-garden-skills]] [[nvidia-skillevaluator]]
+[[figma-mcp-server-guide]] [[alishahryar1-free-claude-code]] [[niko1221-strata]] [[obra-superpowers]] [[arnasdon-wacrm]]
 
 **所属领域**: [[cli]] [[image-gen]]
 

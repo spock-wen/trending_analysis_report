@@ -38,7 +38,7 @@ Agent skill for beautiful, verifiable architecture, workflow, sequence, data-flo
 
 ## 相关项目
 
-[[tauricresearch-tradingagents]] [[mjmirza-app-store-compliance]] [[chromedevtools-chrome-devtools-mcp]] [[firecrawl-firecrawl]] [[universidade-livre-ciencia-da-computacao]]
+[[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[hkuds-cli-anything]] [[universidade-livre-ciencia-da-computacao]] [[jquery-jquery]]
 
 **所属领域**: [[ai-agent]] [[web]] [[data]]
 

@@ -38,5 +38,5 @@ Python tool for converting files and office documents to Markdown.
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[jingyaogong-minimind]] [[andrewyng-openworker]] [[mvanhorn-last30days-skill]]
+[[figma-mcp-server-guide]] [[jundot-omlx]] [[unslothai-unsloth]] [[alishahryar1-free-claude-code]]
 

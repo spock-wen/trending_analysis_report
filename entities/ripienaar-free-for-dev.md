@@ -38,7 +38,7 @@ A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devo
 
 ## 相关项目
 
-[[elementalsouls-claude-bughunter]] [[chromedevtools-chrome-devtools-mcp]] [[averygan-reclip]] [[firecrawl-firecrawl]] [[alchaincyf-huashu-design]]
+[[cathrynlavery-diagram-design]] [[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[averygan-reclip]] [[alchaincyf-huashu-design]]
 
 **所属领域**: [[web]] [[devops]]
 

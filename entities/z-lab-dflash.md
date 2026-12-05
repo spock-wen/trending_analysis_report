@@ -36,7 +36,7 @@ DFlash: Block Diffusion for Flash Speculative Decoding
 
 ## 相关项目
 
-[[likely7-veyra-nrvideo]] [[andrewyng-openworker]] [[jingyaogong-minimind]] [[conardli-garden-skills]] [[nvidia-skillevaluator]]
+[[figma-mcp-server-guide]] [[alishahryar1-free-claude-code]] [[arnasdon-wacrm]] [[unslothai-unsloth]] [[nvidia-skillevaluator]]
 
 **所属领域**: [[image-gen]]
 

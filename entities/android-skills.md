@@ -36,7 +36,7 @@ No description
 
 ## 相关项目
 
-[[mahlernim-google-timeline-visualizer]] [[tauricresearch-tradingagents]] [[chromedevtools-chrome-devtools-mcp]] [[bannedbook-fanqiang]] [[mattpocock-skills]]
+[[mahlernim-google-timeline-visualizer]] [[alishahryar1-free-claude-code]] [[ravindu644-droidspaces-oss]] [[chromedevtools-chrome-devtools-mcp]] [[mattpocock-skills]]
 
 **所属领域**: [[ai-agent]]
 

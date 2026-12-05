@@ -38,5 +38,5 @@ Automation foundation model for tiny devices: 2-bit, 8-29 MB, tool calls, struct
 
 ## 相关项目
 
-[[hkuds-cli-anything]] [[jingyaogong-minimind]] [[andrewyng-openworker]] [[mvanhorn-last30days-skill]]
+[[figma-mcp-server-guide]] [[jundot-omlx]] [[unslothai-unsloth]] [[alishahryar1-free-claude-code]]
 

@@ -35,7 +35,7 @@ A maintained, feature-rich and performance oriented, neofetch like system inform
 
 ## 相关项目
 
-[[tauricresearch-tradingagents]] [[hkuds-cli-anything]] [[chromedevtools-chrome-devtools-mcp]] [[lz4-lz4]] [[mpv-player-mpv]]
+[[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[niko1221-strata]] [[obra-superpowers]] [[openssl-openssl]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

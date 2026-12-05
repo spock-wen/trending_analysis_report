@@ -34,7 +34,7 @@ Ruby on Rails
 
 ## 相关项目
 
-[[tauricresearch-tradingagents]] [[chromedevtools-chrome-devtools-mcp]] [[chatwoot-chatwoot]] [[docusealco-docuseal]] [[mattpocock-skills]]
+[[we-promise-sure]] [[alishahryar1-free-claude-code]] [[docusealco-docuseal]] [[chatwoot-chatwoot]] [[chromedevtools-chrome-devtools-mcp]]
 
 **所属领域**: [[ai-agent]]
 

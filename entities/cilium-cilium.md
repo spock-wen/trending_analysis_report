@@ -34,7 +34,7 @@ eBPF-based Networking, Security, and Observability
 
 ## 相关项目
 
-[[elementalsouls-claude-bughunter]] [[mjmirza-app-store-compliance]] [[firecrawl-firecrawl]] [[juliusbrussee-caveman]] [[tencent-loopforge]]
+[[alibaba-open-code-review]] [[elementalsouls-claude-bughunter]] [[martin-olivier-airgorah]] [[affaan-m-ecc]] [[mjmirza-app-store-compliance]]
 
 **所属领域**: [[devops]] [[security]]
 

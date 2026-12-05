@@ -34,7 +34,7 @@ A contact solver for physics-based simulations involving 👚 shells, 🪵 solid
 
 ## 相关项目
 
-[[andrewyng-openworker]] [[jingyaogong-minimind]] [[obra-superpowers]] [[mattpocock-skills]] [[mvanhorn-last30days-skill]]
+[[figma-mcp-server-guide]] [[alishahryar1-free-claude-code]] [[niko1221-strata]] [[obra-superpowers]] [[unslothai-unsloth]]
 
 **所属领域**: [[cli]]
 

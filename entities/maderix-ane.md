@@ -34,7 +34,7 @@ Training neural networks on Apple Neural Engine via reverse-engineered private A
 
 ## 相关项目
 
-[[tauricresearch-tradingagents]] [[chromedevtools-chrome-devtools-mcp]] [[pookjw-hermesenabler]] [[mattpocock-skills]] [[ravindu644-droidspaces-oss]]
+[[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[pookjw-hermesenabler]] [[mattpocock-skills]] [[voltagent-awesome-design-md]]
 
 **所属领域**: [[ai-agent]]
 

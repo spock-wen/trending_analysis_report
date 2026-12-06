@@ -37,7 +37,7 @@ No description
 
 ## 相关项目
 
-[[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[niko1221-strata]] [[bitcoin-bitcoin]] [[ggml-org-llama.cpp]]
+[[niko1221-strata]] [[chromedevtools-chrome-devtools-mcp]] [[unslothai-unsloth]] [[bitcoin-bitcoin]] [[jesdga95-basalt]]
 
 **所属领域**: [[ai-agent]]
 

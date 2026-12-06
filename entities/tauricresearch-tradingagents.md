@@ -38,7 +38,7 @@ TradingAgents: Towards Agentic Finance Research
 
 ## 相关项目
 
-[[cursor-plugins]] [[google-research-paper-orchestra]] [[thesysdev-openui]] [[chromedevtools-chrome-devtools-mcp]] [[alishahryar1-free-claude-code]]
+[[unslothai-unsloth]] [[chromedevtools-chrome-devtools-mcp]] [[mvanhorn-last30days-skill]] [[affaan-m-ecc]] [[google-research-paper-orchestra]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

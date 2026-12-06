@@ -38,7 +38,7 @@ Write HTML. Render video. Built for agents.
 
 ## 相关项目
 
-[[cursor-plugins]] [[thesysdev-openui]] [[chromedevtools-chrome-devtools-mcp]] [[alishahryar1-free-claude-code]] [[hkuds-cli-anything]]
+[[alishahryar1-free-claude-code]] [[hkuds-cli-anything]] [[firecrawl-firecrawl]] [[unslothai-unsloth]] [[chromedevtools-chrome-devtools-mcp]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

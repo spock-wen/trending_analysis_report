@@ -34,7 +34,7 @@ A WiFi security auditing software
 
 ## 相关项目
 
-[[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[affaan-m-ecc]] [[block-buzz]] [[toeverything-affine]]
+[[infisical-infisical]] [[chromedevtools-chrome-devtools-mcp]] [[unslothai-unsloth]] [[affaan-m-ecc]] [[toeverything-affine]]
 
 **所属领域**: [[ai-agent]] [[security]]
 

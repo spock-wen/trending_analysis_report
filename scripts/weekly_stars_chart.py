@@ -27,12 +27,15 @@ def cat(name):
                  'Leonxlnx/taste-skill','multica-ai/andrej-karpathy-skills',
                  'addyosmani/agent-skills','Donchitos/Claude-Code-Game-Studios',
                  'vercel-labs/agent-browser','google/elephant-goldfish-model',
-                 'anthropics/claude-quickstarts','obsidianmd/obsidian-skills'}
+                 'anthropics/claude-quickstarts','obsidianmd/obsidian-skills',
+                 'cathrynlavery/diagram-design','VoltAgent/awesome-design-md',
+                 'mjmirza/app-store-compliance','cursor/plugins'}
     if name in toolchain:
         return 'Agent 工具链'
     app = {'ag-ui-protocol/ag-ui','meta/astryx','dream-num/univer','n8n-io/nod',
            'milind-soni/OpenMausBot','shiyu-coder/Kronos','TauricResearch/TradingAgents',
-           'AstrBotDevs/AstrBot','YuJunZhiXue/dsh-purge','ZhuLinsen/daily_stock_analysis'}
+           'AstrBotDevs/AstrBot','YuJunZhiXue/dsh-purge','ZhuLinsen/daily_stock_analysis',
+           'stablyai/orca','zhouxiaoka/autoclip','thesysdev/openui','yc-software/qm'}
     if name in app:
         return 'Agent 应用与协议'
     return '非 Agent 项目'

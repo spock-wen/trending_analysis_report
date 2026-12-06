@@ -37,7 +37,7 @@ Open-source AI sales OS — self-hosted CRM with native AI agents + WhatsApp (WA
 
 ## 相关项目
 
-[[cursor-plugins]] [[thesysdev-openui]] [[chromedevtools-chrome-devtools-mcp]] [[alishahryar1-free-claude-code]] [[elementalsouls-claude-bughunter]]
+[[obra-superpowers]] [[unslothai-unsloth]] [[chromedevtools-chrome-devtools-mcp]] [[php-php-src]] [[agricidaniel-claude-seo]]
 
 **所属领域**: [[ai-agent]] [[erp]]
 

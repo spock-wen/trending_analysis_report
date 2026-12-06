@@ -34,7 +34,7 @@ A bundler for javascript and friends. Packs many modules into a few bundled asse
 
 ## 相关项目
 
-[[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[hkuds-cli-anything]] [[jquery-jquery]] [[arnasdon-wacrm]]
+[[alishahryar1-free-claude-code]] [[hkuds-cli-anything]] [[firecrawl-firecrawl]] [[chromedevtools-chrome-devtools-mcp]] [[sveltejs-svelte]]
 
 **所属领域**: [[web]] [[image-gen]]
 

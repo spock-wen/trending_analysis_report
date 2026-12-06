@@ -35,7 +35,7 @@ language: "Python"
 
 ## 相关项目
 
-[[figma-mcp-server-guide]] [[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[arnasdon-wacrm]] [[unslothai-unsloth]]
+[[andrewyng-openworker]] [[chromedevtools-chrome-devtools-mcp]] [[unslothai-unsloth]] [[nvidia-skillevaluator]] [[likely7-veyra-nrvideo]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
 

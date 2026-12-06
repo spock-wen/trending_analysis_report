@@ -35,7 +35,7 @@ A maintained, feature-rich and performance oriented, neofetch like system inform
 
 ## 相关项目
 
-[[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[niko1221-strata]] [[obra-superpowers]] [[openssl-openssl]]
+[[alishahryar1-free-claude-code]] [[openssl-openssl]] [[niko1221-strata]] [[mpv-player-mpv]] [[chromedevtools-chrome-devtools-mcp]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

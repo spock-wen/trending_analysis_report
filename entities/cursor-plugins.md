@@ -38,5 +38,5 @@ Cursor plugin specification and official plugins
 
 ## 相关项目
 
-[[infisical-infisical]] [[thesysdev-openui]] [[chromedevtools-chrome-devtools-mcp]]
+[[thesysdev-openui]] [[arnasdon-wacrm]] [[infisical-infisical]] [[chromedevtools-chrome-devtools-mcp]]
 

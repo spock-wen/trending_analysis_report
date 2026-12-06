@@ -38,7 +38,7 @@ Graphs that teach > graphs that impress. Turn any code into an interactive knowl
 
 ## 相关项目
 
-[[cursor-plugins]] [[michaelcade-90daysofdevops]] [[thesysdev-openui]] [[chromedevtools-chrome-devtools-mcp]] [[alishahryar1-free-claude-code]]
+[[alishahryar1-free-claude-code]] [[niko1221-strata]] [[michaelcade-90daysofdevops]] [[patchy631-ai-engineering-hub]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[education]]
 

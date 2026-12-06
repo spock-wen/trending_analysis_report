@@ -35,5 +35,5 @@ A self-hosted travel/trip planner with real-time collaboration, interactive maps
 
 ## 相关项目
 
-[[cursor-plugins]] [[infisical-infisical]] [[thesysdev-openui]] [[chromedevtools-chrome-devtools-mcp]]
+[[thesysdev-openui]] [[arnasdon-wacrm]] [[infisical-infisical]] [[chromedevtools-chrome-devtools-mcp]]
 

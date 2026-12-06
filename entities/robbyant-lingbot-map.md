@@ -38,7 +38,7 @@ language: "Python"
 
 ## 相关项目
 
-[[google-research-paper-orchestra]] [[figma-mcp-server-guide]] [[alishahryar1-free-claude-code]] [[universidade-livre-ciencia-da-computacao]] [[mvanhorn-last30days-skill]]
+[[andrewyng-openworker]] [[unslothai-unsloth]] [[mvanhorn-last30days-skill]] [[nvidia-skillevaluator]] [[tauricresearch-tradingagents]]
 
 **所属领域**: [[data]] [[science]]
 

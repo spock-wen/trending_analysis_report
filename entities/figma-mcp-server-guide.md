@@ -34,7 +34,7 @@ A guide on how to use the Figma MCP server
 
 ## 相关项目
 
-[[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[unslothai-unsloth]] [[mattpocock-skills]] [[voltagent-awesome-design-md]]
+[[andrewyng-openworker]] [[chromedevtools-chrome-devtools-mcp]] [[unslothai-unsloth]] [[debpalash-voicestudio]] [[jundot-omlx]]
 
 **所属领域**: [[ai-agent]]
 

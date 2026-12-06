@@ -36,7 +36,7 @@ language: "Python"
 
 ## 相关项目
 
-[[google-research-paper-orchestra]] [[figma-mcp-server-guide]] [[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[mvanhorn-last30days-skill]]
+[[andrewyng-openworker]] [[chromedevtools-chrome-devtools-mcp]] [[unslothai-unsloth]] [[mvanhorn-last30days-skill]] [[tauricresearch-tradingagents]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

@@ -35,7 +35,7 @@ Create Reddit Videos with just✨ one command ✨
 
 ## 相关项目
 
-[[figma-mcp-server-guide]] [[alishahryar1-free-claude-code]] [[niko1221-strata]] [[obra-superpowers]] [[unslothai-unsloth]]
+[[alishahryar1-free-claude-code]] [[niko1221-strata]] [[andrewyng-openworker]] [[unslothai-unsloth]] [[obra-superpowers]]
 
 **所属领域**: [[cli]]
 

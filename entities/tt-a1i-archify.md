@@ -38,7 +38,7 @@ Agent skill for beautiful, verifiable architecture, workflow, sequence, data-flo
 
 ## 相关项目
 
-[[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[hkuds-cli-anything]] [[universidade-livre-ciencia-da-computacao]] [[jquery-jquery]]
+[[alishahryar1-free-claude-code]] [[hkuds-cli-anything]] [[firecrawl-firecrawl]] [[chromedevtools-chrome-devtools-mcp]] [[sveltejs-svelte]]
 
 **所属领域**: [[ai-agent]] [[web]] [[data]]
 

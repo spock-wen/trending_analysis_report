@@ -38,7 +38,7 @@ language: "Jupyter Notebook"
 
 ## 相关项目
 
-[[michaelcade-90daysofdevops]] [[xiaolai-the-craft-of-selfteaching]] [[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[ggml-org-ggml]]
+[[patchy631-ai-engineering-hub]] [[michaelcade-90daysofdevops]] [[ggml-org-ggml]] [[chromedevtools-chrome-devtools-mcp]] [[unslothai-unsloth]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

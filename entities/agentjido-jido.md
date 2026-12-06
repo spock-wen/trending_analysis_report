@@ -34,7 +34,7 @@ language: "Elixir"
 
 ## 相关项目
 
-[[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[teslamate-org-teslamate]] [[plausible-analytics]] [[mattpocock-skills]]
+[[teslamate-org-teslamate]] [[unslothai-unsloth]] [[chromedevtools-chrome-devtools-mcp]] [[plausible-analytics]] [[jundot-omlx]]
 
 **所属领域**: [[ai-agent]]
 

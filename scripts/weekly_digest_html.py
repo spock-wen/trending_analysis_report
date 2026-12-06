@@ -39,7 +39,7 @@ ZH_DESC = {
  'anomalyco/opencode': '开源编码 agent：终端里的 agentic 编程工具',
  'HKUDS/CLI-Anything': '港大数据智能实验室：让所有软件 Agent 原生',
  'vllm-project/vllm': '高吞吐、省显存的 LLM 推理与服务引擎',
- 'cathrynlavery/diagram-design': '编辑部风格图表设计：44 种图，自包含 HTML+SVG，拒绝 Mermaid 风',
+ 'cathrynlavery/diagram-design': '编辑部风格图表设计：54 种图，自包含 HTML+SVG，拒绝 Mermaid 风',
  'stablyai/orca': '并行 Agent 机群的 ADE：用自己的订阅跑任意编码 Agent',
  'heygen-com/hyperframes': '写 HTML、渲染成视频，为 Agent 设计的视频生产管线',
  'Comfy-Org/ComfyUI': '最强模块化扩散模型 GUI 与后端，节点图驱动本地推理',
@@ -49,7 +49,7 @@ ZH_DESC = {
  'pbakaus/impeccable': '编码 agent 的设计词汇表：润色引导、批判评审、交付前审计',
  'YuJunZhiXue/dsh-purge': 'DeepSeek Harness 破甲：让所有模型都能越狱，提示词按模型换',
  'affaan-m/ECC': 'agent harness 性能优化系统：技能、直觉、记忆、安全一体',
- 'obra/superpowers': 'agentic 技能框架与软件开发方法论，31 万星老项目',
+ 'obra/superpowers': 'agentic 技能框架与软件开发方法论，33 万星老项目',
  'TauricResearch/TradingAgents': '多智能体 LLM 金融交易框架',
  'Leonxlnx/taste-skill': '给编码 agent 品味的技能：艺术方向、参考图、浏览器自检',
  'AgriciDaniel/claude-seo': 'Claude Code 通用 SEO 技能包：26 个子技能 + 19 个子 agent',
@@ -90,6 +90,11 @@ ZH_DESC = {
  'backnotprop/plannotator': 'Agent 人审工作台：规划、批注、评审一键回传给 agent，人留在决策环里',
  'we-promise/sure': '人人可用的开源个人理财应用（Ruby）',
  'obsidianmd/obsidian-skills': 'Obsidian 官方出品：教 agent 用 Markdown、Bases、JSON Canvas 记笔记',
+ 'VoltAgent/awesome-design-md': '热门品牌设计系统的 DESIGN.md 文件集：丢进项目让编码 agent 照着出 UI',
+ 'zhouxiaoka/autoclip': '开源 OpusClip 替代：本地优先把长视频一键剪成短视频，出字幕封面文案，带 MCP server',
+ 'mjmirza/app-store-compliance': '上架合规 playbook：128 个应用商店拒审模式 + 117 个合规 deadline，附 agent skill',
+ 'p-e-w/heretic': '免训练修改模型行为：去审查、压口水话、降谄媚，abliteration 路线',
+ 'thesysdev/openui': '生成式 UI 开放标准：UI 由 AI 生成、人可交互修改',
 }
 total_stars = sum(WK.values())
 n_projects = len(rows)
@@ -154,25 +159,25 @@ C = {'blue': '#4C72B0', 'orange': '#E4572E', 'purple': '#8172B2', 'green': '#2E8
 
 # ⚠️ 每周手填：三段主线叙事（结论前置，正文压到 3-4 行）
 NARRATIVES = [
-    (C['orange'], '#FDEEE8', '#D14A24', '零换血：全员留榜，热度退潮四成',
-     '上周 13 项<b>全部留榜</b>（13/13），换血率 <b>0%</b>——26 周数据里头一回。但总周星 45,527★ → <b>27,295★</b>（-40.0%），近半年最低水位：名单没变，筹码少了四成。'),
-    (C['blue'], '#EAF0F9', '#3A62A8', '星数王座易主：查资料的 skill 登顶',
-     '<b>last30days-skill</b> 4,198★ → <b>5,043★</b>（+20.1%）拿下周星第一（官方 #6）。13 个留榜项目只有它和 stitch-skills（+6.4%）逆势上涨——都是给 agent 查资料的"入口型"技能。'),
-    (C['purple'], '#F1EEF8', '#6D5CA8', '两个新面孔，都在补 agent 的外围',
-     '<b>n8n-io/nod</b>（1,695★）给 agent 配一台电脑，<b>obsidianmd/obsidian-skills</b>（1,179★）官方下场教 agent 记笔记。俩新面孔本周一天都没上过日榜，纯靠周榜进场。'),
+    (C['orange'], '#FDEEE8', '#D14A24', '全勤班散场：换血率从 0% 直接干到 87%',
+     '上周 13 项<b>全员留榜</b>（26 周头一回），本周上周 15 项<b>出局 13 项</b>，换血率 <b>87%</b>。新面孔 6 个 + 回归 5 个一次性补位，连续上榜只剩 2 项——轮动不是匀速的，是以批次为单位的。'),
+    (C['blue'], '#EAF0F9', '#3A62A8', 'orca 一家扛起六成增量，反弹是单点的',
+     '总星 27,295★ → <b>52,132★</b>（+91.0%）。<b>orca</b> +14,537★ 创它历史最高单周（上次峰值 9,828★），占总增量 <b>58.5%</b>；扣掉它其余 12 项环比只剩 +37.7%——星数反弹九成，席位反而缩到 13。'),
+    (C['purple'], '#F1EEF8', '#6D5CA8', '官方榜首是个没有描述的仓库',
+     '<b>anthropics/formal-math</b>：Lean 语言、无描述、无 topics，周星 +864★ 按星数只排第 12，官方 Trending 却放在 <b>#1</b>。官方头名已连续三周不是星数王，且头名周星 3,396→1,487→<b>864★</b> 一路走低——星数预测官方榜序，连续三周行不通。'),
 ]
 # ⚠️ 每周手填：四张赛道卡
 KNIVES = [
-    (C['blue'], '减速', 'Agent 工具链', '9 项 19,728★<br>上周 8 项 27,963★，席位 +1（obsidian-skills 进场），星数 <b>-29.4%</b>，仍是最大赛道，跌得也最轻'),
-    (C['orange'], '减速', 'Agent 应用与协议', '4 项 6,005★<br>上周 3 项 14,999★，席位 +1（nod 进场），星数 <b>-60.0%</b>，univer 一项就少掉 6,077★，退潮最狠的赛道'),
-    (C['green'], '减速', '非 Agent 项目', '2 项 1,562★<br>上周 2 项 2,565★，席位持平，星数 <b>-39.1%</b>，sure 和 HermesEnabler 继续陪跑'),
-    (C['purple'], '换挡', '回归潮转连庄', '5 项 12,015★<br>上周断档 7~22 周回归的 5 项全部留榜进入第 2 周，星数环比 <b>-41.9%</b>，回春还是回锅，下周见分晓'),
+    (C['blue'], '加速', 'Agent 工具链', '7 项 27,454★<br>上周 9 项 19,728★，席位 <b>-2</b>，星数 <b>+39.2%</b> 站上止跌线；设计规范类贡献 9,441★，7 项里 5 项过 2,900★，是唯一像「面」的上涨'),
+    (C['orange'], '换挡', 'Agent 应用与协议', '4 项 21,656★<br>上周 4 项 6,005★，席位持平，星数 <b>+260.6%</b>——但增量基本被 orca（14,537★）一家包揽，其余成员量级平平，「应用层起来了」还立不住'),
+    (C['green'], '加速', '非 Agent 项目', '2 项 3,022★<br>上周 2 项 1,562★，席位持平，星数 <b>+93.5%</b>：heretic（去审查改模型）断档 13 周回归 + Anthropic 官方 formal-math 首秀，模型行为层第三次浮面'),
+    (C['purple'], '换挡', '回归军团接过盘子', '5 项 29,161★<br>断档 4~13 周的 5 项回归，合计占全盘 <b>56%</b>；上周那批「连庄回归者」5 项本周全军出局——上周的判决落地：<b>回锅，不是回春</b>'),
 ]
 # ⚠️ 每周手填：三条观测
 WATCH = [
-    ('plannotator 悬案顺延一周', '官方 #1 周星缩到 1,487★（26 周最低的头名周星），上周阈值（<1,000★ 确认脉冲）未触发。下周 <b>&lt;1,000★</b> → 脉冲确认、#1 进入退场倒计时；<b>≥2,000★</b> → 企稳信号'),
-    ('全勤榜能撑多久？', '零换血没有历史先例。下周新面孔 <b>≥3 个</b> 或留榜 <b>&lt;10 项</b> → 轮动重启；全员留榜且总星 <b>&lt;25,000★</b> → 存量期深化'),
-    ('工具链的止跌线', '9 项 19,728★，环比 -29.4%。下周 <b>≥19,728★</b> → 止跌回升；<b>&lt;15,000★</b> → 总星六连降几成定局'),
+    ('orca 的阶梯能否续上', '历史周星 2,554→7,327→9,828→<b>14,537★</b>，阶梯式抬升。下周 <b>≥8,000★</b> → 第三级站稳、编排层需求确认；<b>&lt;5,000★</b> → 14,537★ 定性为单周脉冲，总盘随之下落'),
+    ('设计规范类赛道化判决', 'awesome-design-md + diagram-design + openui 本周合计 11,552★。下周席位 <b>≥2</b> 且合计 <b>≥8,000★</b> → 「让 agent 出活好看」成为常驻主题；掉回 1 项 → 本周按偶发处理'),
+    ('高轮动期确认', '换血率 0% → 87%，一周一变。下周连续双雄任一出局且新面孔 <b>≥4 个</b> → 高轮动期确认；6 个新面孔留存 <b>≥3</b> → 新常驻席位形成，「留不住」的判断撤销'),
 ]
 
 def esc(s):

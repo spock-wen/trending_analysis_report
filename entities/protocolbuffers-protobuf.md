@@ -37,7 +37,7 @@ Protocol Buffers - Google's data interchange format
 
 ## 相关项目
 
-[[niko1221-strata]] [[universidade-livre-ciencia-da-computacao]] [[arnasdon-wacrm]] [[bitcoin-bitcoin]] [[ggml-org-llama.cpp]]
+[[niko1221-strata]] [[nvidia-skillevaluator]] [[bitcoin-bitcoin]] [[jesdga95-basalt]] [[ggml-org-llama.cpp]]
 
 **所属领域**: [[data]]
 

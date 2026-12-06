@@ -35,5 +35,5 @@ language: "Java"
 
 ## 相关项目
 
-[[nationalsecurityagency-ghidra]] [[yuliskov-smarttube]] [[floci-io-floci]] [[thealgorithms-java]]
+[[nationalsecurityagency-ghidra]] [[yuliskov-smarttube]] [[thealgorithms-java]] [[floci-io-floci]]
 

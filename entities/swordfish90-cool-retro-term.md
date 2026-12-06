@@ -34,7 +34,7 @@ A good looking terminal emulator which mimics the old cathode display...
 
 ## 相关项目
 
-[[obra-superpowers]] [[mattpocock-skills]] [[alishahryar1-free-claude-code]] [[niko1221-strata]]
+[[alishahryar1-free-claude-code]] [[niko1221-strata]] [[mattpocock-skills]] [[obra-superpowers]]
 
 **所属领域**: [[cli]]
 

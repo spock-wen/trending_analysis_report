@@ -35,7 +35,7 @@ An advanced guide which might benefit you a lot 🎉 . 韩先凯的人生进阶�
 
 ## 相关项目
 
-[[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[jquery-jquery]] [[deanchensj-jiangshan-map]] [[mattpocock-skills]]
+[[chromedevtools-chrome-devtools-mcp]] [[sveltejs-svelte]] [[affaan-m-ecc]] [[unslothai-unsloth]] [[deanchensj-jiangshan-map]]
 
 **所属领域**: [[ai-agent]]
 

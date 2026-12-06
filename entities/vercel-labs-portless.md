@@ -34,7 +34,7 @@ Replace port numbers with stable, named local URLs. For humans and agents.
 
 ## 相关项目
 
-[[cursor-plugins]] [[thesysdev-openui]] [[chromedevtools-chrome-devtools-mcp]] [[alishahryar1-free-claude-code]] [[arnasdon-wacrm]]
+[[unslothai-unsloth]] [[chromedevtools-chrome-devtools-mcp]] [[nvidia-skillevaluator]] [[likely7-veyra-nrvideo]] [[thesysdev-openui]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
 

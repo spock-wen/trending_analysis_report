@@ -38,7 +38,7 @@ language: "Python"
 
 ## 相关项目
 
-[[figma-mcp-server-guide]] [[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[niko1221-strata]] [[obra-superpowers]]
+[[alishahryar1-free-claude-code]] [[firecrawl-firecrawl]] [[niko1221-strata]] [[andrewyng-openworker]] [[chromedevtools-chrome-devtools-mcp]]
 
 **所属领域**: [[ai-agent]] [[web]] [[cli]]
 

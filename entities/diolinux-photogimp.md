@@ -35,7 +35,7 @@ A Patch for GIMP 3+ for Photoshop Users
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[hkuds-cli-anything]] [[alishahryar1-free-claude-code]] [[nutlope-hallmark]] [[elementalsouls-claude-bughunter]]
+[[alishahryar1-free-claude-code]] [[hkuds-cli-anything]] [[firecrawl-firecrawl]] [[obra-superpowers]] [[chromedevtools-chrome-devtools-mcp]]
 
 **所属领域**: [[web]] [[erp]]
 

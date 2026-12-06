@@ -37,7 +37,7 @@ Open-source framework for the research and development of foundation models.
 
 ## 相关项目
 
-[[google-research-paper-orchestra]] [[figma-mcp-server-guide]] [[alishahryar1-free-claude-code]] [[mvanhorn-last30days-skill]] [[unslothai-unsloth]]
+[[andrewyng-openworker]] [[unslothai-unsloth]] [[mvanhorn-last30days-skill]] [[affaan-m-ecc]] [[tauricresearch-tradingagents]]
 
 **所属领域**: [[science]]
 

@@ -36,7 +36,7 @@ Next-generation ORM for Node.js & TypeScript | PostgreSQL, MySQL, MariaDB, SQL S
 
 ## 相关项目
 
-[[cursor-plugins]] [[thesysdev-openui]] [[chromedevtools-chrome-devtools-mcp]] [[universidade-livre-ciencia-da-computacao]] [[arnasdon-wacrm]]
+[[chromedevtools-chrome-devtools-mcp]] [[unslothai-unsloth]] [[nvidia-skillevaluator]] [[likely7-veyra-nrvideo]] [[universidade-livre-ciencia-da-computacao]]
 
 **所属领域**: [[data]] [[image-gen]]
 

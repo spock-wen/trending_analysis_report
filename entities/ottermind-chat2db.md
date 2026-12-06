@@ -35,7 +35,7 @@ language: "Java"
 
 ## 相关项目
 
-[[yuliskov-smarttube]] [[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[niko1221-strata]] [[obra-superpowers]]
+[[alishahryar1-free-claude-code]] [[niko1221-strata]] [[floci-io-floci]] [[chromedevtools-chrome-devtools-mcp]] [[unslothai-unsloth]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]]
 

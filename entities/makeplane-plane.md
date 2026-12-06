@@ -38,7 +38,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[cursor-plugins]] [[thesysdev-openui]] [[chromedevtools-chrome-devtools-mcp]] [[alishahryar1-free-claude-code]] [[niko1221-strata]]
+[[alishahryar1-free-claude-code]] [[niko1221-strata]] [[obra-superpowers]] [[chromedevtools-chrome-devtools-mcp]] [[mattpocock-skills]]
 
 **所属领域**: [[cli]]
 

@@ -35,7 +35,7 @@ Introduction to Autonomous Robots
 
 ## 相关项目
 
-[[cs341-illinois-coursebook]] [[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[mattpocock-skills]] [[voltagent-awesome-design-md]]
+[[cs341-illinois-coursebook]] [[unslothai-unsloth]] [[chromedevtools-chrome-devtools-mcp]] [[jundot-omlx]] [[infisical-infisical]]
 
 **所属领域**: [[ai-agent]]
 

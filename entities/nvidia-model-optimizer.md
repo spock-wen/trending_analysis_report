@@ -36,7 +36,7 @@ A unified library of SOTA model optimization techniques like quantization, disti
 
 ## 相关项目
 
-[[michaelcade-90daysofdevops]] [[figma-mcp-server-guide]] [[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[tracer-cloud-opensre]]
+[[firecrawl-firecrawl]] [[michaelcade-90daysofdevops]] [[patchy631-ai-engineering-hub]] [[andrewyng-openworker]] [[chromedevtools-chrome-devtools-mcp]]
 
 **所属领域**: [[ai-agent]] [[devops]] [[education]]
 

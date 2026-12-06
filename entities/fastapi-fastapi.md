@@ -34,7 +34,7 @@ FastAPI framework, high performance, easy to learn, fast to code, ready for prod
 
 ## 相关项目
 
-[[michaelcade-90daysofdevops]] [[figma-mcp-server-guide]] [[alishahryar1-free-claude-code]] [[ggml-org-ggml]] [[patchy631-ai-engineering-hub]]
+[[michaelcade-90daysofdevops]] [[patchy631-ai-engineering-hub]] [[ggml-org-ggml]] [[andrewyng-openworker]] [[unslothai-unsloth]]
 
 **所属领域**: [[education]]
 

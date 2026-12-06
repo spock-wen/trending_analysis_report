@@ -35,7 +35,7 @@ Terraform enables you to safely and predictably create, change, and improve infr
 
 ## 相关项目
 
-[[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[alibaba-open-code-review]] [[elementalsouls-claude-bughunter]] [[firecrawl-firecrawl]]
+[[firecrawl-firecrawl]] [[alibaba-open-code-review]] [[chromedevtools-chrome-devtools-mcp]] [[unslothai-unsloth]] [[openvinotoolkit-openvino]]
 
 **所属领域**: [[ai-agent]] [[devops]]
 

@@ -34,7 +34,7 @@ A new type of shell
 
 ## 相关项目
 
-[[alishahryar1-free-claude-code]] [[niko1221-strata]] [[obra-superpowers]] [[block-buzz]] [[mattpocock-skills]]
+[[alishahryar1-free-claude-code]] [[niko1221-strata]] [[obra-superpowers]] [[martin-olivier-airgorah]] [[astral-sh-uv]]
 
 **所属领域**: [[cli]]
 

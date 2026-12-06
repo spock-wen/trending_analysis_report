@@ -35,7 +35,7 @@ Bring PS5 GTA6 to 120FPS with DLSS 5. An advanced Windows video player and captu
 
 ## 相关项目
 
-[[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[niko1221-strata]] [[arnasdon-wacrm]] [[bitcoin-bitcoin]]
+[[niko1221-strata]] [[chromedevtools-chrome-devtools-mcp]] [[unslothai-unsloth]] [[nvidia-skillevaluator]] [[bitcoin-bitcoin]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
 

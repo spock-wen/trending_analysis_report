@@ -38,7 +38,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[cursor-plugins]] [[michaelcade-90daysofdevops]] [[thesysdev-openui]] [[chromedevtools-chrome-devtools-mcp]] [[alishahryar1-free-claude-code]]
+[[firecrawl-firecrawl]] [[michaelcade-90daysofdevops]] [[patchy631-ai-engineering-hub]] [[ggml-org-ggml]] [[unslothai-unsloth]]
 
 **所属领域**: [[ai-agent]] [[devops]] [[education]]
 

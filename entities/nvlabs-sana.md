@@ -34,7 +34,7 @@ SANA: Efficient High-Resolution Image Synthesis with Linear Diffusion Transforme
 
 ## 相关项目
 
-[[figma-mcp-server-guide]] [[alishahryar1-free-claude-code]] [[arnasdon-wacrm]] [[unslothai-unsloth]] [[nvidia-skillevaluator]]
+[[andrewyng-openworker]] [[unslothai-unsloth]] [[nvidia-skillevaluator]] [[likely7-veyra-nrvideo]] [[debpalash-voicestudio]]
 
 **所属领域**: [[image-gen]]
 

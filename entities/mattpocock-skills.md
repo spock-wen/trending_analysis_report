@@ -38,7 +38,7 @@ Skills for Real Engineers. Straight from my .agents directory.
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[alishahryar1-free-claude-code]] [[niko1221-strata]] [[obra-superpowers]] [[voltagent-awesome-design-md]]
+[[alishahryar1-free-claude-code]] [[niko1221-strata]] [[nvm-sh-nvm]] [[obra-superpowers]] [[unslothai-unsloth]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

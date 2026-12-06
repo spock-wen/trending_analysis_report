@@ -34,7 +34,7 @@ language: "Zig"
 
 ## 相关项目
 
-[[alishahryar1-free-claude-code]] [[niko1221-strata]] [[ashhart-tensorfold]] [[obra-superpowers]] [[mattpocock-skills]]
+[[alishahryar1-free-claude-code]] [[niko1221-strata]] [[obra-superpowers]] [[lightpanda-io-browser]] [[mattpocock-skills]]
 
 **所属领域**: [[cli]]
 

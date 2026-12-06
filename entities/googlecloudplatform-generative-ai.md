@@ -36,7 +36,7 @@ Sample code and notebooks for Generative AI on Google Cloud, with Gemini on Vert
 
 ## 相关项目
 
-[[xiaolai-the-craft-of-selfteaching]] [[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[patchy631-ai-engineering-hub]] [[higgsfield-ai-higgsfield]]
+[[patchy631-ai-engineering-hub]] [[chromedevtools-chrome-devtools-mcp]] [[unslothai-unsloth]] [[higgsfield-ai-higgsfield]] [[lyogavin-airllm]]
 
 **所属领域**: [[ai-agent]]
 

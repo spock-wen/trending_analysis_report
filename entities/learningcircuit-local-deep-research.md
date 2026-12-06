@@ -34,7 +34,7 @@ language: "Python"
 
 ## 相关项目
 
-[[michaelcade-90daysofdevops]] [[google-research-paper-orchestra]] [[figma-mcp-server-guide]] [[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]]
+[[michaelcade-90daysofdevops]] [[patchy631-ai-engineering-hub]] [[andrewyng-openworker]] [[chromedevtools-chrome-devtools-mcp]] [[unslothai-unsloth]]
 
 **所属领域**: [[ai-agent]] [[security]] [[education]] [[science]]
 

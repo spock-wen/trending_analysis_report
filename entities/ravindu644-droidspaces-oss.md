@@ -34,7 +34,7 @@ A lightweight, LXC-like container runtime for Android and Linux. Run full Linux 
 
 ## 相关项目
 
-[[android-skills]] [[mahlernim-google-timeline-visualizer]] [[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[mattpocock-skills]]
+[[unslothai-unsloth]] [[chromedevtools-chrome-devtools-mcp]] [[mahlernim-google-timeline-visualizer]] [[bannedbook-fanqiang]] [[android-skills]]
 
 **所属领域**: [[ai-agent]]
 

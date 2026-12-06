@@ -38,7 +38,7 @@ The open-source app everyone uses to manage agents at work
 
 ## 相关项目
 
-[[cursor-plugins]] [[google-research-paper-orchestra]] [[thesysdev-openui]] [[chromedevtools-chrome-devtools-mcp]] [[alishahryar1-free-claude-code]]
+[[alishahryar1-free-claude-code]] [[niko1221-strata]] [[obra-superpowers]] [[unslothai-unsloth]] [[chromedevtools-chrome-devtools-mcp]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[science]]
 

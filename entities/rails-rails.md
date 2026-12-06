@@ -34,7 +34,7 @@ Ruby on Rails
 
 ## 相关项目
 
-[[we-promise-sure]] [[alishahryar1-free-claude-code]] [[docusealco-docuseal]] [[chatwoot-chatwoot]] [[chromedevtools-chrome-devtools-mcp]]
+[[unslothai-unsloth]] [[chatwoot-chatwoot]] [[chromedevtools-chrome-devtools-mcp]] [[we-promise-sure]] [[docusealco-docuseal]]
 
 **所属领域**: [[ai-agent]]
 

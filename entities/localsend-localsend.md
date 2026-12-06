@@ -35,7 +35,7 @@ An open-source cross-platform alternative to AirDrop
 
 ## 相关项目
 
-[[alishahryar1-free-claude-code]] [[flutter-skills]] [[chromedevtools-chrome-devtools-mcp]] [[chen08209-flclash]] [[flutter-flutter]]
+[[infisical-infisical]] [[unslothai-unsloth]] [[chromedevtools-chrome-devtools-mcp]] [[flutter-skills]] [[jundot-omlx]]
 
 **所属领域**: [[ai-agent]]
 

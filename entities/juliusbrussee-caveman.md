@@ -38,7 +38,7 @@ language: "Go"
 
 ## 相关项目
 
-[[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[alibaba-open-code-review]] [[mattpocock-skills]] [[voltagent-awesome-design-md]]
+[[alibaba-open-code-review]] [[unslothai-unsloth]] [[chromedevtools-chrome-devtools-mcp]] [[getarcaneapp-arcane]] [[tencent-loopforge]]
 
 **所属领域**: [[ai-agent]]
 

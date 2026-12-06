@@ -36,7 +36,7 @@ A collection of projects designed to help developers quickly get started with bu
 
 ## 相关项目
 
-[[figma-mcp-server-guide]] [[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[tracer-cloud-opensre]] [[elementalsouls-claude-bughunter]]
+[[firecrawl-firecrawl]] [[andrewyng-openworker]] [[chromedevtools-chrome-devtools-mcp]] [[unslothai-unsloth]] [[openvinotoolkit-openvino]]
 
 **所属领域**: [[ai-agent]] [[devops]]
 

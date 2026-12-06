@@ -38,7 +38,7 @@ A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Kar
 
 ## 相关项目
 
-[[voltagent-awesome-design-md]] [[mattpocock-skills]] [[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]]
+[[jundot-omlx]] [[unslothai-unsloth]] [[infisical-infisical]] [[chromedevtools-chrome-devtools-mcp]]
 
 **所属领域**: [[ai-agent]]
 

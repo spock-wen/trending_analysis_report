@@ -35,7 +35,7 @@ What are the principles we can use to build LLM-powered software that is actuall
 
 ## 相关项目
 
-[[cursor-plugins]] [[thesysdev-openui]] [[chromedevtools-chrome-devtools-mcp]] [[alishahryar1-free-claude-code]] [[mattpocock-skills]]
+[[unslothai-unsloth]] [[chromedevtools-chrome-devtools-mcp]] [[thesysdev-openui]] [[jundot-omlx]] [[arnasdon-wacrm]]
 
 **所属领域**: [[ai-agent]]
 

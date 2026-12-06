@@ -38,7 +38,7 @@ Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, C
 
 ## 相关项目
 
-[[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[openssl-openssl]] [[lz4-lz4]] [[mattpocock-skills]]
+[[openssl-openssl]] [[mpv-player-mpv]] [[chromedevtools-chrome-devtools-mcp]] [[lz4-lz4]] [[unslothai-unsloth]]
 
 **所属领域**: [[ai-agent]]
 

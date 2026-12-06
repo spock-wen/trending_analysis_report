@@ -34,7 +34,7 @@ Disk encryption with strong security based on TrueCrypt
 
 ## 相关项目
 
-[[affaan-m-ecc]] [[openssl-openssl]] [[toeverything-affine]] [[lz4-lz4]] [[nginx-nginx]]
+[[openssl-openssl]] [[mpv-player-mpv]] [[lz4-lz4]] [[affaan-m-ecc]] [[toeverything-affine]]
 
 **所属领域**: [[security]]
 

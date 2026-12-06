@@ -35,7 +35,7 @@ No description
 
 ## 相关项目
 
-[[cursor-plugins]] [[thesysdev-openui]] [[chromedevtools-chrome-devtools-mcp]] [[elementalsouls-claude-bughunter]] [[agricidaniel-claude-seo]]
+[[obra-superpowers]] [[chromedevtools-chrome-devtools-mcp]] [[php-php-src]] [[agricidaniel-claude-seo]] [[elementalsouls-claude-bughunter]]
 
 **所属领域**: [[erp]]
 

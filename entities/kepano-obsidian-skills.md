@@ -35,7 +35,7 @@ Agent skills for Obsidian. Teach your agent to use Obsidian CLI and open formats
 
 ## 相关项目
 
-[[michaelcade-90daysofdevops]] [[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[niko1221-strata]] [[ggml-org-ggml]]
+[[alishahryar1-free-claude-code]] [[niko1221-strata]] [[michaelcade-90daysofdevops]] [[patchy631-ai-engineering-hub]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[education]]
 

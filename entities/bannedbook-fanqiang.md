@@ -38,5 +38,5 @@ language: "Kotlin"
 
 ## 相关项目
 
-[[android-skills]] [[mahlernim-google-timeline-visualizer]] [[ravindu644-droidspaces-oss]]
+[[mahlernim-google-timeline-visualizer]] [[ravindu644-droidspaces-oss]] [[android-skills]]
 

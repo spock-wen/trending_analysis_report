@@ -1,7 +1,7 @@
 # GitHub Trending Wiki Index
 
 > 内容目录。所有 wiki 页面按类型分组，每条一行：wikilink + 摘要。
-> 最后更新：2026-12-06 | 总页面：932
+> 最后更新：2026-12-07 | 总页面：935
 
 ## Entities
 
@@ -125,7 +125,8 @@
 - [[bikini-exploitarium|exploitarium]] — A single archive of public exploit PoCs and vulnerability re... 🆕
 - [[bilawalsidhu-gods-eye-view|gods-eye-view]] — A spy satellite simulator in your browser, except the data i... 🔥
 - [[biohub-esm|esm]] — No description
-- [[bitcoin-bitcoin|bitcoin]] — Bitcoin Core integration/staging tree 🆕
+- [[bitcoin-bitcoin|bitcoin]] — Bitcoin Core integration/staging tree 🔥
+- [[bittersecurity-decepticon|Decepticon]] — Autonomous Hacking Agent for Red Team 🆕
 - [[blader-humanizer|humanizer]] — Agent skill that removes signs of AI-generated writing from ... 🔥
 - [[blaizzy-mlx-vlm|mlx-vlm]] — MLX-VLM is a package for inference and fine-tuning of Vision...
 - [[blakeblackshear-frigate|frigate]] — NVR with realtime local object detection for IP cameras 🆕
@@ -165,7 +166,7 @@
 - [[chopratejas-headroom|headroom]] — Compress tool outputs, logs, files, and RAG chunks before th... 🔥
 - [[chriskohlhoff-asio|asio]] — Asio C++ Library 🆕
 - [[chrislgarry-apollo-11|Apollo-11]] — Original Apollo 11 Guidance Computer (AGC) source code for t...
-- [[chromedevtools-chrome-devtools-mcp|chrome-devtools-mcp]] — Chrome DevTools for coding agents 🆕
+- [[chromedevtools-chrome-devtools-mcp|chrome-devtools-mcp]] — Chrome DevTools for coding agents 🔥
 - [[chthollyphile-folia-major|folia-major]] — 专注于绚丽的歌词动画效果的本地音乐/navidrome/第三方网易云播放器
 - [[cilium-cilium|cilium]] — eBPF-based Networking, Security, and Observability
 - [[citrolabs-ego-lite|ego-lite]] — The fastest browser for AI agents to run browser automation,... 🆕
@@ -221,7 +222,7 @@
 - [[dayuanjiang-next-ai-draw-io|next-ai-draw-io]] — A next.js web application that integrates AI capabilities wi...
 - [[dbt-labs-dbt-core|dbt-core]] — dbt enables data analysts and engineers to transform their d...
 - [[deanchensj-jiangshan-map|jiangshan-map]] — 江山时序 · 中国历史交互地图时间轴 (403 BCE – Present) | Interactive Histori...
-- [[debpalash-voicestudio|VoiceStudio]] — VoiceStudio is the open-source, fully-local ElevenLabs alter... 🆕
+- [[debpalash-voicestudio|VoiceStudio]] — VoiceStudio is the open-source, fully-local ElevenLabs alter...
 - [[decolua-9router|9router]] — Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor... 🔥
 - [[deepfakes-faceswap|faceswap]] — Deepfakes Software For All
 - [[deepseek-ai-awesome-deepseek-agent|awesome-deepseek-agent]] — No description
@@ -277,7 +278,7 @@
 - [[fareedkhan-dev-train-llm-from-scratch|train-llm-from-scratch]] — A straightforward method for training your LLM, from downloa...
 - [[fastapi-fastapi|fastapi]] — FastAPI framework, high performance, easy to learn, fast to ...
 - [[fastfetch-cli-fastfetch|fastfetch]] — A maintained, feature-rich and performance oriented, neofetc... 🆕
-- [[figma-mcp-server-guide|mcp-server-guide]] — A guide on how to use the Figma MCP server 🆕
+- [[figma-mcp-server-guide|mcp-server-guide]] — A guide on how to use the Figma MCP server
 - [[fincept-corporation-finceptterminal|FinceptTerminal]] — FinceptTerminal is a modern finance application offering adv...
 - [[firebase-firebase-ios-sdk|firebase-ios-sdk]] — Firebase SDK for Apple App Development 🆕
 - [[firecrawl-firecrawl|firecrawl]] — Firecrawl is the knowledge infrastructure to make your agent... 🔥
@@ -400,7 +401,7 @@
 - [[inclusionai-areal|AReaL]] — Lightning-Fast RL for LLM Reasoning and Agents. Made Simple ... 🆕
 - [[infiniflow-ragflow|ragflow]] — RAGFlow is a leading open-source Retrieval-Augmented Generat... 🔥
 - [[infinityloop1308-pipepipe|PipePipe]] — An open-source Android app to let you browse YouTube and oth...
-- [[infisical-infisical|infisical]] — Infisical is the open-source platform for securing secrets, ... 🆕
+- [[infisical-infisical|infisical]] — Infisical is the open-source platform for securing secrets, ... 🔥
 - [[influxdata-telegraf|telegraf]] — Agent for collecting, processing, aggregating, and writing m... 🔥
 - [[interviewstreet-hiring-agent|hiring-agent]] — AI agent to evaluate and score resumes.
 - [[introduction-to-autonomous-robots-introduction-to-autonomous-robots|Introduction-to-Autonomous-Robots]] — Introduction to Autonomous Robots 🆕
@@ -419,6 +420,7 @@
 - [[jdx-mise|mise]] — dev tools, env vars, task runner
 - [[jellyfin-jellyfin|jellyfin]] — The Free Software Media System - Server Backend & API
 - [[jenkinsci-jenkins|jenkins]] — Jenkins automation server
+- [[jesdga95-basalt|basalt]] — Local inference engine optimized for NVIDIA Blackwell 🆕
 - [[jetbrains-go-modern-guidelines|go-modern-guidelines]] — Help AI coding agents write modern Go 🔥
 - [[jetbrains-thinkrail|thinkrail]] — Vibe code with pi in a lightweight, real IDE that customises... 🔥
 - [[jiafeimiao-k-cat-discimagestudio|DiscImageStudio]] — No description 🆕
@@ -431,7 +433,7 @@
 - [[jquery-jquery|jquery]] — jQuery JavaScript Library
 - [[juliusbrussee-caveman|caveman]] — 🪨 why use many token when few token do trick. Viral skill + ...
 - [[julyx10-lap|lap]] — An offline-first photo manager for large local libraries
-- [[jundot-omlx|omlx]] — LLM inference server with continuous batching & SSD caching ...
+- [[jundot-omlx|omlx]] — LLM inference server with continuous batching & SSD caching ... 🆕
 - [[justvugg-colibri|colibri]] — A hierarchical inference engine for frontier MoE models: hot... 🆕
 - [[jwasham-coding-interview-university|coding-interview-university]] — A complete computer science study plan to become a software ...
 - [[k-dense-ai-claude-scientific-skills|claude-scientific-skills]] — A set of ready to use Agent Skills for research, science, en... 🆕
@@ -711,6 +713,7 @@
 - [[renhuai123-ziwei-doushu|ziwei-doushu]] — 紫微斗数开源排盘引擎 — 基于倪海厦《天纪》体系，含完整排盘算法、四化系统、格局知识库、古籍原文数据 🔥
 - [[restic-restic|restic]] — Fast, secure, efficient backup program
 - [[revfactory-harness|harness]] — A meta-skill that designs domain-specific agent teams, defin... 🆕
+- [[rindig-icm-architect|icm-architect]] — Agent skill: design any process, idea, or problem into an IC... 🆕
 - [[ripienaar-free-for-dev|free-for-dev]] — A list of SaaS, PaaS and IaaS offerings that have free tiers...
 - [[rlaope-oh-my-hermes|oh-my-hermes]] — All in one plugin for Hermes Agent ⚚ the coding intelligence...
 - [[rmyndharis-openwa|OpenWA]] — Free, Open Source, Self-Hosted WhatsApp API Gateway
@@ -812,7 +815,7 @@
 - [[thealgorithms-java|Java]] — All Algorithms implemented in Java
 - [[thecraighewitt-seomachine|seomachine]] — A specialized Claude Code workspace for creating long-form, ... 🔥
 - [[thedotmack-claude-mem|claude-mem]] — Persistent Context Across Sessions for Every Agent – Capture... 🔥
-- [[thesysdev-openui|openui]] — The Open Standard for Generative UI 🆕
+- [[thesysdev-openui|openui]] — The Open Standard for Generative UI 🔥
 - [[thu-maic-openmaic|OpenMAIC]] — Open Multi-Agent Interactive Classroom — Get an immersive, m...
 - [[thunderbird-thunderbolt|thunderbolt]] — AI You Control: Choose your models. Own your data. Eliminate...
 - [[thysrael-horizon|Horizon]] — 📡 Your own AI-powered news radar. Generates daily briefings ...
@@ -849,7 +852,7 @@
 - [[unclecode-crawl4ai|crawl4ai]] — 🚀🤖 Crawl4AI: Open-source LLM Friendly Web Crawler & Scraper....
 - [[universal-debloater-alliance-universal-android-debloater-next-generation|universal-android-debloater-next-generation]] — Cross-platform GUI written in Rust using ADB to debloat non-... 🔥
 - [[universidade-livre-ciencia-da-computacao|ciencia-da-computacao]] — 🎓 Um caminho para a educação autodidata em Ciência da Comput...
-- [[unslothai-unsloth|unsloth]] — Local UI to run and train LLMs and diffusion models. Support...
+- [[unslothai-unsloth|unsloth]] — Local UI to run and train LLMs and diffusion models. Support... 🆕
 - [[usagi-org-ai-goofish-monitor|ai-goofish-monitor]] — 基于 Playwright 和AI实现的闲鱼多任务实时/定时监控与智能分析系统，配备了功能完善的后台管理UI。帮助用户从...
 - [[usekaneo-kaneo|kaneo]] — 🎯 All you need. Nothing you don't. Open source project manag... 🔥
 - [[usestrix-strix|strix]] — Open-source AI penetration testing tool to find and fix your...

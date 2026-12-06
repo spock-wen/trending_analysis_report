@@ -1,7 +1,7 @@
 ---
 title: "C++ Ecosystem Surge"
 created: 2026-07-11
-updated: 2026-12-06
+updated: 2026-12-07
 type: concept
 tags: [cplusplus, surge]
 confidence: medium
@@ -11,11 +11,11 @@ confidence: medium
 
 ## 信号概述
 
-2026-12-06 检测到 C++ 领域有 3 个项目同时上榜，表明该语言生态近期活跃度显著上升。
+2026-12-07 检测到 C++ 领域有 3 个项目同时上榜，表明该语言生态近期活跃度显著上升。
 
 ## 上榜项目（3 个）
 
-[[bitcoin-bitcoin]] [[niko1221-strata]] [[ggml-org-llama.cpp]]
+[[niko1221-strata]] [[bitcoin-bitcoin]] [[jesdga95-basalt]]
 
 ## 语言分布
 

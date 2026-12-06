@@ -36,7 +36,7 @@ Pretty fancy and modern terminal file manager
 
 ## 相关项目
 
-[[alishahryar1-free-claude-code]] [[alibaba-open-code-review]] [[niko1221-strata]] [[obra-superpowers]] [[mattpocock-skills]]
+[[alishahryar1-free-claude-code]] [[niko1221-strata]] [[alibaba-open-code-review]] [[obra-superpowers]] [[getarcaneapp-arcane]]
 
 **所属领域**: [[cli]]
 

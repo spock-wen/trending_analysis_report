@@ -36,7 +36,7 @@ language: "Python"
 
 ## 相关项目
 
-[[figma-mcp-server-guide]] [[alishahryar1-free-claude-code]] [[martin-olivier-airgorah]] [[affaan-m-ecc]] [[toeverything-affine]]
+[[andrewyng-openworker]] [[unslothai-unsloth]] [[affaan-m-ecc]] [[toeverything-affine]] [[debpalash-voicestudio]]
 
 **所属领域**: [[security]]
 

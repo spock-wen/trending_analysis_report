@@ -34,5 +34,5 @@ b站会员购购票辅助工具
 
 ## 相关项目
 
-[[figma-mcp-server-guide]] [[jundot-omlx]] [[unslothai-unsloth]] [[alishahryar1-free-claude-code]]
+[[jundot-omlx]] [[debpalash-voicestudio]] [[andrewyng-openworker]] [[unslothai-unsloth]]
 

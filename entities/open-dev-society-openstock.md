@@ -38,7 +38,7 @@ OpenStock is an open-source alternative to expensive market platforms. Track rea
 
 ## 相关项目
 
-[[cursor-plugins]] [[thesysdev-openui]] [[chromedevtools-chrome-devtools-mcp]] [[alishahryar1-free-claude-code]] [[mattpocock-skills]]
+[[unslothai-unsloth]] [[chromedevtools-chrome-devtools-mcp]] [[thesysdev-openui]] [[jundot-omlx]] [[arnasdon-wacrm]]
 
 **所属领域**: [[ai-agent]]
 

@@ -35,7 +35,7 @@ An Open Source Machine Learning Framework for Everyone
 
 ## 相关项目
 
-[[michaelcade-90daysofdevops]] [[ggml-org-ggml]] [[niko1221-strata]] [[patchy631-ai-engineering-hub]] [[thu-maic-openmaic]]
+[[niko1221-strata]] [[michaelcade-90daysofdevops]] [[patchy631-ai-engineering-hub]] [[ggml-org-ggml]] [[thu-maic-openmaic]]
 
 **所属领域**: [[education]]
 

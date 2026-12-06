@@ -38,5 +38,5 @@ The only downloader you need. 下载器的集大成者。
 
 ## 相关项目
 
-[[figma-mcp-server-guide]] [[jundot-omlx]] [[unslothai-unsloth]] [[alishahryar1-free-claude-code]]
+[[jundot-omlx]] [[debpalash-voicestudio]] [[andrewyng-openworker]] [[unslothai-unsloth]]
 

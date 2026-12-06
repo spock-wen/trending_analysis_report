@@ -38,7 +38,7 @@ Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture c
 
 ## 相关项目
 
-[[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[universidade-livre-ciencia-da-computacao]] [[arnasdon-wacrm]] [[nvidia-skillevaluator]]
+[[mjmirza-app-store-compliance]] [[unslothai-unsloth]] [[chromedevtools-chrome-devtools-mcp]] [[nvidia-skillevaluator]] [[getarcaneapp-arcane]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

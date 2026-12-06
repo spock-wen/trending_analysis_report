@@ -38,7 +38,7 @@ An agentic skills framework & software development methodology that works.
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[alishahryar1-free-claude-code]] [[niko1221-strata]] [[elementalsouls-claude-bughunter]] [[agricidaniel-claude-seo]]
+[[alishahryar1-free-claude-code]] [[niko1221-strata]] [[nvm-sh-nvm]] [[unslothai-unsloth]] [[chromedevtools-chrome-devtools-mcp]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[erp]]
 

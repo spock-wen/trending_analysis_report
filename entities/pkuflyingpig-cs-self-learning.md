@@ -34,7 +34,7 @@ language: "HTML"
 
 ## 相关项目
 
-[[michaelcade-90daysofdevops]] [[cathrynlavery-diagram-design]] [[alishahryar1-free-claude-code]] [[alchaincyf-huashu-design]] [[averygan-reclip]]
+[[alishahryar1-free-claude-code]] [[hkuds-cli-anything]] [[cathrynlavery-diagram-design]] [[firecrawl-firecrawl]] [[michaelcade-90daysofdevops]]
 
 **所属领域**: [[web]] [[education]]
 

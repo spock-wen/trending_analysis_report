@@ -38,7 +38,7 @@ Avoid common App Store and Google Play rejections. Open playbook and pre-submiss
 
 ## 相关项目
 
-[[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[niko1221-strata]] [[obra-superpowers]] [[universidade-livre-ciencia-da-computacao]]
+[[alishahryar1-free-claude-code]] [[niko1221-strata]] [[nvm-sh-nvm]] [[obra-superpowers]] [[unslothai-unsloth]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]] [[security]]
 

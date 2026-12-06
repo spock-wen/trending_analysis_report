@@ -38,7 +38,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[cursor-plugins]] [[microsoft-vibevoice]] [[thesysdev-openui]] [[chromedevtools-chrome-devtools-mcp]] [[alishahryar1-free-claude-code]]
+[[alishahryar1-free-claude-code]] [[hkuds-cli-anything]] [[firecrawl-firecrawl]] [[microsoft-vibevoice]] [[unslothai-unsloth]]
 
 **所属领域**: [[ai-agent]] [[web]] [[audio]]
 

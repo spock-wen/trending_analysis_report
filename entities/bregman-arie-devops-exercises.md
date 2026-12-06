@@ -34,7 +34,7 @@ Linux, Jenkins, AWS, SRE, Prometheus, Docker, Python, Ansible, Git, Kubernetes, 
 
 ## 相关项目
 
-[[figma-mcp-server-guide]] [[alishahryar1-free-claude-code]] [[tracer-cloud-opensre]] [[elementalsouls-claude-bughunter]] [[openvinotoolkit-openvino]]
+[[firecrawl-firecrawl]] [[andrewyng-openworker]] [[unslothai-unsloth]] [[openvinotoolkit-openvino]] [[nvidia-skillevaluator]]
 
 **所属领域**: [[data]] [[devops]]
 

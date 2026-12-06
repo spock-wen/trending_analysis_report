@@ -37,7 +37,7 @@ Unrestricted Open-source alternative to AI video platforms — Free AI image & v
 
 ## 相关项目
 
-[[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[jquery-jquery]] [[arnasdon-wacrm]] [[unslothai-unsloth]]
+[[chromedevtools-chrome-devtools-mcp]] [[sveltejs-svelte]] [[affaan-m-ecc]] [[unslothai-unsloth]] [[nvidia-skillevaluator]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
 

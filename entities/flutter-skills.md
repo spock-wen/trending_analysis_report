@@ -34,7 +34,7 @@ No description
 
 ## 相关项目
 
-[[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[chen08209-flclash]] [[flutter-flutter]] [[mattpocock-skills]]
+[[infisical-infisical]] [[unslothai-unsloth]] [[chromedevtools-chrome-devtools-mcp]] [[localsend-localsend]] [[jundot-omlx]]
 
 **所属领域**: [[ai-agent]]
 

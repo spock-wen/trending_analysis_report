@@ -37,7 +37,7 @@ A modern platform for visual, flexible, and extensible graph-based investigation
 
 ## 相关项目
 
-[[cursor-plugins]] [[thesysdev-openui]] [[chromedevtools-chrome-devtools-mcp]] [[affaan-m-ecc]] [[toeverything-affine]]
+[[thesysdev-openui]] [[chromedevtools-chrome-devtools-mcp]] [[affaan-m-ecc]] [[toeverything-affine]] [[bittersecurity-decepticon]]
 
 **所属领域**: [[security]]
 

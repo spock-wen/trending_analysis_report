@@ -34,7 +34,7 @@ A free, open source, and extensible speech-to-text application that works comple
 
 ## 相关项目
 
-[[microsoft-vibevoice]] [[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[scenario-labs-skills]] [[block-buzz]]
+[[alishahryar1-free-claude-code]] [[infisical-infisical]] [[chromedevtools-chrome-devtools-mcp]] [[unslothai-unsloth]] [[microsoft-vibevoice]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

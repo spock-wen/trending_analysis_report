@@ -35,7 +35,7 @@ A collection of MCP servers.
 
 ## 相关项目
 
-[[voltagent-awesome-design-md]] [[mattpocock-skills]] [[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]]
+[[jundot-omlx]] [[unslothai-unsloth]] [[infisical-infisical]] [[chromedevtools-chrome-devtools-mcp]]
 
 **所属领域**: [[ai-agent]]
 

@@ -34,7 +34,7 @@ Self-Hosting Guide. Learn all about locally hosting (on premises & private web s
 
 ## 相关项目
 
-[[michaelcade-90daysofdevops]] [[alishahryar1-free-claude-code]] [[hkuds-cli-anything]] [[chromedevtools-chrome-devtools-mcp]] [[ggml-org-ggml]]
+[[alishahryar1-free-claude-code]] [[hkuds-cli-anything]] [[firecrawl-firecrawl]] [[michaelcade-90daysofdevops]] [[patchy631-ai-engineering-hub]]
 
 **所属领域**: [[ai-agent]] [[web]] [[education]]
 

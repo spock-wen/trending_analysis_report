@@ -34,7 +34,7 @@ TokenSpeed is a speed-of-light LLM inference engine.
 
 ## 相关项目
 
-[[figma-mcp-server-guide]] [[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[unslothai-unsloth]] [[mattpocock-skills]]
+[[andrewyng-openworker]] [[chromedevtools-chrome-devtools-mcp]] [[unslothai-unsloth]] [[debpalash-voicestudio]] [[jundot-omlx]]
 
 **所属领域**: [[ai-agent]]
 

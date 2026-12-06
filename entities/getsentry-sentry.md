@@ -36,7 +36,7 @@ Developer-first error tracking and performance monitoring
 
 ## 相关项目
 
-[[figma-mcp-server-guide]] [[alishahryar1-free-claude-code]] [[tracer-cloud-opensre]] [[elementalsouls-claude-bughunter]] [[firecrawl-firecrawl]]
+[[firecrawl-firecrawl]] [[andrewyng-openworker]] [[unslothai-unsloth]] [[openvinotoolkit-openvino]] [[debpalash-voicestudio]]
 
 **所属领域**: [[devops]]
 

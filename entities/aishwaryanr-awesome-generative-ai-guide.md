@@ -34,7 +34,7 @@ A one stop repository for generative AI research updates, interview resources, n
 
 ## 相关项目
 
-[[google-research-paper-orchestra]] [[cathrynlavery-diagram-design]] [[alchaincyf-huashu-design]] [[alishahryar1-free-claude-code]] [[averygan-reclip]]
+[[alishahryar1-free-claude-code]] [[hkuds-cli-anything]] [[cathrynlavery-diagram-design]] [[firecrawl-firecrawl]] [[chromedevtools-chrome-devtools-mcp]]
 
 **所属领域**: [[ai-agent]] [[web]] [[science]]
 

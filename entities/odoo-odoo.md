@@ -35,7 +35,7 @@ Odoo. Open Source Apps To Grow Your Business.
 
 ## 相关项目
 
-[[figma-mcp-server-guide]] [[alishahryar1-free-claude-code]] [[elementalsouls-claude-bughunter]] [[agricidaniel-claude-seo]] [[obra-superpowers]]
+[[obra-superpowers]] [[andrewyng-openworker]] [[unslothai-unsloth]] [[php-php-src]] [[agricidaniel-claude-seo]]
 
 **所属领域**: [[erp]]
 

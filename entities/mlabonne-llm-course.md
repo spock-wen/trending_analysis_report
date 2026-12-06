@@ -34,7 +34,7 @@ Course to get into Large Language Models (LLMs) with roadmaps and Colab notebook
 
 ## 相关项目
 
-[[michaelcade-90daysofdevops]] [[alishahryar1-free-claude-code]] [[ggml-org-ggml]] [[chromedevtools-chrome-devtools-mcp]] [[patchy631-ai-engineering-hub]]
+[[michaelcade-90daysofdevops]] [[patchy631-ai-engineering-hub]] [[ggml-org-ggml]] [[unslothai-unsloth]] [[chromedevtools-chrome-devtools-mcp]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

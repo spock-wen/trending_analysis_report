@@ -38,7 +38,7 @@ Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harne
 
 ## 相关项目
 
-[[microsoft-vibevoice]] [[figma-mcp-server-guide]] [[chromedevtools-chrome-devtools-mcp]] [[hkuds-cli-anything]] [[niko1221-strata]]
+[[hkuds-cli-anything]] [[firecrawl-firecrawl]] [[niko1221-strata]] [[andrewyng-openworker]] [[chromedevtools-chrome-devtools-mcp]]
 
 **所属领域**: [[ai-agent]] [[web]] [[cli]] [[audio]]
 

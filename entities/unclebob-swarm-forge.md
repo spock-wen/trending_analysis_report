@@ -34,7 +34,7 @@ A simple tool for coordinating several AI agents.
 
 ## 相关项目
 
-[[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[mattpocock-skills]] [[voltagent-awesome-design-md]] [[penpot-penpot]]
+[[unslothai-unsloth]] [[chromedevtools-chrome-devtools-mcp]] [[penpot-penpot]] [[jundot-omlx]] [[infisical-infisical]]
 
 **所属领域**: [[ai-agent]]
 

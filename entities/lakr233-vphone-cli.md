@@ -35,7 +35,7 @@ No description
 
 ## 相关项目
 
-[[xtool-org-xtool]] [[abue-ammar-tinycast]] [[alishahryar1-free-claude-code]] [[niko1221-strata]] [[obra-superpowers]]
+[[abue-ammar-tinycast]] [[manaflow-ai-cmux]] [[alishahryar1-free-claude-code]] [[niko1221-strata]] [[obra-superpowers]]
 
 **所属领域**: [[cli]]
 

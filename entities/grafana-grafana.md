@@ -34,7 +34,7 @@ The open and composable observability and data visualization platform. Visualize
 
 ## 相关项目
 
-[[cursor-plugins]] [[thesysdev-openui]] [[chromedevtools-chrome-devtools-mcp]] [[elementalsouls-claude-bughunter]] [[openvinotoolkit-openvino]]
+[[firecrawl-firecrawl]] [[chromedevtools-chrome-devtools-mcp]] [[openvinotoolkit-openvino]] [[nvidia-skillevaluator]] [[tracer-cloud-opensre]]
 
 **所属领域**: [[data]] [[devops]]
 

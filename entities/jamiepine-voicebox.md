@@ -38,7 +38,7 @@ The open-source AI voice studio. Clone, dictate, create.
 
 ## 相关项目
 
-[[cursor-plugins]] [[microsoft-vibevoice]] [[thesysdev-openui]] [[chromedevtools-chrome-devtools-mcp]] [[alishahryar1-free-claude-code]]
+[[alishahryar1-free-claude-code]] [[microsoft-vibevoice]] [[unslothai-unsloth]] [[chromedevtools-chrome-devtools-mcp]] [[scenario-labs-skills]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

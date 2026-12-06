@@ -36,7 +36,7 @@ A collection of DESIGN.md files analysis by popular brand design systems. Drop o
 
 ## 相关项目
 
-[[mattpocock-skills]] [[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]]
+[[jundot-omlx]] [[unslothai-unsloth]] [[infisical-infisical]] [[chromedevtools-chrome-devtools-mcp]]
 
 **所属领域**: [[ai-agent]]
 

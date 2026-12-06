@@ -34,7 +34,7 @@ Open source transactional distributed database. Linear scalability and proven fa
 
 ## 相关项目
 
-[[yuliskov-smarttube]] [[elementalsouls-claude-bughunter]] [[openvinotoolkit-openvino]] [[universidade-livre-ciencia-da-computacao]] [[floci-io-floci]]
+[[firecrawl-firecrawl]] [[floci-io-floci]] [[openvinotoolkit-openvino]] [[nvidia-skillevaluator]] [[yuliskov-smarttube]]
 
 **所属领域**: [[data]] [[devops]]
 

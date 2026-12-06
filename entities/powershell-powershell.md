@@ -34,7 +34,7 @@ PowerShell for every system!
 
 ## 相关项目
 
-[[alishahryar1-free-claude-code]] [[sonarr-sonarr]] [[niko1221-strata]] [[obra-superpowers]] [[ntdevlabs-tiny11builder]]
+[[alishahryar1-free-claude-code]] [[niko1221-strata]] [[k1tbyte-wand-enhancer]] [[obra-superpowers]] [[sonarr-sonarr]]
 
 **所属领域**: [[cli]]
 

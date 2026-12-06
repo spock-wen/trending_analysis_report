@@ -38,7 +38,7 @@ A vector index built on TurboQuant, written in Rust with Python bindings
 
 ## 相关项目
 
-[[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[block-buzz]] [[mattpocock-skills]] [[vercel-labs-agent-browser]]
+[[infisical-infisical]] [[chromedevtools-chrome-devtools-mcp]] [[unslothai-unsloth]] [[martin-olivier-airgorah]] [[astral-sh-uv]]
 
 **所属领域**: [[ai-agent]]
 

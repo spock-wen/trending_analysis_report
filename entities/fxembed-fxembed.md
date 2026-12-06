@@ -34,7 +34,7 @@ Fix X/Twitter and Bluesky embeds! Use multiple images, videos, polls, translatio
 
 ## 相关项目
 
-[[cursor-plugins]] [[thesysdev-openui]] [[chromedevtools-chrome-devtools-mcp]] [[arnasdon-wacrm]] [[unslothai-unsloth]]
+[[unslothai-unsloth]] [[chromedevtools-chrome-devtools-mcp]] [[nvidia-skillevaluator]] [[likely7-veyra-nrvideo]] [[thesysdev-openui]]
 
 **所属领域**: [[image-gen]]
 

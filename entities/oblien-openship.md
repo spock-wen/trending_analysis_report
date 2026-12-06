@@ -37,7 +37,7 @@ Self-hosted deployment platform
 
 ## 相关项目
 
-[[cursor-plugins]] [[thesysdev-openui]] [[chromedevtools-chrome-devtools-mcp]] [[elementalsouls-claude-bughunter]] [[firecrawl-firecrawl]]
+[[firecrawl-firecrawl]] [[chromedevtools-chrome-devtools-mcp]] [[openvinotoolkit-openvino]] [[tracer-cloud-opensre]] [[elementalsouls-claude-bughunter]]
 
 **所属领域**: [[devops]]
 

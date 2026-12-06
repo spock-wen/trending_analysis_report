@@ -34,7 +34,7 @@ An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that 
 
 ## 相关项目
 
-[[grokability-snipe-it]] [[swoole-typephp]] [[alishahryar1-free-claude-code]] [[niko1221-strata]] [[elementalsouls-claude-bughunter]]
+[[alishahryar1-free-claude-code]] [[firecrawl-firecrawl]] [[niko1221-strata]] [[obra-superpowers]] [[unslothai-unsloth]]
 
 **所属领域**: [[cli]] [[data]] [[devops]] [[image-gen]]
 

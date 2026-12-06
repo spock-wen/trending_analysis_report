@@ -35,7 +35,7 @@ language: "Rust"
 
 ## 相关项目
 
-[[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[niko1221-strata]] [[obra-superpowers]] [[universidade-livre-ciencia-da-computacao]]
+[[alishahryar1-free-claude-code]] [[niko1221-strata]] [[infisical-infisical]] [[chromedevtools-chrome-devtools-mcp]] [[unslothai-unsloth]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]]
 

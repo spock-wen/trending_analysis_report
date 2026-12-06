@@ -37,7 +37,7 @@ A Claude Code plugin that shows what's happening - context usage, active tools, 
 
 ## 相关项目
 
-[[microsoft-vibevoice]] [[alishahryar1-free-claude-code]] [[chromedevtools-chrome-devtools-mcp]] [[scenario-labs-skills]] [[jquery-jquery]]
+[[alishahryar1-free-claude-code]] [[microsoft-vibevoice]] [[chromedevtools-chrome-devtools-mcp]] [[sveltejs-svelte]] [[affaan-m-ecc]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

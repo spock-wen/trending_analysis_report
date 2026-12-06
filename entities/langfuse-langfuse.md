@@ -34,7 +34,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[cursor-plugins]] [[thesysdev-openui]] [[chromedevtools-chrome-devtools-mcp]] [[alishahryar1-free-claude-code]] [[elementalsouls-claude-bughunter]]
+[[firecrawl-firecrawl]] [[unslothai-unsloth]] [[chromedevtools-chrome-devtools-mcp]] [[nvidia-skillevaluator]] [[openvinotoolkit-openvino]]
 
 **所属领域**: [[ai-agent]] [[data]] [[devops]]
 

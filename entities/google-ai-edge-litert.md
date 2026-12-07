@@ -35,7 +35,7 @@ LiteRT, successor to TensorFlow Lite. is Google's On-device framework for high-p
 
 ## 相关项目
 
-[[firecrawl-firecrawl]] [[niko1221-strata]] [[chromedevtools-chrome-devtools-mcp]] [[unslothai-unsloth]] [[openvinotoolkit-openvino]]
+[[chromedevtools-chrome-devtools-mcp]] [[openvinotoolkit-openvino]] [[niko1221-strata]] [[bitcoin-bitcoin]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[ai-agent]] [[devops]]
 

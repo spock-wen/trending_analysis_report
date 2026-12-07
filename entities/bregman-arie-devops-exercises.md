@@ -34,7 +34,7 @@ Linux, Jenkins, AWS, SRE, Prometheus, Docker, Python, Ansible, Git, Kubernetes, 
 
 ## 相关项目
 
-[[firecrawl-firecrawl]] [[andrewyng-openworker]] [[unslothai-unsloth]] [[openvinotoolkit-openvino]] [[nvidia-skillevaluator]]
+[[nvidia-skillevaluator]] [[openvinotoolkit-openvino]] [[universidade-livre-ciencia-da-computacao]] [[mjmirza-app-store-compliance]] [[arnasdon-wacrm]]
 
 **所属领域**: [[data]] [[devops]]
 

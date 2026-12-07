@@ -38,7 +38,7 @@ Project NOMAD is an offline-first knowledge and education server. Wikipedia, tho
 
 ## 相关项目
 
-[[michaelcade-90daysofdevops]] [[patchy631-ai-engineering-hub]] [[ggml-org-ggml]] [[unslothai-unsloth]] [[chromedevtools-chrome-devtools-mcp]]
+[[chromedevtools-chrome-devtools-mcp]] [[arnasdon-wacrm]] [[thu-maic-openmaic]] [[infisical-infisical]] [[patchy631-ai-engineering-hub]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

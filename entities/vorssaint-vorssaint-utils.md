@@ -34,7 +34,7 @@ Free and open-source macOS menu bar toolkit.
 
 ## 相关项目
 
-[[abue-ammar-tinycast]] [[manaflow-ai-cmux]] [[unslothai-unsloth]] [[xtool-org-xtool]] [[chromedevtools-chrome-devtools-mcp]]
+[[chromedevtools-chrome-devtools-mcp]] [[manaflow-ai-cmux]] [[xtool-org-xtool]] [[abue-ammar-tinycast]] [[unslothai-unsloth]]
 
 **所属领域**: [[ai-agent]]
 

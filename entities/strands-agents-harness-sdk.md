@@ -35,7 +35,7 @@ Build an agent harness and control it end-to-end. Open-source SDK for production
 
 ## 相关项目
 
-[[andrewyng-openworker]] [[chromedevtools-chrome-devtools-mcp]] [[unslothai-unsloth]] [[debpalash-voicestudio]] [[jundot-omlx]]
+[[chromedevtools-chrome-devtools-mcp]] [[rindig-icm-architect]] [[unslothai-unsloth]] [[tt-a1i-archify]] [[bittersecurity-decepticon]]
 
 **所属领域**: [[ai-agent]]
 

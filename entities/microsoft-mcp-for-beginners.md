@@ -34,7 +34,7 @@ This open-source curriculum introduces the fundamentals of Model Context Protoco
 
 ## 相关项目
 
-[[patchy631-ai-engineering-hub]] [[michaelcade-90daysofdevops]] [[ggml-org-ggml]] [[chromedevtools-chrome-devtools-mcp]] [[unslothai-unsloth]]
+[[chromedevtools-chrome-devtools-mcp]] [[higgsfield-ai-higgsfield]] [[xiaolai-the-craft-of-selfteaching]] [[patchy631-ai-engineering-hub]] [[michaelcade-90daysofdevops]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

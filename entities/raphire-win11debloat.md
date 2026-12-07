@@ -36,7 +36,7 @@ A simple, lightweight PowerShell script that allows you to remove pre-installed 
 
 ## 相关项目
 
-[[alishahryar1-free-claude-code]] [[zhaoxuya520-reverse-skill]] [[niko1221-strata]] [[obra-superpowers]] [[actions-runner-images]]
+[[mattpocock-skills]] [[niko1221-strata]] [[jackwener-opencli]] [[actions-runner-images]] [[bwya77-vscode-dark-islands]]
 
 **所属领域**: [[cli]]
 

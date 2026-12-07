@@ -37,7 +37,7 @@ Agent for collecting, processing, aggregating, and writing metrics, logs, and ot
 
 ## 相关项目
 
-[[mjmirza-app-store-compliance]] [[alibaba-open-code-review]] [[chromedevtools-chrome-devtools-mcp]] [[unslothai-unsloth]] [[nvidia-skillevaluator]]
+[[chromedevtools-chrome-devtools-mcp]] [[alibaba-open-code-review]] [[nvidia-skillevaluator]] [[universidade-livre-ciencia-da-computacao]] [[tencent-loopforge]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

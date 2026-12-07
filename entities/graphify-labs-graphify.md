@@ -38,7 +38,7 @@ Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryab
 
 ## 相关项目
 
-[[alishahryar1-free-claude-code]] [[niko1221-strata]] [[andrewyng-openworker]] [[chromedevtools-chrome-devtools-mcp]] [[unslothai-unsloth]]
+[[chromedevtools-chrome-devtools-mcp]] [[mattpocock-skills]] [[nvidia-skillevaluator]] [[universidade-livre-ciencia-da-computacao]] [[niko1221-strata]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]]
 

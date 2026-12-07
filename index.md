@@ -1,7 +1,7 @@
 # GitHub Trending Wiki Index
 
 > 内容目录。所有 wiki 页面按类型分组，每条一行：wikilink + 摘要。
-> 最后更新：2026-12-07 | 总页面：935
+> 最后更新：2026-12-08 | 总页面：939
 
 ## Entities
 
@@ -109,6 +109,7 @@
 - [[augani-openreel-video|openreel-video]] — OpenReel Video - Professional browser-based video editor. Op...
 - [[automatic1111-stable-diffusion-webui|stable-diffusion-webui]] — Stable Diffusion web UI
 - [[automattic-harper|harper]] — Offline, privacy-first grammar checker. Fast, open-source, R... 🔥
+- [[avelino-awesome-go|awesome-go]] — A curated list of awesome Go frameworks, libraries and softw... 🆕
 - [[averygan-reclip|reclip]] — Download videos from almost any website. Lightweight, self-h...
 - [[aws-agent-toolkit-for-aws|agent-toolkit-for-aws]] — Official, AWS-supported MCP servers, skills, and plugins to ...
 - [[awslabs-aidlc-workflows|aidlc-workflows]] — AI-Driven Life Cycle (AI-DLC) adaptive workflow steering rul...
@@ -286,6 +287,7 @@
 - [[fishaudio-fish-speech|fish-speech]] — SOTA Open Source TTS 🔥
 - [[fission-ai-openspec|OpenSpec]] — Spec-driven development (SDD) for AI coding assistants.
 - [[flashml-org-freetoken|FreeToken]] — FreeToken brings datacenter-scale model serving to your desk... 🆕
+- [[flectar-mail|mail]] — Built from the ground up for speed. Flectar Mail delivers na... 🆕
 - [[floci-io-floci|floci]] — Light, fluffy, and always free - The AWS Local Emulator alte... 🔥
 - [[flowseal-zapret-discord-youtube|zapret-discord-youtube]] — No description
 - [[flutter-flutter|flutter]] — Flutter makes it easy and fast to build beautiful apps for m...
@@ -410,6 +412,7 @@
 - [[itsfatduck-optimizerduck|optimizerDuck]] — Free, open-source Windows optimization tool for performance,...
 - [[itzcrazykns-perplexica|Perplexica]] — Perplexica is an AI-powered answering engine.
 - [[iv-org-invidious|invidious]] — Invidious is an alternative front-end to YouTube
+- [[jackwener-opencli|OpenCLI]] — Make Any Website into CLI & Use your logged-in browser by AI... 🆕
 - [[jamiepine-voicebox|voicebox]] — The open-source AI voice studio. Clone, dictate, create. 🆕
 - [[jamwithai-production-agentic-rag-course|production-agentic-rag-course]] — No description
 - [[jarrodwatts-claude-hud|claude-hud]] — A Claude Code plugin that shows what's happening - context u...
@@ -433,7 +436,7 @@
 - [[jquery-jquery|jquery]] — jQuery JavaScript Library
 - [[juliusbrussee-caveman|caveman]] — 🪨 why use many token when few token do trick. Viral skill + ...
 - [[julyx10-lap|lap]] — An offline-first photo manager for large local libraries
-- [[jundot-omlx|omlx]] — LLM inference server with continuous batching & SSD caching ... 🆕
+- [[jundot-omlx|omlx]] — LLM inference server with continuous batching & SSD caching ... 🔥
 - [[justvugg-colibri|colibri]] — A hierarchical inference engine for frontier MoE models: hot... 🆕
 - [[jwasham-coding-interview-university|coding-interview-university]] — A complete computer science study plan to become a software ...
 - [[k-dense-ai-claude-scientific-skills|claude-scientific-skills]] — A set of ready to use Agent Skills for research, science, en... 🆕
@@ -493,6 +496,7 @@
 - [[louis-e-arnis|arnis]] — Generate any location from the real world in Minecraft with ...
 - [[louislam-uptime-kuma|uptime-kuma]] — A fancy self-hosted monitoring tool 🆕
 - [[lsdefine-genericagent|GenericAgent]] — Self-evolving agent: grows skill tree from 3.3K-line seed, a...
+- [[lukasz-madon-awesome-remote-job|awesome-remote-job]] — A curated list of awesome remote jobs and resources. Inspire... 🆕
 - [[lukilabs-craft-agents-oss|craft-agents-oss]] — No description 🆕
 - [[lum1104-understand-anything|Understand-Anything]] — Graphs that teach > graphs that impress. Turn any code into ... 🔥
 - [[luongnv89-claude-howto|claude-howto]] — A visual, example-driven guide to Claude Code — from basic c...
@@ -502,7 +506,7 @@
 - [[macro-inc-macro|macro]] — Macro is a unified workspace for teams: email, chat, docs, t...
 - [[maderix-ane|ANE]] — Training neural networks on Apple Neural Engine via reverse-...
 - [[madslorentzen-ai-job-search|ai-job-search]] — The job search that runs on your machine. AI job application... 🔥
-- [[magnitudedev-magnitude|magnitude]] — Open source inference server that runs the best local models... 🔥
+- [[magnitudedev-magnitude|magnitude]] — Open source inference engine that spreads models across your...
 - [[mahlernim-google-timeline-visualizer|google-timeline-visualizer]] — Visualize your year in travel using your Google Location His... 🔥
 - [[majd-ipatool|ipatool]] — Command-line tool that allows searching and downloading app ... 🆕
 - [[makazhanalpamys-soup|Soup]] — Fine-tune LLMs from one YAML. Layer streaming trains an 8B m...
@@ -589,7 +593,7 @@
 - [[nginx-nginx|nginx]] — The official NGINX Open Source repository. 🔥
 - [[nicobailon-pi-subagents|pi-subagents]] — Pi extension for async subagent delegation with truncation, ...
 - [[nightly-labs-openbot|openbot]] — A local-first desktop workspace for persistent AI teammates.... 🔥
-- [[niko1221-strata|Strata]] — Big AI models on any consumer hardware: one-click install fo... 🆕
+- [[niko1221-strata|Strata]] — Big AI models on any consumer hardware: one-click install fo... 🔥
 - [[nirdiamant-agents-towards-production|agents-towards-production]] — End-to-end, code-first tutorials for building production-gra...
 - [[nodejs-node|node]] — Node.js JavaScript runtime ✨🐢🚀✨
 - [[nomadamas-k-skill|k-skill]] — 한국인을 위한 스킬 모음집 - 에이전트를 한국인으로 🆕
@@ -841,7 +845,7 @@
 - [[truelockmc-streambert|streambert]] — A cross-platform Electron Desktop App to stream and download... 🆕
 - [[trycua-cua|cua]] — Scale computer-use 2.0 with open-source drivers, cross-OS fl...
 - [[tryghost-ghost|Ghost]] — Independent technology for modern publishing, memberships, s...
-- [[tt-a1i-archify|archify]] — Agent skill for beautiful, verifiable architecture, workflow... 🔥
+- [[tt-a1i-archify|archify]] — Turn any idea, plan, or codebase into an interactive diagram...
 - [[tursodatabase-turso|turso]] — Turso is an in-process SQL database, compatible with SQLite. 🔥
 - [[tw93-pake|Pake]] — 🤱🏻 Turn any webpage into a desktop app with one command. 🆕
 - [[twentyhq-twenty|twenty]] — The open alternative to Salesforce, designed for AI.
@@ -852,7 +856,7 @@
 - [[unclecode-crawl4ai|crawl4ai]] — 🚀🤖 Crawl4AI: Open-source LLM Friendly Web Crawler & Scraper....
 - [[universal-debloater-alliance-universal-android-debloater-next-generation|universal-android-debloater-next-generation]] — Cross-platform GUI written in Rust using ADB to debloat non-... 🔥
 - [[universidade-livre-ciencia-da-computacao|ciencia-da-computacao]] — 🎓 Um caminho para a educação autodidata em Ciência da Comput...
-- [[unslothai-unsloth|unsloth]] — Local UI to run and train LLMs and diffusion models. Support... 🆕
+- [[unslothai-unsloth|unsloth]] — Local UI to run and train LLMs and diffusion models. Support... 🔥
 - [[usagi-org-ai-goofish-monitor|ai-goofish-monitor]] — 基于 Playwright 和AI实现的闲鱼多任务实时/定时监控与智能分析系统，配备了功能完善的后台管理UI。帮助用户从...
 - [[usekaneo-kaneo|kaneo]] — 🎯 All you need. Nothing you don't. Open source project manag... 🔥
 - [[usestrix-strix|strix]] — Open-source AI penetration testing tool to find and fix your...

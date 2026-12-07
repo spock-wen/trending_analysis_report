@@ -35,7 +35,7 @@ Stremio - Freedom to Stream
 
 ## 相关项目
 
-[[alishahryar1-free-claude-code]] [[hkuds-cli-anything]] [[firecrawl-firecrawl]] [[chromedevtools-chrome-devtools-mcp]] [[sveltejs-svelte]]
+[[chromedevtools-chrome-devtools-mcp]] [[jackwener-opencli]] [[affaan-m-ecc]] [[tt-a1i-archify]] [[lukasz-madon-awesome-remote-job]]
 
 **所属领域**: [[web]]
 

@@ -35,7 +35,7 @@ language: "Java"
 
 ## 相关项目
 
-[[alishahryar1-free-claude-code]] [[niko1221-strata]] [[floci-io-floci]] [[chromedevtools-chrome-devtools-mcp]] [[unslothai-unsloth]]
+[[chromedevtools-chrome-devtools-mcp]] [[thealgorithms-java]] [[mattpocock-skills]] [[universidade-livre-ciencia-da-computacao]] [[niko1221-strata]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]]
 

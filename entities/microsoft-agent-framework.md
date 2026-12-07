@@ -34,7 +34,7 @@ A framework for building, orchestrating and deploying AI agents and multi-agent 
 
 ## 相关项目
 
-[[firecrawl-firecrawl]] [[andrewyng-openworker]] [[chromedevtools-chrome-devtools-mcp]] [[unslothai-unsloth]] [[openvinotoolkit-openvino]]
+[[chromedevtools-chrome-devtools-mcp]] [[openvinotoolkit-openvino]] [[firecrawl-firecrawl]] [[rindig-icm-architect]] [[elementalsouls-claude-bughunter]]
 
 **所属领域**: [[ai-agent]] [[devops]]
 

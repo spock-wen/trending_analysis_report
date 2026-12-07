@@ -34,7 +34,7 @@ language: "C"
 
 ## 相关项目
 
-[[alishahryar1-free-claude-code]] [[openssl-openssl]] [[niko1221-strata]] [[obra-superpowers]] [[lz4-lz4]]
+[[mattpocock-skills]] [[lz4-lz4]] [[niko1221-strata]] [[jackwener-opencli]] [[nginx-nginx]]
 
 **所属领域**: [[cli]]
 

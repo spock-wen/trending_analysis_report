@@ -36,7 +36,7 @@ Truly independent web browser
 
 ## 相关项目
 
-[[alishahryar1-free-claude-code]] [[hkuds-cli-anything]] [[firecrawl-firecrawl]] [[niko1221-strata]] [[chromedevtools-chrome-devtools-mcp]]
+[[chromedevtools-chrome-devtools-mcp]] [[niko1221-strata]] [[jackwener-opencli]] [[bitcoin-bitcoin]] [[jesdga95-basalt]]
 
 **所属领域**: [[web]]
 

@@ -34,7 +34,7 @@ Open source transactional distributed database. Linear scalability and proven fa
 
 ## 相关项目
 
-[[firecrawl-firecrawl]] [[floci-io-floci]] [[openvinotoolkit-openvino]] [[nvidia-skillevaluator]] [[yuliskov-smarttube]]
+[[nvidia-skillevaluator]] [[thealgorithms-java]] [[openvinotoolkit-openvino]] [[universidade-livre-ciencia-da-computacao]] [[mjmirza-app-store-compliance]]
 
 **所属领域**: [[data]] [[devops]]
 

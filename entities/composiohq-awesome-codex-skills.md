@@ -37,7 +37,7 @@ A curated list of practical Codex skills for automating workflows across the Cod
 
 ## 相关项目
 
-[[alishahryar1-free-claude-code]] [[niko1221-strata]] [[andrewyng-openworker]] [[chromedevtools-chrome-devtools-mcp]] [[unslothai-unsloth]]
+[[chromedevtools-chrome-devtools-mcp]] [[mattpocock-skills]] [[niko1221-strata]] [[jackwener-opencli]] [[rindig-icm-architect]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

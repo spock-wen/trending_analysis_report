@@ -38,7 +38,7 @@ CLI tool for configuring and monitoring Claude Code
 
 ## 相关项目
 
-[[alishahryar1-free-claude-code]] [[firecrawl-firecrawl]] [[niko1221-strata]] [[andrewyng-openworker]] [[chromedevtools-chrome-devtools-mcp]]
+[[chromedevtools-chrome-devtools-mcp]] [[mattpocock-skills]] [[openvinotoolkit-openvino]] [[niko1221-strata]] [[jackwener-opencli]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[devops]]
 

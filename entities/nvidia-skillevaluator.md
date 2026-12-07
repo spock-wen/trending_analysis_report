@@ -36,7 +36,7 @@ Multi-tier framework for evaluating AI agent skills and plugins with quality gat
 
 ## 相关项目
 
-[[andrewyng-openworker]] [[chromedevtools-chrome-devtools-mcp]] [[unslothai-unsloth]] [[likely7-veyra-nrvideo]] [[debpalash-voicestudio]]
+[[chromedevtools-chrome-devtools-mcp]] [[universidade-livre-ciencia-da-computacao]] [[mjmirza-app-store-compliance]] [[arnasdon-wacrm]] [[rindig-icm-architect]]
 
 **所属领域**: [[ai-agent]] [[data]] [[image-gen]]
 

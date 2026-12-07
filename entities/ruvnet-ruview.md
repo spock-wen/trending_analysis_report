@@ -38,7 +38,7 @@ language: "Rust"
 
 ## 相关项目
 
-[[firecrawl-firecrawl]] [[openvinotoolkit-openvino]] [[martin-olivier-airgorah]] [[astral-sh-uv]] [[elementalsouls-claude-bughunter]]
+[[openvinotoolkit-openvino]] [[astral-sh-uv]] [[martin-olivier-airgorah]] [[magnitudedev-magnitude]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[devops]]
 

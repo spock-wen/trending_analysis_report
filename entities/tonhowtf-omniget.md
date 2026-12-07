@@ -35,7 +35,7 @@ Download Udemy and Hotmart courses, YouTube videos, music and books — 1,800+ s
 
 ## 相关项目
 
-[[alishahryar1-free-claude-code]] [[niko1221-strata]] [[michaelcade-90daysofdevops]] [[patchy631-ai-engineering-hub]] [[obra-superpowers]]
+[[mattpocock-skills]] [[astral-sh-uv]] [[martin-olivier-airgorah]] [[niko1221-strata]] [[jackwener-opencli]]
 
 **所属领域**: [[cli]] [[education]] [[audio]]
 

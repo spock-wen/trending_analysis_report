@@ -34,7 +34,7 @@ A Hardware Hacking Tool with Web-Based CLI That Speaks Every Protocol
 
 ## 相关项目
 
-[[alishahryar1-free-claude-code]] [[hkuds-cli-anything]] [[firecrawl-firecrawl]] [[niko1221-strata]] [[obra-superpowers]]
+[[chromedevtools-chrome-devtools-mcp]] [[mattpocock-skills]] [[niko1221-strata]] [[jackwener-opencli]] [[bitcoin-bitcoin]]
 
 **所属领域**: [[web]] [[cli]]
 

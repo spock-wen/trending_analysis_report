@@ -34,7 +34,7 @@ The fastest and the most accurate file search toolkit for AI agents, Neovim, Rus
 
 ## 相关项目
 
-[[infisical-infisical]] [[chromedevtools-chrome-devtools-mcp]] [[unslothai-unsloth]] [[martin-olivier-airgorah]] [[astral-sh-uv]]
+[[chromedevtools-chrome-devtools-mcp]] [[astral-sh-uv]] [[martin-olivier-airgorah]] [[magnitudedev-magnitude]] [[unslothai-unsloth]]
 
 **所属领域**: [[ai-agent]]
 

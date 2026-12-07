@@ -36,7 +36,7 @@ No description
 
 ## 相关项目
 
-[[michaelcade-90daysofdevops]] [[patchy631-ai-engineering-hub]] [[andrewyng-openworker]] [[chromedevtools-chrome-devtools-mcp]] [[unslothai-unsloth]]
+[[chromedevtools-chrome-devtools-mcp]] [[thu-maic-openmaic]] [[rindig-icm-architect]] [[patchy631-ai-engineering-hub]] [[michaelcade-90daysofdevops]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

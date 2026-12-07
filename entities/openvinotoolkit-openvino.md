@@ -38,7 +38,7 @@ OpenVINO™ is an open source toolkit for optimizing and deploying AI inference
 
 ## 相关项目
 
-[[firecrawl-firecrawl]] [[niko1221-strata]] [[chromedevtools-chrome-devtools-mcp]] [[unslothai-unsloth]] [[bitcoin-bitcoin]]
+[[chromedevtools-chrome-devtools-mcp]] [[niko1221-strata]] [[bitcoin-bitcoin]] [[firecrawl-firecrawl]] [[elementalsouls-claude-bughunter]]
 
 **所属领域**: [[ai-agent]] [[devops]]
 

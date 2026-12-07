@@ -35,7 +35,7 @@ Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an 
 
 ## 相关项目
 
-[[alibaba-open-code-review]] [[chromedevtools-chrome-devtools-mcp]] [[unslothai-unsloth]] [[getarcaneapp-arcane]] [[tencent-loopforge]]
+[[chromedevtools-chrome-devtools-mcp]] [[alibaba-open-code-review]] [[tencent-loopforge]] [[getarcaneapp-arcane]] [[avelino-awesome-go]]
 
 **所属领域**: [[ai-agent]]
 

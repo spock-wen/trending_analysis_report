@@ -37,5 +37,5 @@ Meshery, the cloud native manager
 
 ## 相关项目
 
-[[thesysdev-openui]] [[arnasdon-wacrm]] [[infisical-infisical]] [[chromedevtools-chrome-devtools-mcp]]
+[[chromedevtools-chrome-devtools-mcp]] [[thesysdev-openui]] [[infisical-infisical]] [[arnasdon-wacrm]]
 

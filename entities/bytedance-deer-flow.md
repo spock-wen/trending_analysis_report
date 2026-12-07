@@ -38,7 +38,7 @@ An open-source long-horizon SuperAgent harness that researches, codes, and creat
 
 ## 相关项目
 
-[[andrewyng-openworker]] [[chromedevtools-chrome-devtools-mcp]] [[unslothai-unsloth]] [[mvanhorn-last30days-skill]] [[tauricresearch-tradingagents]]
+[[chromedevtools-chrome-devtools-mcp]] [[google-research-paper-orchestra]] [[affaan-m-ecc]] [[mvanhorn-last30days-skill]] [[rindig-icm-architect]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

@@ -35,7 +35,7 @@ ONNX Runtime: cross-platform, high performance ML inferencing and training accel
 
 ## 相关项目
 
-[[niko1221-strata]] [[chromedevtools-chrome-devtools-mcp]] [[unslothai-unsloth]] [[bitcoin-bitcoin]] [[jesdga95-basalt]]
+[[chromedevtools-chrome-devtools-mcp]] [[niko1221-strata]] [[bitcoin-bitcoin]] [[jesdga95-basalt]] [[ggml-org-llama.cpp]]
 
 **所属领域**: [[ai-agent]]
 

@@ -35,7 +35,7 @@ Introduction to Autonomous Robots
 
 ## 相关项目
 
-[[cs341-illinois-coursebook]] [[unslothai-unsloth]] [[chromedevtools-chrome-devtools-mcp]] [[jundot-omlx]] [[infisical-infisical]]
+[[chromedevtools-chrome-devtools-mcp]] [[tt-a1i-archify]] [[unslothai-unsloth]] [[cs341-illinois-coursebook]] [[jundot-omlx]]
 
 **所属领域**: [[ai-agent]]
 

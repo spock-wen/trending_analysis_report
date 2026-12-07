@@ -38,7 +38,7 @@ language: "Python"
 
 ## 相关项目
 
-[[andrewyng-openworker]] [[unslothai-unsloth]] [[mvanhorn-last30days-skill]] [[nvidia-skillevaluator]] [[tauricresearch-tradingagents]]
+[[nvidia-skillevaluator]] [[google-research-paper-orchestra]] [[universidade-livre-ciencia-da-computacao]] [[mjmirza-app-store-compliance]] [[arnasdon-wacrm]]
 
 **所属领域**: [[data]] [[science]]
 

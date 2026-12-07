@@ -35,5 +35,5 @@ self-hosted, distributed Durable Objects
 
 ## 相关项目
 
-[[martin-olivier-airgorah]] [[astral-sh-uv]] [[vercel-labs-agent-browser]] [[block-buzz]]
+[[astral-sh-uv]] [[magnitudedev-magnitude]] [[martin-olivier-airgorah]] [[flectar-mail]]
 

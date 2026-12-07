@@ -38,7 +38,7 @@ High-performance code intelligence MCP server. Indexes codebases into a persiste
 
 ## 相关项目
 
-[[openssl-openssl]] [[mpv-player-mpv]] [[chromedevtools-chrome-devtools-mcp]] [[lz4-lz4]] [[unslothai-unsloth]]
+[[chromedevtools-chrome-devtools-mcp]] [[nvidia-skillevaluator]] [[lz4-lz4]] [[universidade-livre-ciencia-da-computacao]] [[mjmirza-app-store-compliance]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

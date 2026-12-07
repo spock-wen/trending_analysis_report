@@ -34,7 +34,7 @@ Pi extension for async subagent delegation with truncation, artifacts, and sessi
 
 ## 相关项目
 
-[[unslothai-unsloth]] [[chromedevtools-chrome-devtools-mcp]] [[thesysdev-openui]] [[jundot-omlx]] [[arnasdon-wacrm]]
+[[chromedevtools-chrome-devtools-mcp]] [[arnasdon-wacrm]] [[infisical-infisical]] [[unslothai-unsloth]] [[tt-a1i-archify]]
 
 **所属领域**: [[ai-agent]]
 

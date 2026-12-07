@@ -34,7 +34,7 @@ PowerShell for every system!
 
 ## 相关项目
 
-[[alishahryar1-free-claude-code]] [[niko1221-strata]] [[k1tbyte-wand-enhancer]] [[obra-superpowers]] [[sonarr-sonarr]]
+[[mattpocock-skills]] [[jiafeimiao-k-cat-discimagestudio]] [[ntdevlabs-tiny11builder]] [[niko1221-strata]] [[jackwener-opencli]]
 
 **所属领域**: [[cli]]
 

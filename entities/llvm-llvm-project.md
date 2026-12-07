@@ -35,7 +35,7 @@ The LLVM Project is a collection of modular and reusable compiler and toolchain 
 
 ## 相关项目
 
-[[jundot-omlx]] [[unslothai-unsloth]] [[infisical-infisical]] [[chromedevtools-chrome-devtools-mcp]]
+[[chromedevtools-chrome-devtools-mcp]] [[jundot-omlx]] [[tt-a1i-archify]] [[unslothai-unsloth]]
 
 **所属领域**: [[ai-agent]]
 

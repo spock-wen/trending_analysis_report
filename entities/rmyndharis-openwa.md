@@ -36,5 +36,5 @@ Free, Open Source, Self-Hosted WhatsApp API Gateway
 
 ## 相关项目
 
-[[thesysdev-openui]] [[arnasdon-wacrm]] [[infisical-infisical]] [[chromedevtools-chrome-devtools-mcp]]
+[[chromedevtools-chrome-devtools-mcp]] [[thesysdev-openui]] [[infisical-infisical]] [[arnasdon-wacrm]]
 

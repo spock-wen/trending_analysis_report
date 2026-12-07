@@ -37,7 +37,7 @@ SOTA Open Source TTS
 
 ## 相关项目
 
-[[alishahryar1-free-claude-code]] [[andrewyng-openworker]] [[unslothai-unsloth]] [[microsoft-vibevoice]] [[scenario-labs-skills]]
+[[rindig-icm-architect]] [[microsoft-vibevoice]] [[scenario-labs-skills]] [[debpalash-voicestudio]] [[unslothai-unsloth]]
 
 **所属领域**: [[audio]]
 

@@ -36,7 +36,7 @@ language: "JavaScript"
 
 ## 相关项目
 
-[[michaelcade-90daysofdevops]] [[patchy631-ai-engineering-hub]] [[ggml-org-ggml]] [[thu-maic-openmaic]] [[sveltejs-svelte]]
+[[nvidia-skillevaluator]] [[universidade-livre-ciencia-da-computacao]] [[mjmirza-app-store-compliance]] [[jackwener-opencli]] [[arnasdon-wacrm]]
 
 **所属领域**: [[data]] [[education]]
 

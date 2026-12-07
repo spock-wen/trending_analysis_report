@@ -34,7 +34,7 @@ No description
 
 ## 相关项目
 
-[[infisical-infisical]] [[unslothai-unsloth]] [[chromedevtools-chrome-devtools-mcp]] [[localsend-localsend]] [[jundot-omlx]]
+[[chromedevtools-chrome-devtools-mcp]] [[chen08209-flclash]] [[localsend-localsend]] [[jundot-omlx]] [[unslothai-unsloth]]
 
 **所属领域**: [[ai-agent]]
 

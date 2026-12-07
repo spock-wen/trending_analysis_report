@@ -34,7 +34,7 @@ language: "Kotlin"
 
 ## 相关项目
 
-[[alishahryar1-free-claude-code]] [[hkuds-cli-anything]] [[firecrawl-firecrawl]] [[chromedevtools-chrome-devtools-mcp]] [[mahlernim-google-timeline-visualizer]]
+[[chromedevtools-chrome-devtools-mcp]] [[jackwener-opencli]] [[ravindu644-droidspaces-oss]] [[android-skills]] [[alishahryar1-free-claude-code]]
 
 **所属领域**: [[web]]
 

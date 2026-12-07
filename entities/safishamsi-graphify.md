@@ -34,7 +34,7 @@ AI coding assistant skill (Claude Code, Codex, OpenCode, Cursor, Gemini CLI, and
 
 ## 相关项目
 
-[[firecrawl-firecrawl]] [[unslothai-unsloth]] [[openvinotoolkit-openvino]] [[tauricresearch-tradingagents]] [[google-research-paper-orchestra]]
+[[mjmirza-app-store-compliance]] [[firecrawl-firecrawl]] [[elementalsouls-claude-bughunter]] [[alishahryar1-free-claude-code]] [[likely7-veyra-nrvideo]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]] [[devops]] [[image-gen]] [[science]]
 

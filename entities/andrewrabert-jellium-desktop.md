@@ -34,7 +34,7 @@ An unofficial desktop client for Jellyfin
 
 ## 相关项目
 
-[[alishahryar1-free-claude-code]] [[niko1221-strata]] [[obra-superpowers]] [[martin-olivier-airgorah]] [[astral-sh-uv]]
+[[mattpocock-skills]] [[astral-sh-uv]] [[martin-olivier-airgorah]] [[niko1221-strata]] [[jackwener-opencli]]
 
 **所属领域**: [[cli]]
 

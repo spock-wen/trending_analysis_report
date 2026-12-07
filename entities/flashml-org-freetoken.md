@@ -35,7 +35,7 @@ FreeToken brings datacenter-scale model serving to your desktop. Run massive mod
 
 ## 相关项目
 
-[[andrewyng-openworker]] [[unslothai-unsloth]] [[nvidia-skillevaluator]] [[debpalash-voicestudio]] [[universidade-livre-ciencia-da-computacao]]
+[[nvidia-skillevaluator]] [[universidade-livre-ciencia-da-computacao]] [[mjmirza-app-store-compliance]] [[arnasdon-wacrm]] [[rindig-icm-architect]]
 
 **所属领域**: [[data]]
 

@@ -37,7 +37,7 @@ A lightweight, lightning-fast, in-process vector database
 
 ## 相关项目
 
-[[niko1221-strata]] [[nvidia-skillevaluator]] [[bitcoin-bitcoin]] [[jesdga95-basalt]] [[ggml-org-llama.cpp]]
+[[nvidia-skillevaluator]] [[universidade-livre-ciencia-da-computacao]] [[niko1221-strata]] [[mjmirza-app-store-compliance]] [[arnasdon-wacrm]]
 
 **所属领域**: [[data]]
 

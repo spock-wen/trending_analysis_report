@@ -35,5 +35,5 @@ The Free Software Media System - Server Backend & API
 
 ## 相关项目
 
-[[jiafeimiao-k-cat-discimagestudio]] [[k1tbyte-wand-enhancer]] [[sonarr-sonarr]] [[ntdevlabs-tiny11builder]]
+[[k1tbyte-wand-enhancer]] [[jiafeimiao-k-cat-discimagestudio]] [[sonarr-sonarr]] [[ntdevlabs-tiny11builder]]
 

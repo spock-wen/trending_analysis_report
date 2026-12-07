@@ -36,7 +36,7 @@ Apache Maka (Incubating) is a local-first AI agent workspace. Model messages, to
 
 ## 相关项目
 
-[[unslothai-unsloth]] [[chromedevtools-chrome-devtools-mcp]] [[thesysdev-openui]] [[jundot-omlx]] [[arnasdon-wacrm]]
+[[chromedevtools-chrome-devtools-mcp]] [[arnasdon-wacrm]] [[infisical-infisical]] [[unslothai-unsloth]] [[tt-a1i-archify]]
 
 **所属领域**: [[ai-agent]]
 

@@ -36,7 +36,7 @@ Offline, privacy-first grammar checker. Fast, open-source, Rust-powered
 
 ## 相关项目
 
-[[affaan-m-ecc]] [[toeverything-affine]] [[martin-olivier-airgorah]] [[astral-sh-uv]] [[bittersecurity-decepticon]]
+[[astral-sh-uv]] [[martin-olivier-airgorah]] [[mjmirza-app-store-compliance]] [[toeverything-affine]] [[affaan-m-ecc]]
 
 **所属领域**: [[security]]
 

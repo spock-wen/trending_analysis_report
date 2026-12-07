@@ -34,5 +34,5 @@ Dear ImGui: Bloat-free Graphical User interface for C++ with minimal dependencie
 
 ## 相关项目
 
-[[bitcoin-bitcoin]] [[niko1221-strata]] [[jesdga95-basalt]] [[ggml-org-llama.cpp]]
+[[bitcoin-bitcoin]] [[ggml-org-llama.cpp]] [[niko1221-strata]] [[jesdga95-basalt]]
 

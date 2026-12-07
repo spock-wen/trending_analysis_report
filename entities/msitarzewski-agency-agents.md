@@ -38,7 +38,7 @@ A complete AI agency at your fingertips - From frontend wizards to Reddit commun
 
 ## 相关项目
 
-[[alishahryar1-free-claude-code]] [[hkuds-cli-anything]] [[firecrawl-firecrawl]] [[niko1221-strata]] [[nvm-sh-nvm]]
+[[mattpocock-skills]] [[chromedevtools-chrome-devtools-mcp]] [[mjmirza-app-store-compliance]] [[niko1221-strata]] [[jackwener-opencli]]
 
 **所属领域**: [[ai-agent]] [[web]] [[cli]]
 

@@ -38,7 +38,7 @@ TradingAgents: Towards Agentic Finance Research
 
 ## 相关项目
 
-[[unslothai-unsloth]] [[chromedevtools-chrome-devtools-mcp]] [[mvanhorn-last30days-skill]] [[affaan-m-ecc]] [[google-research-paper-orchestra]]
+[[chromedevtools-chrome-devtools-mcp]] [[google-research-paper-orchestra]] [[arnasdon-wacrm]] [[affaan-m-ecc]] [[infisical-infisical]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

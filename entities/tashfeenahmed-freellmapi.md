@@ -36,7 +36,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[bittersecurity-decepticon]] [[unslothai-unsloth]] [[chromedevtools-chrome-devtools-mcp]] [[affaan-m-ecc]] [[toeverything-affine]]
+[[chromedevtools-chrome-devtools-mcp]] [[mjmirza-app-store-compliance]] [[arnasdon-wacrm]] [[toeverything-affine]] [[affaan-m-ecc]]
 
 **所属领域**: [[ai-agent]] [[security]]
 

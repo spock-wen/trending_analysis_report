@@ -35,7 +35,7 @@ Local voice dictation for mac, windows and linux
 
 ## 相关项目
 
-[[alishahryar1-free-claude-code]] [[microsoft-vibevoice]] [[scenario-labs-skills]] [[martin-olivier-airgorah]] [[astral-sh-uv]]
+[[astral-sh-uv]] [[martin-olivier-airgorah]] [[magnitudedev-magnitude]] [[microsoft-vibevoice]] [[scenario-labs-skills]]
 
 **所属领域**: [[audio]]
 

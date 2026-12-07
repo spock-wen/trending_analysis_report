@@ -37,5 +37,5 @@ An Open Source implementation of Notebook LM with more flexibility and features
 
 ## 相关项目
 
-[[thesysdev-openui]] [[arnasdon-wacrm]] [[infisical-infisical]] [[chromedevtools-chrome-devtools-mcp]]
+[[chromedevtools-chrome-devtools-mcp]] [[thesysdev-openui]] [[infisical-infisical]] [[arnasdon-wacrm]]
 

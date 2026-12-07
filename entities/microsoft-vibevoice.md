@@ -38,7 +38,7 @@ Open-Source Frontier Voice AI
 
 ## 相关项目
 
-[[alishahryar1-free-claude-code]] [[andrewyng-openworker]] [[chromedevtools-chrome-devtools-mcp]] [[unslothai-unsloth]] [[scenario-labs-skills]]
+[[chromedevtools-chrome-devtools-mcp]] [[rindig-icm-architect]] [[scenario-labs-skills]] [[debpalash-voicestudio]] [[unslothai-unsloth]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

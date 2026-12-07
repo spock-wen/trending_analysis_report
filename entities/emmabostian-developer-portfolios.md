@@ -34,5 +34,5 @@ A list of developer portfolios for your inspiration
 
 ## 相关项目
 
-[[jundot-omlx]] [[debpalash-voicestudio]] [[andrewyng-openworker]] [[unslothai-unsloth]]
+[[bittersecurity-decepticon]] [[jundot-omlx]] [[unslothai-unsloth]] [[rindig-icm-architect]]
 

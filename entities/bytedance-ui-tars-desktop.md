@@ -37,7 +37,7 @@ The Open-Source Multimodal AI Agent Stack: Connecting Cutting-Edge AI Models and
 
 ## 相关项目
 
-[[firecrawl-firecrawl]] [[unslothai-unsloth]] [[chromedevtools-chrome-devtools-mcp]] [[openvinotoolkit-openvino]] [[tracer-cloud-opensre]]
+[[chromedevtools-chrome-devtools-mcp]] [[openvinotoolkit-openvino]] [[arnasdon-wacrm]] [[infisical-infisical]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[ai-agent]] [[devops]]
 

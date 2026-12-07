@@ -34,7 +34,7 @@ GitHub Actions runner images
 
 ## 相关项目
 
-[[alishahryar1-free-claude-code]] [[zhaoxuya520-reverse-skill]] [[niko1221-strata]] [[obra-superpowers]] [[unslothai-unsloth]]
+[[mattpocock-skills]] [[nvidia-skillevaluator]] [[niko1221-strata]] [[jackwener-opencli]] [[arnasdon-wacrm]]
 
 **所属领域**: [[cli]] [[image-gen]]
 

@@ -34,7 +34,7 @@ OpenMetadata is a unified metadata platform for data discovery, data observabili
 
 ## 相关项目
 
-[[firecrawl-firecrawl]] [[chromedevtools-chrome-devtools-mcp]] [[openvinotoolkit-openvino]] [[nvidia-skillevaluator]] [[tracer-cloud-opensre]]
+[[chromedevtools-chrome-devtools-mcp]] [[nvidia-skillevaluator]] [[openvinotoolkit-openvino]] [[universidade-livre-ciencia-da-computacao]] [[mjmirza-app-store-compliance]]
 
 **所属领域**: [[data]] [[devops]]
 

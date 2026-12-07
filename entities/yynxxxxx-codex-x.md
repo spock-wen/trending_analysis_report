@@ -35,7 +35,7 @@ OpenAI Codex 桌面端/CLI 的可视化管理工具，具有Provider/API 切换�
 
 ## 相关项目
 
-[[alishahryar1-free-claude-code]] [[niko1221-strata]] [[infisical-infisical]] [[chromedevtools-chrome-devtools-mcp]] [[unslothai-unsloth]]
+[[chromedevtools-chrome-devtools-mcp]] [[astral-sh-uv]] [[mattpocock-skills]] [[martin-olivier-airgorah]] [[niko1221-strata]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

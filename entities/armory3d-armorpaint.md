@@ -36,7 +36,7 @@ Graphics Creation Tools
 
 ## 相关项目
 
-[[openssl-openssl]] [[mpv-player-mpv]] [[chromedevtools-chrome-devtools-mcp]] [[lz4-lz4]] [[unslothai-unsloth]]
+[[chromedevtools-chrome-devtools-mcp]] [[lz4-lz4]] [[nginx-nginx]] [[unslothai-unsloth]] [[tt-a1i-archify]]
 
 **所属领域**: [[ai-agent]]
 

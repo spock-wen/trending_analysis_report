@@ -35,7 +35,7 @@ AI-assisted TradingView chart analysis — connect Claude Code to your TradingVi
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[sveltejs-svelte]] [[affaan-m-ecc]] [[unslothai-unsloth]] [[deanchensj-jiangshan-map]]
+[[chromedevtools-chrome-devtools-mcp]] [[jackwener-opencli]] [[affaan-m-ecc]] [[jundot-omlx]] [[tt-a1i-archify]]
 
 **所属领域**: [[ai-agent]]
 

@@ -34,7 +34,7 @@ TSP自托管、零运维的 A 股「选股 + 监控 + 回测」量化工作台 |
 
 ## 相关项目
 
-[[andrewyng-openworker]] [[chromedevtools-chrome-devtools-mcp]] [[unslothai-unsloth]] [[debpalash-voicestudio]] [[jundot-omlx]]
+[[chromedevtools-chrome-devtools-mcp]] [[rindig-icm-architect]] [[unslothai-unsloth]] [[tt-a1i-archify]] [[bittersecurity-decepticon]]
 
 **所属领域**: [[ai-agent]]
 

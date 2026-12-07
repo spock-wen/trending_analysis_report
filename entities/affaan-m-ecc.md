@@ -38,7 +38,7 @@ The agent harness performance optimization system. Skills, instincts, memory, se
 
 ## 相关项目
 
-[[unslothai-unsloth]] [[sveltejs-svelte]] [[chromedevtools-chrome-devtools-mcp]] [[toeverything-affine]] [[tauricresearch-tradingagents]]
+[[chromedevtools-chrome-devtools-mcp]] [[google-research-paper-orchestra]] [[mjmirza-app-store-compliance]] [[jackwener-opencli]] [[toeverything-affine]]
 
 **所属领域**: [[ai-agent]] [[security]] [[science]]
 

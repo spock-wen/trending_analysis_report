@@ -34,7 +34,7 @@ Voice-to-text dictation app with local (Nvidia Parakeet/Whisper) and cloud model
 
 ## 相关项目
 
-[[alishahryar1-free-claude-code]] [[microsoft-vibevoice]] [[chromedevtools-chrome-devtools-mcp]] [[sveltejs-svelte]] [[affaan-m-ecc]]
+[[chromedevtools-chrome-devtools-mcp]] [[mjmirza-app-store-compliance]] [[jackwener-opencli]] [[affaan-m-ecc]] [[toeverything-affine]]
 
 **所属领域**: [[ai-agent]] [[security]] [[audio]]
 

@@ -36,7 +36,7 @@ A hand-picked collection of the finest of resources for the most awesome of agen
 
 ## 相关项目
 
-[[andrewyng-openworker]] [[chromedevtools-chrome-devtools-mcp]] [[unslothai-unsloth]] [[debpalash-voicestudio]] [[jundot-omlx]]
+[[chromedevtools-chrome-devtools-mcp]] [[rindig-icm-architect]] [[unslothai-unsloth]] [[tt-a1i-archify]] [[bittersecurity-decepticon]]
 
 **所属领域**: [[ai-agent]]
 

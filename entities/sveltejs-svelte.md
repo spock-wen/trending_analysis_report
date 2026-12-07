@@ -37,7 +37,7 @@ web development for the rest of us
 
 ## 相关项目
 
-[[alishahryar1-free-claude-code]] [[hkuds-cli-anything]] [[firecrawl-firecrawl]] [[chromedevtools-chrome-devtools-mcp]] [[affaan-m-ecc]]
+[[chromedevtools-chrome-devtools-mcp]] [[jackwener-opencli]] [[affaan-m-ecc]] [[tt-a1i-archify]] [[lukasz-madon-awesome-remote-job]]
 
 **所属领域**: [[web]]
 

@@ -35,7 +35,7 @@ A fancy self-hosted monitoring tool
 
 ## 相关项目
 
-[[firecrawl-firecrawl]] [[sveltejs-svelte]] [[affaan-m-ecc]] [[openvinotoolkit-openvino]] [[deanchensj-jiangshan-map]]
+[[openvinotoolkit-openvino]] [[jackwener-opencli]] [[affaan-m-ecc]] [[firecrawl-firecrawl]] [[elementalsouls-claude-bughunter]]
 
 **所属领域**: [[devops]]
 

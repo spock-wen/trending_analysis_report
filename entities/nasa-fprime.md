@@ -34,5 +34,5 @@ F´ - A flight software and embedded systems framework
 
 ## 相关项目
 
-[[bitcoin-bitcoin]] [[niko1221-strata]] [[jesdga95-basalt]] [[ggml-org-llama.cpp]]
+[[bitcoin-bitcoin]] [[ggml-org-llama.cpp]] [[niko1221-strata]] [[jesdga95-basalt]]
 

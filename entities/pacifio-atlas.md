@@ -35,7 +35,7 @@ Source control for agents. Use multiple coding agents, track their changes and q
 
 ## 相关项目
 
-[[infisical-infisical]] [[chromedevtools-chrome-devtools-mcp]] [[unslothai-unsloth]] [[martin-olivier-airgorah]] [[astral-sh-uv]]
+[[chromedevtools-chrome-devtools-mcp]] [[astral-sh-uv]] [[martin-olivier-airgorah]] [[magnitudedev-magnitude]] [[unslothai-unsloth]]
 
 **所属领域**: [[ai-agent]]
 

@@ -36,7 +36,7 @@ Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanni
 
 ## 相关项目
 
-[[alishahryar1-free-claude-code]] [[firecrawl-firecrawl]] [[niko1221-strata]] [[obra-superpowers]] [[unslothai-unsloth]]
+[[chromedevtools-chrome-devtools-mcp]] [[mattpocock-skills]] [[openvinotoolkit-openvino]] [[niko1221-strata]] [[jackwener-opencli]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[devops]]
 

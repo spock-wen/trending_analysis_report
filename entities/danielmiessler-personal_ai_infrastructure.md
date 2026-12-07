@@ -35,7 +35,7 @@ Agentic AI Infrastructure for magnifying HUMAN capabilities.
 
 ## 相关项目
 
-[[firecrawl-firecrawl]] [[unslothai-unsloth]] [[chromedevtools-chrome-devtools-mcp]] [[openvinotoolkit-openvino]] [[tracer-cloud-opensre]]
+[[chromedevtools-chrome-devtools-mcp]] [[openvinotoolkit-openvino]] [[arnasdon-wacrm]] [[infisical-infisical]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[ai-agent]] [[devops]]
 

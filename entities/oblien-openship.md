@@ -37,7 +37,7 @@ Self-hosted deployment platform
 
 ## 相关项目
 
-[[firecrawl-firecrawl]] [[chromedevtools-chrome-devtools-mcp]] [[openvinotoolkit-openvino]] [[tracer-cloud-opensre]] [[elementalsouls-claude-bughunter]]
+[[chromedevtools-chrome-devtools-mcp]] [[openvinotoolkit-openvino]] [[arnasdon-wacrm]] [[infisical-infisical]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[devops]]
 

@@ -36,7 +36,7 @@ LLM inference in C/C++
 
 ## 相关项目
 
-[[niko1221-strata]] [[unslothai-unsloth]] [[chromedevtools-chrome-devtools-mcp]] [[bitcoin-bitcoin]] [[jesdga95-basalt]]
+[[chromedevtools-chrome-devtools-mcp]] [[niko1221-strata]] [[bitcoin-bitcoin]] [[jesdga95-basalt]] [[unslothai-unsloth]]
 
 **所属领域**: [[ai-agent]]
 

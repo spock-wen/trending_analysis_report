@@ -34,7 +34,7 @@ Vulnerability scanner written in Go which uses the data provided by https://osv.
 
 ## 相关项目
 
-[[alishahryar1-free-claude-code]] [[hkuds-cli-anything]] [[firecrawl-firecrawl]] [[mjmirza-app-store-compliance]] [[alibaba-open-code-review]]
+[[chromedevtools-chrome-devtools-mcp]] [[alibaba-open-code-review]] [[nvidia-skillevaluator]] [[universidade-livre-ciencia-da-computacao]] [[tencent-loopforge]]
 
 **所属领域**: [[web]] [[data]]
 

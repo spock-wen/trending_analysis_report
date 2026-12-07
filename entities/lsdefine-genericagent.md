@@ -37,7 +37,7 @@ Self-evolving agent: grows skill tree from 3.3K-line seed, achieving full system
 
 ## 相关项目
 
-[[andrewyng-openworker]] [[chromedevtools-chrome-devtools-mcp]] [[unslothai-unsloth]] [[debpalash-voicestudio]] [[jundot-omlx]]
+[[chromedevtools-chrome-devtools-mcp]] [[rindig-icm-architect]] [[unslothai-unsloth]] [[tt-a1i-archify]] [[bittersecurity-decepticon]]
 
 **所属领域**: [[ai-agent]]
 

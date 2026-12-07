@@ -36,7 +36,7 @@ A unified library of SOTA model optimization techniques like quantization, disti
 
 ## 相关项目
 
-[[firecrawl-firecrawl]] [[michaelcade-90daysofdevops]] [[patchy631-ai-engineering-hub]] [[andrewyng-openworker]] [[chromedevtools-chrome-devtools-mcp]]
+[[chromedevtools-chrome-devtools-mcp]] [[openvinotoolkit-openvino]] [[thu-maic-openmaic]] [[firecrawl-firecrawl]] [[rindig-icm-architect]]
 
 **所属领域**: [[ai-agent]] [[devops]] [[education]]
 

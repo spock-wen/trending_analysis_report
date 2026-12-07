@@ -35,7 +35,7 @@ Create Reddit Videos with just✨ one command ✨
 
 ## 相关项目
 
-[[alishahryar1-free-claude-code]] [[niko1221-strata]] [[andrewyng-openworker]] [[unslothai-unsloth]] [[obra-superpowers]]
+[[mattpocock-skills]] [[niko1221-strata]] [[jackwener-opencli]] [[rindig-icm-architect]] [[unslothai-unsloth]]
 
 **所属领域**: [[cli]]
 

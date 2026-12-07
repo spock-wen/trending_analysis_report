@@ -38,7 +38,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[firecrawl-firecrawl]] [[michaelcade-90daysofdevops]] [[patchy631-ai-engineering-hub]] [[ggml-org-ggml]] [[unslothai-unsloth]]
+[[chromedevtools-chrome-devtools-mcp]] [[openvinotoolkit-openvino]] [[arnasdon-wacrm]] [[thu-maic-openmaic]] [[infisical-infisical]]
 
 **所属领域**: [[ai-agent]] [[devops]] [[education]]
 

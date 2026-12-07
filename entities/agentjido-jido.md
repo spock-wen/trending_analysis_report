@@ -34,7 +34,7 @@ language: "Elixir"
 
 ## 相关项目
 
-[[teslamate-org-teslamate]] [[unslothai-unsloth]] [[chromedevtools-chrome-devtools-mcp]] [[plausible-analytics]] [[jundot-omlx]]
+[[chromedevtools-chrome-devtools-mcp]] [[plausible-analytics]] [[unslothai-unsloth]] [[tt-a1i-archify]] [[teslamate-org-teslamate]]
 
 **所属领域**: [[ai-agent]]
 

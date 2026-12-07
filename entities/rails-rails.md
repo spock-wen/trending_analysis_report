@@ -34,7 +34,7 @@ Ruby on Rails
 
 ## 相关项目
 
-[[unslothai-unsloth]] [[chatwoot-chatwoot]] [[chromedevtools-chrome-devtools-mcp]] [[we-promise-sure]] [[docusealco-docuseal]]
+[[chromedevtools-chrome-devtools-mcp]] [[we-promise-sure]] [[docusealco-docuseal]] [[chatwoot-chatwoot]] [[unslothai-unsloth]]
 
 **所属领域**: [[ai-agent]]
 

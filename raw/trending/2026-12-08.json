@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-08",
+  "scraped_at": "2026-12-08T07:00:39.841341",
+  "period": "daily",
+  "count": 16,
+  "projects": [
+    {
+      "rank": 1,
+      "repo": "RinDig/icm-architect",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "language": "Python",
+      "stars_today": 1292,
+      "total_stars": 8681,
+      "url": "https://github.com/RinDig/icm-architect"
+    },
+    {
+      "rank": 2,
+      "repo": "Niko1221/Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "language": "C++",
+      "stars_today": 2847,
+      "total_stars": 56110,
+      "url": "https://github.com/Niko1221/Strata"
+    },
+    {
+      "rank": 3,
+      "repo": "bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "language": "C++",
+      "stars_today": 573,
+      "total_stars": 92042,
+      "url": "https://github.com/bitcoin/bitcoin"
+    },
+    {
+      "rank": 4,
+      "repo": "thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars_today": 1306,
+      "total_stars": 20513,
+      "url": "https://github.com/thesysdev/openui"
+    },
+    {
+      "rank": 5,
+      "repo": "Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "language": "TypeScript",
+      "stars_today": 582,
+      "total_stars": 33041,
+      "url": "https://github.com/Infisical/infisical"
+    },
+    {
+      "rank": 6,
+      "repo": "jesdga95/basalt",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "language": "C++",
+      "stars_today": 622,
+      "total_stars": 3991,
+      "url": "https://github.com/jesdga95/basalt"
+    },
+    {
+      "rank": 7,
+      "repo": "magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "language": "Rust",
+      "stars_today": 1026,
+      "total_stars": 11675,
+      "url": "https://github.com/magnitudedev/magnitude"
+    },
+    {
+      "rank": 8,
+      "repo": "unslothai/unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "language": "Python",
+      "stars_today": 483,
+      "total_stars": 82092,
+      "url": "https://github.com/unslothai/unsloth"
+    },
+    {
+      "rank": 9,
+      "repo": "jundot/omlx",
+      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "language": "Python",
+      "stars_today": 305,
+      "total_stars": 24999,
+      "url": "https://github.com/jundot/omlx"
+    },
+    {
+      "rank": 10,
+      "repo": "lukasz-madon/awesome-remote-job",
+      "description": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
+      "language": "",
+      "stars_today": 1076,
+      "total_stars": 54160,
+      "url": "https://github.com/lukasz-madon/awesome-remote-job"
+    },
+    {
+      "rank": 11,
+      "repo": "flectar/mail",
+      "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+      "language": "Rust",
+      "stars_today": 268,
+      "total_stars": 2933,
+      "url": "https://github.com/flectar/mail"
+    },
+    {
+      "rank": 12,
+      "repo": "jackwener/OpenCLI",
+      "description": "Make Any Website into CLI & Use your logged-in browser by AI agent.",
+      "language": "JavaScript",
+      "stars_today": 217,
+      "total_stars": 32158,
+      "url": "https://github.com/jackwener/OpenCLI"
+    },
+    {
+      "rank": 13,
+      "repo": "ChromeDevTools/chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "language": "TypeScript",
+      "stars_today": 432,
+      "total_stars": 61741,
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+    },
+    {
+      "rank": 14,
+      "repo": "avelino/awesome-go",
+      "description": "A curated list of awesome Go frameworks, libraries and software",
+      "language": "Go",
+      "stars_today": 210,
+      "total_stars": 198177,
+      "url": "https://github.com/avelino/awesome-go"
+    },
+    {
+      "rank": 15,
+      "repo": "tt-a1i/archify",
+      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+      "language": "JavaScript",
+      "stars_today": 713,
+      "total_stars": 105367,
+      "url": "https://github.com/tt-a1i/archify"
+    },
+    {
+      "rank": 16,
+      "repo": "BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars_today": 751,
+      "total_stars": 8477,
+      "url": "https://github.com/BitterSecurity/Decepticon"
+    }
+  ]
+}

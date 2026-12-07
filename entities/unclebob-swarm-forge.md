@@ -34,7 +34,7 @@ A simple tool for coordinating several AI agents.
 
 ## 相关项目
 
-[[unslothai-unsloth]] [[chromedevtools-chrome-devtools-mcp]] [[penpot-penpot]] [[jundot-omlx]] [[infisical-infisical]]
+[[chromedevtools-chrome-devtools-mcp]] [[penpot-penpot]] [[tt-a1i-archify]] [[unslothai-unsloth]] [[jundot-omlx]]
 
 **所属领域**: [[ai-agent]]
 

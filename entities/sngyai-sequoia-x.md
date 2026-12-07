@@ -34,7 +34,7 @@ A股自动选股系统 — 多种技术形态自动扫描，收盘后自动运�
 
 ## 相关项目
 
-[[andrewyng-openworker]] [[chromedevtools-chrome-devtools-mcp]] [[unslothai-unsloth]] [[debpalash-voicestudio]] [[jundot-omlx]]
+[[chromedevtools-chrome-devtools-mcp]] [[rindig-icm-architect]] [[unslothai-unsloth]] [[tt-a1i-archify]] [[bittersecurity-decepticon]]
 
 **所属领域**: [[ai-agent]]
 

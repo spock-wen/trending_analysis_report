@@ -38,5 +38,5 @@ A hive mind communication platform
 
 ## 相关项目
 
-[[martin-olivier-airgorah]] [[astral-sh-uv]] [[vercel-labs-agent-browser]]
+[[astral-sh-uv]] [[magnitudedev-magnitude]] [[martin-olivier-airgorah]] [[flectar-mail]]
 

@@ -34,7 +34,7 @@ language: "HTML"
 
 ## 相关项目
 
-[[alishahryar1-free-claude-code]] [[hkuds-cli-anything]] [[cathrynlavery-diagram-design]] [[firecrawl-firecrawl]] [[michaelcade-90daysofdevops]]
+[[chromedevtools-chrome-devtools-mcp]] [[jackwener-opencli]] [[averygan-reclip]] [[patchy631-ai-engineering-hub]] [[alchaincyf-huashu-design]]
 
 **所属领域**: [[web]] [[education]]
 

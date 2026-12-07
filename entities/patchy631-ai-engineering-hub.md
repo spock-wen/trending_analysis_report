@@ -34,7 +34,7 @@ In-depth tutorials on LLMs, RAGs and real-world AI agent applications.
 
 ## 相关项目
 
-[[michaelcade-90daysofdevops]] [[ggml-org-ggml]] [[unslothai-unsloth]] [[chromedevtools-chrome-devtools-mcp]] [[thu-maic-openmaic]]
+[[chromedevtools-chrome-devtools-mcp]] [[higgsfield-ai-higgsfield]] [[xiaolai-the-craft-of-selfteaching]] [[michaelcade-90daysofdevops]] [[unslothai-unsloth]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

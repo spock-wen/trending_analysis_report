@@ -37,7 +37,7 @@ Ansible is a radically simple IT automation platform that makes your application
 
 ## 相关项目
 
-[[alishahryar1-free-claude-code]] [[hkuds-cli-anything]] [[firecrawl-firecrawl]] [[andrewyng-openworker]] [[chromedevtools-chrome-devtools-mcp]]
+[[chromedevtools-chrome-devtools-mcp]] [[openvinotoolkit-openvino]] [[jackwener-opencli]] [[firecrawl-firecrawl]] [[rindig-icm-architect]]
 
 **所属领域**: [[ai-agent]] [[web]] [[devops]]
 

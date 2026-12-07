@@ -34,7 +34,7 @@ AI that sees your screen, listens to your conversations and tells you what to do
 
 ## 相关项目
 
-[[infisical-infisical]] [[chromedevtools-chrome-devtools-mcp]] [[unslothai-unsloth]] [[localsend-localsend]] [[flutter-skills]]
+[[chromedevtools-chrome-devtools-mcp]] [[chen08209-flclash]] [[localsend-localsend]] [[jundot-omlx]] [[flutter-skills]]
 
 **所属领域**: [[ai-agent]]
 

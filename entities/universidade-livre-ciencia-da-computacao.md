@@ -34,7 +34,7 @@ language: ""
 
 ## 相关项目
 
-[[nvidia-skillevaluator]] [[arnasdon-wacrm]] [[mjmirza-app-store-compliance]]
+[[nvidia-skillevaluator]] [[mjmirza-app-store-compliance]] [[arnasdon-wacrm]]
 
 **所属领域**: [[data]]
 

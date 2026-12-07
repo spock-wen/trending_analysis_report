@@ -34,7 +34,7 @@ Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE
 
 ## 相关项目
 
-[[andrewyng-openworker]] [[chromedevtools-chrome-devtools-mcp]] [[unslothai-unsloth]] [[affaan-m-ecc]] [[toeverything-affine]]
+[[chromedevtools-chrome-devtools-mcp]] [[nvidia-skillevaluator]] [[mjmirza-app-store-compliance]] [[arnasdon-wacrm]] [[toeverything-affine]]
 
 **所属领域**: [[ai-agent]] [[security]] [[image-gen]]
 

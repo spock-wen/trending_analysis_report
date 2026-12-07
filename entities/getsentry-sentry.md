@@ -36,7 +36,7 @@ Developer-first error tracking and performance monitoring
 
 ## 相关项目
 
-[[firecrawl-firecrawl]] [[andrewyng-openworker]] [[unslothai-unsloth]] [[openvinotoolkit-openvino]] [[debpalash-voicestudio]]
+[[openvinotoolkit-openvino]] [[firecrawl-firecrawl]] [[rindig-icm-architect]] [[elementalsouls-claude-bughunter]] [[unslothai-unsloth]]
 
 **所属领域**: [[devops]]
 

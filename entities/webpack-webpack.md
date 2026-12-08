@@ -34,7 +34,7 @@ A bundler for javascript and friends. Packs many modules into a few bundled asse
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[nvidia-skillevaluator]] [[jackwener-opencli]] [[arnasdon-wacrm]] [[affaan-m-ecc]]
+[[prettier-prettier]] [[jackwener-opencli]] [[chromedevtools-chrome-devtools-mcp]] [[nodejs-node]] [[goharbor-harbor]]
 
 **所属领域**: [[web]] [[image-gen]]
 

@@ -38,7 +38,7 @@ PDF Parser for AI-ready data. Automate PDF accessibility. Open-source.
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[thealgorithms-java]] [[nvidia-skillevaluator]] [[universidade-livre-ciencia-da-computacao]] [[mjmirza-app-store-compliance]]
+[[nationalsecurityagency-ghidra]] [[rohitg00-ai-engineering-from-scratch]] [[thealgorithms-java]] [[mjmirza-app-store-compliance]] [[chromedevtools-chrome-devtools-mcp]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

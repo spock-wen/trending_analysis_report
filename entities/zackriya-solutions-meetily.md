@@ -37,7 +37,7 @@ Privacy first, AI meeting assistant with 4x faster Parakeet/Whisper live transcr
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[astral-sh-uv]] [[nvidia-skillevaluator]] [[martin-olivier-airgorah]] [[universidade-livre-ciencia-da-computacao]]
+[[rohitg00-ai-engineering-from-scratch]] [[affaan-m-ecc]] [[magnitudedev-magnitude]] [[mjmirza-app-store-compliance]] [[flectar-mail]]
 
 **所属领域**: [[ai-agent]] [[web]] [[data]] [[security]]
 

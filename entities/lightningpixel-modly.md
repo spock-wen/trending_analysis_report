@@ -35,7 +35,7 @@ Desktop app to generate 3D models from images or prompt using local AI — runs 
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[nvidia-skillevaluator]] [[arnasdon-wacrm]] [[infisical-infisical]] [[unslothai-unsloth]]
+[[rohitg00-ai-engineering-from-scratch]] [[chromedevtools-chrome-devtools-mcp]] [[goharbor-harbor]] [[nvidia-skillevaluator]] [[infisical-infisical]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
 

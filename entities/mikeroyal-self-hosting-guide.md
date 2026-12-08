@@ -34,7 +34,7 @@ Self-Hosting Guide. Learn all about locally hosting (on premises & private web s
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[jackwener-opencli]] [[alishahryar1-free-claude-code]] [[patchy631-ai-engineering-hub]] [[michaelcade-90daysofdevops]]
+[[rohitg00-ai-engineering-from-scratch]] [[jackwener-opencli]] [[chromedevtools-chrome-devtools-mcp]] [[michaelcade-90daysofdevops]] [[alishahryar1-free-claude-code]]
 
 **所属领域**: [[ai-agent]] [[web]] [[education]]
 

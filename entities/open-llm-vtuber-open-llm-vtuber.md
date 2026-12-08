@@ -37,7 +37,7 @@ Talk to any LLM with hands-free voice interaction, voice interruption, and Live2
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[rindig-icm-architect]] [[microsoft-vibevoice]] [[scenario-labs-skills]] [[debpalash-voicestudio]]
+[[rohitg00-ai-engineering-from-scratch]] [[andrewyng-openworker]] [[debpalash-voicestudio]] [[rindig-icm-architect]] [[chromedevtools-chrome-devtools-mcp]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

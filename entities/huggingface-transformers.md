@@ -37,7 +37,7 @@ language: "Python"
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[thu-maic-openmaic]] [[rindig-icm-architect]] [[microsoft-vibevoice]] [[patchy631-ai-engineering-hub]]
+[[rohitg00-ai-engineering-from-scratch]] [[andrewyng-openworker]] [[debpalash-voicestudio]] [[rindig-icm-architect]] [[chromedevtools-chrome-devtools-mcp]]
 
 **所属领域**: [[ai-agent]] [[education]] [[audio]]
 

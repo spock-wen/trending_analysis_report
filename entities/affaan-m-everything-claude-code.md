@@ -34,7 +34,7 @@ The agent harness performance optimization system. Skills, instincts, memory, se
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[google-research-paper-orchestra]] [[mjmirza-app-store-compliance]] [[jackwener-opencli]] [[affaan-m-ecc]]
+[[rohitg00-ai-engineering-from-scratch]] [[affaan-m-ecc]] [[mjmirza-app-store-compliance]] [[prettier-prettier]] [[jackwener-opencli]]
 
 **所属领域**: [[ai-agent]] [[security]] [[science]]
 

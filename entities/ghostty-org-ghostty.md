@@ -34,7 +34,7 @@ language: "Zig"
 
 ## 相关项目
 
-[[mattpocock-skills]] [[lightpanda-io-browser]] [[niko1221-strata]] [[jackwener-opencli]] [[alishahryar1-free-claude-code]]
+[[lightpanda-io-browser]] [[mattpocock-skills]] [[jackwener-opencli]] [[niko1221-strata]] [[alishahryar1-free-claude-code]]
 
 **所属领域**: [[cli]]
 

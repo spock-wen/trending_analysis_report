@@ -35,7 +35,7 @@ Vite+ is the unified toolchain and entry point for web development. It manages y
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[astral-sh-uv]] [[martin-olivier-airgorah]] [[jackwener-opencli]] [[magnitudedev-magnitude]]
+[[rohitg00-ai-engineering-from-scratch]] [[magnitudedev-magnitude]] [[flectar-mail]] [[jackwener-opencli]] [[chromedevtools-chrome-devtools-mcp]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

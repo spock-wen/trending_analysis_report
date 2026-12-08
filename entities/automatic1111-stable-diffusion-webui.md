@@ -34,7 +34,7 @@ Stable Diffusion web UI
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[nvidia-skillevaluator]] [[jackwener-opencli]] [[arnasdon-wacrm]] [[rindig-icm-architect]]
+[[rohitg00-ai-engineering-from-scratch]] [[andrewyng-openworker]] [[rindig-icm-architect]] [[jackwener-opencli]] [[chromedevtools-chrome-devtools-mcp]]
 
 **所属领域**: [[web]] [[image-gen]]
 

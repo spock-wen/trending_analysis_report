@@ -38,7 +38,7 @@ Reverse Engineering / Authorized Penetration Testing / Security Research Skill R
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[mattpocock-skills]] [[google-research-paper-orchestra]] [[niko1221-strata]] [[mjmirza-app-store-compliance]]
+[[rohitg00-ai-engineering-from-scratch]] [[affaan-m-ecc]] [[mattpocock-skills]] [[mjmirza-app-store-compliance]] [[actions-runner-images]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[security]] [[science]]
 

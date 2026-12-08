@@ -38,7 +38,7 @@ freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming,
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[arnasdon-wacrm]] [[thu-maic-openmaic]] [[infisical-infisical]] [[patchy631-ai-engineering-hub]]
+[[rohitg00-ai-engineering-from-scratch]] [[chromedevtools-chrome-devtools-mcp]] [[michaelcade-90daysofdevops]] [[infisical-infisical]] [[thesysdev-openui]]
 
 **所属领域**: [[education]]
 

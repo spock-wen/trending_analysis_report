@@ -35,7 +35,7 @@ An open-source cross-platform alternative to AirDrop
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[chen08209-flclash]] [[jundot-omlx]] [[flutter-skills]] [[unslothai-unsloth]]
+[[chen08209-flclash]] [[rohitg00-ai-engineering-from-scratch]] [[flutter-skills]] [[chromedevtools-chrome-devtools-mcp]] [[ruvnet-ruflo]]
 
 **所属领域**: [[ai-agent]]
 

@@ -34,7 +34,7 @@ This repository started out as a learning in public project for myself and has n
 
 ## 相关项目
 
-[[mattpocock-skills]] [[openvinotoolkit-openvino]] [[niko1221-strata]] [[mjmirza-app-store-compliance]] [[jackwener-opencli]]
+[[rohitg00-ai-engineering-from-scratch]] [[mattpocock-skills]] [[firecrawl-firecrawl]] [[jackwener-opencli]] [[nvm-sh-nvm]]
 
 **所属领域**: [[cli]] [[devops]] [[education]]
 

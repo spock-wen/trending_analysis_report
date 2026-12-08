@@ -36,7 +36,7 @@ No description
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[ravindu644-droidspaces-oss]] [[unslothai-unsloth]] [[tt-a1i-archify]] [[bannedbook-fanqiang]]
+[[mahlernim-google-timeline-visualizer]] [[ravindu644-droidspaces-oss]] [[rohitg00-ai-engineering-from-scratch]] [[chromedevtools-chrome-devtools-mcp]] [[bannedbook-fanqiang]]
 
 **所属领域**: [[ai-agent]]
 

@@ -38,7 +38,7 @@ An agentic skills framework & software development methodology that works.
 
 ## 相关项目
 
-[[mattpocock-skills]] [[chromedevtools-chrome-devtools-mcp]] [[mjmirza-app-store-compliance]] [[niko1221-strata]] [[jackwener-opencli]]
+[[rohitg00-ai-engineering-from-scratch]] [[agricidaniel-claude-seo]] [[mattpocock-skills]] [[jackwener-opencli]] [[chromedevtools-chrome-devtools-mcp]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[erp]]
 

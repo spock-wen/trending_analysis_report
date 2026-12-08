@@ -36,7 +36,7 @@ A utility-first CSS framework for rapid UI development.
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[jackwener-opencli]] [[arnasdon-wacrm]] [[infisical-infisical]] [[alishahryar1-free-claude-code]]
+[[rohitg00-ai-engineering-from-scratch]] [[jackwener-opencli]] [[chromedevtools-chrome-devtools-mcp]] [[infisical-infisical]] [[thesysdev-openui]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

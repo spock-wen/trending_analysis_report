@@ -34,7 +34,7 @@ DevOps Interview Guide
 
 ## 相关项目
 
-[[openvinotoolkit-openvino]] [[elementalsouls-claude-bughunter]] [[firecrawl-firecrawl]] [[tracer-cloud-opensre]]
+[[firecrawl-firecrawl]] [[tracer-cloud-opensre]] [[ruvnet-ruflo]] [[prometheus-prometheus]]
 
 **所属领域**: [[devops]]
 

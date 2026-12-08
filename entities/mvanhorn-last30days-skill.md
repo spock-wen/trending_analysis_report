@@ -38,7 +38,7 @@ The #1 agentic social search engine. AI agent skill that researches any topic ac
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[google-research-paper-orchestra]] [[affaan-m-ecc]] [[rindig-icm-architect]] [[unslothai-unsloth]]
+[[rohitg00-ai-engineering-from-scratch]] [[affaan-m-ecc]] [[andrewyng-openworker]] [[rindig-icm-architect]] [[chromedevtools-chrome-devtools-mcp]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

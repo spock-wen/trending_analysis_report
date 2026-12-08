@@ -36,7 +36,7 @@ PaperOrchestra is a multi-agent framework for automated AI research paper writin
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[affaan-m-ecc]] [[mvanhorn-last30days-skill]] [[rindig-icm-architect]] [[unslothai-unsloth]]
+[[rohitg00-ai-engineering-from-scratch]] [[affaan-m-ecc]] [[andrewyng-openworker]] [[rindig-icm-architect]] [[chromedevtools-chrome-devtools-mcp]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

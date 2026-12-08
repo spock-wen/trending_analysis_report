@@ -38,7 +38,7 @@ Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[nvidia-skillevaluator]] [[universidade-livre-ciencia-da-computacao]] [[mjmirza-app-store-compliance]] [[jackwener-opencli]]
+[[rohitg00-ai-engineering-from-scratch]] [[mjmirza-app-store-compliance]] [[prettier-prettier]] [[jackwener-opencli]] [[chromedevtools-chrome-devtools-mcp]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

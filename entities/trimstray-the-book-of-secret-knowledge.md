@@ -35,7 +35,7 @@ A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners,
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[mattpocock-skills]] [[niko1221-strata]] [[jackwener-opencli]] [[lukasz-madon-awesome-remote-job]]
+[[mattpocock-skills]] [[jackwener-opencli]] [[chromedevtools-chrome-devtools-mcp]] [[alishahryar1-free-claude-code]] [[niko1221-strata]]
 
 **所属领域**: [[web]] [[cli]]
 

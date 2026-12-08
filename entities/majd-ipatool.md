@@ -35,7 +35,7 @@ Command-line tool that allows searching and downloading app packages (known as i
 
 ## 相关项目
 
-[[mattpocock-skills]] [[alibaba-open-code-review]] [[tencent-loopforge]] [[niko1221-strata]] [[jackwener-opencli]]
+[[mattpocock-skills]] [[jackwener-opencli]] [[goharbor-harbor]] [[helm-helm]] [[niko1221-strata]]
 
 **所属领域**: [[cli]]
 

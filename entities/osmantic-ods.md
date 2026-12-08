@@ -35,7 +35,7 @@ Turn your PC, Mac, or Linux box into an AI server. LLM inference, chat UI, voice
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[nvidia-skillevaluator]] [[arnasdon-wacrm]] [[rindig-icm-architect]] [[microsoft-vibevoice]]
+[[rohitg00-ai-engineering-from-scratch]] [[andrewyng-openworker]] [[debpalash-voicestudio]] [[rindig-icm-architect]] [[chromedevtools-chrome-devtools-mcp]]
 
 **所属领域**: [[ai-agent]] [[image-gen]] [[audio]]
 

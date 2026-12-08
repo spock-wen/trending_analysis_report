@@ -35,7 +35,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[openvinotoolkit-openvino]] [[arnasdon-wacrm]] [[infisical-infisical]] [[firecrawl-firecrawl]]
+[[rohitg00-ai-engineering-from-scratch]] [[firecrawl-firecrawl]] [[chromedevtools-chrome-devtools-mcp]] [[tracer-cloud-opensre]] [[infisical-infisical]]
 
 **所属领域**: [[ai-agent]] [[devops]]
 

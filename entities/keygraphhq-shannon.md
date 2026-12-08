@@ -38,7 +38,7 @@ Shannon Lite is an autonomous, white-box AI pentester for web applications and A
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[jackwener-opencli]] [[arnasdon-wacrm]] [[infisical-infisical]] [[alishahryar1-free-claude-code]]
+[[rohitg00-ai-engineering-from-scratch]] [[jackwener-opencli]] [[chromedevtools-chrome-devtools-mcp]] [[infisical-infisical]] [[thesysdev-openui]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

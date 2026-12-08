@@ -38,7 +38,7 @@ Use Garry Tan's exact Claude Code setup: 23 opinionated tools that serve as CEO,
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[arnasdon-wacrm]] [[infisical-infisical]] [[unslothai-unsloth]] [[tt-a1i-archify]]
+[[rohitg00-ai-engineering-from-scratch]] [[chromedevtools-chrome-devtools-mcp]] [[infisical-infisical]] [[thesysdev-openui]] [[unslothai-unsloth]]
 
 **所属领域**: [[ai-agent]]
 

@@ -36,7 +36,7 @@ A coding agent for open models like Kimi K3
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[astral-sh-uv]] [[martin-olivier-airgorah]] [[magnitudedev-magnitude]] [[elementalsouls-claude-bughunter]]
+[[rohitg00-ai-engineering-from-scratch]] [[agricidaniel-claude-seo]] [[magnitudedev-magnitude]] [[flectar-mail]] [[chromedevtools-chrome-devtools-mcp]]
 
 **所属领域**: [[ai-agent]] [[erp]]
 

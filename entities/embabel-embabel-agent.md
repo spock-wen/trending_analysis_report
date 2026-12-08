@@ -34,7 +34,7 @@ Agent framework for the JVM. Pronounced Em-BAY-bel /ɛmˈbeɪbəl/
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[ravindu644-droidspaces-oss]] [[android-skills]] [[unslothai-unsloth]] [[tt-a1i-archify]]
+[[mahlernim-google-timeline-visualizer]] [[ravindu644-droidspaces-oss]] [[rohitg00-ai-engineering-from-scratch]] [[chromedevtools-chrome-devtools-mcp]] [[bannedbook-fanqiang]]
 
 **所属领域**: [[ai-agent]]
 

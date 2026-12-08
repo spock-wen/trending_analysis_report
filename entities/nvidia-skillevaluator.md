@@ -36,7 +36,7 @@ Multi-tier framework for evaluating AI agent skills and plugins with quality gat
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[universidade-livre-ciencia-da-computacao]] [[mjmirza-app-store-compliance]] [[arnasdon-wacrm]] [[rindig-icm-architect]]
+[[rohitg00-ai-engineering-from-scratch]] [[andrewyng-openworker]] [[mjmirza-app-store-compliance]] [[rindig-icm-architect]] [[chromedevtools-chrome-devtools-mcp]]
 
 **所属领域**: [[ai-agent]] [[data]] [[image-gen]]
 

@@ -34,7 +34,7 @@ Painless E2E Automation for Mobile and Web
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[jackwener-opencli]] [[ravindu644-droidspaces-oss]] [[android-skills]] [[alishahryar1-free-claude-code]]
+[[mahlernim-google-timeline-visualizer]] [[ravindu644-droidspaces-oss]] [[rohitg00-ai-engineering-from-scratch]] [[jackwener-opencli]] [[chromedevtools-chrome-devtools-mcp]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

@@ -35,7 +35,7 @@ DeepGEMM: clean and efficient BLAS kernel library on GPU
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[moonshotai-flashkda]] [[unslothai-unsloth]] [[tt-a1i-archify]] [[jundot-omlx]]
+[[rohitg00-ai-engineering-from-scratch]] [[moonshotai-flashkda]] [[chromedevtools-chrome-devtools-mcp]] [[deepseek-ai-deepep]] [[ruvnet-ruflo]]
 
 **所属领域**: [[ai-agent]]
 

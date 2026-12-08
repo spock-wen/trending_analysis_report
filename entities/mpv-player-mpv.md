@@ -34,7 +34,7 @@ language: "C"
 
 ## 相关项目
 
-[[mattpocock-skills]] [[lz4-lz4]] [[niko1221-strata]] [[jackwener-opencli]] [[nginx-nginx]]
+[[lz4-lz4]] [[mattpocock-skills]] [[jackwener-opencli]] [[openssl-openssl]] [[niko1221-strata]]
 
 **所属领域**: [[cli]]
 

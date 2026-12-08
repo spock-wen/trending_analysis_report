@@ -34,7 +34,7 @@ Technical resources for AI developers to build applications, agents, and systems
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[nvidia-skillevaluator]] [[higgsfield-ai-higgsfield]] [[universidade-livre-ciencia-da-computacao]] [[mjmirza-app-store-compliance]]
+[[xiaolai-the-craft-of-selfteaching]] [[rohitg00-ai-engineering-from-scratch]] [[patchy631-ai-engineering-hub]] [[higgsfield-ai-higgsfield]] [[mjmirza-app-store-compliance]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

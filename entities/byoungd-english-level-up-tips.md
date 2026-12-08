@@ -38,7 +38,7 @@ An advanced guide to learn English which might benefit you a lot 🎉 . 人生�
 
 ## 相关项目
 
-[[patchy631-ai-engineering-hub]] [[thu-maic-openmaic]] [[michaelcade-90daysofdevops]] [[ggml-org-ggml]]
+[[rohitg00-ai-engineering-from-scratch]] [[ggml-org-ggml]] [[ruvnet-ruflo]] [[michaelcade-90daysofdevops]]
 
 **所属领域**: [[education]]
 

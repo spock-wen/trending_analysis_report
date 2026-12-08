@@ -34,7 +34,7 @@ A one stop repository for generative AI research updates, interview resources, n
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[google-research-paper-orchestra]] [[jackwener-opencli]] [[affaan-m-ecc]] [[mvanhorn-last30days-skill]]
+[[rohitg00-ai-engineering-from-scratch]] [[affaan-m-ecc]] [[ripienaar-free-for-dev]] [[jackwener-opencli]] [[chromedevtools-chrome-devtools-mcp]]
 
 **所属领域**: [[ai-agent]] [[web]] [[science]]
 

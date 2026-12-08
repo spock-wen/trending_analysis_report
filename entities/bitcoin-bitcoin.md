@@ -37,5 +37,5 @@ Bitcoin Core integration/staging tree
 
 ## 相关项目
 
-[[jesdga95-basalt]] [[ggml-org-llama.cpp]] [[niko1221-strata]]
+[[jesdga95-basalt]] [[niko1221-strata]] [[zeux-meshoptimizer]]
 

@@ -38,7 +38,7 @@ Multi-platform SDK for integrating GitHub Copilot Agent into apps and services
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[thealgorithms-java]] [[floci-io-floci]] [[unslothai-unsloth]] [[nationalsecurityagency-ghidra]]
+[[nationalsecurityagency-ghidra]] [[rohitg00-ai-engineering-from-scratch]] [[thealgorithms-java]] [[chromedevtools-chrome-devtools-mcp]] [[elastic-elasticsearch]]
 
 **所属领域**: [[ai-agent]]
 

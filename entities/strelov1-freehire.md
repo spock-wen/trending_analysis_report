@@ -34,5 +34,5 @@ freehire — the open-source search engine for job seekers
 
 ## 相关项目
 
-[[getarcaneapp-arcane]] [[alibaba-open-code-review]] [[avelino-awesome-go]] [[tencent-loopforge]]
+[[goharbor-harbor]] [[helm-helm]] [[fluxcd-flux2]] [[prometheus-prometheus]]
 

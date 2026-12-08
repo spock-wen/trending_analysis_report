@@ -38,7 +38,7 @@ Lightpanda: the headless browser designed for AI and automation
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[jackwener-opencli]] [[alishahryar1-free-claude-code]] [[unslothai-unsloth]] [[tt-a1i-archify]]
+[[ashhart-tensorfold]] [[rohitg00-ai-engineering-from-scratch]] [[jackwener-opencli]] [[chromedevtools-chrome-devtools-mcp]] [[ghostty-org-ghostty]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

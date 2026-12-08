@@ -35,7 +35,7 @@ Local voice dictation for mac, windows and linux
 
 ## 相关项目
 
-[[astral-sh-uv]] [[martin-olivier-airgorah]] [[magnitudedev-magnitude]] [[microsoft-vibevoice]] [[scenario-labs-skills]]
+[[magnitudedev-magnitude]] [[debpalash-voicestudio]] [[flectar-mail]] [[astral-sh-uv]] [[scenario-labs-skills]]
 
 **所属领域**: [[audio]]
 

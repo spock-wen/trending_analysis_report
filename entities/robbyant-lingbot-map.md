@@ -38,7 +38,7 @@ language: "Python"
 
 ## 相关项目
 
-[[nvidia-skillevaluator]] [[google-research-paper-orchestra]] [[universidade-livre-ciencia-da-computacao]] [[mjmirza-app-store-compliance]] [[arnasdon-wacrm]]
+[[rohitg00-ai-engineering-from-scratch]] [[affaan-m-ecc]] [[andrewyng-openworker]] [[mjmirza-app-store-compliance]] [[rindig-icm-architect]]
 
 **所属领域**: [[data]] [[science]]
 

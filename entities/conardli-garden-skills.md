@@ -36,7 +36,7 @@ ConardLi's open-source Skills collection, featuring web design, knowledge retrie
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[nvidia-skillevaluator]] [[jackwener-opencli]] [[arnasdon-wacrm]] [[affaan-m-ecc]]
+[[rohitg00-ai-engineering-from-scratch]] [[prettier-prettier]] [[jackwener-opencli]] [[chromedevtools-chrome-devtools-mcp]] [[nodejs-node]]
 
 **所属领域**: [[ai-agent]] [[web]] [[image-gen]]
 

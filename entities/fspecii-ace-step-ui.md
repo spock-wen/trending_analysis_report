@@ -35,7 +35,7 @@ language: "JavaScript"
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[nvidia-skillevaluator]] [[jackwener-opencli]] [[arnasdon-wacrm]] [[affaan-m-ecc]]
+[[rohitg00-ai-engineering-from-scratch]] [[microsoft-vibevoice]] [[debpalash-voicestudio]] [[prettier-prettier]] [[jackwener-opencli]]
 
 **所属领域**: [[ai-agent]] [[image-gen]] [[audio]]
 

@@ -35,5 +35,5 @@ A full-featured download manager.
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[thesysdev-openui]] [[infisical-infisical]] [[arnasdon-wacrm]]
+[[thesysdev-openui]] [[chromedevtools-chrome-devtools-mcp]] [[ruvnet-ruflo]] [[infisical-infisical]]
 

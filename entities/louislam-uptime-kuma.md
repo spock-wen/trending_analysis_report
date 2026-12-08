@@ -35,7 +35,7 @@ A fancy self-hosted monitoring tool
 
 ## 相关项目
 
-[[openvinotoolkit-openvino]] [[jackwener-opencli]] [[affaan-m-ecc]] [[firecrawl-firecrawl]] [[elementalsouls-claude-bughunter]]
+[[firecrawl-firecrawl]] [[prettier-prettier]] [[jackwener-opencli]] [[nodejs-node]] [[tracer-cloud-opensre]]
 
 **所属领域**: [[devops]]
 

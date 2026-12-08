@@ -38,7 +38,7 @@ Ever® Gauzy™ - Open Business Management Platform (ERP/CRM/HRM/ATS/PM) - https
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[jackwener-opencli]] [[arnasdon-wacrm]] [[infisical-infisical]] [[elementalsouls-claude-bughunter]]
+[[agricidaniel-claude-seo]] [[jackwener-opencli]] [[chromedevtools-chrome-devtools-mcp]] [[elementalsouls-claude-bughunter]] [[infisical-infisical]]
 
 **所属领域**: [[web]] [[erp]]
 

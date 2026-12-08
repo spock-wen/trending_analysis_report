@@ -35,7 +35,7 @@ JavaScript API for Chrome and Firefox
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[jackwener-opencli]] [[arnasdon-wacrm]] [[infisical-infisical]] [[lukasz-madon-awesome-remote-job]]
+[[jackwener-opencli]] [[chromedevtools-chrome-devtools-mcp]] [[infisical-infisical]] [[thesysdev-openui]] [[alishahryar1-free-claude-code]]
 
 **所属领域**: [[web]]
 

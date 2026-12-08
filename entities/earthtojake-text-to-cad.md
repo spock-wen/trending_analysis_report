@@ -38,7 +38,7 @@ Give your agent CAD superpowers.
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[rindig-icm-architect]] [[elementalsouls-claude-bughunter]] [[obra-superpowers]] [[agricidaniel-claude-seo]]
+[[rohitg00-ai-engineering-from-scratch]] [[agricidaniel-claude-seo]] [[andrewyng-openworker]] [[rindig-icm-architect]] [[chromedevtools-chrome-devtools-mcp]]
 
 **所属领域**: [[ai-agent]] [[erp]]
 

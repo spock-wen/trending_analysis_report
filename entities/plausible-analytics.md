@@ -35,7 +35,7 @@ Open source, privacy-first web analytics. Lightweight, cookie-free Google Analyt
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[nvidia-skillevaluator]] [[universidade-livre-ciencia-da-computacao]] [[mjmirza-app-store-compliance]] [[jackwener-opencli]]
+[[affaan-m-ecc]] [[mjmirza-app-store-compliance]] [[jackwener-opencli]] [[chromedevtools-chrome-devtools-mcp]] [[universidade-livre-ciencia-da-computacao]]
 
 **所属领域**: [[web]] [[data]] [[security]]
 

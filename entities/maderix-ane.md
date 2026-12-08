@@ -34,7 +34,7 @@ Training neural networks on Apple Neural Engine via reverse-engineered private A
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[pookjw-hermesenabler]] [[unslothai-unsloth]] [[tt-a1i-archify]] [[jundot-omlx]]
+[[pookjw-hermesenabler]] [[rohitg00-ai-engineering-from-scratch]] [[chromedevtools-chrome-devtools-mcp]] [[unslothai-unsloth]] [[ruvnet-ruflo]]
 
 **所属领域**: [[ai-agent]]
 

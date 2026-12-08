@@ -38,7 +38,7 @@ A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devo
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[openvinotoolkit-openvino]] [[jackwener-opencli]] [[firecrawl-firecrawl]] [[elementalsouls-claude-bughunter]]
+[[firecrawl-firecrawl]] [[jackwener-opencli]] [[chromedevtools-chrome-devtools-mcp]] [[cathrynlavery-diagram-design]] [[tracer-cloud-opensre]]
 
 **所属领域**: [[web]] [[devops]]
 

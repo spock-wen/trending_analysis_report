@@ -38,7 +38,7 @@ A curated list of awesome libraries, packages, strategies, books, blogs, tutoria
 
 ## 相关项目
 
-[[google-research-paper-orchestra]] [[thu-maic-openmaic]] [[affaan-m-ecc]] [[mvanhorn-last30days-skill]] [[rindig-icm-architect]]
+[[rohitg00-ai-engineering-from-scratch]] [[affaan-m-ecc]] [[andrewyng-openworker]] [[rindig-icm-architect]] [[michaelcade-90daysofdevops]]
 
 **所属领域**: [[education]] [[science]]
 

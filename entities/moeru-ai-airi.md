@@ -38,7 +38,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[jackwener-opencli]] [[arnasdon-wacrm]] [[infisical-infisical]] [[microsoft-vibevoice]]
+[[rohitg00-ai-engineering-from-scratch]] [[microsoft-vibevoice]] [[debpalash-voicestudio]] [[jackwener-opencli]] [[chromedevtools-chrome-devtools-mcp]]
 
 **所属领域**: [[ai-agent]] [[web]] [[audio]]
 

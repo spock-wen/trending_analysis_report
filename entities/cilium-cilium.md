@@ -34,7 +34,7 @@ eBPF-based Networking, Security, and Observability
 
 ## 相关项目
 
-[[openvinotoolkit-openvino]] [[alibaba-open-code-review]] [[tencent-loopforge]] [[mjmirza-app-store-compliance]] [[toeverything-affine]]
+[[affaan-m-ecc]] [[mjmirza-app-store-compliance]] [[firecrawl-firecrawl]] [[goharbor-harbor]] [[tracer-cloud-opensre]]
 
 **所属领域**: [[devops]] [[security]]
 

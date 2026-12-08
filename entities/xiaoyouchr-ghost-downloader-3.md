@@ -38,5 +38,5 @@ The only downloader you need. 下载器的集大成者。
 
 ## 相关项目
 
-[[bittersecurity-decepticon]] [[jundot-omlx]] [[unslothai-unsloth]] [[rindig-icm-architect]]
+[[rohitg00-ai-engineering-from-scratch]] [[andrewyng-openworker]] [[unslothai-unsloth]] [[rindig-icm-architect]]
 

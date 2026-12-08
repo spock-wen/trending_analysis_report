@@ -34,7 +34,7 @@ A WiFi security auditing software
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[astral-sh-uv]] [[mjmirza-app-store-compliance]] [[toeverything-affine]] [[affaan-m-ecc]]
+[[rohitg00-ai-engineering-from-scratch]] [[affaan-m-ecc]] [[magnitudedev-magnitude]] [[mjmirza-app-store-compliance]] [[flectar-mail]]
 
 **所属领域**: [[ai-agent]] [[security]]
 

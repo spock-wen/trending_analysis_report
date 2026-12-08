@@ -35,7 +35,7 @@ Fault-tolerant, highly scalable GPU orchestration, and a machine learning framew
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[xiaolai-the-craft-of-selfteaching]] [[patchy631-ai-engineering-hub]] [[michaelcade-90daysofdevops]] [[unslothai-unsloth]]
+[[xiaolai-the-craft-of-selfteaching]] [[rohitg00-ai-engineering-from-scratch]] [[patchy631-ai-engineering-hub]] [[chromedevtools-chrome-devtools-mcp]] [[michaelcade-90daysofdevops]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

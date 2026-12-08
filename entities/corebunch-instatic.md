@@ -37,7 +37,7 @@ The open-source alternative to Webflow, Framer and WordPress. Agentic self-hoste
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[nvidia-skillevaluator]] [[universidade-livre-ciencia-da-computacao]] [[mjmirza-app-store-compliance]] [[jackwener-opencli]]
+[[rohitg00-ai-engineering-from-scratch]] [[mjmirza-app-store-compliance]] [[jackwener-opencli]] [[chromedevtools-chrome-devtools-mcp]] [[universidade-livre-ciencia-da-computacao]]
 
 **所属领域**: [[ai-agent]] [[web]] [[data]]
 

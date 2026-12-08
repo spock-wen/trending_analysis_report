@@ -34,7 +34,7 @@ Miles is an enterprise-facing reinforcement learning framework for LLM and VLM p
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[thu-maic-openmaic]] [[rindig-icm-architect]] [[elementalsouls-claude-bughunter]] [[patchy631-ai-engineering-hub]]
+[[rohitg00-ai-engineering-from-scratch]] [[agricidaniel-claude-seo]] [[andrewyng-openworker]] [[rindig-icm-architect]] [[chromedevtools-chrome-devtools-mcp]]
 
 **所属领域**: [[ai-agent]] [[education]] [[erp]]
 

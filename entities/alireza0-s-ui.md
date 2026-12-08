@@ -34,7 +34,7 @@ An advanced Web Panel • Built for SagerNet/Sing-Box
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[alibaba-open-code-review]] [[tencent-loopforge]] [[jackwener-opencli]] [[getarcaneapp-arcane]]
+[[jackwener-opencli]] [[chromedevtools-chrome-devtools-mcp]] [[goharbor-harbor]] [[helm-helm]] [[alishahryar1-free-claude-code]]
 
 **所属领域**: [[web]]
 

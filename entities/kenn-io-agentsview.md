@@ -35,7 +35,7 @@ Local-first session intelligence and analytics for coding agents, supporting Cla
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[alibaba-open-code-review]] [[nvidia-skillevaluator]] [[universidade-livre-ciencia-da-computacao]] [[tencent-loopforge]]
+[[rohitg00-ai-engineering-from-scratch]] [[mjmirza-app-store-compliance]] [[chromedevtools-chrome-devtools-mcp]] [[goharbor-harbor]] [[universidade-livre-ciencia-da-computacao]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

@@ -35,5 +35,5 @@ A native, user-mode, multi-process, graphical debugger.
 
 ## 相关项目
 
-[[mpv-player-mpv]] [[lz4-lz4]] [[openssl-openssl]] [[nginx-nginx]]
+[[openssl-openssl]] [[mpv-player-mpv]] [[nginx-nginx]] [[lz4-lz4]]
 

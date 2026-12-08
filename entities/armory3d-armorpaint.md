@@ -36,7 +36,7 @@ Graphics Creation Tools
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[lz4-lz4]] [[nginx-nginx]] [[unslothai-unsloth]] [[tt-a1i-archify]]
+[[rohitg00-ai-engineering-from-scratch]] [[lz4-lz4]] [[chromedevtools-chrome-devtools-mcp]] [[openssl-openssl]] [[ruvnet-ruflo]]
 
 **所属领域**: [[ai-agent]]
 

@@ -34,7 +34,7 @@ The CLI and skills that turn any coding assistant into an expert at creating, ev
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[mattpocock-skills]] [[openvinotoolkit-openvino]] [[niko1221-strata]] [[jackwener-opencli]]
+[[rohitg00-ai-engineering-from-scratch]] [[andrewyng-openworker]] [[mattpocock-skills]] [[rindig-icm-architect]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[devops]]
 

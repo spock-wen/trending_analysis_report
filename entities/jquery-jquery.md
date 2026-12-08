@@ -34,5 +34,5 @@ jQuery JavaScript Library
 
 ## 相关项目
 
-[[affaan-m-ecc]] [[deanchensj-jiangshan-map]] [[tt-a1i-archify]] [[jackwener-opencli]]
+[[prettier-prettier]] [[jackwener-opencli]] [[nodejs-node]] [[tt-a1i-archify]]
 

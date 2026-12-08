@@ -36,7 +36,7 @@ Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex an
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[alibaba-open-code-review]] [[getarcaneapp-arcane]] [[avelino-awesome-go]] [[unslothai-unsloth]]
+[[rohitg00-ai-engineering-from-scratch]] [[chromedevtools-chrome-devtools-mcp]] [[goharbor-harbor]] [[helm-helm]] [[ruvnet-ruflo]]
 
 **所属领域**: [[ai-agent]]
 

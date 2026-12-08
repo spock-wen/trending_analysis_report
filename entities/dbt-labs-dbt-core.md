@@ -34,7 +34,7 @@ dbt enables data analysts and engineers to transform their data using the same p
 
 ## 相关项目
 
-[[nvidia-skillevaluator]] [[astral-sh-uv]] [[martin-olivier-airgorah]] [[universidade-livre-ciencia-da-computacao]] [[mjmirza-app-store-compliance]]
+[[magnitudedev-magnitude]] [[flectar-mail]] [[astral-sh-uv]] [[universidade-livre-ciencia-da-computacao]] [[prometheus-prometheus]]
 
 **所属领域**: [[data]]
 

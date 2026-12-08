@@ -36,7 +36,7 @@ A refined collection of Hypervelocity Engineering components (instructions, prom
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[mattpocock-skills]] [[niko1221-strata]] [[jackwener-opencli]] [[actions-runner-images]]
+[[rohitg00-ai-engineering-from-scratch]] [[mattpocock-skills]] [[zhaoxuya520-reverse-skill]] [[actions-runner-images]] [[chromedevtools-chrome-devtools-mcp]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

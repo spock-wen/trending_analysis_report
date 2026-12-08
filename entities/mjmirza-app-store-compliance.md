@@ -38,7 +38,7 @@ Avoid common App Store and Google Play rejections. Open playbook and pre-submiss
 
 ## 相关项目
 
-[[mattpocock-skills]] [[chromedevtools-chrome-devtools-mcp]] [[nvidia-skillevaluator]] [[universidade-livre-ciencia-da-computacao]] [[niko1221-strata]]
+[[rohitg00-ai-engineering-from-scratch]] [[affaan-m-ecc]] [[mattpocock-skills]] [[jackwener-opencli]] [[nvm-sh-nvm]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]] [[security]]
 

@@ -35,7 +35,7 @@ Agent framework and applications built upon Qwen>=3.0, featuring Function Callin
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[jackwener-opencli]] [[rindig-icm-architect]] [[elementalsouls-claude-bughunter]] [[alishahryar1-free-claude-code]]
+[[rohitg00-ai-engineering-from-scratch]] [[agricidaniel-claude-seo]] [[andrewyng-openworker]] [[rindig-icm-architect]] [[jackwener-opencli]]
 
 **所属领域**: [[ai-agent]] [[web]] [[erp]]
 

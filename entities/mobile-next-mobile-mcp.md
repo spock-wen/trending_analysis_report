@@ -34,7 +34,7 @@ Model Context Protocol Server for Mobile Automation and Scraping (iOS, Android, 
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[arnasdon-wacrm]] [[infisical-infisical]] [[unslothai-unsloth]] [[tt-a1i-archify]]
+[[rohitg00-ai-engineering-from-scratch]] [[chromedevtools-chrome-devtools-mcp]] [[infisical-infisical]] [[thesysdev-openui]] [[unslothai-unsloth]]
 
 **所属领域**: [[ai-agent]]
 

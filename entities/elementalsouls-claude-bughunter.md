@@ -38,7 +38,7 @@ A Claude Code skill bundle for bug hunting and external red-team work - 85 skill
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[mattpocock-skills]] [[openvinotoolkit-openvino]] [[niko1221-strata]] [[jackwener-opencli]]
+[[rohitg00-ai-engineering-from-scratch]] [[agricidaniel-claude-seo]] [[andrewyng-openworker]] [[mattpocock-skills]] [[rindig-icm-architect]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[devops]] [[erp]]
 

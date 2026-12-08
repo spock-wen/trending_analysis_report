@@ -38,7 +38,7 @@ Fastest and only macOS Dictation app with on-device STT and custom trained AI en
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[manaflow-ai-cmux]] [[xtool-org-xtool]] [[vorssaint-vorssaint-utils]] [[jackwener-opencli]]
+[[rohitg00-ai-engineering-from-scratch]] [[vorssaint-vorssaint-utils]] [[debpalash-voicestudio]] [[manaflow-ai-cmux]] [[jackwener-opencli]]
 
 **所属领域**: [[ai-agent]] [[web]] [[audio]]
 

@@ -35,7 +35,7 @@ language: "Rust"
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[astral-sh-uv]] [[mattpocock-skills]] [[martin-olivier-airgorah]] [[niko1221-strata]]
+[[magnitudedev-magnitude]] [[mattpocock-skills]] [[flectar-mail]] [[jackwener-opencli]] [[chromedevtools-chrome-devtools-mcp]]
 
 **所属领域**: [[web]] [[cli]]
 

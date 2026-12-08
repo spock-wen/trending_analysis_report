@@ -35,7 +35,7 @@ Multi-account API gateway for Grok Build, Grok Web, and Grok Console
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[alibaba-open-code-review]] [[mattpocock-skills]] [[tencent-loopforge]] [[niko1221-strata]]
+[[mattpocock-skills]] [[jackwener-opencli]] [[chromedevtools-chrome-devtools-mcp]] [[goharbor-harbor]] [[helm-helm]]
 
 **所属领域**: [[web]] [[cli]]
 

@@ -35,7 +35,7 @@ Unity MCP acts as a bridge between AI assistants and your Unity Editor. Give you
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[jiafeimiao-k-cat-discimagestudio]] [[ntdevlabs-tiny11builder]] [[k1tbyte-wand-enhancer]] [[unslothai-unsloth]]
+[[rohitg00-ai-engineering-from-scratch]] [[jiafeimiao-k-cat-discimagestudio]] [[chromedevtools-chrome-devtools-mcp]] [[sonarr-sonarr]] [[ruvnet-ruflo]]
 
 **所属领域**: [[ai-agent]]
 

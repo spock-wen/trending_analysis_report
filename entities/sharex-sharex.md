@@ -34,7 +34,7 @@ ShareX is a free and open-source application that enables users to capture or re
 
 ## 相关项目
 
-[[nvidia-skillevaluator]] [[jiafeimiao-k-cat-discimagestudio]] [[ntdevlabs-tiny11builder]] [[arnasdon-wacrm]] [[k1tbyte-wand-enhancer]]
+[[arnasdon-wacrm]] [[jiafeimiao-k-cat-discimagestudio]] [[goharbor-harbor]] [[nvidia-skillevaluator]] [[sonarr-sonarr]]
 
 **所属领域**: [[image-gen]]
 

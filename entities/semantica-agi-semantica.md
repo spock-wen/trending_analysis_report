@@ -38,7 +38,7 @@ Graph-Native Infrastructure for Context and Accountable AI Systems
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[openvinotoolkit-openvino]] [[firecrawl-firecrawl]] [[rindig-icm-architect]] [[elementalsouls-claude-bughunter]]
+[[rohitg00-ai-engineering-from-scratch]] [[andrewyng-openworker]] [[rindig-icm-architect]] [[firecrawl-firecrawl]] [[chromedevtools-chrome-devtools-mcp]]
 
 **所属领域**: [[ai-agent]] [[devops]]
 

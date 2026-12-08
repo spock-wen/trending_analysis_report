@@ -1,7 +1,7 @@
 # GitHub Trending Wiki Index
 
 > 内容目录。所有 wiki 页面按类型分组，每条一行：wikilink + 摘要。
-> 最后更新：2026-12-08 | 总页面：939
+> 最后更新：2026-12-09 | 总页面：944
 
 ## Entities
 
@@ -109,7 +109,7 @@
 - [[augani-openreel-video|openreel-video]] — OpenReel Video - Professional browser-based video editor. Op...
 - [[automatic1111-stable-diffusion-webui|stable-diffusion-webui]] — Stable Diffusion web UI
 - [[automattic-harper|harper]] — Offline, privacy-first grammar checker. Fast, open-source, R... 🔥
-- [[avelino-awesome-go|awesome-go]] — A curated list of awesome Go frameworks, libraries and softw... 🆕
+- [[avelino-awesome-go|awesome-go]] — A curated list of awesome Go frameworks, libraries and softw...
 - [[averygan-reclip|reclip]] — Download videos from almost any website. Lightweight, self-h...
 - [[aws-agent-toolkit-for-aws|agent-toolkit-for-aws]] — Official, AWS-supported MCP servers, skills, and plugins to ...
 - [[awslabs-aidlc-workflows|aidlc-workflows]] — AI-Driven Life Cycle (AI-DLC) adaptive workflow steering rul...
@@ -127,7 +127,7 @@
 - [[bilawalsidhu-gods-eye-view|gods-eye-view]] — A spy satellite simulator in your browser, except the data i... 🔥
 - [[biohub-esm|esm]] — No description
 - [[bitcoin-bitcoin|bitcoin]] — Bitcoin Core integration/staging tree 🔥
-- [[bittersecurity-decepticon|Decepticon]] — Autonomous Hacking Agent for Red Team 🆕
+- [[bittersecurity-decepticon|Decepticon]] — Autonomous Hacking Agent for Red Team 🔥
 - [[blader-humanizer|humanizer]] — Agent skill that removes signs of AI-generated writing from ... 🔥
 - [[blaizzy-mlx-vlm|mlx-vlm]] — MLX-VLM is a package for inference and fine-tuning of Vision...
 - [[blakeblackshear-frigate|frigate]] — NVR with realtime local object detection for IP cameras 🆕
@@ -287,11 +287,12 @@
 - [[fishaudio-fish-speech|fish-speech]] — SOTA Open Source TTS 🔥
 - [[fission-ai-openspec|OpenSpec]] — Spec-driven development (SDD) for AI coding assistants.
 - [[flashml-org-freetoken|FreeToken]] — FreeToken brings datacenter-scale model serving to your desk... 🆕
-- [[flectar-mail|mail]] — Built from the ground up for speed. Flectar Mail delivers na... 🆕
+- [[flectar-mail|mail]] — Built from the ground up for speed. Flectar Mail delivers na...
 - [[floci-io-floci|floci]] — Light, fluffy, and always free - The AWS Local Emulator alte... 🔥
 - [[flowseal-zapret-discord-youtube|zapret-discord-youtube]] — No description
 - [[flutter-flutter|flutter]] — Flutter makes it easy and fast to build beautiful apps for m...
 - [[flutter-skills|skills]] — No description
+- [[fluxcd-flux2|flux2]] — Open and extensible continuous delivery solution for Kuberne... 🆕
 - [[fmtlib-fmt|fmt]] — A modern formatting library 🔥
 - [[forrestchang-andrej-karpathy-skills|andrej-karpathy-skills]] — A single CLAUDE.md file to improve Claude Code behavior, der...
 - [[forrestknight-open-source-cs|open-source-cs]] — Video discussing this curriculum:
@@ -326,7 +327,7 @@
 - [[gitroomhq-postiz-app|postiz-app]] — 📨 The ultimate agentic social media scheduling tool 🤖 🆕
 - [[goauthentik-authentik|authentik]] — The authentication glue you need. 🔥
 - [[godotengine-godot|godot]] — Godot Engine – Multi-platform 2D and 3D game engine
-- [[goharbor-harbor|harbor]] — An open source trusted cloud native registry project that st...
+- [[goharbor-harbor|harbor]] — Harbor is a CNCF graduated open-source container registry to...
 - [[google-a2ui|A2UI]] — No description
 - [[google-agents-cli|agents-cli]] — The CLI and skills that turn any coding assistant into an ex...
 - [[google-ai-edge-gallery|gallery]] — A gallery that showcases on-device ML/GenAI use cases and al... 🔥
@@ -349,6 +350,7 @@
 - [[gorhill-ublock|uBlock]] — uBlock Origin - An efficient blocker for Chromium and Firefo...
 - [[gorvgoyl-clone-wars|Clone-Wars]] — 100+ open-source clones of popular sites like Airbnb, Amazon...
 - [[grafana-grafana|grafana]] — The open and composable observability and data visualization...
+- [[grafana-loki|loki]] — Like Prometheus, but for logs. 🆕
 - [[graphify-labs-graphify|graphify]] — Turn any codebase, with its docs, SQL schemas, configs, and ... 🔥
 - [[greedeks-gtweak|GTweak]] — Portable Tool for an Ideal Windows Setup
 - [[grokability-snipe-it|snipe-it]] — A free open source IT asset/license management system
@@ -364,6 +366,7 @@
 - [[hasaneyldrm-exercises-dataset|exercises-dataset]] — 1,324-exercise fitness dataset — animation GIFs, 180×180 thu... 🔥
 - [[hashicorp-terraform|terraform]] — Terraform enables you to safely and predictably create, chan... 🆕
 - [[headroomlabs-ai-headroom|headroom]] — Compress tool outputs, logs, files, and RAG chunks before th... 🔥
+- [[helm-helm|helm]] — The Kubernetes Package Manager 🆕
 - [[henryndubuaku-maths-cs-ai-compendium|maths-cs-ai-compendium]] — Become a cracked AI/ML Research Engineer
 - [[hesreallyhim-awesome-claude-code|awesome-claude-code]] — A hand-picked collection of the finest of resources for the ...
 - [[hexo-ai-sia|sia]] — SIA is a Self Improving AI framework to autonomously improve...
@@ -412,7 +415,7 @@
 - [[itsfatduck-optimizerduck|optimizerDuck]] — Free, open-source Windows optimization tool for performance,...
 - [[itzcrazykns-perplexica|Perplexica]] — Perplexica is an AI-powered answering engine.
 - [[iv-org-invidious|invidious]] — Invidious is an alternative front-end to YouTube
-- [[jackwener-opencli|OpenCLI]] — Make Any Website into CLI & Use your logged-in browser by AI... 🆕
+- [[jackwener-opencli|OpenCLI]] — Make Any Website your CLI & automate your logged-in Chrome f... 🆕
 - [[jamiepine-voicebox|voicebox]] — The open-source AI voice studio. Clone, dictate, create. 🆕
 - [[jamwithai-production-agentic-rag-course|production-agentic-rag-course]] — No description
 - [[jarrodwatts-claude-hud|claude-hud]] — A Claude Code plugin that shows what's happening - context u...
@@ -423,7 +426,7 @@
 - [[jdx-mise|mise]] — dev tools, env vars, task runner
 - [[jellyfin-jellyfin|jellyfin]] — The Free Software Media System - Server Backend & API
 - [[jenkinsci-jenkins|jenkins]] — Jenkins automation server
-- [[jesdga95-basalt|basalt]] — Local inference engine optimized for NVIDIA Blackwell 🆕
+- [[jesdga95-basalt|basalt]] — Local inference engine optimized for NVIDIA Blackwell 🔥
 - [[jetbrains-go-modern-guidelines|go-modern-guidelines]] — Help AI coding agents write modern Go 🔥
 - [[jetbrains-thinkrail|thinkrail]] — Vibe code with pi in a lightweight, real IDE that customises... 🔥
 - [[jiafeimiao-k-cat-discimagestudio|DiscImageStudio]] — No description 🆕
@@ -496,7 +499,7 @@
 - [[louis-e-arnis|arnis]] — Generate any location from the real world in Minecraft with ...
 - [[louislam-uptime-kuma|uptime-kuma]] — A fancy self-hosted monitoring tool 🆕
 - [[lsdefine-genericagent|GenericAgent]] — Self-evolving agent: grows skill tree from 3.3K-line seed, a...
-- [[lukasz-madon-awesome-remote-job|awesome-remote-job]] — A curated list of awesome remote jobs and resources. Inspire... 🆕
+- [[lukasz-madon-awesome-remote-job|awesome-remote-job]] — A curated list of awesome remote jobs and resources. Inspire...
 - [[lukilabs-craft-agents-oss|craft-agents-oss]] — No description 🆕
 - [[lum1104-understand-anything|Understand-Anything]] — Graphs that teach > graphs that impress. Turn any code into ... 🔥
 - [[luongnv89-claude-howto|claude-howto]] — A visual, example-driven guide to Claude Code — from basic c...
@@ -506,7 +509,7 @@
 - [[macro-inc-macro|macro]] — Macro is a unified workspace for teams: email, chat, docs, t...
 - [[maderix-ane|ANE]] — Training neural networks on Apple Neural Engine via reverse-...
 - [[madslorentzen-ai-job-search|ai-job-search]] — The job search that runs on your machine. AI job application... 🔥
-- [[magnitudedev-magnitude|magnitude]] — Open source inference engine that spreads models across your...
+- [[magnitudedev-magnitude|magnitude]] — Open source inference engine that spreads models across your... 🆕
 - [[mahlernim-google-timeline-visualizer|google-timeline-visualizer]] — Visualize your year in travel using your Google Location His... 🔥
 - [[majd-ipatool|ipatool]] — Command-line tool that allows searching and downloading app ... 🆕
 - [[makazhanalpamys-soup|Soup]] — Fine-tune LLMs from one YAML. Layer streaming trains an 8B m...
@@ -688,11 +691,12 @@
 - [[pranshuparmar-witr|witr]] — Why is this running? Trace any process, port, container, or ...
 - [[prefecthq-fastmcp|fastmcp]] — 🚀 The fast, Pythonic way to build MCP servers and clients.
 - [[prefecthq-prefect|prefect]] — Prefect is a workflow orchestration framework for building r...
+- [[prettier-prettier|prettier]] — Prettier is an opinionated code formatter. 🆕
 - [[primeintellect-ai-prime-agent|prime-agent]] — A self-improving RLM agent for coding workflows and long-run... 🔥
 - [[priorlabs-tabpfn|TabPFN]] — ⚡ TabPFN: Foundation Model for Tabular Data ⚡ 🔥
 - [[prisma-prisma|prisma]] — Next-generation ORM for Node.js & TypeScript | PostgreSQL, M...
 - [[prismml-eng-bonsai-demo|Bonsai-demo]] — Bonsai Demo 🆕
-- [[prometheus-prometheus|prometheus]] — The Prometheus monitoring system and time series database. 🆕
+- [[prometheus-prometheus|prometheus]] — The Prometheus monitoring system and time series database.
 - [[promptfoo-promptfoo|promptfoo]] — Test your prompts, agents, and RAGs. Red teaming/pentesting/...
 - [[protocolbuffers-protobuf|protobuf]] — Protocol Buffers - Google's data interchange format
 - [[public-apis-public-apis|public-apis]] — A collective list of free APIs
@@ -707,6 +711,7 @@
 - [[radixark-miles|miles]] — Miles is an enterprise-facing reinforcement learning framewo...
 - [[rails-rails|rails]] — Ruby on Rails
 - [[rakyll-hey|hey]] — HTTP load generator, ApacheBench (ab) replacement
+- [[rancher-rancher|rancher]] — Complete container management platform 🆕
 - [[ranxianglei-billion-context|billion-context]] — A context-compression plugin for month-long single sessions ...
 - [[raphire-win11debloat|Win11Debloat]] — A simple, lightweight PowerShell script that allows you to r... 🆕
 - [[rasbt-llms-from-scratch|LLMs-from-scratch]] — Implement a ChatGPT-like LLM in PyTorch from scratch, step b... 🔥
@@ -717,14 +722,14 @@
 - [[renhuai123-ziwei-doushu|ziwei-doushu]] — 紫微斗数开源排盘引擎 — 基于倪海厦《天纪》体系，含完整排盘算法、四化系统、格局知识库、古籍原文数据 🔥
 - [[restic-restic|restic]] — Fast, secure, efficient backup program
 - [[revfactory-harness|harness]] — A meta-skill that designs domain-specific agent teams, defin... 🆕
-- [[rindig-icm-architect|icm-architect]] — Agent skill: design any process, idea, or problem into an IC... 🆕
+- [[rindig-icm-architect|icm-architect]] — Agent skill: design any process, idea, or problem into an IC... 🔥
 - [[ripienaar-free-for-dev|free-for-dev]] — A list of SaaS, PaaS and IaaS offerings that have free tiers...
 - [[rlaope-oh-my-hermes|oh-my-hermes]] — All in one plugin for Hermes Agent ⚚ the coding intelligence...
 - [[rmyndharis-openwa|OpenWA]] — Free, Open Source, Self-Hosted WhatsApp API Gateway
 - [[robbyant-lingbot-map|lingbot-map]] — [ECCV 2026 Best Paper Award Candidate] LingBot-Map: Geometri...
 - [[roboflow-supervision|supervision]] — We write your reusable computer vision tools. 💜 🆕
 - [[rohitg00-agentmemory|agentmemory]] — - 语言: TypeScript 🆕
-- [[rohitg00-ai-engineering-from-scratch|ai-engineering-from-scratch]] — Learn it. Build it. Ship it for others.
+- [[rohitg00-ai-engineering-from-scratch|ai-engineering-from-scratch]] — Learn AI Engineering! Learn it. Build it. Ship it for others...
 - [[rommapp-romm|romm]] — A beautiful, powerful, self-hosted rom manager and player. 🔥
 - [[roocodeinc-roo-code|Roo-Code]] — Roo Code gives you a whole dev team of AI agents in your cod...
 - [[rowboatlabs-rowboat|rowboat]] — Open-source AI coworker, with memory
@@ -734,7 +739,7 @@
 - [[rust-lang-rust|rust]] — Empowering everyone to build reliable and efficient software...
 - [[rustdesk-rustdesk|rustdesk]] — An open-source remote desktop application designed for self-...
 - [[rustfs-rustfs|rustfs]] — RustFS is an open-source, S3-compatible high-performance obj...
-- [[ruvnet-ruflo|ruflo]] — 🌊 The original agent harness. Deploy intelligent multi-playe... 🔥
+- [[ruvnet-ruflo|ruflo]] — 🌊 The original agent harness. Deploy intelligent multi-playe...
 - [[ruvnet-ruview|RuView]] — π RuView turns commodity WiFi signals into real-time spatial...
 - [[ryancodrai-turbovec|turbovec]] — A vector index built on TurboQuant, written in Rust with Pyt...
 - [[ryanmcdermott-clean-code-javascript|clean-code-javascript]] — Clean Code concepts adapted for JavaScript
@@ -918,7 +923,7 @@
 - [[zai-org-glm-5|GLM-5]] — GLM-5: From Vibe Coding to Agentic Engineering 🆕
 - [[zed-industries-zed|zed]] — Code at the speed of thought – Zed is a high-performance, mu... 🆕
 - [[zedeus-nitter|nitter]] — Alternative Twitter front-end
-- [[zeux-meshoptimizer|meshoptimizer]] — Mesh optimization library that makes meshes smaller and fast... 🆕
+- [[zeux-meshoptimizer|meshoptimizer]] — Mesh optimization library that makes meshes smaller and fast...
 - [[zhaoxuya520-reverse-skill|reverse-skill]] — Reverse Engineering / Authorized Penetration Testing / Secur...
 - [[zhouxiaoka-autoclip|autoclip]] — AutoClip｜The open-source OpusClip alternative — local-first ... 🔥
 - [[zhulinsen-daily_stock_analysis|daily_stock_analysis]] — LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powere...

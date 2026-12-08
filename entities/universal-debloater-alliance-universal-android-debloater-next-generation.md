@@ -36,7 +36,7 @@ Cross-platform GUI written in Rust using ADB to debloat non-rooted Android devic
 
 ## 相关项目
 
-[[nvidia-skillevaluator]] [[astral-sh-uv]] [[martin-olivier-airgorah]] [[mjmirza-app-store-compliance]] [[arnasdon-wacrm]]
+[[affaan-m-ecc]] [[magnitudedev-magnitude]] [[flectar-mail]] [[astral-sh-uv]] [[goharbor-harbor]]
 
 **所属领域**: [[security]] [[image-gen]]
 

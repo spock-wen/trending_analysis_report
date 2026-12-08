@@ -34,7 +34,7 @@ Open Science by AIPOCH is an open-source, local-first, model-agnostic AI researc
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[nvidia-skillevaluator]] [[google-research-paper-orchestra]] [[universidade-livre-ciencia-da-computacao]] [[mjmirza-app-store-compliance]]
+[[rohitg00-ai-engineering-from-scratch]] [[affaan-m-ecc]] [[mjmirza-app-store-compliance]] [[tauricresearch-tradingagents]] [[chromedevtools-chrome-devtools-mcp]]
 
 **所属领域**: [[ai-agent]] [[data]] [[science]]
 

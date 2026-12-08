@@ -34,7 +34,7 @@ language: "Kotlin"
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[jackwener-opencli]] [[ravindu644-droidspaces-oss]] [[android-skills]] [[alishahryar1-free-claude-code]]
+[[mahlernim-google-timeline-visualizer]] [[ravindu644-droidspaces-oss]] [[jackwener-opencli]] [[chromedevtools-chrome-devtools-mcp]] [[bannedbook-fanqiang]]
 
 **所属领域**: [[web]]
 

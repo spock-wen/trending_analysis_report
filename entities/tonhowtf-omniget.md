@@ -35,7 +35,7 @@ Download Udemy and Hotmart courses, YouTube videos, music and books — 1,800+ s
 
 ## 相关项目
 
-[[mattpocock-skills]] [[astral-sh-uv]] [[martin-olivier-airgorah]] [[niko1221-strata]] [[jackwener-opencli]]
+[[rohitg00-ai-engineering-from-scratch]] [[magnitudedev-magnitude]] [[debpalash-voicestudio]] [[mattpocock-skills]] [[flectar-mail]]
 
 **所属领域**: [[cli]] [[education]] [[audio]]
 

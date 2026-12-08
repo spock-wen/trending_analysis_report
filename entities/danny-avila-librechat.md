@@ -34,7 +34,7 @@ Enhanced ChatGPT Clone: Features Agents, MCP, Skills, DeepSeek, Anthropic, AWS, 
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[arnasdon-wacrm]] [[infisical-infisical]] [[elementalsouls-claude-bughunter]] [[obra-superpowers]]
+[[rohitg00-ai-engineering-from-scratch]] [[agricidaniel-claude-seo]] [[chromedevtools-chrome-devtools-mcp]] [[elementalsouls-claude-bughunter]] [[infisical-infisical]]
 
 **所属领域**: [[ai-agent]] [[erp]]
 

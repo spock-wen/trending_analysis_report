@@ -35,7 +35,7 @@ language: "Python"
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[nvidia-skillevaluator]] [[arnasdon-wacrm]] [[rindig-icm-architect]] [[unslothai-unsloth]]
+[[rohitg00-ai-engineering-from-scratch]] [[andrewyng-openworker]] [[rindig-icm-architect]] [[chromedevtools-chrome-devtools-mcp]] [[goharbor-harbor]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
 

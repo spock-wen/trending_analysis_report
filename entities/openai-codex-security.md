@@ -36,7 +36,7 @@ OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixi
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[mattpocock-skills]] [[niko1221-strata]] [[mjmirza-app-store-compliance]] [[jackwener-opencli]]
+[[rohitg00-ai-engineering-from-scratch]] [[affaan-m-ecc]] [[mattpocock-skills]] [[mjmirza-app-store-compliance]] [[jackwener-opencli]]
 
 **所属领域**: [[ai-agent]] [[web]] [[cli]] [[security]]
 

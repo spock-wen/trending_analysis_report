@@ -34,7 +34,7 @@ qBittorrent BitTorrent client
 
 ## 相关项目
 
-[[mattpocock-skills]] [[niko1221-strata]] [[jackwener-opencli]] [[bitcoin-bitcoin]] [[jesdga95-basalt]]
+[[mattpocock-skills]] [[jackwener-opencli]] [[niko1221-strata]] [[alishahryar1-free-claude-code]] [[zeux-meshoptimizer]]
 
 **所属领域**: [[cli]]
 

@@ -16,7 +16,6 @@ last_trending: 2026-12-08
 peak_rank: 1
 total_stars: 105367
 language: "JavaScript"
-contested: true
 ---
 
 # tt-a1i/archify
@@ -39,17 +38,7 @@ Turn any idea, plan, or codebase into an interactive diagram or one-page answer:
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[jackwener-opencli]] [[affaan-m-ecc]] [[jundot-omlx]] [[unslothai-unsloth]]
+[[rohitg00-ai-engineering-from-scratch]] [[prettier-prettier]] [[jackwener-opencli]] [[chromedevtools-chrome-devtools-mcp]] [[nodejs-node]]
 
 **所属领域**: [[ai-agent]]
-
-
-## ⚠️ 描述变更（2026-12-08）
-
-该项目描述近期发生过重大变化，可能存在定位调整：
-
-- **旧描述**: Agent skill for beautiful, verifiable architecture, workflow, sequence, data-flow, and lifecycle diagrams—self-contained HTML with motion and crisp export.
-- **新描述**: Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.
-
-> 此标记由 P1 Contradiction Detection 自动生成，需人工审核。
 

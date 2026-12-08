@@ -38,7 +38,7 @@ language: "Python"
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[nvidia-skillevaluator]] [[openvinotoolkit-openvino]] [[universidade-livre-ciencia-da-computacao]] [[mjmirza-app-store-compliance]]
+[[rohitg00-ai-engineering-from-scratch]] [[andrewyng-openworker]] [[mjmirza-app-store-compliance]] [[rindig-icm-architect]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[ai-agent]] [[web]] [[data]] [[devops]]
 

@@ -35,7 +35,7 @@ An Open Source Machine Learning Framework for Everyone
 
 ## 相关项目
 
-[[niko1221-strata]] [[bitcoin-bitcoin]] [[jesdga95-basalt]] [[ggml-org-llama.cpp]] [[patchy631-ai-engineering-hub]]
+[[rohitg00-ai-engineering-from-scratch]] [[michaelcade-90daysofdevops]] [[niko1221-strata]] [[zeux-meshoptimizer]] [[ggml-org-ggml]]
 
 **所属领域**: [[education]]
 

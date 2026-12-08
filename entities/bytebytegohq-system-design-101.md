@@ -35,7 +35,7 @@ Explain complex systems using visuals and simple terms. Help you prepare for sys
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[jundot-omlx]] [[tt-a1i-archify]] [[unslothai-unsloth]]
+[[rohitg00-ai-engineering-from-scratch]] [[chromedevtools-chrome-devtools-mcp]] [[ruvnet-ruflo]] [[unslothai-unsloth]]
 
 **所属领域**: [[ai-agent]]
 

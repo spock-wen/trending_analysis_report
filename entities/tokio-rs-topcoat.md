@@ -35,7 +35,7 @@ A batteries-included framework for building web apps
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[astral-sh-uv]] [[martin-olivier-airgorah]] [[jackwener-opencli]] [[magnitudedev-magnitude]]
+[[magnitudedev-magnitude]] [[flectar-mail]] [[jackwener-opencli]] [[chromedevtools-chrome-devtools-mcp]] [[astral-sh-uv]]
 
 **所属领域**: [[web]]
 

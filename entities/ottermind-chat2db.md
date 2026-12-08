@@ -35,7 +35,7 @@ language: "Java"
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[thealgorithms-java]] [[mattpocock-skills]] [[universidade-livre-ciencia-da-computacao]] [[niko1221-strata]]
+[[nationalsecurityagency-ghidra]] [[rohitg00-ai-engineering-from-scratch]] [[thealgorithms-java]] [[mattpocock-skills]] [[mjmirza-app-store-compliance]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]]
 

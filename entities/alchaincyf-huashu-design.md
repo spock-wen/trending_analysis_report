@@ -34,7 +34,7 @@ Huashu Design 3.0 · 在 agent 里打一句话，拿回能交付的设计：网�
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[jackwener-opencli]] [[averygan-reclip]] [[alishahryar1-free-claude-code]] [[cathrynlavery-diagram-design]]
+[[rohitg00-ai-engineering-from-scratch]] [[ripienaar-free-for-dev]] [[jackwener-opencli]] [[chromedevtools-chrome-devtools-mcp]] [[cathrynlavery-diagram-design]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

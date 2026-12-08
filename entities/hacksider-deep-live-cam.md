@@ -34,7 +34,7 @@ real time face swap and one-click video deepfake with only a single image
 
 ## 相关项目
 
-[[mattpocock-skills]] [[nvidia-skillevaluator]] [[niko1221-strata]] [[jackwener-opencli]] [[arnasdon-wacrm]]
+[[rohitg00-ai-engineering-from-scratch]] [[andrewyng-openworker]] [[mattpocock-skills]] [[rindig-icm-architect]] [[jackwener-opencli]]
 
 **所属领域**: [[cli]] [[image-gen]]
 

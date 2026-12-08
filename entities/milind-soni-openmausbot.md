@@ -38,5 +38,5 @@ Open-source Grok Bot alternative with a virtual machine that bots can use
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[thesysdev-openui]] [[infisical-infisical]] [[arnasdon-wacrm]]
+[[thesysdev-openui]] [[chromedevtools-chrome-devtools-mcp]] [[ruvnet-ruflo]] [[infisical-infisical]]
 

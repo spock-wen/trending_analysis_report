@@ -38,7 +38,7 @@ Hindsight: Agent Memory That Learns
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[thu-maic-openmaic]] [[rindig-icm-architect]] [[patchy631-ai-engineering-hub]] [[michaelcade-90daysofdevops]]
+[[rohitg00-ai-engineering-from-scratch]] [[andrewyng-openworker]] [[rindig-icm-architect]] [[chromedevtools-chrome-devtools-mcp]] [[michaelcade-90daysofdevops]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

@@ -34,7 +34,7 @@ A new type of shell
 
 ## 相关项目
 
-[[mattpocock-skills]] [[astral-sh-uv]] [[martin-olivier-airgorah]] [[niko1221-strata]] [[jackwener-opencli]]
+[[magnitudedev-magnitude]] [[mattpocock-skills]] [[flectar-mail]] [[jackwener-opencli]] [[astral-sh-uv]]
 
 **所属领域**: [[cli]]
 

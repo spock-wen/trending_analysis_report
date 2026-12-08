@@ -34,7 +34,7 @@ VSCode theme based off the easemate IDE and Jetbrains islands theme
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[mattpocock-skills]] [[niko1221-strata]] [[jackwener-opencli]] [[actions-runner-images]]
+[[rohitg00-ai-engineering-from-scratch]] [[mattpocock-skills]] [[actions-runner-images]] [[chromedevtools-chrome-devtools-mcp]] [[jackwener-opencli]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

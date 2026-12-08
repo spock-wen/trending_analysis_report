@@ -34,5 +34,5 @@ A curated list of awesome Go frameworks, libraries and software
 
 ## 相关项目
 
-[[getarcaneapp-arcane]] [[alibaba-open-code-review]] [[tencent-loopforge]]
+[[goharbor-harbor]] [[helm-helm]] [[fluxcd-flux2]] [[prometheus-prometheus]]
 

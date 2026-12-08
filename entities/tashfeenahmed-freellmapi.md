@@ -36,7 +36,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[mjmirza-app-store-compliance]] [[arnasdon-wacrm]] [[toeverything-affine]] [[affaan-m-ecc]]
+[[rohitg00-ai-engineering-from-scratch]] [[affaan-m-ecc]] [[mjmirza-app-store-compliance]] [[chromedevtools-chrome-devtools-mcp]] [[infisical-infisical]]
 
 **所属领域**: [[ai-agent]] [[security]]
 

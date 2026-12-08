@@ -34,7 +34,7 @@ FastAPI framework, high performance, easy to learn, fast to code, ready for prod
 
 ## 相关项目
 
-[[thu-maic-openmaic]] [[rindig-icm-architect]] [[patchy631-ai-engineering-hub]] [[michaelcade-90daysofdevops]] [[unslothai-unsloth]]
+[[rohitg00-ai-engineering-from-scratch]] [[andrewyng-openworker]] [[rindig-icm-architect]] [[michaelcade-90daysofdevops]] [[ggml-org-ggml]]
 
 **所属领域**: [[education]]
 

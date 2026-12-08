@@ -34,7 +34,7 @@ Agent-driven research knowledge base. Agents collect, search, and synthesize web
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[google-research-paper-orchestra]] [[jackwener-opencli]] [[affaan-m-ecc]] [[mvanhorn-last30days-skill]]
+[[rohitg00-ai-engineering-from-scratch]] [[affaan-m-ecc]] [[andrewyng-openworker]] [[rindig-icm-architect]] [[jackwener-opencli]]
 
 **所属领域**: [[ai-agent]] [[web]] [[science]]
 

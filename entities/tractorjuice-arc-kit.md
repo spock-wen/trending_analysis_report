@@ -34,7 +34,7 @@ Enterprise Architecture Governance & Vendor Procurement Toolkit
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[jackwener-opencli]] [[averygan-reclip]] [[elementalsouls-claude-bughunter]] [[alchaincyf-huashu-design]]
+[[agricidaniel-claude-seo]] [[ripienaar-free-for-dev]] [[jackwener-opencli]] [[chromedevtools-chrome-devtools-mcp]] [[cathrynlavery-diagram-design]]
 
 **所属领域**: [[web]] [[erp]]
 

@@ -36,7 +36,7 @@ Rust-based platform for the Web
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[astral-sh-uv]] [[martin-olivier-airgorah]] [[jackwener-opencli]] [[magnitudedev-magnitude]]
+[[magnitudedev-magnitude]] [[flectar-mail]] [[jackwener-opencli]] [[chromedevtools-chrome-devtools-mcp]] [[astral-sh-uv]]
 
 **所属领域**: [[web]]
 

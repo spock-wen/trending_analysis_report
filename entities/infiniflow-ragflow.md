@@ -36,7 +36,7 @@ RAGFlow is a leading open-source Retrieval-Augmented Generation (RAG) engine tha
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[alibaba-open-code-review]] [[nvidia-skillevaluator]] [[tencent-loopforge]] [[arnasdon-wacrm]]
+[[rohitg00-ai-engineering-from-scratch]] [[chromedevtools-chrome-devtools-mcp]] [[goharbor-harbor]] [[nvidia-skillevaluator]] [[helm-helm]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
 

@@ -38,7 +38,7 @@ LLM inference server with continuous batching & SSD caching for Apple Silicon �
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[rindig-icm-architect]] [[tt-a1i-archify]] [[unslothai-unsloth]] [[bittersecurity-decepticon]]
+[[rohitg00-ai-engineering-from-scratch]] [[andrewyng-openworker]] [[rindig-icm-architect]] [[chromedevtools-chrome-devtools-mcp]] [[ruvnet-ruflo]]
 
 **所属领域**: [[ai-agent]]
 

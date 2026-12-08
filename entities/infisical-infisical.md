@@ -37,7 +37,7 @@ Infisical is the open-source platform for securing secrets, certificates, access
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[arnasdon-wacrm]] [[unslothai-unsloth]] [[tt-a1i-archify]] [[thesysdev-openui]]
+[[rohitg00-ai-engineering-from-scratch]] [[chromedevtools-chrome-devtools-mcp]] [[thesysdev-openui]] [[ruvnet-ruflo]] [[unslothai-unsloth]]
 
 **所属领域**: [[ai-agent]]
 

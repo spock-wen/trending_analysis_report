@@ -38,7 +38,7 @@ Turn your coding agents into research agents
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[astral-sh-uv]] [[google-research-paper-orchestra]] [[martin-olivier-airgorah]] [[tauricresearch-tradingagents]]
+[[rohitg00-ai-engineering-from-scratch]] [[affaan-m-ecc]] [[magnitudedev-magnitude]] [[flectar-mail]] [[chromedevtools-chrome-devtools-mcp]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

@@ -35,5 +35,5 @@ Easily and securely send things from one computer to another 🐊 📦
 
 ## 相关项目
 
-[[getarcaneapp-arcane]] [[alibaba-open-code-review]] [[avelino-awesome-go]] [[tencent-loopforge]]
+[[goharbor-harbor]] [[helm-helm]] [[fluxcd-flux2]] [[prometheus-prometheus]]
 

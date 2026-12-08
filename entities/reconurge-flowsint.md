@@ -37,7 +37,7 @@ A modern platform for visual, flexible, and extensible graph-based investigation
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[mjmirza-app-store-compliance]] [[arnasdon-wacrm]] [[toeverything-affine]] [[affaan-m-ecc]]
+[[affaan-m-ecc]] [[mjmirza-app-store-compliance]] [[chromedevtools-chrome-devtools-mcp]] [[infisical-infisical]] [[thesysdev-openui]]
 
 **所属领域**: [[security]]
 

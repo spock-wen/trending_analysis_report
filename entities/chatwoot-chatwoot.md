@@ -38,7 +38,7 @@ Open-source live-chat, email support, omni-channel desk. An alternative to Inter
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[rails-rails]] [[we-promise-sure]] [[docusealco-docuseal]] [[unslothai-unsloth]]
+[[we-promise-sure]] [[rohitg00-ai-engineering-from-scratch]] [[chromedevtools-chrome-devtools-mcp]] [[ruvnet-ruflo]] [[rails-rails]]
 
 **所属领域**: [[ai-agent]]
 

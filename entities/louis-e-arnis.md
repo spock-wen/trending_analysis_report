@@ -35,7 +35,7 @@ Generate any location from the real world in Minecraft with a high level of deta
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[astral-sh-uv]] [[martin-olivier-airgorah]] [[magnitudedev-magnitude]] [[unslothai-unsloth]]
+[[rohitg00-ai-engineering-from-scratch]] [[magnitudedev-magnitude]] [[flectar-mail]] [[chromedevtools-chrome-devtools-mcp]] [[astral-sh-uv]]
 
 **所属领域**: [[ai-agent]]
 

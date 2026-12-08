@@ -35,7 +35,7 @@ Open Source Introductory Systems Programming Textbook for the University of Illi
 
 ## 相关项目
 
-[[thu-maic-openmaic]] [[patchy631-ai-engineering-hub]] [[michaelcade-90daysofdevops]] [[introduction-to-autonomous-robots-introduction-to-autonomous-robots]] [[ggml-org-ggml]]
+[[rohitg00-ai-engineering-from-scratch]] [[introduction-to-autonomous-robots-introduction-to-autonomous-robots]] [[michaelcade-90daysofdevops]] [[ggml-org-ggml]] [[ruvnet-ruflo]]
 
 **所属领域**: [[education]]
 

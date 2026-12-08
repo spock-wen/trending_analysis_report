@@ -37,7 +37,7 @@ No description
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[niko1221-strata]] [[bitcoin-bitcoin]] [[jesdga95-basalt]] [[ggml-org-llama.cpp]]
+[[rohitg00-ai-engineering-from-scratch]] [[chromedevtools-chrome-devtools-mcp]] [[niko1221-strata]] [[zeux-meshoptimizer]] [[ruvnet-ruflo]]
 
 **所属领域**: [[ai-agent]]
 

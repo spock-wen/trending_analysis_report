@@ -38,7 +38,7 @@ language: "Python"
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[mattpocock-skills]] [[niko1221-strata]] [[mjmirza-app-store-compliance]] [[jackwener-opencli]]
+[[rohitg00-ai-engineering-from-scratch]] [[affaan-m-ecc]] [[andrewyng-openworker]] [[mattpocock-skills]] [[rindig-icm-architect]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[security]]
 

@@ -38,7 +38,7 @@ The open-source AI voice studio. Clone, dictate, create.
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[arnasdon-wacrm]] [[infisical-infisical]] [[microsoft-vibevoice]] [[scenario-labs-skills]]
+[[rohitg00-ai-engineering-from-scratch]] [[microsoft-vibevoice]] [[debpalash-voicestudio]] [[chromedevtools-chrome-devtools-mcp]] [[infisical-infisical]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

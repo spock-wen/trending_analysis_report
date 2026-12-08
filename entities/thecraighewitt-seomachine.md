@@ -38,7 +38,7 @@ A specialized Claude Code workspace for creating long-form, SEO-optimized blog c
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[google-research-paper-orchestra]] [[affaan-m-ecc]] [[mvanhorn-last30days-skill]] [[rindig-icm-architect]]
+[[rohitg00-ai-engineering-from-scratch]] [[agricidaniel-claude-seo]] [[affaan-m-ecc]] [[andrewyng-openworker]] [[rindig-icm-architect]]
 
 **所属领域**: [[ai-agent]] [[erp]] [[science]]
 

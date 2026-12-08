@@ -34,5 +34,5 @@ PlayStation 4 emulator for Windows, Linux and macOS written in C++
 
 ## 相关项目
 
-[[bitcoin-bitcoin]] [[ggml-org-llama.cpp]] [[niko1221-strata]] [[jesdga95-basalt]]
+[[jesdga95-basalt]] [[niko1221-strata]] [[zeux-meshoptimizer]] [[bitcoin-bitcoin]]
 

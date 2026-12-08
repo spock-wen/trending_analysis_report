@@ -34,7 +34,7 @@ The world's most flexible commerce platform.
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[arnasdon-wacrm]] [[infisical-infisical]] [[elementalsouls-claude-bughunter]] [[obra-superpowers]]
+[[agricidaniel-claude-seo]] [[chromedevtools-chrome-devtools-mcp]] [[elementalsouls-claude-bughunter]] [[infisical-infisical]] [[thesysdev-openui]]
 
 **所属领域**: [[erp]]
 

@@ -37,7 +37,7 @@ Lightweight coding agent that runs in your terminal
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[astral-sh-uv]] [[mattpocock-skills]] [[martin-olivier-airgorah]] [[niko1221-strata]]
+[[rohitg00-ai-engineering-from-scratch]] [[magnitudedev-magnitude]] [[mattpocock-skills]] [[flectar-mail]] [[jackwener-opencli]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

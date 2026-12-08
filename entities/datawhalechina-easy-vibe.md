@@ -36,7 +36,7 @@ language: "JavaScript"
 
 ## 相关项目
 
-[[nvidia-skillevaluator]] [[universidade-livre-ciencia-da-computacao]] [[mjmirza-app-store-compliance]] [[jackwener-opencli]] [[arnasdon-wacrm]]
+[[rohitg00-ai-engineering-from-scratch]] [[mjmirza-app-store-compliance]] [[prettier-prettier]] [[jackwener-opencli]] [[nodejs-node]]
 
 **所属领域**: [[data]] [[education]]
 

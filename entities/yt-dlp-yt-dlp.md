@@ -34,7 +34,7 @@ A feature-rich command-line audio/video downloader
 
 ## 相关项目
 
-[[mattpocock-skills]] [[niko1221-strata]] [[jackwener-opencli]] [[rindig-icm-architect]] [[microsoft-vibevoice]]
+[[rohitg00-ai-engineering-from-scratch]] [[andrewyng-openworker]] [[mattpocock-skills]] [[rindig-icm-architect]] [[debpalash-voicestudio]]
 
 **所属领域**: [[cli]] [[audio]]
 

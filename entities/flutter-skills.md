@@ -34,7 +34,7 @@ No description
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[chen08209-flclash]] [[localsend-localsend]] [[jundot-omlx]] [[unslothai-unsloth]]
+[[chen08209-flclash]] [[rohitg00-ai-engineering-from-scratch]] [[chromedevtools-chrome-devtools-mcp]] [[ruvnet-ruflo]] [[localsend-localsend]]
 
 **所属领域**: [[ai-agent]]
 

@@ -34,7 +34,7 @@ language: "Python"
 
 ## 相关项目
 
-[[nvidia-skillevaluator]] [[arnasdon-wacrm]] [[rindig-icm-architect]] [[unslothai-unsloth]] [[bittersecurity-decepticon]]
+[[rohitg00-ai-engineering-from-scratch]] [[andrewyng-openworker]] [[rindig-icm-architect]] [[goharbor-harbor]] [[nvidia-skillevaluator]]
 
 **所属领域**: [[image-gen]]
 

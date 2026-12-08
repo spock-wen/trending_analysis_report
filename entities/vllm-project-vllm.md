@@ -35,7 +35,7 @@ A high-throughput and memory-efficient inference and serving engine for LLMs
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[rindig-icm-architect]] [[unslothai-unsloth]] [[tt-a1i-archify]] [[bittersecurity-decepticon]]
+[[rohitg00-ai-engineering-from-scratch]] [[andrewyng-openworker]] [[rindig-icm-architect]] [[chromedevtools-chrome-devtools-mcp]] [[ruvnet-ruflo]]
 
 **所属领域**: [[ai-agent]]
 

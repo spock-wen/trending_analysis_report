@@ -34,7 +34,7 @@ End-to-end, code-first tutorials for building production-grade GenAI agents. Fro
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[openvinotoolkit-openvino]] [[higgsfield-ai-higgsfield]] [[xiaolai-the-craft-of-selfteaching]] [[firecrawl-firecrawl]]
+[[xiaolai-the-craft-of-selfteaching]] [[rohitg00-ai-engineering-from-scratch]] [[agricidaniel-claude-seo]] [[patchy631-ai-engineering-hub]] [[higgsfield-ai-higgsfield]]
 
 **所属领域**: [[ai-agent]] [[devops]] [[education]] [[erp]]
 

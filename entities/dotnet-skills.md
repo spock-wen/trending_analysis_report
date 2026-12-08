@@ -38,7 +38,7 @@ Repository for skills to assist AI coding agents with .NET and C#
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[jiafeimiao-k-cat-discimagestudio]] [[ntdevlabs-tiny11builder]] [[k1tbyte-wand-enhancer]] [[unslothai-unsloth]]
+[[rohitg00-ai-engineering-from-scratch]] [[jiafeimiao-k-cat-discimagestudio]] [[chromedevtools-chrome-devtools-mcp]] [[sonarr-sonarr]] [[ruvnet-ruflo]]
 
 **所属领域**: [[ai-agent]]
 

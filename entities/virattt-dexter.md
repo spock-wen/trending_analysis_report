@@ -38,7 +38,7 @@ An autonomous agent for deep financial research
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[google-research-paper-orchestra]] [[arnasdon-wacrm]] [[affaan-m-ecc]] [[infisical-infisical]]
+[[rohitg00-ai-engineering-from-scratch]] [[affaan-m-ecc]] [[chromedevtools-chrome-devtools-mcp]] [[google-research-paper-orchestra]] [[mvanhorn-last30days-skill]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

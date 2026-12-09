@@ -37,7 +37,7 @@ Deepseek to API: A lightweight, high-performance full-stack middleware convertin
 
 ## 相关项目
 
-[[rohitg00-ai-engineering-from-scratch]] [[mattpocock-skills]] [[jackwener-opencli]] [[chromedevtools-chrome-devtools-mcp]] [[goharbor-harbor]]
+[[unslothai-unsloth]] [[helm-helm]] [[mksglu-context-mode]] [[prometheus-prometheus]] [[purpledoubled-locally-uncensored]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

@@ -37,7 +37,7 @@ Agent for collecting, processing, aggregating, and writing metrics, logs, and ot
 
 ## 相关项目
 
-[[rohitg00-ai-engineering-from-scratch]] [[mjmirza-app-store-compliance]] [[chromedevtools-chrome-devtools-mcp]] [[goharbor-harbor]] [[universidade-livre-ciencia-da-computacao]]
+[[unslothai-unsloth]] [[helm-helm]] [[mksglu-context-mode]] [[prometheus-prometheus]] [[goharbor-harbor]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

@@ -38,7 +38,7 @@ Skills for Real Engineers. Straight from my .agents directory.
 
 ## 相关项目
 
-[[rohitg00-ai-engineering-from-scratch]] [[jackwener-opencli]] [[nvm-sh-nvm]] [[chromedevtools-chrome-devtools-mcp]] [[niko1221-strata]]
+[[unslothai-unsloth]] [[mksglu-context-mode]] [[purpledoubled-locally-uncensored]] [[obra-superpowers]] [[jackwener-opencli]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

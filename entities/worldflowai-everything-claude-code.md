@@ -34,7 +34,7 @@ Claude Code toolkit - agents, commands, skills, rules, and hooks for productive 
 
 ## 相关项目
 
-[[rohitg00-ai-engineering-from-scratch]] [[mattpocock-skills]] [[prettier-prettier]] [[jackwener-opencli]] [[chromedevtools-chrome-devtools-mcp]]
+[[nodejs-node]] [[unslothai-unsloth]] [[mksglu-context-mode]] [[prettier-prettier]] [[purpledoubled-locally-uncensored]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

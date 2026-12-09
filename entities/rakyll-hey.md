@@ -34,7 +34,7 @@ HTTP load generator, ApacheBench (ab) replacement
 
 ## 相关项目
 
-[[jackwener-opencli]] [[chromedevtools-chrome-devtools-mcp]] [[goharbor-harbor]] [[helm-helm]] [[alishahryar1-free-claude-code]]
+[[helm-helm]] [[prometheus-prometheus]] [[chromedevtools-chrome-devtools-mcp]] [[lukasz-madon-awesome-remote-job]] [[goharbor-harbor]]
 
 **所属领域**: [[web]]
 

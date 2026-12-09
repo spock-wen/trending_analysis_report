@@ -35,7 +35,7 @@ Stremio - Freedom to Stream
 
 ## 相关项目
 
-[[prettier-prettier]] [[jackwener-opencli]] [[chromedevtools-chrome-devtools-mcp]] [[nodejs-node]] [[alishahryar1-free-claude-code]]
+[[nodejs-node]] [[mksglu-context-mode]] [[prettier-prettier]] [[chromedevtools-chrome-devtools-mcp]] [[lukasz-madon-awesome-remote-job]]
 
 **所属领域**: [[web]]
 

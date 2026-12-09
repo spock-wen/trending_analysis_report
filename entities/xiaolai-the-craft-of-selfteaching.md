@@ -34,7 +34,7 @@ One has no future if one couldn't teach themself.
 
 ## 相关项目
 
-[[rohitg00-ai-engineering-from-scratch]] [[patchy631-ai-engineering-hub]] [[higgsfield-ai-higgsfield]] [[chromedevtools-chrome-devtools-mcp]] [[michaelcade-90daysofdevops]]
+[[unslothai-unsloth]] [[mksglu-context-mode]] [[lyogavin-airllm]] [[patchy631-ai-engineering-hub]] [[higgsfield-ai-higgsfield]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

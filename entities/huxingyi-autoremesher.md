@@ -35,5 +35,5 @@ Automatic quad remeshing tool
 
 ## 相关项目
 
-[[jesdga95-basalt]] [[niko1221-strata]] [[zeux-meshoptimizer]] [[bitcoin-bitcoin]]
+[[zeux-meshoptimizer]] [[jesdga95-basalt]] [[niko1221-strata]] [[bitcoin-bitcoin]]
 

@@ -36,7 +36,7 @@ Developer-first error tracking and performance monitoring
 
 ## 相关项目
 
-[[rohitg00-ai-engineering-from-scratch]] [[andrewyng-openworker]] [[rindig-icm-architect]] [[firecrawl-firecrawl]] [[tracer-cloud-opensre]]
+[[unslothai-unsloth]] [[tracer-cloud-opensre]] [[prometheus-prometheus]] [[firecrawl-firecrawl]] [[hindsightai-hindsight]]
 
 **所属领域**: [[devops]]
 

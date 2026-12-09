@@ -38,7 +38,7 @@ language: "HTML"
 
 ## 相关项目
 
-[[rohitg00-ai-engineering-from-scratch]] [[ripienaar-free-for-dev]] [[mjmirza-app-store-compliance]] [[jackwener-opencli]] [[chromedevtools-chrome-devtools-mcp]]
+[[unslothai-unsloth]] [[mksglu-context-mode]] [[bittersecurity-decepticon]] [[prometheus-prometheus]] [[ripienaar-free-for-dev]]
 
 **所属领域**: [[ai-agent]] [[web]] [[data]]
 

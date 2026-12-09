@@ -34,7 +34,7 @@ Local AI anywhere, for everyone — LLM inference, chat UI, voice, agents, workf
 
 ## 相关项目
 
-[[rohitg00-ai-engineering-from-scratch]] [[andrewyng-openworker]] [[debpalash-voicestudio]] [[rindig-icm-architect]] [[chromedevtools-chrome-devtools-mcp]]
+[[unslothai-unsloth]] [[mksglu-context-mode]] [[purpledoubled-locally-uncensored]] [[alishahryar1-free-claude-code]] [[goharbor-harbor]]
 
 **所属领域**: [[ai-agent]] [[image-gen]] [[audio]]
 

@@ -34,7 +34,7 @@ Stable Diffusion web UI
 
 ## 相关项目
 
-[[rohitg00-ai-engineering-from-scratch]] [[andrewyng-openworker]] [[rindig-icm-architect]] [[jackwener-opencli]] [[chromedevtools-chrome-devtools-mcp]]
+[[unslothai-unsloth]] [[purpledoubled-locally-uncensored]] [[chromedevtools-chrome-devtools-mcp]] [[lukasz-madon-awesome-remote-job]] [[goharbor-harbor]]
 
 **所属领域**: [[web]] [[image-gen]]
 

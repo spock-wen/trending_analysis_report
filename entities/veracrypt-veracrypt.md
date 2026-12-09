@@ -34,7 +34,7 @@ Disk encryption with strong security based on TrueCrypt
 
 ## 相关项目
 
-[[lz4-lz4]] [[affaan-m-ecc]] [[bittersecurity-decepticon]] [[openssl-openssl]] [[toeverything-affine]]
+[[affaan-m-ecc]] [[nginx-nginx]] [[openssl-openssl]] [[lz4-lz4]] [[toeverything-affine]]
 
 **所属领域**: [[security]]
 

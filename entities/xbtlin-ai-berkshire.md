@@ -38,7 +38,7 @@ AI 时代的伯克希尔：基于 Claude Code / Codex 的价值投资研究框�
 
 ## 相关项目
 
-[[rohitg00-ai-engineering-from-scratch]] [[affaan-m-ecc]] [[andrewyng-openworker]] [[rindig-icm-architect]] [[chromedevtools-chrome-devtools-mcp]]
+[[affaan-m-ecc]] [[unslothai-unsloth]] [[mksglu-context-mode]] [[mvanhorn-last30days-skill]] [[google-research-paper-orchestra]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

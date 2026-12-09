@@ -38,5 +38,5 @@ Fast Rust library for PDF inspection, classification, and text extraction. Intel
 
 ## 相关项目
 
-[[martin-olivier-airgorah]] [[astral-sh-uv]] [[magnitudedev-magnitude]] [[flectar-mail]]
+[[flectar-mail]] [[astral-sh-uv]] [[magnitudedev-magnitude]] [[martin-olivier-airgorah]]
 

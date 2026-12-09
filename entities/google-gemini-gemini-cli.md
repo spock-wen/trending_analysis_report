@@ -34,7 +34,7 @@ An open-source AI agent that brings the power of Gemini directly into your termi
 
 ## 相关项目
 
-[[rohitg00-ai-engineering-from-scratch]] [[mattpocock-skills]] [[jackwener-opencli]] [[chromedevtools-chrome-devtools-mcp]] [[infisical-infisical]]
+[[unslothai-unsloth]] [[mksglu-context-mode]] [[bittersecurity-decepticon]] [[thesysdev-openui]] [[jackwener-opencli]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

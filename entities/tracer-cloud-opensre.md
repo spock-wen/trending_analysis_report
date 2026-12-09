@@ -38,7 +38,7 @@ The open-source agent for CI/CD reliability.
 
 ## 相关项目
 
-[[rohitg00-ai-engineering-from-scratch]] [[andrewyng-openworker]] [[rindig-icm-architect]] [[firecrawl-firecrawl]] [[chromedevtools-chrome-devtools-mcp]]
+[[unslothai-unsloth]] [[mksglu-context-mode]] [[prometheus-prometheus]] [[firecrawl-firecrawl]] [[hindsightai-hindsight]]
 
 **所属领域**: [[ai-agent]] [[devops]]
 

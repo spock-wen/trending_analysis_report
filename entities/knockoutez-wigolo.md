@@ -37,7 +37,7 @@ The go-to web for your AI coding agent — local-first search, fetch, crawl & re
 
 ## 相关项目
 
-[[rohitg00-ai-engineering-from-scratch]] [[affaan-m-ecc]] [[jackwener-opencli]] [[chromedevtools-chrome-devtools-mcp]] [[google-research-paper-orchestra]]
+[[affaan-m-ecc]] [[unslothai-unsloth]] [[mksglu-context-mode]] [[bittersecurity-decepticon]] [[lukasz-madon-awesome-remote-job]]
 
 **所属领域**: [[ai-agent]] [[web]] [[science]]
 

@@ -35,7 +35,7 @@ Free, open-source web app for learning about ontologies and Microsoft Fabric IQ.
 
 ## 相关项目
 
-[[rohitg00-ai-engineering-from-scratch]] [[jackwener-opencli]] [[chromedevtools-chrome-devtools-mcp]] [[michaelcade-90daysofdevops]] [[infisical-infisical]]
+[[chromedevtools-chrome-devtools-mcp]] [[lukasz-madon-awesome-remote-job]] [[thesysdev-openui]] [[jackwener-opencli]] [[ruvnet-ruflo]]
 
 **所属领域**: [[web]] [[education]]
 

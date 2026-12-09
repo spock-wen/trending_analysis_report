@@ -38,7 +38,7 @@ AirLLM 2.8T LLM inference with single 4GB GPU
 
 ## 相关项目
 
-[[xiaolai-the-craft-of-selfteaching]] [[rohitg00-ai-engineering-from-scratch]] [[patchy631-ai-engineering-hub]] [[higgsfield-ai-higgsfield]] [[chromedevtools-chrome-devtools-mcp]]
+[[unslothai-unsloth]] [[mksglu-context-mode]] [[patchy631-ai-engineering-hub]] [[xiaolai-the-craft-of-selfteaching]] [[higgsfield-ai-higgsfield]]
 
 **所属领域**: [[ai-agent]]
 

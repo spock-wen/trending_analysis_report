@@ -36,7 +36,7 @@ Auto Ontology is a Python framework for building semantic, graph-based reasoning
 
 ## 相关项目
 
-[[rohitg00-ai-engineering-from-scratch]] [[andrewyng-openworker]] [[mjmirza-app-store-compliance]] [[rindig-icm-architect]] [[chromedevtools-chrome-devtools-mcp]]
+[[unslothai-unsloth]] [[mksglu-context-mode]] [[purpledoubled-locally-uncensored]] [[prometheus-prometheus]] [[goharbor-harbor]]
 
 **所属领域**: [[ai-agent]] [[data]] [[image-gen]]
 

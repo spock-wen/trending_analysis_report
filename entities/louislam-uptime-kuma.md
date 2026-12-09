@@ -35,7 +35,7 @@ A fancy self-hosted monitoring tool
 
 ## 相关项目
 
-[[firecrawl-firecrawl]] [[prettier-prettier]] [[jackwener-opencli]] [[nodejs-node]] [[tracer-cloud-opensre]]
+[[nodejs-node]] [[mksglu-context-mode]] [[prettier-prettier]] [[tracer-cloud-opensre]] [[prometheus-prometheus]]
 
 **所属领域**: [[devops]]
 

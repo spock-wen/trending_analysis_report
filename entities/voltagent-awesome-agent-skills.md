@@ -35,7 +35,7 @@ A curated collection of 1000+ agent skills from official dev teams and the commu
 
 ## 相关项目
 
-[[rohitg00-ai-engineering-from-scratch]] [[mattpocock-skills]] [[jackwener-opencli]] [[chromedevtools-chrome-devtools-mcp]] [[niko1221-strata]]
+[[unslothai-unsloth]] [[mksglu-context-mode]] [[purpledoubled-locally-uncensored]] [[jackwener-opencli]] [[ruvnet-ruflo]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

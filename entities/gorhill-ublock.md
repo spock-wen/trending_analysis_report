@@ -34,5 +34,5 @@ uBlock Origin - An efficient blocker for Chromium and Firefox. Fast and lean.
 
 ## 相关项目
 
-[[prettier-prettier]] [[jackwener-opencli]] [[nodejs-node]] [[tt-a1i-archify]]
+[[nodejs-node]] [[mksglu-context-mode]] [[jackwener-opencli]] [[prettier-prettier]]
 

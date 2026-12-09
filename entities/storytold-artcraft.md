@@ -38,5 +38,5 @@ ArtCraft is an intentional crafting engine for artists, designers, and filmmaker
 
 ## 相关项目
 
-[[martin-olivier-airgorah]] [[astral-sh-uv]] [[magnitudedev-magnitude]] [[flectar-mail]]
+[[flectar-mail]] [[astral-sh-uv]] [[magnitudedev-magnitude]] [[martin-olivier-airgorah]]
 

@@ -36,7 +36,7 @@ Show usage stats for OpenAI Codex and Claude Code, without having to login.
 
 ## 相关项目
 
-[[rohitg00-ai-engineering-from-scratch]] [[vorssaint-vorssaint-utils]] [[manaflow-ai-cmux]] [[chromedevtools-chrome-devtools-mcp]] [[abue-ammar-tinycast]]
+[[vorssaint-vorssaint-utils]] [[abue-ammar-tinycast]] [[unslothai-unsloth]] [[mksglu-context-mode]] [[manaflow-ai-cmux]]
 
 **所属领域**: [[ai-agent]]
 

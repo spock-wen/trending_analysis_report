@@ -38,7 +38,7 @@ language: "Python"
 
 ## 相关项目
 
-[[rohitg00-ai-engineering-from-scratch]] [[andrewyng-openworker]] [[mattpocock-skills]] [[rindig-icm-architect]] [[jackwener-opencli]]
+[[unslothai-unsloth]] [[mksglu-context-mode]] [[purpledoubled-locally-uncensored]] [[chromedevtools-chrome-devtools-mcp]] [[lukasz-madon-awesome-remote-job]]
 
 **所属领域**: [[ai-agent]] [[web]] [[cli]]
 

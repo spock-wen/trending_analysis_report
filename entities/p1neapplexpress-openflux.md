@@ -35,7 +35,7 @@ Network stack research tool. TCP tunnel with pluggable transports.
 
 ## 相关项目
 
-[[affaan-m-ecc]] [[goharbor-harbor]] [[google-research-paper-orchestra]] [[helm-helm]] [[mvanhorn-last30days-skill]]
+[[affaan-m-ecc]] [[helm-helm]] [[prometheus-prometheus]] [[mvanhorn-last30days-skill]] [[google-research-paper-orchestra]]
 
 **所属领域**: [[science]]
 

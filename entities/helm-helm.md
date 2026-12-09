@@ -34,5 +34,5 @@ The Kubernetes Package Manager
 
 ## 相关项目
 
-[[goharbor-harbor]] [[fluxcd-flux2]] [[prometheus-prometheus]]
+[[prometheus-prometheus]] [[goharbor-harbor]] [[rancher-rancher]]
 

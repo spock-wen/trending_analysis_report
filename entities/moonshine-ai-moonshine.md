@@ -34,7 +34,7 @@ Very low latency speech to text, intent recognition, and text to speech, for bui
 
 ## 相关项目
 
-[[rohitg00-ai-engineering-from-scratch]] [[microsoft-vibevoice]] [[debpalash-voicestudio]] [[chromedevtools-chrome-devtools-mcp]] [[scenario-labs-skills]]
+[[unslothai-unsloth]] [[mksglu-context-mode]] [[bitcoin-bitcoin]] [[alishahryar1-free-claude-code]] [[microsoft-vibevoice]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

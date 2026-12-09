@@ -38,7 +38,7 @@ Music Assistant is a free, opensource Media library manager that connects to you
 
 ## 相关项目
 
-[[rohitg00-ai-engineering-from-scratch]] [[debpalash-voicestudio]] [[andrewyng-openworker]] [[rindig-icm-architect]] [[alishahryar1-free-claude-code]]
+[[unslothai-unsloth]] [[alishahryar1-free-claude-code]] [[microsoft-vibevoice]] [[hindsightai-hindsight]] [[bittersecurity-decepticon]]
 
 **所属领域**: [[audio]]
 

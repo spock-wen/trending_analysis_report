@@ -38,7 +38,7 @@ An agentic skills framework & software development methodology that works.
 
 ## 相关项目
 
-[[rohitg00-ai-engineering-from-scratch]] [[agricidaniel-claude-seo]] [[mattpocock-skills]] [[jackwener-opencli]] [[chromedevtools-chrome-devtools-mcp]]
+[[unslothai-unsloth]] [[mksglu-context-mode]] [[purpledoubled-locally-uncensored]] [[elementalsouls-claude-bughunter]] [[jackwener-opencli]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[erp]]
 

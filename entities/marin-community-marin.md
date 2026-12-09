@@ -37,7 +37,7 @@ Open-source framework for the research and development of foundation models.
 
 ## 相关项目
 
-[[rohitg00-ai-engineering-from-scratch]] [[affaan-m-ecc]] [[andrewyng-openworker]] [[rindig-icm-architect]] [[google-research-paper-orchestra]]
+[[affaan-m-ecc]] [[unslothai-unsloth]] [[mvanhorn-last30days-skill]] [[google-research-paper-orchestra]] [[hindsightai-hindsight]]
 
 **所属领域**: [[science]]
 

@@ -34,7 +34,7 @@ Ruby on Rails
 
 ## 相关项目
 
-[[we-promise-sure]] [[rohitg00-ai-engineering-from-scratch]] [[chatwoot-chatwoot]] [[chromedevtools-chrome-devtools-mcp]] [[ruvnet-ruflo]]
+[[unslothai-unsloth]] [[mksglu-context-mode]] [[docusealco-docuseal]] [[chatwoot-chatwoot]] [[ruvnet-ruflo]]
 
 **所属领域**: [[ai-agent]]
 

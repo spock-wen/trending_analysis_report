@@ -34,7 +34,7 @@ Draw pretty maps from OpenStreetMap data! Built with osmnx +matplotlib + shapely
 
 ## 相关项目
 
-[[rohitg00-ai-engineering-from-scratch]] [[andrewyng-openworker]] [[mjmirza-app-store-compliance]] [[rindig-icm-architect]] [[universidade-livre-ciencia-da-computacao]]
+[[unslothai-unsloth]] [[mksglu-context-mode]] [[prometheus-prometheus]] [[hindsightai-hindsight]] [[universidade-livre-ciencia-da-computacao]]
 
 **所属领域**: [[data]]
 

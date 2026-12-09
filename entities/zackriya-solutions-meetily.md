@@ -37,7 +37,7 @@ Privacy first, AI meeting assistant with 4x faster Parakeet/Whisper live transcr
 
 ## 相关项目
 
-[[rohitg00-ai-engineering-from-scratch]] [[affaan-m-ecc]] [[magnitudedev-magnitude]] [[mjmirza-app-store-compliance]] [[flectar-mail]]
+[[affaan-m-ecc]] [[unslothai-unsloth]] [[mksglu-context-mode]] [[prometheus-prometheus]] [[chromedevtools-chrome-devtools-mcp]]
 
 **所属领域**: [[ai-agent]] [[web]] [[data]] [[security]]
 

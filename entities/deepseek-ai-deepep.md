@@ -35,7 +35,7 @@ DeepEP: an efficient expert-parallel communication library
 
 ## 相关项目
 
-[[rohitg00-ai-engineering-from-scratch]] [[deepseek-ai-deepgemm]] [[moonshotai-flashkda]] [[chromedevtools-chrome-devtools-mcp]] [[ruvnet-ruflo]]
+[[unslothai-unsloth]] [[mksglu-context-mode]] [[deepseek-ai-deepgemm]] [[moonshotai-flashkda]] [[ruvnet-ruflo]]
 
 **所属领域**: [[ai-agent]]
 

@@ -34,7 +34,7 @@ GitHub Actions runner images
 
 ## 相关项目
 
-[[arnasdon-wacrm]] [[mattpocock-skills]] [[zhaoxuya520-reverse-skill]] [[jackwener-opencli]] [[goharbor-harbor]]
+[[mksglu-context-mode]] [[unslothai-unsloth]] [[zhaoxuya520-reverse-skill]] [[jackwener-opencli]] [[goharbor-harbor]]
 
 **所属领域**: [[cli]] [[image-gen]]
 

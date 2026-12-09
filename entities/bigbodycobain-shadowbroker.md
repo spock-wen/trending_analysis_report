@@ -35,7 +35,7 @@ Open-source intelligence for the global theater. Track everything from the corpo
 
 ## 相关项目
 
-[[rohitg00-ai-engineering-from-scratch]] [[andrewyng-openworker]] [[mjmirza-app-store-compliance]] [[rindig-icm-architect]] [[chromedevtools-chrome-devtools-mcp]]
+[[unslothai-unsloth]] [[mksglu-context-mode]] [[prometheus-prometheus]] [[hindsightai-hindsight]] [[ruvnet-ruflo]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

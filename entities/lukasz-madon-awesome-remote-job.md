@@ -34,7 +34,7 @@ A curated list of awesome remote jobs and resources. Inspired by https://github.
 
 ## 相关项目
 
-[[jackwener-opencli]] [[chromedevtools-chrome-devtools-mcp]] [[alishahryar1-free-claude-code]]
+[[jackwener-opencli]] [[xiaomingx-ai-money-maker-handbook]] [[chromedevtools-chrome-devtools-mcp]]
 
 **所属领域**: [[web]]
 

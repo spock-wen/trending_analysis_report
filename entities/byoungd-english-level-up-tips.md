@@ -38,7 +38,7 @@ An advanced guide to learn English which might benefit you a lot 🎉 . 人生�
 
 ## 相关项目
 
-[[rohitg00-ai-engineering-from-scratch]] [[ggml-org-ggml]] [[ruvnet-ruflo]] [[michaelcade-90daysofdevops]]
+[[ruvnet-ruflo]] [[xiaomingx-ai-money-maker-handbook]] [[hindsightai-hindsight]] [[rohitg00-ai-engineering-from-scratch]]
 
 **所属领域**: [[education]]
 

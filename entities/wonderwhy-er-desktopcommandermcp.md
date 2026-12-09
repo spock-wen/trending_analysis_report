@@ -38,7 +38,7 @@ This is MCP server for Claude that gives it terminal control, file system search
 
 ## 相关项目
 
-[[rohitg00-ai-engineering-from-scratch]] [[mattpocock-skills]] [[jackwener-opencli]] [[chromedevtools-chrome-devtools-mcp]] [[infisical-infisical]]
+[[unslothai-unsloth]] [[mksglu-context-mode]] [[bittersecurity-decepticon]] [[thesysdev-openui]] [[jackwener-opencli]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

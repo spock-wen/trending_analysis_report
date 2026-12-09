@@ -36,7 +36,7 @@ Agent skill: design any process, idea, or problem into an ICM workspace (folder 
 
 ## 相关项目
 
-[[rohitg00-ai-engineering-from-scratch]] [[andrewyng-openworker]] [[chromedevtools-chrome-devtools-mcp]] [[unslothai-unsloth]] [[ruvnet-ruflo]]
+[[unslothai-unsloth]] [[mksglu-context-mode]] [[hindsightai-hindsight]] [[ruvnet-ruflo]] [[bittersecurity-decepticon]]
 
 **所属领域**: [[ai-agent]]
 

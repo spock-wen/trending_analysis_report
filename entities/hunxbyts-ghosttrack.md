@@ -38,5 +38,5 @@ Useful tool to track location or mobile number
 
 ## 相关项目
 
-[[rohitg00-ai-engineering-from-scratch]] [[andrewyng-openworker]] [[unslothai-unsloth]] [[rindig-icm-architect]]
+[[bittersecurity-decepticon]] [[unslothai-unsloth]] [[hindsightai-hindsight]] [[langbot-app-langbot]]
 

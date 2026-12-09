@@ -38,7 +38,7 @@ The most powerful and modular diffusion model GUI, api and backend with a graph/
 
 ## 相关项目
 
-[[rohitg00-ai-engineering-from-scratch]] [[andrewyng-openworker]] [[rindig-icm-architect]] [[goharbor-harbor]] [[nvidia-skillevaluator]]
+[[unslothai-unsloth]] [[purpledoubled-locally-uncensored]] [[goharbor-harbor]] [[hindsightai-hindsight]] [[bittersecurity-decepticon]]
 
 **所属领域**: [[image-gen]]
 

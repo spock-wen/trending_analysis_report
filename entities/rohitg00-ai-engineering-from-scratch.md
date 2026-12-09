@@ -38,17 +38,7 @@ Learn AI Engineering! Learn it. Build it. Ship it for others.
 
 ## 相关项目
 
-[[andrewyng-openworker]] [[rindig-icm-architect]] [[chromedevtools-chrome-devtools-mcp]] [[michaelcade-90daysofdevops]] [[ggml-org-ggml]]
+[[unslothai-unsloth]] [[mksglu-context-mode]] [[xiaomingx-ai-money-maker-handbook]] [[hindsightai-hindsight]] [[ruvnet-ruflo]]
 
 **所属领域**: [[ai-agent]] [[education]]
-
-
-## ⚠️ 描述变更（2026-12-09）
-
-该项目描述近期发生过重大变化，可能存在定位调整：
-
-- **旧描述**: Learn it. Build it. Ship it for others.
-- **新描述**: Learn AI Engineering! Learn it. Build it. Ship it for others.
-
-> 此标记由 P1 Contradiction Detection 自动生成，需人工审核。
 

@@ -38,7 +38,7 @@ A spy satellite simulator in your browser, except the data is real. Live open so
 
 ## 相关项目
 
-[[mjmirza-app-store-compliance]] [[prettier-prettier]] [[jackwener-opencli]] [[chromedevtools-chrome-devtools-mcp]] [[nodejs-node]]
+[[nodejs-node]] [[mksglu-context-mode]] [[prettier-prettier]] [[prometheus-prometheus]] [[chromedevtools-chrome-devtools-mcp]]
 
 **所属领域**: [[web]] [[data]]
 

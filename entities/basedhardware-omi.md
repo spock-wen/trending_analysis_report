@@ -34,7 +34,7 @@ AI that sees your screen, listens to your conversations and tells you what to do
 
 ## 相关项目
 
-[[chen08209-flclash]] [[rohitg00-ai-engineering-from-scratch]] [[flutter-skills]] [[chromedevtools-chrome-devtools-mcp]] [[ruvnet-ruflo]]
+[[unslothai-unsloth]] [[flutter-skills]] [[mksglu-context-mode]] [[localsend-localsend]] [[chen08209-flclash]]
 
 **所属领域**: [[ai-agent]]
 

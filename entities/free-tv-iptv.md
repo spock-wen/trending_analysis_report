@@ -36,5 +36,5 @@ M3U Playlist for free TV channels
 
 ## 相关项目
 
-[[rohitg00-ai-engineering-from-scratch]] [[andrewyng-openworker]] [[unslothai-unsloth]] [[rindig-icm-architect]]
+[[bittersecurity-decepticon]] [[unslothai-unsloth]] [[hindsightai-hindsight]] [[langbot-app-langbot]]
 

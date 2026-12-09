@@ -34,5 +34,5 @@ A high-performance algorithmic trading platform and event-driven backtester
 
 ## 相关项目
 
-[[martin-olivier-airgorah]] [[astral-sh-uv]] [[magnitudedev-magnitude]] [[flectar-mail]]
+[[flectar-mail]] [[astral-sh-uv]] [[magnitudedev-magnitude]] [[martin-olivier-airgorah]]
 

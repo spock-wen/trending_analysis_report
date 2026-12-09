@@ -16,7 +16,6 @@ last_trending: 2026-12-09
 peak_rank: 12
 total_stars: 32740
 language: "JavaScript"
-contested: true
 ---
 
 # jackwener/OpenCLI
@@ -36,17 +35,7 @@ Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude
 
 ## 相关项目
 
-[[rohitg00-ai-engineering-from-scratch]] [[mattpocock-skills]] [[prettier-prettier]] [[chromedevtools-chrome-devtools-mcp]] [[nodejs-node]]
+[[nodejs-node]] [[mksglu-context-mode]] [[unslothai-unsloth]] [[prettier-prettier]] [[purpledoubled-locally-uncensored]]
 
 **所属领域**: [[ai-agent]] [[web]] [[cli]]
-
-
-## ⚠️ 描述变更（2026-12-09）
-
-该项目描述近期发生过重大变化，可能存在定位调整：
-
-- **旧描述**: Make Any Website into CLI & Use your logged-in browser by AI agent.
-- **新描述**: Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.
-
-> 此标记由 P1 Contradiction Detection 自动生成，需人工审核。
 

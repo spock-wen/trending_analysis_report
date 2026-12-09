@@ -37,7 +37,7 @@ No description
 
 ## 相关项目
 
-[[rohitg00-ai-engineering-from-scratch]] [[chromedevtools-chrome-devtools-mcp]] [[niko1221-strata]] [[zeux-meshoptimizer]] [[ruvnet-ruflo]]
+[[unslothai-unsloth]] [[mksglu-context-mode]] [[bitcoin-bitcoin]] [[jesdga95-basalt]] [[zeux-meshoptimizer]]
 
 **所属领域**: [[ai-agent]]
 

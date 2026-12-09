@@ -36,7 +36,7 @@ Self-hosted gym & body-weight tracker — plan routines, log workouts (supersets
 
 ## 相关项目
 
-[[rohitg00-ai-engineering-from-scratch]] [[mjmirza-app-store-compliance]] [[prettier-prettier]] [[jackwener-opencli]] [[chromedevtools-chrome-devtools-mcp]]
+[[nodejs-node]] [[unslothai-unsloth]] [[mksglu-context-mode]] [[prettier-prettier]] [[prometheus-prometheus]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

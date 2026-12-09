@@ -35,7 +35,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[rohitg00-ai-engineering-from-scratch]] [[firecrawl-firecrawl]] [[chromedevtools-chrome-devtools-mcp]] [[tracer-cloud-opensre]] [[infisical-infisical]]
+[[unslothai-unsloth]] [[mksglu-context-mode]] [[bittersecurity-decepticon]] [[prometheus-prometheus]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[ai-agent]] [[devops]]
 

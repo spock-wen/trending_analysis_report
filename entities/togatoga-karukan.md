@@ -34,5 +34,5 @@ Japanese Input Method System for Linux, macOS, Neural Kana-Kanji Conversion Engi
 
 ## 相关项目
 
-[[martin-olivier-airgorah]] [[astral-sh-uv]] [[magnitudedev-magnitude]] [[flectar-mail]]
+[[flectar-mail]] [[astral-sh-uv]] [[magnitudedev-magnitude]] [[martin-olivier-airgorah]]
 

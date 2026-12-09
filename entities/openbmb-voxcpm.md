@@ -38,7 +38,7 @@ VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice D
 
 ## 相关项目
 
-[[rohitg00-ai-engineering-from-scratch]] [[andrewyng-openworker]] [[debpalash-voicestudio]] [[rindig-icm-architect]] [[goharbor-harbor]]
+[[unslothai-unsloth]] [[purpledoubled-locally-uncensored]] [[alishahryar1-free-claude-code]] [[goharbor-harbor]] [[microsoft-vibevoice]]
 
 **所属领域**: [[image-gen]] [[audio]]
 

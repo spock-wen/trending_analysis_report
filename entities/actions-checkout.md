@@ -38,5 +38,5 @@ Action for checking out a repo
 
 ## 相关项目
 
-[[thesysdev-openui]] [[chromedevtools-chrome-devtools-mcp]] [[ruvnet-ruflo]] [[infisical-infisical]]
+[[purpledoubled-locally-uncensored]] [[thesysdev-openui]] [[ruvnet-ruflo]] [[chromedevtools-chrome-devtools-mcp]]
 

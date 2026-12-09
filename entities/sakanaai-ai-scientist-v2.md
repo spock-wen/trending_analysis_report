@@ -35,7 +35,7 @@ The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic T
 
 ## 相关项目
 
-[[rohitg00-ai-engineering-from-scratch]] [[agricidaniel-claude-seo]] [[affaan-m-ecc]] [[andrewyng-openworker]] [[rindig-icm-architect]]
+[[affaan-m-ecc]] [[unslothai-unsloth]] [[mksglu-context-mode]] [[mvanhorn-last30days-skill]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]] [[erp]] [[science]]
 

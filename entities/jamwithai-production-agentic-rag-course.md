@@ -36,7 +36,7 @@ No description
 
 ## 相关项目
 
-[[rohitg00-ai-engineering-from-scratch]] [[andrewyng-openworker]] [[rindig-icm-architect]] [[chromedevtools-chrome-devtools-mcp]] [[michaelcade-90daysofdevops]]
+[[unslothai-unsloth]] [[mksglu-context-mode]] [[xiaomingx-ai-money-maker-handbook]] [[hindsightai-hindsight]] [[ruvnet-ruflo]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

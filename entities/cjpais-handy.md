@@ -34,7 +34,7 @@ A free, open source, and extensible speech-to-text application that works comple
 
 ## 相关项目
 
-[[rohitg00-ai-engineering-from-scratch]] [[magnitudedev-magnitude]] [[debpalash-voicestudio]] [[flectar-mail]] [[chromedevtools-chrome-devtools-mcp]]
+[[unslothai-unsloth]] [[mksglu-context-mode]] [[alishahryar1-free-claude-code]] [[flectar-mail]] [[microsoft-vibevoice]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

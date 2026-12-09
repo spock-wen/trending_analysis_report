@@ -36,5 +36,5 @@ Local inference engine optimized for NVIDIA Blackwell
 
 ## 相关项目
 
-[[niko1221-strata]] [[zeux-meshoptimizer]] [[bitcoin-bitcoin]]
+[[zeux-meshoptimizer]] [[niko1221-strata]] [[bitcoin-bitcoin]]
 

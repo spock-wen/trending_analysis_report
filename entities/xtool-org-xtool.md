@@ -35,7 +35,7 @@ Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linu
 
 ## 相关项目
 
-[[vorssaint-vorssaint-utils]] [[firecrawl-firecrawl]] [[manaflow-ai-cmux]] [[tracer-cloud-opensre]] [[abue-ammar-tinycast]]
+[[vorssaint-vorssaint-utils]] [[abue-ammar-tinycast]] [[tracer-cloud-opensre]] [[manaflow-ai-cmux]] [[prometheus-prometheus]]
 
 **所属领域**: [[devops]]
 

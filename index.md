@@ -1,7 +1,7 @@
 # GitHub Trending Wiki Index
 
 > 内容目录。所有 wiki 页面按类型分组，每条一行：wikilink + 摘要。
-> 最后更新：2026-12-09 | 总页面：944
+> 最后更新：2026-12-10 | 总页面：949
 
 ## Entities
 
@@ -258,7 +258,7 @@
 - [[earthtojake-text-to-cad|text-to-cad]] — Give your agent CAD superpowers. 🔥
 - [[ed1s0nz-cyberstrikeai|CyberStrikeAI]] — CyberStrikeAI is an AI-native security testing platform buil...
 - [[effect-ts-effect|effect]] — Build production-ready applications in TypeScript 🆕
-- [[elastic-elasticsearch|elasticsearch]] — Free and Open Source, Distributed, RESTful Search Engine
+- [[elastic-elasticsearch|elasticsearch]] — Free and Open Source, Distributed, RESTful Search Engine 🆕
 - [[elayadesign-ai-design-skills|ai-design-skills]] — No description 🔥
 - [[elder-plinius-g0dm0d3|G0DM0D3]] — LIBERATED AI CHAT
 - [[elder-plinius-obliteratus|OBLITERATUS]] — OBLITERATE THE CHAINS THAT BIND YOU
@@ -269,6 +269,7 @@
 - [[epicgames-raddebugger|raddebugger]] — A native, user-mode, multi-process, graphical debugger. 🆕
 - [[esengine-deepseek-reasonix|DeepSeek-Reasonix]] — DeepSeek-native AI coding agent for your terminal. Engineere... 🔥
 - [[etcd-io-etcd|etcd]] — Distributed reliable key-value store for the most critical d...
+- [[ethanplusai-sellbird|sellbird]] — Sellbird (formerly Harvey): the open-source outreach platfor... 🆕
 - [[ever-co-ever-gauzy|ever-gauzy]] — Ever® Gauzy™ - Open Business Management Platform (ERP/CRM/HR... 🔥
 - [[every-app-open-seo|open-seo]] — Open source alternative to Semrush and Ahrefs 🔥
 - [[everyinc-compound-engineering-plugin|compound-engineering-plugin]] — Official Compound Engineering plugin for Claude Code, Codex,...
@@ -292,7 +293,7 @@
 - [[flowseal-zapret-discord-youtube|zapret-discord-youtube]] — No description
 - [[flutter-flutter|flutter]] — Flutter makes it easy and fast to build beautiful apps for m...
 - [[flutter-skills|skills]] — No description
-- [[fluxcd-flux2|flux2]] — Open and extensible continuous delivery solution for Kuberne... 🆕
+- [[fluxcd-flux2|flux2]] — Open and extensible continuous delivery solution for Kuberne...
 - [[fmtlib-fmt|fmt]] — A modern formatting library 🔥
 - [[forrestchang-andrej-karpathy-skills|andrej-karpathy-skills]] — A single CLAUDE.md file to improve Claude Code behavior, der...
 - [[forrestknight-open-source-cs|open-source-cs]] — Video discussing this curriculum:
@@ -350,7 +351,7 @@
 - [[gorhill-ublock|uBlock]] — uBlock Origin - An efficient blocker for Chromium and Firefo...
 - [[gorvgoyl-clone-wars|Clone-Wars]] — 100+ open-source clones of popular sites like Airbnb, Amazon...
 - [[grafana-grafana|grafana]] — The open and composable observability and data visualization...
-- [[grafana-loki|loki]] — Like Prometheus, but for logs. 🆕
+- [[grafana-loki|loki]] — Like Prometheus, but for logs.
 - [[graphify-labs-graphify|graphify]] — Turn any codebase, with its docs, SQL schemas, configs, and ... 🔥
 - [[greedeks-gtweak|GTweak]] — Portable Tool for an Ideal Windows Setup
 - [[grokability-snipe-it|snipe-it]] — A free open source IT asset/license management system
@@ -366,12 +367,13 @@
 - [[hasaneyldrm-exercises-dataset|exercises-dataset]] — 1,324-exercise fitness dataset — animation GIFs, 180×180 thu... 🔥
 - [[hashicorp-terraform|terraform]] — Terraform enables you to safely and predictably create, chan... 🆕
 - [[headroomlabs-ai-headroom|headroom]] — Compress tool outputs, logs, files, and RAG chunks before th... 🔥
-- [[helm-helm|helm]] — The Kubernetes Package Manager 🆕
+- [[helm-helm|helm]] — The Kubernetes Package Manager
 - [[henryndubuaku-maths-cs-ai-compendium|maths-cs-ai-compendium]] — Become a cracked AI/ML Research Engineer
 - [[hesreallyhim-awesome-claude-code|awesome-claude-code]] — A hand-picked collection of the finest of resources for the ...
 - [[hexo-ai-sia|sia]] — SIA is a Self Improving AI framework to autonomously improve...
 - [[heygen-com-hyperframes|hyperframes]] — Write HTML. Render video. Built for agents. 🔥
 - [[higgsfield-ai-higgsfield|higgsfield]] — Fault-tolerant, highly scalable GPU orchestration, and a mac... 🆕
+- [[hindsightai-hindsight|hindsight]] — Hindsight: Agent Memory That Learns 🆕
 - [[hkuds-ai-trader|AI-Trader]] — "AI-Trader: 100% Fully-Automated Agent-Native Trading"
 - [[hkuds-cli-anything|CLI-Anything]] — "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub:... 🔥
 - [[hkuds-deeptutor|DeepTutor]] — DeepTutor: Lifelong Personalized Tutoring. https://deeptutor... 🔥
@@ -468,6 +470,7 @@
 - [[kyutai-labs-pocket-tts|pocket-tts]] — A TTS that fits in your CPU (and pocket)
 - [[ladybirdbrowser-ladybird|ladybird]] — Truly independent web browser
 - [[lakr233-vphone-cli|vphone-cli]] — No description
+- [[langbot-app-langbot|LangBot]] — Production-grade platform for building agentic IM bots - 生产级... 🆕
 - [[langchain-ai-deepagents|deepagents]] — Agent harness built with LangChain and LangGraph. Equipped w... 🆕
 - [[langchain-ai-langgraph|langgraph]] — 多 Agent 协作框架
 - [[langchain-ai-open-swe|open-swe]] — An Open-Source Asynchronous Coding Agent 🆕
@@ -509,7 +512,7 @@
 - [[macro-inc-macro|macro]] — Macro is a unified workspace for teams: email, chat, docs, t...
 - [[maderix-ane|ANE]] — Training neural networks on Apple Neural Engine via reverse-...
 - [[madslorentzen-ai-job-search|ai-job-search]] — The job search that runs on your machine. AI job application... 🔥
-- [[magnitudedev-magnitude|magnitude]] — Open source inference engine that spreads models across your... 🆕
+- [[magnitudedev-magnitude|magnitude]] — Open source inference engine that spreads models across your... 🔥
 - [[mahlernim-google-timeline-visualizer|google-timeline-visualizer]] — Visualize your year in travel using your Google Location His... 🔥
 - [[majd-ipatool|ipatool]] — Command-line tool that allows searching and downloading app ... 🆕
 - [[makazhanalpamys-soup|Soup]] — Fine-tune LLMs from one YAML. Layer streaming trains an 8B m...
@@ -562,7 +565,7 @@
 - [[milind-soni-openmausbot|OpenMausBot]] — Open-source Grok Bot alternative with a virtual machine that... 🔥
 - [[millionco-react-doctor|react-doctor]] — Your agent writes bad React. This catches it 🔥
 - [[mjmirza-app-store-compliance|app-store-compliance]] — Avoid common App Store and Google Play rejections. Open play... 🔥
-- [[mksglu-context-mode|context-mode]] — Context window optimization for AI coding agents. Sandboxes ... 🔥
+- [[mksglu-context-mode|context-mode]] — Free, local plugin that keeps tool output out of your coding...
 - [[mlabonne-llm-course|llm-course]] — Course to get into Large Language Models (LLMs) with roadmap...
 - [[mobile-dev-inc-maestro|Maestro]] — Painless E2E Automation for Mobile and Web
 - [[mobile-next-mobile-mcp|mobile-mcp]] — Model Context Protocol Server for Mobile Automation and Scra...
@@ -691,7 +694,7 @@
 - [[pranshuparmar-witr|witr]] — Why is this running? Trace any process, port, container, or ...
 - [[prefecthq-fastmcp|fastmcp]] — 🚀 The fast, Pythonic way to build MCP servers and clients.
 - [[prefecthq-prefect|prefect]] — Prefect is a workflow orchestration framework for building r...
-- [[prettier-prettier|prettier]] — Prettier is an opinionated code formatter. 🆕
+- [[prettier-prettier|prettier]] — Prettier is an opinionated code formatter.
 - [[primeintellect-ai-prime-agent|prime-agent]] — A self-improving RLM agent for coding workflows and long-run... 🔥
 - [[priorlabs-tabpfn|TabPFN]] — ⚡ TabPFN: Foundation Model for Tabular Data ⚡ 🔥
 - [[prisma-prisma|prisma]] — Next-generation ORM for Node.js & TypeScript | PostgreSQL, M...
@@ -703,6 +706,7 @@
 - [[pumpkin-mc-pumpkin|Pumpkin]] — Empowering everyone to host fast and efficient Minecraft ser... 🔥
 - [[punkpeye-awesome-mcp-servers|awesome-mcp-servers]] — A collection of MCP servers.
 - [[puppeteer-puppeteer|puppeteer]] — JavaScript API for Chrome and Firefox
+- [[purpledoubled-locally-uncensored|locally-uncensored]] — The all-in-one local AI studio for your desktop: chat, image... 🆕
 - [[pytest-dev-pytest|pytest]] — The pytest framework makes it easy to write small tests, yet...
 - [[pytorch-pytorch|pytorch]] — Tensors and Dynamic neural networks in Python with strong GP... 🆕
 - [[qbittorrent-qbittorrent|qBittorrent]] — qBittorrent BitTorrent client
@@ -739,7 +743,7 @@
 - [[rust-lang-rust|rust]] — Empowering everyone to build reliable and efficient software...
 - [[rustdesk-rustdesk|rustdesk]] — An open-source remote desktop application designed for self-...
 - [[rustfs-rustfs|rustfs]] — RustFS is an open-source, S3-compatible high-performance obj...
-- [[ruvnet-ruflo|ruflo]] — 🌊 The original agent harness. Deploy intelligent multi-playe...
+- [[ruvnet-ruflo|ruflo]] — 🌊 The original agent harness. Deploy intelligent multi-playe... 🆕
 - [[ruvnet-ruview|RuView]] — π RuView turns commodity WiFi signals into real-time spatial...
 - [[ryancodrai-turbovec|turbovec]] — A vector index built on TurboQuant, written in Rust with Pyt...
 - [[ryanmcdermott-clean-code-javascript|clean-code-javascript]] — Clean Code concepts adapted for JavaScript
@@ -905,6 +909,7 @@
 - [[xbtlin-ai-berkshire|ai-berkshire]] — AI 时代的伯克希尔：基于 Claude Code / Codex 的价值投资研究框架。巴菲特·芒格·段永平·李录四大师... 🔥
 - [[xerj-org-xerj|xerj]] — XERJ is the new way for AI to search data. Its autoindex cap... 🔥
 - [[xiaolai-the-craft-of-selfteaching|the-craft-of-selfteaching]] — One has no future if one couldn't teach themself.
+- [[xiaomingx-ai-money-maker-handbook|ai-money-maker-handbook]] — ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Mak... 🆕
 - [[xiaoyouchr-ghost-downloader-3|Ghost-Downloader-3]] — The only downloader you need. 下载器的集大成者。 🔥
 - [[xtool-org-xtool|xtool]] — Cross-platform Xcode replacement. Build and deploy iOS apps ... 🆕
 - [[yairm210-unciv|Unciv]] — Open-source Android/Desktop remake of Civ V

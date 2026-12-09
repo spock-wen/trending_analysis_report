@@ -38,7 +38,7 @@ A Claude Code skill bundle for bug hunting and external red-team work - 85 skill
 
 ## 相关项目
 
-[[rohitg00-ai-engineering-from-scratch]] [[agricidaniel-claude-seo]] [[andrewyng-openworker]] [[mattpocock-skills]] [[rindig-icm-architect]]
+[[unslothai-unsloth]] [[mksglu-context-mode]] [[purpledoubled-locally-uncensored]] [[prometheus-prometheus]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[devops]] [[erp]]
 

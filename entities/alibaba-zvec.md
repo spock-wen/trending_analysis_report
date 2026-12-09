@@ -37,7 +37,7 @@ A lightweight, lightning-fast, in-process vector database
 
 ## 相关项目
 
-[[universidade-livre-ciencia-da-computacao]] [[niko1221-strata]] [[zeux-meshoptimizer]] [[prometheus-prometheus]] [[jesdga95-basalt]]
+[[mksglu-context-mode]] [[prometheus-prometheus]] [[bitcoin-bitcoin]] [[jesdga95-basalt]] [[zeux-meshoptimizer]]
 
 **所属领域**: [[data]]
 

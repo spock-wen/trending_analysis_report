@@ -38,5 +38,5 @@ The official NGINX Open Source repository.
 
 ## 相关项目
 
-[[openssl-openssl]] [[mpv-player-mpv]] [[lz4-lz4]]
+[[lz4-lz4]] [[mpv-player-mpv]] [[openssl-openssl]]
 

@@ -35,7 +35,7 @@ Introduction to Autonomous Robots
 
 ## 相关项目
 
-[[rohitg00-ai-engineering-from-scratch]] [[chromedevtools-chrome-devtools-mcp]] [[cs341-illinois-coursebook]] [[unslothai-unsloth]] [[ruvnet-ruflo]]
+[[unslothai-unsloth]] [[mksglu-context-mode]] [[ruvnet-ruflo]] [[cs341-illinois-coursebook]] [[bittersecurity-decepticon]]
 
 **所属领域**: [[ai-agent]]
 

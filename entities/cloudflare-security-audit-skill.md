@@ -38,7 +38,7 @@ A coding-agent skill for multi-phase security audits with independently verified
 
 ## 相关项目
 
-[[rohitg00-ai-engineering-from-scratch]] [[affaan-m-ecc]] [[mjmirza-app-store-compliance]] [[prettier-prettier]] [[jackwener-opencli]]
+[[affaan-m-ecc]] [[nodejs-node]] [[unslothai-unsloth]] [[mksglu-context-mode]] [[prettier-prettier]]
 
 **所属领域**: [[ai-agent]] [[security]]
 

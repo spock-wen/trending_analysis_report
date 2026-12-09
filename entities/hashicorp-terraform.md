@@ -35,7 +35,7 @@ Terraform enables you to safely and predictably create, change, and improve infr
 
 ## 相关项目
 
-[[rohitg00-ai-engineering-from-scratch]] [[firecrawl-firecrawl]] [[chromedevtools-chrome-devtools-mcp]] [[goharbor-harbor]] [[tracer-cloud-opensre]]
+[[unslothai-unsloth]] [[helm-helm]] [[mksglu-context-mode]] [[prometheus-prometheus]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[ai-agent]] [[devops]]
 

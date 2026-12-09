@@ -35,5 +35,5 @@ Independent technology for modern publishing, memberships, subscriptions and new
 
 ## 相关项目
 
-[[prettier-prettier]] [[jackwener-opencli]] [[nodejs-node]] [[tt-a1i-archify]]
+[[nodejs-node]] [[mksglu-context-mode]] [[jackwener-opencli]] [[prettier-prettier]]
 

@@ -34,7 +34,7 @@ CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. S
 
 ## 相关项目
 
-[[rohitg00-ai-engineering-from-scratch]] [[magnitudedev-magnitude]] [[mattpocock-skills]] [[flectar-mail]] [[jackwener-opencli]]
+[[unslothai-unsloth]] [[mksglu-context-mode]] [[purpledoubled-locally-uncensored]] [[flectar-mail]] [[jackwener-opencli]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

@@ -34,7 +34,7 @@ This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is
 
 ## 相关项目
 
-[[lz4-lz4]] [[jackwener-opencli]] [[chromedevtools-chrome-devtools-mcp]] [[openssl-openssl]] [[alishahryar1-free-claude-code]]
+[[nginx-nginx]] [[openssl-openssl]] [[chromedevtools-chrome-devtools-mcp]] [[lz4-lz4]] [[lukasz-madon-awesome-remote-job]]
 
 **所属领域**: [[web]]
 

@@ -35,7 +35,7 @@ language: "JavaScript"
 
 ## 相关项目
 
-[[rohitg00-ai-engineering-from-scratch]] [[microsoft-vibevoice]] [[debpalash-voicestudio]] [[prettier-prettier]] [[jackwener-opencli]]
+[[nodejs-node]] [[unslothai-unsloth]] [[mksglu-context-mode]] [[prettier-prettier]] [[purpledoubled-locally-uncensored]]
 
 **所属领域**: [[ai-agent]] [[image-gen]] [[audio]]
 

@@ -36,7 +36,7 @@ Advanced DNS tunneling VPN for censorship bypass, optimized beyond DNSTT and Sli
 
 ## 相关项目
 
-[[affaan-m-ecc]] [[goharbor-harbor]] [[helm-helm]] [[toeverything-affine]] [[prometheus-prometheus]]
+[[affaan-m-ecc]] [[helm-helm]] [[prometheus-prometheus]] [[goharbor-harbor]] [[toeverything-affine]]
 
 **所属领域**: [[security]]
 

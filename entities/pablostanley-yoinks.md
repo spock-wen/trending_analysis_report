@@ -35,7 +35,7 @@ yoink any video from your terminal. no shady ads.
 
 ## 相关项目
 
-[[mattpocock-skills]] [[jackwener-opencli]] [[chromedevtools-chrome-devtools-mcp]] [[infisical-infisical]] [[thesysdev-openui]]
+[[mksglu-context-mode]] [[thesysdev-openui]] [[jackwener-opencli]] [[ruvnet-ruflo]] [[niko1221-strata]]
 
 **所属领域**: [[cli]]
 

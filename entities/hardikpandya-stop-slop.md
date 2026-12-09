@@ -38,7 +38,7 @@ A skill file for removing AI tells from prose
 
 ## 相关项目
 
-[[rohitg00-ai-engineering-from-scratch]] [[chromedevtools-chrome-devtools-mcp]] [[ruvnet-ruflo]] [[unslothai-unsloth]]
+[[bittersecurity-decepticon]] [[unslothai-unsloth]] [[ruvnet-ruflo]] [[mksglu-context-mode]]
 
 **所属领域**: [[ai-agent]]
 

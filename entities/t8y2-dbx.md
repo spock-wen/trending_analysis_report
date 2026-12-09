@@ -35,7 +35,7 @@ language: "Rust"
 
 ## 相关项目
 
-[[rohitg00-ai-engineering-from-scratch]] [[magnitudedev-magnitude]] [[mattpocock-skills]] [[flectar-mail]] [[mjmirza-app-store-compliance]]
+[[unslothai-unsloth]] [[mksglu-context-mode]] [[purpledoubled-locally-uncensored]] [[prometheus-prometheus]] [[flectar-mail]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]]
 

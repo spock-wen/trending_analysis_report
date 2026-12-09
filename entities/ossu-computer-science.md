@@ -34,7 +34,7 @@ language: "HTML"
 
 ## 相关项目
 
-[[ripienaar-free-for-dev]] [[jackwener-opencli]] [[chromedevtools-chrome-devtools-mcp]] [[cathrynlavery-diagram-design]] [[averygan-reclip]]
+[[ripienaar-free-for-dev]] [[chromedevtools-chrome-devtools-mcp]] [[averygan-reclip]] [[lukasz-madon-awesome-remote-job]] [[jackwener-opencli]]
 
 **所属领域**: [[web]]
 

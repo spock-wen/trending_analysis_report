@@ -38,7 +38,7 @@ Chrome DevTools for coding agents
 
 ## 相关项目
 
-[[rohitg00-ai-engineering-from-scratch]] [[jackwener-opencli]] [[infisical-infisical]] [[thesysdev-openui]] [[ruvnet-ruflo]]
+[[unslothai-unsloth]] [[mksglu-context-mode]] [[bittersecurity-decepticon]] [[lukasz-madon-awesome-remote-job]] [[thesysdev-openui]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

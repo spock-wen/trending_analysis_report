@@ -34,7 +34,7 @@ In-depth tutorials on LLMs, RAGs and real-world AI agent applications.
 
 ## 相关项目
 
-[[xiaolai-the-craft-of-selfteaching]] [[rohitg00-ai-engineering-from-scratch]] [[higgsfield-ai-higgsfield]] [[chromedevtools-chrome-devtools-mcp]] [[michaelcade-90daysofdevops]]
+[[unslothai-unsloth]] [[mksglu-context-mode]] [[lyogavin-airllm]] [[xiaolai-the-craft-of-selfteaching]] [[higgsfield-ai-higgsfield]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

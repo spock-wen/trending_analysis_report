@@ -34,7 +34,7 @@ Open Source Voice Agent Platform
 
 ## 相关项目
 
-[[rohitg00-ai-engineering-from-scratch]] [[andrewyng-openworker]] [[debpalash-voicestudio]] [[rindig-icm-architect]] [[chromedevtools-chrome-devtools-mcp]]
+[[unslothai-unsloth]] [[mksglu-context-mode]] [[alishahryar1-free-claude-code]] [[microsoft-vibevoice]] [[hindsightai-hindsight]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

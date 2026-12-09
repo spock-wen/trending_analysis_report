@@ -38,7 +38,7 @@ language: "Rust"
 
 ## 相关项目
 
-[[magnitudedev-magnitude]] [[flectar-mail]] [[firecrawl-firecrawl]] [[astral-sh-uv]] [[tracer-cloud-opensre]]
+[[tracer-cloud-opensre]] [[prometheus-prometheus]] [[firecrawl-firecrawl]] [[flectar-mail]] [[magnitudedev-magnitude]]
 
 **所属领域**: [[devops]]
 

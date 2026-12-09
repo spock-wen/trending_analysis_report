@@ -34,7 +34,7 @@ GenBI (Generative BI) for AI agents, an open-source, governed text-to-SQL throug
 
 ## 相关项目
 
-[[rohitg00-ai-engineering-from-scratch]] [[andrewyng-openworker]] [[mattpocock-skills]] [[rindig-icm-architect]] [[mjmirza-app-store-compliance]]
+[[unslothai-unsloth]] [[mksglu-context-mode]] [[purpledoubled-locally-uncensored]] [[prometheus-prometheus]] [[jackwener-opencli]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]]
 

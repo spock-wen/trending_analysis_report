@@ -35,7 +35,7 @@ No description
 
 ## 相关项目
 
-[[vorssaint-vorssaint-utils]] [[mattpocock-skills]] [[manaflow-ai-cmux]] [[jackwener-opencli]] [[abue-ammar-tinycast]]
+[[vorssaint-vorssaint-utils]] [[abue-ammar-tinycast]] [[mksglu-context-mode]] [[manaflow-ai-cmux]] [[jackwener-opencli]]
 
 **所属领域**: [[cli]]
 

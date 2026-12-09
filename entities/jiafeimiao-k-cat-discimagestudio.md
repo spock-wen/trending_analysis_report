@@ -35,7 +35,7 @@ No description
 
 ## 相关项目
 
-[[arnasdon-wacrm]] [[goharbor-harbor]] [[nvidia-skillevaluator]] [[sonarr-sonarr]] [[k1tbyte-wand-enhancer]]
+[[unslothai-unsloth]] [[ntdevlabs-tiny11builder]] [[goharbor-harbor]] [[k1tbyte-wand-enhancer]] [[purpledoubled-locally-uncensored]]
 
 **所属领域**: [[image-gen]]
 

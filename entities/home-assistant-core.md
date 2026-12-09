@@ -36,7 +36,7 @@ language: "Python"
 
 ## 相关项目
 
-[[rohitg00-ai-engineering-from-scratch]] [[affaan-m-ecc]] [[andrewyng-openworker]] [[mjmirza-app-store-compliance]] [[rindig-icm-architect]]
+[[affaan-m-ecc]] [[unslothai-unsloth]] [[hindsightai-hindsight]] [[toeverything-affine]] [[mjmirza-app-store-compliance]]
 
 **所属领域**: [[security]]
 

@@ -34,7 +34,7 @@ FlashKDA: high-performance Kimi Delta Attention kernels
 
 ## 相关项目
 
-[[rohitg00-ai-engineering-from-scratch]] [[deepseek-ai-deepgemm]] [[chromedevtools-chrome-devtools-mcp]] [[deepseek-ai-deepep]] [[ruvnet-ruflo]]
+[[unslothai-unsloth]] [[mksglu-context-mode]] [[deepseek-ai-deepgemm]] [[ruvnet-ruflo]] [[deepseek-ai-deepep]]
 
 **所属领域**: [[ai-agent]]
 

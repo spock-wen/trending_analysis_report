@@ -34,5 +34,5 @@ A declarative, efficient, and flexible JavaScript library for building user inte
 
 ## 相关项目
 
-[[thesysdev-openui]] [[chromedevtools-chrome-devtools-mcp]] [[ruvnet-ruflo]] [[infisical-infisical]]
+[[purpledoubled-locally-uncensored]] [[thesysdev-openui]] [[ruvnet-ruflo]] [[chromedevtools-chrome-devtools-mcp]]
 

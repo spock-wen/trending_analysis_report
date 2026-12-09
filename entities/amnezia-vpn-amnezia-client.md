@@ -34,7 +34,7 @@ Amnezia VPN Client (Desktop+Mobile)
 
 ## 相关项目
 
-[[affaan-m-ecc]] [[mattpocock-skills]] [[jackwener-opencli]] [[niko1221-strata]] [[alishahryar1-free-claude-code]]
+[[affaan-m-ecc]] [[mksglu-context-mode]] [[bittersecurity-decepticon]] [[bitcoin-bitcoin]] [[jesdga95-basalt]]
 
 **所属领域**: [[cli]] [[security]]
 

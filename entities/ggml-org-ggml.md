@@ -34,7 +34,7 @@ Tensor library for machine learning
 
 ## 相关项目
 
-[[rohitg00-ai-engineering-from-scratch]] [[michaelcade-90daysofdevops]] [[niko1221-strata]] [[zeux-meshoptimizer]] [[jesdga95-basalt]]
+[[bitcoin-bitcoin]] [[jesdga95-basalt]] [[zeux-meshoptimizer]] [[niko1221-strata]] [[ruvnet-ruflo]]
 
 **所属领域**: [[education]]
 

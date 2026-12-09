@@ -38,5 +38,5 @@ The Open Standard for Generative UI
 
 ## 相关项目
 
-[[infisical-infisical]] [[chromedevtools-chrome-devtools-mcp]] [[ruvnet-ruflo]]
+[[purpledoubled-locally-uncensored]] [[ruvnet-ruflo]] [[chromedevtools-chrome-devtools-mcp]]
 

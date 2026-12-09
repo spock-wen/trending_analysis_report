@@ -35,7 +35,7 @@ An Open Source Machine Learning Framework for Everyone
 
 ## 相关项目
 
-[[rohitg00-ai-engineering-from-scratch]] [[michaelcade-90daysofdevops]] [[niko1221-strata]] [[zeux-meshoptimizer]] [[ggml-org-ggml]]
+[[bitcoin-bitcoin]] [[jesdga95-basalt]] [[zeux-meshoptimizer]] [[niko1221-strata]] [[ruvnet-ruflo]]
 
 **所属领域**: [[education]]
 

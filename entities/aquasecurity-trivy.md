@@ -38,7 +38,7 @@ Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes
 
 ## 相关项目
 
-[[rohitg00-ai-engineering-from-scratch]] [[affaan-m-ecc]] [[mjmirza-app-store-compliance]] [[chromedevtools-chrome-devtools-mcp]] [[goharbor-harbor]]
+[[affaan-m-ecc]] [[unslothai-unsloth]] [[helm-helm]] [[mksglu-context-mode]] [[prometheus-prometheus]]
 
 **所属领域**: [[ai-agent]] [[security]]
 

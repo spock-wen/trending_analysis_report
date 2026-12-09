@@ -35,7 +35,7 @@ Local voice dictation for mac, windows and linux
 
 ## 相关项目
 
-[[magnitudedev-magnitude]] [[debpalash-voicestudio]] [[flectar-mail]] [[astral-sh-uv]] [[scenario-labs-skills]]
+[[alishahryar1-free-claude-code]] [[flectar-mail]] [[microsoft-vibevoice]] [[magnitudedev-magnitude]] [[scenario-labs-skills]]
 
 **所属领域**: [[audio]]
 

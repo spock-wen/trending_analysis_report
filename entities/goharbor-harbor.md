@@ -16,7 +16,6 @@ last_trending: 2026-12-09
 peak_rank: 9
 total_stars: 30012
 language: "Go"
-contested: true
 ---
 
 # goharbor/harbor
@@ -36,17 +35,7 @@ Harbor is a CNCF graduated open-source container registry to manage container im
 
 ## 相关项目
 
-[[rohitg00-ai-engineering-from-scratch]] [[chromedevtools-chrome-devtools-mcp]] [[nvidia-skillevaluator]] [[helm-helm]] [[ruvnet-ruflo]]
+[[unslothai-unsloth]] [[helm-helm]] [[mksglu-context-mode]] [[prometheus-prometheus]] [[purpledoubled-locally-uncensored]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
-
-
-## ⚠️ 描述变更（2026-12-09）
-
-该项目描述近期发生过重大变化，可能存在定位调整：
-
-- **旧描述**: An open source trusted cloud native registry project that stores, signs, and scans content.
-- **新描述**: Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.
-
-> 此标记由 P1 Contradiction Detection 自动生成，需人工审核。
 

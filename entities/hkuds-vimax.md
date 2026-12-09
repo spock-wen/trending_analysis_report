@@ -35,7 +35,7 @@ language: "Python"
 
 ## 相关项目
 
-[[rohitg00-ai-engineering-from-scratch]] [[andrewyng-openworker]] [[rindig-icm-architect]] [[chromedevtools-chrome-devtools-mcp]] [[goharbor-harbor]]
+[[unslothai-unsloth]] [[mksglu-context-mode]] [[purpledoubled-locally-uncensored]] [[goharbor-harbor]] [[hindsightai-hindsight]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
 

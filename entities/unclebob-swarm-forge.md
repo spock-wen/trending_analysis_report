@@ -34,7 +34,7 @@ A simple tool for coordinating several AI agents.
 
 ## 相关项目
 
-[[rohitg00-ai-engineering-from-scratch]] [[chromedevtools-chrome-devtools-mcp]] [[penpot-penpot]] [[unslothai-unsloth]] [[ruvnet-ruflo]]
+[[penpot-penpot]] [[unslothai-unsloth]] [[mksglu-context-mode]] [[ruvnet-ruflo]] [[bittersecurity-decepticon]]
 
 **所属领域**: [[ai-agent]]
 

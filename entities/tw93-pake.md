@@ -35,7 +35,7 @@ language: "Rust"
 
 ## 相关项目
 
-[[magnitudedev-magnitude]] [[mattpocock-skills]] [[flectar-mail]] [[jackwener-opencli]] [[chromedevtools-chrome-devtools-mcp]]
+[[mksglu-context-mode]] [[chromedevtools-chrome-devtools-mcp]] [[lukasz-madon-awesome-remote-job]] [[flectar-mail]] [[jackwener-opencli]]
 
 **所属领域**: [[web]] [[cli]]
 

@@ -37,7 +37,7 @@ Self-hosted deployment platform
 
 ## 相关项目
 
-[[firecrawl-firecrawl]] [[chromedevtools-chrome-devtools-mcp]] [[tracer-cloud-opensre]] [[infisical-infisical]] [[thesysdev-openui]]
+[[tracer-cloud-opensre]] [[prometheus-prometheus]] [[firecrawl-firecrawl]] [[thesysdev-openui]] [[ruvnet-ruflo]]
 
 **所属领域**: [[devops]]
 

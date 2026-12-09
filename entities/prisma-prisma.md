@@ -36,7 +36,7 @@ Next-generation ORM for Node.js & TypeScript | PostgreSQL, MySQL, MariaDB, SQL S
 
 ## 相关项目
 
-[[mjmirza-app-store-compliance]] [[chromedevtools-chrome-devtools-mcp]] [[universidade-livre-ciencia-da-computacao]] [[goharbor-harbor]] [[nvidia-skillevaluator]]
+[[mksglu-context-mode]] [[unslothai-unsloth]] [[prometheus-prometheus]] [[thesysdev-openui]] [[goharbor-harbor]]
 
 **所属领域**: [[data]] [[image-gen]]
 

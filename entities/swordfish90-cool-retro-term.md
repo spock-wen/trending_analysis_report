@@ -34,7 +34,7 @@ A good looking terminal emulator which mimics the old cathode display...
 
 ## 相关项目
 
-[[jackwener-opencli]] [[niko1221-strata]] [[alishahryar1-free-claude-code]] [[mattpocock-skills]]
+[[purpledoubled-locally-uncensored]] [[mksglu-context-mode]] [[jackwener-opencli]] [[niko1221-strata]]
 
 **所属领域**: [[cli]]
 

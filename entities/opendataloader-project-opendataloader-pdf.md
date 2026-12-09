@@ -38,7 +38,7 @@ PDF Parser for AI-ready data. Automate PDF accessibility. Open-source.
 
 ## 相关项目
 
-[[nationalsecurityagency-ghidra]] [[rohitg00-ai-engineering-from-scratch]] [[thealgorithms-java]] [[mjmirza-app-store-compliance]] [[chromedevtools-chrome-devtools-mcp]]
+[[unslothai-unsloth]] [[mksglu-context-mode]] [[prometheus-prometheus]] [[nationalsecurityagency-ghidra]] [[ruvnet-ruflo]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

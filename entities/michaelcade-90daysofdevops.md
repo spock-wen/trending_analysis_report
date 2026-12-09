@@ -34,7 +34,7 @@ This repository started out as a learning in public project for myself and has n
 
 ## 相关项目
 
-[[rohitg00-ai-engineering-from-scratch]] [[mattpocock-skills]] [[firecrawl-firecrawl]] [[jackwener-opencli]] [[nvm-sh-nvm]]
+[[mksglu-context-mode]] [[tracer-cloud-opensre]] [[prometheus-prometheus]] [[firecrawl-firecrawl]] [[obra-superpowers]]
 
 **所属领域**: [[cli]] [[devops]] [[education]]
 

@@ -35,7 +35,7 @@ Command-line tool that allows searching and downloading app packages (known as i
 
 ## 相关项目
 
-[[mattpocock-skills]] [[jackwener-opencli]] [[goharbor-harbor]] [[helm-helm]] [[niko1221-strata]]
+[[mksglu-context-mode]] [[helm-helm]] [[prometheus-prometheus]] [[goharbor-harbor]] [[jackwener-opencli]]
 
 **所属领域**: [[cli]]
 

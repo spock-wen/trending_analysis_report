@@ -36,7 +36,7 @@ ASP.NET Core is a cross-platform .NET framework for building modern cloud-based 
 
 ## 相关项目
 
-[[jiafeimiao-k-cat-discimagestudio]] [[jackwener-opencli]] [[chromedevtools-chrome-devtools-mcp]] [[sonarr-sonarr]] [[alishahryar1-free-claude-code]]
+[[ntdevlabs-tiny11builder]] [[chromedevtools-chrome-devtools-mcp]] [[lukasz-madon-awesome-remote-job]] [[jiafeimiao-k-cat-discimagestudio]] [[jackwener-opencli]]
 
 **所属领域**: [[web]]
 

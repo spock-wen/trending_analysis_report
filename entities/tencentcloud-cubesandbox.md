@@ -37,7 +37,7 @@ Instant, Concurrent, Secure & Lightweight Sandbox for AI Agents.
 
 ## 相关项目
 
-[[rohitg00-ai-engineering-from-scratch]] [[magnitudedev-magnitude]] [[flectar-mail]] [[chromedevtools-chrome-devtools-mcp]] [[astral-sh-uv]]
+[[unslothai-unsloth]] [[mksglu-context-mode]] [[flectar-mail]] [[magnitudedev-magnitude]] [[ruvnet-ruflo]]
 
 **所属领域**: [[ai-agent]]
 

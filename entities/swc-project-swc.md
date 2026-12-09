@@ -36,7 +36,7 @@ Rust-based platform for the Web
 
 ## 相关项目
 
-[[magnitudedev-magnitude]] [[flectar-mail]] [[jackwener-opencli]] [[chromedevtools-chrome-devtools-mcp]] [[astral-sh-uv]]
+[[chromedevtools-chrome-devtools-mcp]] [[lukasz-madon-awesome-remote-job]] [[flectar-mail]] [[jackwener-opencli]] [[magnitudedev-magnitude]]
 
 **所属领域**: [[web]]
 

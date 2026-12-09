@@ -36,7 +36,7 @@ Learn how to design large-scale systems. Prep for the system design interview. I
 
 ## 相关项目
 
-[[rohitg00-ai-engineering-from-scratch]] [[andrewyng-openworker]] [[rindig-icm-architect]] [[michaelcade-90daysofdevops]] [[ggml-org-ggml]]
+[[unslothai-unsloth]] [[xiaomingx-ai-money-maker-handbook]] [[hindsightai-hindsight]] [[ruvnet-ruflo]] [[bittersecurity-decepticon]]
 
 **所属领域**: [[education]]
 

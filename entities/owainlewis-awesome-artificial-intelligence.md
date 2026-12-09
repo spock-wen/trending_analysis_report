@@ -35,7 +35,7 @@ A curated list of Artificial Intelligence (AI) courses, books, video lectures an
 
 ## 相关项目
 
-[[rohitg00-ai-engineering-from-scratch]] [[affaan-m-ecc]] [[chromedevtools-chrome-devtools-mcp]] [[michaelcade-90daysofdevops]] [[google-research-paper-orchestra]]
+[[affaan-m-ecc]] [[unslothai-unsloth]] [[mksglu-context-mode]] [[mvanhorn-last30days-skill]] [[google-research-paper-orchestra]]
 
 **所属领域**: [[ai-agent]] [[education]] [[science]]
 

@@ -35,5 +35,5 @@ git push no-mistakes
 
 ## 相关项目
 
-[[goharbor-harbor]] [[helm-helm]] [[fluxcd-flux2]] [[prometheus-prometheus]]
+[[prometheus-prometheus]] [[goharbor-harbor]] [[helm-helm]] [[rancher-rancher]]
 

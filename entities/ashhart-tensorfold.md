@@ -35,7 +35,7 @@ LLM Inference Engine for Metal, CUDA and Vulkan.
 
 ## 相关项目
 
-[[rohitg00-ai-engineering-from-scratch]] [[lightpanda-io-browser]] [[chromedevtools-chrome-devtools-mcp]] [[ghostty-org-ghostty]] [[ruvnet-ruflo]]
+[[lightpanda-io-browser]] [[unslothai-unsloth]] [[mksglu-context-mode]] [[ghostty-org-ghostty]] [[ruvnet-ruflo]]
 
 **所属领域**: [[ai-agent]]
 

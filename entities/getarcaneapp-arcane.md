@@ -36,5 +36,5 @@ Modern Docker Management, Designed for Everyone
 
 ## 相关项目
 
-[[prometheus-prometheus]] [[goharbor-harbor]] [[helm-helm]] [[rancher-rancher]]
+[[rancher-rancher]] [[goharbor-harbor]] [[helm-helm]] [[prometheus-prometheus]]
 

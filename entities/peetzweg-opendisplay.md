@@ -34,7 +34,7 @@ Free, open-source Sidecar/Duet alternative — use your iPhone or iPad as a true
 
 ## 相关项目
 
-[[vorssaint-vorssaint-utils]] [[abue-ammar-tinycast]] [[tracer-cloud-opensre]] [[manaflow-ai-cmux]] [[prometheus-prometheus]]
+[[xtool-org-xtool]] [[manaflow-ai-cmux]] [[prometheus-prometheus]] [[firecrawl-firecrawl]] [[vorssaint-vorssaint-utils]]
 
 **所属领域**: [[devops]]
 

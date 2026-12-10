@@ -34,7 +34,7 @@ language: "HTML"
 
 ## 相关项目
 
-[[ripienaar-free-for-dev]] [[chromedevtools-chrome-devtools-mcp]] [[averygan-reclip]] [[lukasz-madon-awesome-remote-job]] [[jackwener-opencli]]
+[[cathrynlavery-diagram-design]] [[lukasz-madon-awesome-remote-job]] [[hindsightai-hindsight]] [[chromedevtools-chrome-devtools-mcp]] [[alchaincyf-huashu-design]]
 
 **所属领域**: [[web]] [[education]]
 

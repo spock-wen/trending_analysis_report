@@ -34,5 +34,5 @@ An extremely fast Python package and project manager, written in Rust.
 
 ## 相关项目
 
-[[flectar-mail]] [[magnitudedev-magnitude]] [[martin-olivier-airgorah]]
+[[zed-industries-gpui]] [[magnitudedev-magnitude]] [[flectar-mail]]
 

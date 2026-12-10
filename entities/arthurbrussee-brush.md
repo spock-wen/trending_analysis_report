@@ -34,5 +34,5 @@ language: "Rust"
 
 ## 相关项目
 
-[[flectar-mail]] [[astral-sh-uv]] [[magnitudedev-magnitude]] [[martin-olivier-airgorah]]
+[[astral-sh-uv]] [[zed-industries-gpui]] [[magnitudedev-magnitude]] [[flectar-mail]]
 

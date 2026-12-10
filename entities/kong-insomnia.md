@@ -36,7 +36,7 @@ The open-source, cross-platform API client for GraphQL, REST, WebSockets, SSE an
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[chromedevtools-chrome-devtools-mcp]] [[lukasz-madon-awesome-remote-job]] [[thesysdev-openui]] [[jackwener-opencli]]
+[[niko1221-strata]] [[lukasz-madon-awesome-remote-job]] [[chromedevtools-chrome-devtools-mcp]] [[minimax-ai-minimax-code]] [[purpledoubled-locally-uncensored]]
 
 **所属领域**: [[web]] [[cli]]
 

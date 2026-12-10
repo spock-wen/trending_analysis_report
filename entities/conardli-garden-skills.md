@@ -36,7 +36,7 @@ ConardLi's open-source Skills collection, featuring web design, knowledge retrie
 
 ## 相关项目
 
-[[nodejs-node]] [[unslothai-unsloth]] [[mksglu-context-mode]] [[prettier-prettier]] [[purpledoubled-locally-uncensored]]
+[[lukasz-madon-awesome-remote-job]] [[nousresearch-hermes-agent]] [[goharbor-harbor]] [[hindsightai-hindsight]] [[chromedevtools-chrome-devtools-mcp]]
 
 **所属领域**: [[ai-agent]] [[web]] [[image-gen]]
 

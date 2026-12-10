@@ -37,7 +37,7 @@ The go-to web for your AI coding agent — local-first search, fetch, crawl & re
 
 ## 相关项目
 
-[[affaan-m-ecc]] [[unslothai-unsloth]] [[mksglu-context-mode]] [[bittersecurity-decepticon]] [[lukasz-madon-awesome-remote-job]]
+[[lukasz-madon-awesome-remote-job]] [[nousresearch-hermes-agent]] [[mvanhorn-last30days-skill]] [[affaan-m-ecc]] [[tauricresearch-tradingagents]]
 
 **所属领域**: [[ai-agent]] [[web]] [[science]]
 

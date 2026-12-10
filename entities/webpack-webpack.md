@@ -34,7 +34,7 @@ A bundler for javascript and friends. Packs many modules into a few bundled asse
 
 ## 相关项目
 
-[[nodejs-node]] [[mksglu-context-mode]] [[prettier-prettier]] [[unslothai-unsloth]] [[chromedevtools-chrome-devtools-mcp]]
+[[lukasz-madon-awesome-remote-job]] [[goharbor-harbor]] [[chromedevtools-chrome-devtools-mcp]] [[arnasdon-wacrm]] [[purpledoubled-locally-uncensored]]
 
 **所属领域**: [[web]] [[image-gen]]
 

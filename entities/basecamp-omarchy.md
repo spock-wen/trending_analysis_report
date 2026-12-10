@@ -38,7 +38,7 @@ Beautiful, Modern & Opinionated Linux
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[obra-superpowers]] [[jackwener-opencli]] [[niko1221-strata]] [[mjmirza-app-store-compliance]]
+[[nvm-sh-nvm]] [[niko1221-strata]] [[mjmirza-app-store-compliance]] [[mattpocock-skills]] [[purpledoubled-locally-uncensored]]
 
 **所属领域**: [[cli]]
 

@@ -37,7 +37,7 @@ A Claude Code plugin that shows what's happening - context usage, active tools, 
 
 ## 相关项目
 
-[[nodejs-node]] [[unslothai-unsloth]] [[mksglu-context-mode]] [[prettier-prettier]] [[alishahryar1-free-claude-code]]
+[[microsoft-vibevoice]] [[nousresearch-hermes-agent]] [[hindsightai-hindsight]] [[debpalash-voicestudio]] [[koala73-worldmonitor]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

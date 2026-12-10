@@ -34,7 +34,7 @@ A one stop repository for generative AI research updates, interview resources, n
 
 ## 相关项目
 
-[[affaan-m-ecc]] [[unslothai-unsloth]] [[mksglu-context-mode]] [[bittersecurity-decepticon]] [[ripienaar-free-for-dev]]
+[[cathrynlavery-diagram-design]] [[nousresearch-hermes-agent]] [[lukasz-madon-awesome-remote-job]] [[mvanhorn-last30days-skill]] [[affaan-m-ecc]]
 
 **所属领域**: [[ai-agent]] [[web]] [[science]]
 

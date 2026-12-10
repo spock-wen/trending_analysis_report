@@ -36,5 +36,5 @@ TypeScript is a superset of JavaScript that compiles to clean JavaScript output.
 
 ## 相关项目
 
-[[prometheus-prometheus]] [[goharbor-harbor]] [[helm-helm]] [[rancher-rancher]]
+[[rancher-rancher]] [[goharbor-harbor]] [[helm-helm]] [[prometheus-prometheus]]
 

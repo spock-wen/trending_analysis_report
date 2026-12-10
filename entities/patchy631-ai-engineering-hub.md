@@ -34,7 +34,7 @@ In-depth tutorials on LLMs, RAGs and real-world AI agent applications.
 
 ## 相关项目
 
-[[unslothai-unsloth]] [[mksglu-context-mode]] [[lyogavin-airllm]] [[xiaolai-the-craft-of-selfteaching]] [[higgsfield-ai-higgsfield]]
+[[lyogavin-airllm]] [[nousresearch-hermes-agent]] [[hindsightai-hindsight]] [[higgsfield-ai-higgsfield]] [[xiaomingx-ai-money-maker-handbook]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

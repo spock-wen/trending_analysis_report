@@ -36,7 +36,7 @@ Big AI models on any consumer hardware: one-click install for Windows / Linux / 
 
 ## 相关项目
 
-[[unslothai-unsloth]] [[mksglu-context-mode]] [[purpledoubled-locally-uncensored]] [[bitcoin-bitcoin]] [[jesdga95-basalt]]
+[[nousresearch-hermes-agent]] [[bitcoin-bitcoin]] [[hindsightai-hindsight]] [[jesdga95-basalt]] [[purpledoubled-locally-uncensored]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

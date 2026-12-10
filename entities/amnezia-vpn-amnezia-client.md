@@ -34,7 +34,7 @@ Amnezia VPN Client (Desktop+Mobile)
 
 ## 相关项目
 
-[[affaan-m-ecc]] [[mksglu-context-mode]] [[bittersecurity-decepticon]] [[bitcoin-bitcoin]] [[jesdga95-basalt]]
+[[niko1221-strata]] [[mjmirza-app-store-compliance]] [[affaan-m-ecc]] [[bitcoin-bitcoin]] [[jesdga95-basalt]]
 
 **所属领域**: [[cli]] [[security]]
 

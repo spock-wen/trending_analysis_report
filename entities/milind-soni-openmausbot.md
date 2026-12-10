@@ -38,5 +38,5 @@ Open-source Grok Bot alternative with a virtual machine that bots can use
 
 ## 相关项目
 
-[[purpledoubled-locally-uncensored]] [[thesysdev-openui]] [[ruvnet-ruflo]] [[chromedevtools-chrome-devtools-mcp]]
+[[ruvnet-ruflo]] [[purpledoubled-locally-uncensored]] [[koala73-worldmonitor]] [[minimax-ai-minimax-code]]
 

@@ -34,7 +34,7 @@ No description
 
 ## 相关项目
 
-[[obra-superpowers]] [[thesysdev-openui]] [[elementalsouls-claude-bughunter]] [[zeux-meshoptimizer]] [[ruvnet-ruflo]]
+[[agricidaniel-claude-seo]] [[minimax-ai-minimax-code]] [[purpledoubled-locally-uncensored]] [[koala73-worldmonitor]] [[obra-superpowers]]
 
 **所属领域**: [[erp]]
 

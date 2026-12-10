@@ -34,7 +34,7 @@ A WiFi security auditing software
 
 ## 相关项目
 
-[[affaan-m-ecc]] [[unslothai-unsloth]] [[mksglu-context-mode]] [[flectar-mail]] [[magnitudedev-magnitude]]
+[[mjmirza-app-store-compliance]] [[nousresearch-hermes-agent]] [[affaan-m-ecc]] [[flectar-mail]] [[hindsightai-hindsight]]
 
 **所属领域**: [[ai-agent]] [[security]]
 

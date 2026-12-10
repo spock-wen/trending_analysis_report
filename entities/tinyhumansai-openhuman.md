@@ -38,7 +38,7 @@ Your Personal AI super intelligence. A brain that builds a local-first memory of
 
 ## 相关项目
 
-[[affaan-m-ecc]] [[unslothai-unsloth]] [[mksglu-context-mode]] [[mvanhorn-last30days-skill]] [[google-research-paper-orchestra]]
+[[mvanhorn-last30days-skill]] [[nousresearch-hermes-agent]] [[affaan-m-ecc]] [[flectar-mail]] [[tauricresearch-tradingagents]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

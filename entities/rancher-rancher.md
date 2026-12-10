@@ -35,7 +35,7 @@ Complete container management platform
 
 ## 相关项目
 
-[[unslothai-unsloth]] [[helm-helm]] [[mksglu-context-mode]] [[prometheus-prometheus]] [[goharbor-harbor]]
+[[goharbor-harbor]] [[nousresearch-hermes-agent]] [[hindsightai-hindsight]] [[prometheus-prometheus]] [[koala73-worldmonitor]]
 
 **所属领域**: [[ai-agent]]
 

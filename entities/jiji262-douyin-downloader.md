@@ -34,7 +34,7 @@ A practical Douyin downloader for both single-item and profile batch downloads, 
 
 ## 相关项目
 
-[[unslothai-unsloth]] [[mksglu-context-mode]] [[prometheus-prometheus]] [[chromedevtools-chrome-devtools-mcp]] [[lukasz-madon-awesome-remote-job]]
+[[lukasz-madon-awesome-remote-job]] [[nousresearch-hermes-agent]] [[hindsightai-hindsight]] [[chromedevtools-chrome-devtools-mcp]] [[langbot-app-langbot]]
 
 **所属领域**: [[web]] [[data]]
 

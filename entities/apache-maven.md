@@ -34,5 +34,5 @@ Apache Maven core
 
 ## 相关项目
 
-[[floci-io-floci]] [[thealgorithms-java]] [[nationalsecurityagency-ghidra]] [[elastic-elasticsearch]]
+[[nationalsecurityagency-ghidra]] [[thealgorithms-java]] [[floci-io-floci]] [[elastic-elasticsearch]]
 

@@ -36,7 +36,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[affaan-m-ecc]] [[unslothai-unsloth]] [[mksglu-context-mode]] [[bittersecurity-decepticon]] [[thesysdev-openui]]
+[[mjmirza-app-store-compliance]] [[nousresearch-hermes-agent]] [[affaan-m-ecc]] [[hindsightai-hindsight]] [[minimax-ai-minimax-code]]
 
 **所属领域**: [[ai-agent]] [[security]]
 

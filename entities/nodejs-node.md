@@ -36,5 +36,5 @@ Node.js JavaScript runtime ✨🐢🚀✨
 
 ## 相关项目
 
-[[prettier-prettier]] [[mksglu-context-mode]] [[jackwener-opencli]]
+[[mksglu-context-mode]] [[jackwener-opencli]] [[prettier-prettier]]
 

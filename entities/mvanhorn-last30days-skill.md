@@ -38,7 +38,7 @@ The #1 agentic social search engine. AI agent skill that researches any topic ac
 
 ## 相关项目
 
-[[affaan-m-ecc]] [[unslothai-unsloth]] [[mksglu-context-mode]] [[google-research-paper-orchestra]] [[hindsightai-hindsight]]
+[[nousresearch-hermes-agent]] [[affaan-m-ecc]] [[tauricresearch-tradingagents]] [[hindsightai-hindsight]] [[langbot-app-langbot]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

@@ -38,7 +38,7 @@ A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devo
 
 ## 相关项目
 
-[[tracer-cloud-opensre]] [[prometheus-prometheus]] [[firecrawl-firecrawl]] [[chromedevtools-chrome-devtools-mcp]] [[averygan-reclip]]
+[[cathrynlavery-diagram-design]] [[lukasz-madon-awesome-remote-job]] [[chromedevtools-chrome-devtools-mcp]] [[prometheus-prometheus]] [[alchaincyf-huashu-design]]
 
 **所属领域**: [[web]] [[devops]]
 

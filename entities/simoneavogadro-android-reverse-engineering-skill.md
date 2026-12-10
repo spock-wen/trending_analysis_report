@@ -35,7 +35,7 @@ Claude Code skill to support Android app's reverse engineering
 
 ## 相关项目
 
-[[unslothai-unsloth]] [[mksglu-context-mode]] [[purpledoubled-locally-uncensored]] [[obra-superpowers]] [[jackwener-opencli]]
+[[nvm-sh-nvm]] [[niko1221-strata]] [[mjmirza-app-store-compliance]] [[nousresearch-hermes-agent]] [[mattpocock-skills]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

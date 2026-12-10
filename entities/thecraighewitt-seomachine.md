@@ -38,7 +38,7 @@ A specialized Claude Code workspace for creating long-form, SEO-optimized blog c
 
 ## 相关项目
 
-[[affaan-m-ecc]] [[unslothai-unsloth]] [[mksglu-context-mode]] [[mvanhorn-last30days-skill]] [[obra-superpowers]]
+[[mvanhorn-last30days-skill]] [[nousresearch-hermes-agent]] [[affaan-m-ecc]] [[zeux-meshoptimizer]] [[tauricresearch-tradingagents]]
 
 **所属领域**: [[ai-agent]] [[erp]] [[science]]
 

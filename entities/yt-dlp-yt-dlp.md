@@ -34,7 +34,7 @@ A feature-rich command-line audio/video downloader
 
 ## 相关项目
 
-[[unslothai-unsloth]] [[mksglu-context-mode]] [[purpledoubled-locally-uncensored]] [[alishahryar1-free-claude-code]] [[microsoft-vibevoice]]
+[[niko1221-strata]] [[microsoft-vibevoice]] [[nousresearch-hermes-agent]] [[hindsightai-hindsight]] [[langbot-app-langbot]]
 
 **所属领域**: [[cli]] [[audio]]
 

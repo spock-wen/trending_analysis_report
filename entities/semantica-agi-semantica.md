@@ -38,7 +38,7 @@ Graph-Native Infrastructure for Context and Accountable AI Systems
 
 ## 相关项目
 
-[[unslothai-unsloth]] [[mksglu-context-mode]] [[tracer-cloud-opensre]] [[prometheus-prometheus]] [[firecrawl-firecrawl]]
+[[nousresearch-hermes-agent]] [[hindsightai-hindsight]] [[langbot-app-langbot]] [[prometheus-prometheus]] [[ruvnet-ruflo]]
 
 **所属领域**: [[ai-agent]] [[devops]]
 

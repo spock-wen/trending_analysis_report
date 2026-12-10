@@ -34,7 +34,7 @@ AI coding assistant skill (Claude Code, Codex, OpenCode, Cursor, Gemini CLI, and
 
 ## 相关项目
 
-[[unslothai-unsloth]] [[firecrawl-firecrawl]] [[mvanhorn-last30days-skill]] [[arnasdon-wacrm]] [[goharbor-harbor]]
+[[mvanhorn-last30days-skill]] [[arnasdon-wacrm]] [[prometheus-prometheus]] [[koala73-worldmonitor]] [[mksglu-context-mode]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]] [[devops]] [[image-gen]] [[science]]
 

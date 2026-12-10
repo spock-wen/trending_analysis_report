@@ -36,5 +36,5 @@ Curated list of the best free apps for PC and mobile
 
 ## 相关项目
 
-[[nodejs-node]] [[mksglu-context-mode]] [[jackwener-opencli]] [[prettier-prettier]]
+[[mksglu-context-mode]] [[nodejs-node]] [[jackwener-opencli]] [[prettier-prettier]]
 

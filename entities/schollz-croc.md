@@ -35,5 +35,5 @@ Easily and securely send things from one computer to another 🐊 📦
 
 ## 相关项目
 
-[[prometheus-prometheus]] [[goharbor-harbor]] [[helm-helm]] [[rancher-rancher]]
+[[rancher-rancher]] [[goharbor-harbor]] [[helm-helm]] [[prometheus-prometheus]]
 

@@ -37,7 +37,7 @@ Agent for collecting, processing, aggregating, and writing metrics, logs, and ot
 
 ## 相关项目
 
-[[unslothai-unsloth]] [[helm-helm]] [[mksglu-context-mode]] [[prometheus-prometheus]] [[goharbor-harbor]]
+[[goharbor-harbor]] [[nousresearch-hermes-agent]] [[rancher-rancher]] [[universidade-livre-ciencia-da-computacao]] [[hindsightai-hindsight]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

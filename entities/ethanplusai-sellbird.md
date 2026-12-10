@@ -34,7 +34,7 @@ Sellbird (formerly Harvey): the open-source outreach platform that runs on your 
 
 ## 相关项目
 
-[[unslothai-unsloth]] [[mksglu-context-mode]] [[hindsightai-hindsight]] [[ruvnet-ruflo]] [[bittersecurity-decepticon]]
+[[nousresearch-hermes-agent]] [[hindsightai-hindsight]] [[langbot-app-langbot]] [[koala73-worldmonitor]] [[mksglu-context-mode]]
 
 **所属领域**: [[ai-agent]]
 

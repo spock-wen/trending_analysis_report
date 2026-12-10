@@ -38,7 +38,7 @@ Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learnin
 
 ## 相关项目
 
-[[unslothai-unsloth]] [[mksglu-context-mode]] [[bittersecurity-decepticon]] [[thesysdev-openui]] [[jackwener-opencli]]
+[[niko1221-strata]] [[nousresearch-hermes-agent]] [[hindsightai-hindsight]] [[minimax-ai-minimax-code]] [[purpledoubled-locally-uncensored]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[education]]
 

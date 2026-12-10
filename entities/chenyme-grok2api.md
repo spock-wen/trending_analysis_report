@@ -35,7 +35,7 @@ Multi-account API gateway for Grok Build, Grok Web, and Grok Console
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[helm-helm]] [[prometheus-prometheus]] [[chromedevtools-chrome-devtools-mcp]] [[lukasz-madon-awesome-remote-job]]
+[[niko1221-strata]] [[goharbor-harbor]] [[lukasz-madon-awesome-remote-job]] [[rancher-rancher]] [[chromedevtools-chrome-devtools-mcp]]
 
 **所属领域**: [[web]] [[cli]]
 

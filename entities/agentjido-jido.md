@@ -34,7 +34,7 @@ language: "Elixir"
 
 ## 相关项目
 
-[[unslothai-unsloth]] [[mksglu-context-mode]] [[plausible-analytics]] [[teslamate-org-teslamate]] [[ruvnet-ruflo]]
+[[nousresearch-hermes-agent]] [[hindsightai-hindsight]] [[teslamate-org-teslamate]] [[koala73-worldmonitor]] [[mksglu-context-mode]]
 
 **所属领域**: [[ai-agent]]
 

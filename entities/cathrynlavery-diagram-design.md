@@ -38,7 +38,7 @@ Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory
 
 ## 相关项目
 
-[[unslothai-unsloth]] [[mksglu-context-mode]] [[ripienaar-free-for-dev]] [[chromedevtools-chrome-devtools-mcp]] [[averygan-reclip]]
+[[lukasz-madon-awesome-remote-job]] [[nousresearch-hermes-agent]] [[hindsightai-hindsight]] [[chromedevtools-chrome-devtools-mcp]] [[alchaincyf-huashu-design]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

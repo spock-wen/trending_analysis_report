@@ -38,7 +38,7 @@ Give your agent CAD superpowers.
 
 ## 相关项目
 
-[[unslothai-unsloth]] [[mksglu-context-mode]] [[obra-superpowers]] [[elementalsouls-claude-bughunter]] [[zeux-meshoptimizer]]
+[[nousresearch-hermes-agent]] [[zeux-meshoptimizer]] [[agricidaniel-claude-seo]] [[hindsightai-hindsight]] [[langbot-app-langbot]]
 
 **所属领域**: [[ai-agent]] [[erp]]
 

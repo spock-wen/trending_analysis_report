@@ -34,7 +34,7 @@ PowerShell for every system!
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[ntdevlabs-tiny11builder]] [[jiafeimiao-k-cat-discimagestudio]] [[jackwener-opencli]] [[k1tbyte-wand-enhancer]]
+[[jiafeimiao-k-cat-discimagestudio]] [[niko1221-strata]] [[sonarr-sonarr]] [[k1tbyte-wand-enhancer]] [[ntdevlabs-tiny11builder]]
 
 **所属领域**: [[cli]]
 

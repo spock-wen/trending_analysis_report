@@ -35,7 +35,7 @@ NVIDIA Kubernetes Engine (NVKE). A management plane for GPU Kubernetes on bare m
 
 ## 相关项目
 
-[[unslothai-unsloth]] [[helm-helm]] [[mksglu-context-mode]] [[prometheus-prometheus]] [[goharbor-harbor]]
+[[goharbor-harbor]] [[nousresearch-hermes-agent]] [[rancher-rancher]] [[hindsightai-hindsight]] [[prometheus-prometheus]]
 
 **所属领域**: [[ai-agent]]
 

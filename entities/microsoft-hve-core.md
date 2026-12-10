@@ -36,7 +36,7 @@ A refined collection of Hypervelocity Engineering components (instructions, prom
 
 ## 相关项目
 
-[[unslothai-unsloth]] [[actions-runner-images]] [[mksglu-context-mode]] [[purpledoubled-locally-uncensored]] [[zhaoxuya520-reverse-skill]]
+[[niko1221-strata]] [[nousresearch-hermes-agent]] [[bwya77-vscode-dark-islands]] [[hindsightai-hindsight]] [[raphire-win11debloat]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

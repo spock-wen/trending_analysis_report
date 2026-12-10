@@ -36,7 +36,7 @@ Developer-first error tracking and performance monitoring
 
 ## 相关项目
 
-[[unslothai-unsloth]] [[tracer-cloud-opensre]] [[prometheus-prometheus]] [[firecrawl-firecrawl]] [[hindsightai-hindsight]]
+[[nousresearch-hermes-agent]] [[hindsightai-hindsight]] [[langbot-app-langbot]] [[prometheus-prometheus]] [[ruvnet-ruflo]]
 
 **所属领域**: [[devops]]
 

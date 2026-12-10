@@ -38,7 +38,7 @@ macOS video editor built for AI
 
 ## 相关项目
 
-[[vorssaint-vorssaint-utils]] [[abue-ammar-tinycast]] [[unslothai-unsloth]] [[mksglu-context-mode]] [[manaflow-ai-cmux]]
+[[xtool-org-xtool]] [[nousresearch-hermes-agent]] [[manaflow-ai-cmux]] [[hindsightai-hindsight]] [[vorssaint-vorssaint-utils]]
 
 **所属领域**: [[ai-agent]]
 

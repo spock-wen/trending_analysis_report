@@ -34,7 +34,7 @@ Open Source Identity and Access Management For Modern Applications and Services
 
 ## 相关项目
 
-[[affaan-m-ecc]] [[nationalsecurityagency-ghidra]] [[toeverything-affine]] [[mjmirza-app-store-compliance]] [[bittersecurity-decepticon]]
+[[mjmirza-app-store-compliance]] [[affaan-m-ecc]] [[floci-io-floci]] [[toeverything-affine]] [[elastic-elasticsearch]]
 
 **所属领域**: [[security]]
 

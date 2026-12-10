@@ -34,5 +34,5 @@ The Kubernetes Package Manager
 
 ## 相关项目
 
-[[prometheus-prometheus]] [[goharbor-harbor]] [[rancher-rancher]]
+[[rancher-rancher]] [[goharbor-harbor]] [[prometheus-prometheus]]
 

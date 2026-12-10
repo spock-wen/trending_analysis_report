@@ -37,7 +37,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[unslothai-unsloth]] [[mksglu-context-mode]] [[bittersecurity-decepticon]] [[lukasz-madon-awesome-remote-job]] [[thesysdev-openui]]
+[[niko1221-strata]] [[lukasz-madon-awesome-remote-job]] [[nousresearch-hermes-agent]] [[hindsightai-hindsight]] [[chromedevtools-chrome-devtools-mcp]]
 
 **所属领域**: [[ai-agent]] [[web]] [[cli]]
 

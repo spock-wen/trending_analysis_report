@@ -38,7 +38,7 @@ language: "HTML"
 
 ## 相关项目
 
-[[unslothai-unsloth]] [[mksglu-context-mode]] [[bittersecurity-decepticon]] [[prometheus-prometheus]] [[ripienaar-free-for-dev]]
+[[cathrynlavery-diagram-design]] [[nousresearch-hermes-agent]] [[lukasz-madon-awesome-remote-job]] [[hindsightai-hindsight]] [[chromedevtools-chrome-devtools-mcp]]
 
 **所属领域**: [[ai-agent]] [[web]] [[data]]
 

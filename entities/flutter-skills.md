@@ -34,7 +34,7 @@ No description
 
 ## 相关项目
 
-[[unslothai-unsloth]] [[mksglu-context-mode]] [[localsend-localsend]] [[chen08209-flclash]] [[ruvnet-ruflo]]
+[[nousresearch-hermes-agent]] [[hindsightai-hindsight]] [[chen08209-flclash]] [[koala73-worldmonitor]] [[localsend-localsend]]
 
 **所属领域**: [[ai-agent]]
 

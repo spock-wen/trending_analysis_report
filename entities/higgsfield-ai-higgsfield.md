@@ -35,7 +35,7 @@ Fault-tolerant, highly scalable GPU orchestration, and a machine learning framew
 
 ## 相关项目
 
-[[unslothai-unsloth]] [[mksglu-context-mode]] [[lyogavin-airllm]] [[patchy631-ai-engineering-hub]] [[xiaolai-the-craft-of-selfteaching]]
+[[lyogavin-airllm]] [[nousresearch-hermes-agent]] [[hindsightai-hindsight]] [[xiaomingx-ai-money-maker-handbook]] [[koala73-worldmonitor]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

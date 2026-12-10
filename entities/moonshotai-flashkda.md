@@ -34,7 +34,7 @@ FlashKDA: high-performance Kimi Delta Attention kernels
 
 ## 相关项目
 
-[[unslothai-unsloth]] [[mksglu-context-mode]] [[deepseek-ai-deepgemm]] [[ruvnet-ruflo]] [[deepseek-ai-deepep]]
+[[nousresearch-hermes-agent]] [[deepseek-ai-deepgemm]] [[deepseek-ai-deepep]] [[hindsightai-hindsight]] [[koala73-worldmonitor]]
 
 **所属领域**: [[ai-agent]]
 

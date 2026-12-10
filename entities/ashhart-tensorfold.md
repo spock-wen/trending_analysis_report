@@ -35,7 +35,7 @@ LLM Inference Engine for Metal, CUDA and Vulkan.
 
 ## 相关项目
 
-[[lightpanda-io-browser]] [[unslothai-unsloth]] [[mksglu-context-mode]] [[ghostty-org-ghostty]] [[ruvnet-ruflo]]
+[[nousresearch-hermes-agent]] [[lightpanda-io-browser]] [[hindsightai-hindsight]] [[koala73-worldmonitor]] [[mksglu-context-mode]]
 
 **所属领域**: [[ai-agent]]
 

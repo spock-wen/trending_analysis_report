@@ -35,7 +35,7 @@ Why is this running? Trace any process, port, container, or file back to what st
 
 ## 相关项目
 
-[[unslothai-unsloth]] [[helm-helm]] [[mksglu-context-mode]] [[prometheus-prometheus]] [[purpledoubled-locally-uncensored]]
+[[niko1221-strata]] [[goharbor-harbor]] [[nousresearch-hermes-agent]] [[rancher-rancher]] [[hindsightai-hindsight]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

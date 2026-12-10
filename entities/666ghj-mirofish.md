@@ -38,5 +38,5 @@ A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通
 
 ## 相关项目
 
-[[bittersecurity-decepticon]] [[unslothai-unsloth]] [[hindsightai-hindsight]] [[langbot-app-langbot]]
+[[langbot-app-langbot]] [[forcedotcom-sf-skills]] [[nousresearch-hermes-agent]] [[hindsightai-hindsight]]
 

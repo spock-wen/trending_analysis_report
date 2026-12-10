@@ -37,7 +37,7 @@ Next generation e2e testing framework for web and mobile apps.
 
 ## 相关项目
 
-[[unslothai-unsloth]] [[chromedevtools-chrome-devtools-mcp]] [[lukasz-madon-awesome-remote-job]] [[thesysdev-openui]] [[goharbor-harbor]]
+[[lukasz-madon-awesome-remote-job]] [[goharbor-harbor]] [[chromedevtools-chrome-devtools-mcp]] [[minimax-ai-minimax-code]] [[arnasdon-wacrm]]
 
 **所属领域**: [[web]] [[image-gen]]
 

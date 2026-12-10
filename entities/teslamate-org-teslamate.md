@@ -35,7 +35,7 @@ A self-hosted data logger for your Tesla 🚘 [main maintainer=@JakobLichterfeld
 
 ## 相关项目
 
-[[unslothai-unsloth]] [[mksglu-context-mode]] [[prometheus-prometheus]] [[plausible-analytics]] [[agentjido-jido]]
+[[nousresearch-hermes-agent]] [[hindsightai-hindsight]] [[arnasdon-wacrm]] [[prometheus-prometheus]] [[agentjido-jido]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

@@ -38,5 +38,5 @@ We write your reusable computer vision tools. 💜
 
 ## 相关项目
 
-[[bittersecurity-decepticon]] [[unslothai-unsloth]] [[hindsightai-hindsight]] [[langbot-app-langbot]]
+[[langbot-app-langbot]] [[forcedotcom-sf-skills]] [[nousresearch-hermes-agent]] [[hindsightai-hindsight]]
 

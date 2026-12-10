@@ -35,7 +35,7 @@ language: "Java"
 
 ## 相关项目
 
-[[unslothai-unsloth]] [[mksglu-context-mode]] [[purpledoubled-locally-uncensored]] [[prometheus-prometheus]] [[nationalsecurityagency-ghidra]]
+[[niko1221-strata]] [[nousresearch-hermes-agent]] [[hindsightai-hindsight]] [[arnasdon-wacrm]] [[prometheus-prometheus]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]]
 

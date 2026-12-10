@@ -34,7 +34,7 @@ VSCode theme based off the easemate IDE and Jetbrains islands theme
 
 ## 相关项目
 
-[[unslothai-unsloth]] [[actions-runner-images]] [[mksglu-context-mode]] [[purpledoubled-locally-uncensored]] [[zhaoxuya520-reverse-skill]]
+[[niko1221-strata]] [[nousresearch-hermes-agent]] [[hindsightai-hindsight]] [[raphire-win11debloat]] [[zhaoxuya520-reverse-skill]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

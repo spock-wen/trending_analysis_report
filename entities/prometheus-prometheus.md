@@ -36,7 +36,7 @@ The Prometheus monitoring system and time series database.
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[helm-helm]] [[tracer-cloud-opensre]] [[firecrawl-firecrawl]] [[goharbor-harbor]]
+[[goharbor-harbor]] [[rancher-rancher]] [[universidade-livre-ciencia-da-computacao]] [[arnasdon-wacrm]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[data]] [[devops]]
 

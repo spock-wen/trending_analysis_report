@@ -34,7 +34,7 @@ Technical resources for AI developers to build applications, agents, and systems
 
 ## 相关项目
 
-[[unslothai-unsloth]] [[mksglu-context-mode]] [[prometheus-prometheus]] [[lyogavin-airllm]] [[patchy631-ai-engineering-hub]]
+[[lyogavin-airllm]] [[nousresearch-hermes-agent]] [[hindsightai-hindsight]] [[higgsfield-ai-higgsfield]] [[prometheus-prometheus]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

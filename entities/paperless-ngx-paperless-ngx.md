@@ -35,7 +35,7 @@ A community-supported supercharged document management system: scan, index and a
 
 ## 相关项目
 
-[[affaan-m-ecc]] [[unslothai-unsloth]] [[mvanhorn-last30days-skill]] [[google-research-paper-orchestra]] [[hindsightai-hindsight]]
+[[mvanhorn-last30days-skill]] [[nousresearch-hermes-agent]] [[affaan-m-ecc]] [[tauricresearch-tradingagents]] [[hindsightai-hindsight]]
 
 **所属领域**: [[science]]
 

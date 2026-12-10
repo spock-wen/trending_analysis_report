@@ -35,7 +35,7 @@ language: "Python"
 
 ## 相关项目
 
-[[unslothai-unsloth]] [[mksglu-context-mode]] [[purpledoubled-locally-uncensored]] [[goharbor-harbor]] [[hindsightai-hindsight]]
+[[goharbor-harbor]] [[nousresearch-hermes-agent]] [[hindsightai-hindsight]] [[langbot-app-langbot]] [[arnasdon-wacrm]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
 

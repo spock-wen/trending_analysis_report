@@ -34,7 +34,7 @@ Course to get into Large Language Models (LLMs) with roadmaps and Colab notebook
 
 ## 相关项目
 
-[[unslothai-unsloth]] [[mksglu-context-mode]] [[ruvnet-ruflo]] [[hindsightai-hindsight]] [[bittersecurity-decepticon]]
+[[nousresearch-hermes-agent]] [[hindsightai-hindsight]] [[xiaomingx-ai-money-maker-handbook]] [[koala73-worldmonitor]] [[mksglu-context-mode]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

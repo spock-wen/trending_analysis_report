@@ -34,7 +34,7 @@ language: "Zig"
 
 ## 相关项目
 
-[[lightpanda-io-browser]] [[mksglu-context-mode]] [[jackwener-opencli]] [[ashhart-tensorfold]] [[niko1221-strata]]
+[[niko1221-strata]] [[lightpanda-io-browser]] [[ashhart-tensorfold]] [[purpledoubled-locally-uncensored]] [[mksglu-context-mode]]
 
 **所属领域**: [[cli]]
 

@@ -37,5 +37,5 @@ Tensors and Dynamic neural networks in Python with strong GPU acceleration
 
 ## 相关项目
 
-[[bittersecurity-decepticon]] [[unslothai-unsloth]] [[hindsightai-hindsight]] [[langbot-app-langbot]]
+[[langbot-app-langbot]] [[forcedotcom-sf-skills]] [[nousresearch-hermes-agent]] [[hindsightai-hindsight]]
 

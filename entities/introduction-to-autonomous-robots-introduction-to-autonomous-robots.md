@@ -35,7 +35,7 @@ Introduction to Autonomous Robots
 
 ## 相关项目
 
-[[unslothai-unsloth]] [[mksglu-context-mode]] [[ruvnet-ruflo]] [[cs341-illinois-coursebook]] [[bittersecurity-decepticon]]
+[[nousresearch-hermes-agent]] [[hindsightai-hindsight]] [[koala73-worldmonitor]] [[mksglu-context-mode]] [[cs341-illinois-coursebook]]
 
 **所属领域**: [[ai-agent]]
 

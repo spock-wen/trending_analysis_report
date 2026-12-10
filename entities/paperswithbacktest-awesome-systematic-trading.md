@@ -38,7 +38,7 @@ A curated list of awesome libraries, packages, strategies, books, blogs, tutoria
 
 ## 相关项目
 
-[[affaan-m-ecc]] [[unslothai-unsloth]] [[mvanhorn-last30days-skill]] [[google-research-paper-orchestra]] [[xiaomingx-ai-money-maker-handbook]]
+[[mvanhorn-last30days-skill]] [[nousresearch-hermes-agent]] [[affaan-m-ecc]] [[tauricresearch-tradingagents]] [[hindsightai-hindsight]]
 
 **所属领域**: [[education]] [[science]]
 

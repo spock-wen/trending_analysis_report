@@ -38,7 +38,7 @@ Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG 
 
 ## 相关项目
 
-[[unslothai-unsloth]] [[mksglu-context-mode]] [[prometheus-prometheus]] [[hindsightai-hindsight]] [[ruvnet-ruflo]]
+[[nousresearch-hermes-agent]] [[hindsightai-hindsight]] [[langbot-app-langbot]] [[prometheus-prometheus]] [[arnasdon-wacrm]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

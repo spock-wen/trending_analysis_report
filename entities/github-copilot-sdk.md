@@ -38,7 +38,7 @@ Multi-platform SDK for integrating GitHub Copilot Agent into apps and services
 
 ## 相关项目
 
-[[unslothai-unsloth]] [[mksglu-context-mode]] [[nationalsecurityagency-ghidra]] [[ruvnet-ruflo]] [[bittersecurity-decepticon]]
+[[nousresearch-hermes-agent]] [[hindsightai-hindsight]] [[koala73-worldmonitor]] [[floci-io-floci]] [[elastic-elasticsearch]]
 
 **所属领域**: [[ai-agent]]
 

@@ -34,7 +34,7 @@ language: "HTML"
 
 ## 相关项目
 
-[[unslothai-unsloth]] [[purpledoubled-locally-uncensored]] [[ripienaar-free-for-dev]] [[chromedevtools-chrome-devtools-mcp]] [[averygan-reclip]]
+[[cathrynlavery-diagram-design]] [[lukasz-madon-awesome-remote-job]] [[goharbor-harbor]] [[chromedevtools-chrome-devtools-mcp]] [[arnasdon-wacrm]]
 
 **所属领域**: [[web]] [[image-gen]]
 

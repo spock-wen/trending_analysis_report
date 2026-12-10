@@ -34,7 +34,7 @@ Tensor library for machine learning
 
 ## 相关项目
 
-[[bitcoin-bitcoin]] [[jesdga95-basalt]] [[zeux-meshoptimizer]] [[niko1221-strata]] [[ruvnet-ruflo]]
+[[niko1221-strata]] [[bitcoin-bitcoin]] [[hindsightai-hindsight]] [[jesdga95-basalt]] [[xiaomingx-ai-money-maker-handbook]]
 
 **所属领域**: [[education]]
 

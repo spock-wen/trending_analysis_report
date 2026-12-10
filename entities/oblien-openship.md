@@ -37,7 +37,7 @@ Self-hosted deployment platform
 
 ## 相关项目
 
-[[tracer-cloud-opensre]] [[prometheus-prometheus]] [[firecrawl-firecrawl]] [[thesysdev-openui]] [[ruvnet-ruflo]]
+[[minimax-ai-minimax-code]] [[prometheus-prometheus]] [[firecrawl-firecrawl]] [[purpledoubled-locally-uncensored]] [[koala73-worldmonitor]]
 
 **所属领域**: [[devops]]
 

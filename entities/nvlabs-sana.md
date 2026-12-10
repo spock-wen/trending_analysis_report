@@ -34,7 +34,7 @@ SANA: Efficient High-Resolution Image Synthesis with Linear Diffusion Transforme
 
 ## 相关项目
 
-[[unslothai-unsloth]] [[purpledoubled-locally-uncensored]] [[goharbor-harbor]] [[hindsightai-hindsight]] [[bittersecurity-decepticon]]
+[[goharbor-harbor]] [[nousresearch-hermes-agent]] [[hindsightai-hindsight]] [[langbot-app-langbot]] [[arnasdon-wacrm]]
 
 **所属领域**: [[image-gen]]
 

@@ -38,7 +38,7 @@ Open-source live-chat, email support, omni-channel desk. An alternative to Inter
 
 ## 相关项目
 
-[[rails-rails]] [[unslothai-unsloth]] [[mksglu-context-mode]] [[docusealco-docuseal]] [[ruvnet-ruflo]]
+[[nousresearch-hermes-agent]] [[rails-rails]] [[we-promise-sure]] [[hindsightai-hindsight]] [[koala73-worldmonitor]]
 
 **所属领域**: [[ai-agent]]
 

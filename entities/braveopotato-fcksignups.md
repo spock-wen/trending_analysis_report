@@ -36,7 +36,7 @@ A list of tools that are open-source, in-browser, and require no-signups!
 
 ## 相关项目
 
-[[chromedevtools-chrome-devtools-mcp]] [[lukasz-madon-awesome-remote-job]] [[thesysdev-openui]] [[jackwener-opencli]] [[ruvnet-ruflo]]
+[[lukasz-madon-awesome-remote-job]] [[chromedevtools-chrome-devtools-mcp]] [[minimax-ai-minimax-code]] [[purpledoubled-locally-uncensored]] [[xiaomingx-ai-money-maker-handbook]]
 
 **所属领域**: [[web]]
 

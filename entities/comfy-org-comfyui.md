@@ -38,7 +38,7 @@ The most powerful and modular diffusion model GUI, api and backend with a graph/
 
 ## 相关项目
 
-[[unslothai-unsloth]] [[purpledoubled-locally-uncensored]] [[goharbor-harbor]] [[hindsightai-hindsight]] [[bittersecurity-decepticon]]
+[[goharbor-harbor]] [[nousresearch-hermes-agent]] [[hindsightai-hindsight]] [[langbot-app-langbot]] [[arnasdon-wacrm]]
 
 **所属领域**: [[image-gen]]
 

@@ -34,7 +34,7 @@ Declarative Continuous Deployment for Kubernetes
 
 ## 相关项目
 
-[[helm-helm]] [[tracer-cloud-opensre]] [[prometheus-prometheus]] [[firecrawl-firecrawl]] [[goharbor-harbor]]
+[[goharbor-harbor]] [[rancher-rancher]] [[prometheus-prometheus]] [[firecrawl-firecrawl]] [[koala73-worldmonitor]]
 
 **所属领域**: [[devops]]
 

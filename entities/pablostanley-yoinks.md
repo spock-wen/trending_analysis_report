@@ -35,7 +35,7 @@ yoink any video from your terminal. no shady ads.
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[thesysdev-openui]] [[jackwener-opencli]] [[ruvnet-ruflo]] [[niko1221-strata]]
+[[niko1221-strata]] [[minimax-ai-minimax-code]] [[purpledoubled-locally-uncensored]] [[koala73-worldmonitor]] [[mksglu-context-mode]]
 
 **所属领域**: [[cli]]
 

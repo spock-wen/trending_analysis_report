@@ -36,7 +36,7 @@ A lightweight, cloud-native GIS platform for visualizing, exploring, and analyzi
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[prometheus-prometheus]] [[chromedevtools-chrome-devtools-mcp]] [[lukasz-madon-awesome-remote-job]] [[thesysdev-openui]]
+[[lukasz-madon-awesome-remote-job]] [[chromedevtools-chrome-devtools-mcp]] [[minimax-ai-minimax-code]] [[prometheus-prometheus]] [[arnasdon-wacrm]]
 
 **所属领域**: [[web]] [[data]]
 

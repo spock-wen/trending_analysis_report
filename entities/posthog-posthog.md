@@ -38,7 +38,7 @@ language: "Python"
 
 ## 相关项目
 
-[[unslothai-unsloth]] [[mksglu-context-mode]] [[tracer-cloud-opensre]] [[prometheus-prometheus]] [[firecrawl-firecrawl]]
+[[lukasz-madon-awesome-remote-job]] [[nousresearch-hermes-agent]] [[hindsightai-hindsight]] [[chromedevtools-chrome-devtools-mcp]] [[langbot-app-langbot]]
 
 **所属领域**: [[ai-agent]] [[web]] [[data]] [[devops]]
 

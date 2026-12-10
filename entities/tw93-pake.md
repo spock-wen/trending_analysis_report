@@ -35,7 +35,7 @@ language: "Rust"
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[chromedevtools-chrome-devtools-mcp]] [[lukasz-madon-awesome-remote-job]] [[flectar-mail]] [[jackwener-opencli]]
+[[niko1221-strata]] [[lukasz-madon-awesome-remote-job]] [[flectar-mail]] [[chromedevtools-chrome-devtools-mcp]] [[jackwener-opencli]]
 
 **所属领域**: [[web]] [[cli]]
 

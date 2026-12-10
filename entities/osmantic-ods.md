@@ -35,7 +35,7 @@ Turn your PC, Mac, or Linux box into an AI server. LLM inference, chat UI, voice
 
 ## 相关项目
 
-[[unslothai-unsloth]] [[mksglu-context-mode]] [[purpledoubled-locally-uncensored]] [[alishahryar1-free-claude-code]] [[goharbor-harbor]]
+[[microsoft-vibevoice]] [[goharbor-harbor]] [[nousresearch-hermes-agent]] [[hindsightai-hindsight]] [[langbot-app-langbot]]
 
 **所属领域**: [[ai-agent]] [[image-gen]] [[audio]]
 

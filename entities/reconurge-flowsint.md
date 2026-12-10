@@ -37,7 +37,7 @@ A modern platform for visual, flexible, and extensible graph-based investigation
 
 ## 相关项目
 
-[[affaan-m-ecc]] [[bittersecurity-decepticon]] [[thesysdev-openui]] [[ruvnet-ruflo]] [[toeverything-affine]]
+[[mjmirza-app-store-compliance]] [[affaan-m-ecc]] [[minimax-ai-minimax-code]] [[purpledoubled-locally-uncensored]] [[koala73-worldmonitor]]
 
 **所属领域**: [[security]]
 

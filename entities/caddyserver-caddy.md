@@ -35,7 +35,7 @@ Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS
 
 ## 相关项目
 
-[[helm-helm]] [[prometheus-prometheus]] [[chromedevtools-chrome-devtools-mcp]] [[lukasz-madon-awesome-remote-job]] [[goharbor-harbor]]
+[[goharbor-harbor]] [[lukasz-madon-awesome-remote-job]] [[rancher-rancher]] [[chromedevtools-chrome-devtools-mcp]] [[prometheus-prometheus]]
 
 **所属领域**: [[web]]
 

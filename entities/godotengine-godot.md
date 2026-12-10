@@ -34,5 +34,5 @@ Godot Engine – Multi-platform 2D and 3D game engine
 
 ## 相关项目
 
-[[zeux-meshoptimizer]] [[jesdga95-basalt]] [[niko1221-strata]] [[bitcoin-bitcoin]]
+[[zeux-meshoptimizer]] [[niko1221-strata]] [[bitcoin-bitcoin]] [[jesdga95-basalt]]
 

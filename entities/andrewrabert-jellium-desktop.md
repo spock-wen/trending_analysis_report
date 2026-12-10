@@ -34,7 +34,7 @@ An unofficial desktop client for Jellyfin
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[flectar-mail]] [[jackwener-opencli]] [[magnitudedev-magnitude]] [[niko1221-strata]]
+[[niko1221-strata]] [[flectar-mail]] [[jackwener-opencli]] [[astral-sh-uv]] [[zed-industries-gpui]]
 
 **所属领域**: [[cli]]
 

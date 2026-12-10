@@ -34,5 +34,5 @@ A curated list of awesome Go frameworks, libraries and software
 
 ## 相关项目
 
-[[prometheus-prometheus]] [[goharbor-harbor]] [[helm-helm]] [[rancher-rancher]]
+[[rancher-rancher]] [[goharbor-harbor]] [[helm-helm]] [[prometheus-prometheus]]
 

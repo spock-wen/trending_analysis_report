@@ -36,7 +36,7 @@ LLM inference in C/C++
 
 ## 相关项目
 
-[[unslothai-unsloth]] [[mksglu-context-mode]] [[bitcoin-bitcoin]] [[jesdga95-basalt]] [[zeux-meshoptimizer]]
+[[niko1221-strata]] [[nousresearch-hermes-agent]] [[bitcoin-bitcoin]] [[hindsightai-hindsight]] [[jesdga95-basalt]]
 
 **所属领域**: [[ai-agent]]
 

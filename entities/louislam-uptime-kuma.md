@@ -35,7 +35,7 @@ A fancy self-hosted monitoring tool
 
 ## 相关项目
 
-[[nodejs-node]] [[mksglu-context-mode]] [[prettier-prettier]] [[tracer-cloud-opensre]] [[prometheus-prometheus]]
+[[prometheus-prometheus]] [[firecrawl-firecrawl]] [[koala73-worldmonitor]] [[prettier-prettier]] [[mksglu-context-mode]]
 
 **所属领域**: [[devops]]
 

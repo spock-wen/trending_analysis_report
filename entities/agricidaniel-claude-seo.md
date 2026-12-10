@@ -34,7 +34,7 @@ Universal SEO skill for Claude Code. 26 sub-skills + 19 sub-agents covering tech
 
 ## 相关项目
 
-[[unslothai-unsloth]] [[mksglu-context-mode]] [[prometheus-prometheus]] [[chromedevtools-chrome-devtools-mcp]] [[lukasz-madon-awesome-remote-job]]
+[[elementalsouls-claude-bughunter]] [[lukasz-madon-awesome-remote-job]] [[nousresearch-hermes-agent]] [[zeux-meshoptimizer]] [[hindsightai-hindsight]]
 
 **所属领域**: [[ai-agent]] [[web]] [[data]] [[erp]]
 

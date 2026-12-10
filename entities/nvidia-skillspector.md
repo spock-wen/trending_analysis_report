@@ -38,7 +38,7 @@ Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns
 
 ## 相关项目
 
-[[affaan-m-ecc]] [[unslothai-unsloth]] [[mksglu-context-mode]] [[prometheus-prometheus]] [[hindsightai-hindsight]]
+[[mjmirza-app-store-compliance]] [[nousresearch-hermes-agent]] [[affaan-m-ecc]] [[hindsightai-hindsight]] [[langbot-app-langbot]]
 
 **所属领域**: [[ai-agent]] [[data]] [[security]]
 

@@ -36,7 +36,7 @@ like netcat, but over Tailscale's data plane, without Tailscale's control plane
 
 ## 相关项目
 
-[[unslothai-unsloth]] [[helm-helm]] [[mksglu-context-mode]] [[prometheus-prometheus]] [[goharbor-harbor]]
+[[goharbor-harbor]] [[nousresearch-hermes-agent]] [[rancher-rancher]] [[universidade-livre-ciencia-da-computacao]] [[hindsightai-hindsight]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

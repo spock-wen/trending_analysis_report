@@ -1,7 +1,7 @@
 # GitHub Trending Wiki Index
 
 > 内容目录。所有 wiki 页面按类型分组，每条一行：wikilink + 摘要。
-> 最后更新：2026-12-10 | 总页面：949
+> 最后更新：2026-12-11 | 总页面：952
 
 ## Entities
 
@@ -258,7 +258,7 @@
 - [[earthtojake-text-to-cad|text-to-cad]] — Give your agent CAD superpowers. 🔥
 - [[ed1s0nz-cyberstrikeai|CyberStrikeAI]] — CyberStrikeAI is an AI-native security testing platform buil...
 - [[effect-ts-effect|effect]] — Build production-ready applications in TypeScript 🆕
-- [[elastic-elasticsearch|elasticsearch]] — Free and Open Source, Distributed, RESTful Search Engine 🆕
+- [[elastic-elasticsearch|elasticsearch]] — Free and Open Source, Distributed, RESTful Search Engine 🔥
 - [[elayadesign-ai-design-skills|ai-design-skills]] — No description 🔥
 - [[elder-plinius-g0dm0d3|G0DM0D3]] — LIBERATED AI CHAT
 - [[elder-plinius-obliteratus|OBLITERATUS]] — OBLITERATE THE CHAINS THAT BIND YOU
@@ -269,7 +269,7 @@
 - [[epicgames-raddebugger|raddebugger]] — A native, user-mode, multi-process, graphical debugger. 🆕
 - [[esengine-deepseek-reasonix|DeepSeek-Reasonix]] — DeepSeek-native AI coding agent for your terminal. Engineere... 🔥
 - [[etcd-io-etcd|etcd]] — Distributed reliable key-value store for the most critical d...
-- [[ethanplusai-sellbird|sellbird]] — Sellbird (formerly Harvey): the open-source outreach platfor... 🆕
+- [[ethanplusai-sellbird|sellbird]] — Sellbird (formerly Harvey): the open-source outreach platfor...
 - [[ever-co-ever-gauzy|ever-gauzy]] — Ever® Gauzy™ - Open Business Management Platform (ERP/CRM/HR... 🔥
 - [[every-app-open-seo|open-seo]] — Open source alternative to Semrush and Ahrefs 🔥
 - [[everyinc-compound-engineering-plugin|compound-engineering-plugin]] — Official Compound Engineering plugin for Claude Code, Codex,...
@@ -295,6 +295,7 @@
 - [[flutter-skills|skills]] — No description
 - [[fluxcd-flux2|flux2]] — Open and extensible continuous delivery solution for Kuberne...
 - [[fmtlib-fmt|fmt]] — A modern formatting library 🔥
+- [[forcedotcom-sf-skills|sf-skills]] — Salesforce's curated collection of agent skills for building... 🆕
 - [[forrestchang-andrej-karpathy-skills|andrej-karpathy-skills]] — A single CLAUDE.md file to improve Claude Code behavior, der...
 - [[forrestknight-open-source-cs|open-source-cs]] — Video discussing this curriculum:
 - [[francescopace-espectre|espectre]] — 🛜 ESPectre 👻 - Motion detection system based on Wi-Fi spectr...
@@ -460,7 +461,7 @@
 - [[kilo-org-kilocode|kilocode]] — Kilo is the all-in-one agentic engineering platform. Build, ...
 - [[knadh-listmonk|listmonk]] — High performance, self-hosted, newsletter and mailing list m...
 - [[knockoutez-wigolo|wigolo]] — The go-to web for your AI coding agent — local-first search,... 🔥
-- [[koala73-worldmonitor|worldmonitor]] — Real-time global intelligence dashboard. AI-powered news agg... 🔥
+- [[koala73-worldmonitor|worldmonitor]] — Open-source real-time global intelligence dashboard, REST AP...
 - [[kong-insomnia|insomnia]] — The open-source, cross-platform API client for GraphQL, REST... 🔥
 - [[kornia-kornia|kornia]] — 🐍 Geometric Computer Vision Library for Spatial AI 🆕
 - [[krahets-hello-algo|hello-algo]] — 《Hello 算法》：动画图解、一键运行的数据结构与算法教程。支持简中、繁中、English、日本語，提供 Python...
@@ -470,7 +471,7 @@
 - [[kyutai-labs-pocket-tts|pocket-tts]] — A TTS that fits in your CPU (and pocket)
 - [[ladybirdbrowser-ladybird|ladybird]] — Truly independent web browser
 - [[lakr233-vphone-cli|vphone-cli]] — No description
-- [[langbot-app-langbot|LangBot]] — Production-grade platform for building agentic IM bots - 生产级... 🆕
+- [[langbot-app-langbot|LangBot]] — AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、A... 🆕
 - [[langchain-ai-deepagents|deepagents]] — Agent harness built with LangChain and LangGraph. Equipped w... 🆕
 - [[langchain-ai-langgraph|langgraph]] — 多 Agent 协作框架
 - [[langchain-ai-open-swe|open-swe]] — An Open-Source Asynchronous Coding Agent 🆕
@@ -564,8 +565,9 @@
 - [[mikumifa-bilitickerbuy|biliTickerBuy]] — b站会员购购票辅助工具
 - [[milind-soni-openmausbot|OpenMausBot]] — Open-source Grok Bot alternative with a virtual machine that... 🔥
 - [[millionco-react-doctor|react-doctor]] — Your agent writes bad React. This catches it 🔥
+- [[minimax-ai-minimax-code|minimax-code]] — MiniMax Code: Delivering Intelligence Under Cost and Attenti... 🆕
 - [[mjmirza-app-store-compliance|app-store-compliance]] — Avoid common App Store and Google Play rejections. Open play... 🔥
-- [[mksglu-context-mode|context-mode]] — Free, local plugin that keeps tool output out of your coding...
+- [[mksglu-context-mode|context-mode]] — Free, local plugin that keeps tool output out of your coding... 🆕
 - [[mlabonne-llm-course|llm-course]] — Course to get into Large Language Models (LLMs) with roadmap...
 - [[mobile-dev-inc-maestro|Maestro]] — Painless E2E Automation for Mobile and Web
 - [[mobile-next-mobile-mcp|mobile-mcp]] — Model Context Protocol Server for Mobile Automation and Scra...
@@ -603,7 +605,7 @@
 - [[nirdiamant-agents-towards-production|agents-towards-production]] — End-to-end, code-first tutorials for building production-gra...
 - [[nodejs-node|node]] — Node.js JavaScript runtime ✨🐢🚀✨
 - [[nomadamas-k-skill|k-skill]] — 한국인을 위한 스킬 모음집 - 에이전트를 한국인으로 🆕
-- [[nousresearch-hermes-agent|hermes-agent]] — The agent that grows with you 🔥
+- [[nousresearch-hermes-agent|hermes-agent]] — The agent that grows with you
 - [[ntdevlabs-tiny11builder|tiny11builder]] — WinUI app for building smaller, customized Windows 11 images...
 - [[nushell-nushell|nushell]] — A new type of shell
 - [[nutlope-hallmark|hallmark]] — Anti-AI-slop design skill for Claude Code, Cursor, and Codex... 🔥
@@ -926,6 +928,7 @@
 - [[z4nzu-hackingtool|hackingtool]] — ALL IN ONE Hacking Tool For Hackers 🔥
 - [[zackriya-solutions-meetily|meetily]] — Privacy first, AI meeting assistant with 4x faster Parakeet/... 🔥
 - [[zai-org-glm-5|GLM-5]] — GLM-5: From Vibe Coding to Agentic Engineering 🆕
+- [[zed-industries-gpui|gpui]] — A GPU-accelerated, open-source UI framework for Rust that co... 🆕
 - [[zed-industries-zed|zed]] — Code at the speed of thought – Zed is a high-performance, mu... 🆕
 - [[zedeus-nitter|nitter]] — Alternative Twitter front-end
 - [[zeux-meshoptimizer|meshoptimizer]] — Mesh optimization library that makes meshes smaller and fast...

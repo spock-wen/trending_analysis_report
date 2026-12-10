@@ -34,7 +34,7 @@ real time face swap and one-click video deepfake with only a single image
 
 ## 相关项目
 
-[[unslothai-unsloth]] [[mksglu-context-mode]] [[purpledoubled-locally-uncensored]] [[goharbor-harbor]] [[jackwener-opencli]]
+[[niko1221-strata]] [[goharbor-harbor]] [[nousresearch-hermes-agent]] [[hindsightai-hindsight]] [[langbot-app-langbot]]
 
 **所属领域**: [[cli]] [[image-gen]]
 

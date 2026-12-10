@@ -34,5 +34,5 @@ The systemd System and Service Manager
 
 ## 相关项目
 
-[[lz4-lz4]] [[mpv-player-mpv]] [[nginx-nginx]] [[openssl-openssl]]
+[[mpv-player-mpv]] [[openssl-openssl]] [[nginx-nginx]] [[lz4-lz4]]
 

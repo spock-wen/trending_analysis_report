@@ -38,7 +38,7 @@ freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming,
 
 ## 相关项目
 
-[[thesysdev-openui]] [[xiaomingx-ai-money-maker-handbook]] [[ruvnet-ruflo]] [[hindsightai-hindsight]] [[purpledoubled-locally-uncensored]]
+[[hindsightai-hindsight]] [[minimax-ai-minimax-code]] [[purpledoubled-locally-uncensored]] [[xiaomingx-ai-money-maker-handbook]] [[koala73-worldmonitor]]
 
 **所属领域**: [[education]]
 

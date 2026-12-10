@@ -38,7 +38,7 @@ High-performance code intelligence MCP server. Indexes codebases into a persiste
 
 ## 相关项目
 
-[[nginx-nginx]] [[openssl-openssl]] [[unslothai-unsloth]] [[mksglu-context-mode]] [[prometheus-prometheus]]
+[[openssl-openssl]] [[nousresearch-hermes-agent]] [[hindsightai-hindsight]] [[arnasdon-wacrm]] [[prometheus-prometheus]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

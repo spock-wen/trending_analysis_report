@@ -34,7 +34,7 @@ An advanced Web Panel • Built for SagerNet/Sing-Box
 
 ## 相关项目
 
-[[helm-helm]] [[prometheus-prometheus]] [[chromedevtools-chrome-devtools-mcp]] [[lukasz-madon-awesome-remote-job]] [[goharbor-harbor]]
+[[goharbor-harbor]] [[lukasz-madon-awesome-remote-job]] [[rancher-rancher]] [[chromedevtools-chrome-devtools-mcp]] [[prometheus-prometheus]]
 
 **所属领域**: [[web]]
 

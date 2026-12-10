@@ -34,7 +34,7 @@ This repository started out as a learning in public project for myself and has n
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[tracer-cloud-opensre]] [[prometheus-prometheus]] [[firecrawl-firecrawl]] [[obra-superpowers]]
+[[nvm-sh-nvm]] [[niko1221-strata]] [[mjmirza-app-store-compliance]] [[mattpocock-skills]] [[hindsightai-hindsight]]
 
 **所属领域**: [[cli]] [[devops]] [[education]]
 

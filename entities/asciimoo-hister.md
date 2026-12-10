@@ -36,5 +36,5 @@ Your own search engine
 
 ## 相关项目
 
-[[prometheus-prometheus]] [[goharbor-harbor]] [[helm-helm]] [[rancher-rancher]]
+[[rancher-rancher]] [[goharbor-harbor]] [[helm-helm]] [[prometheus-prometheus]]
 

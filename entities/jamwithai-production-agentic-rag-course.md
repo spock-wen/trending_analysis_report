@@ -36,7 +36,7 @@ No description
 
 ## 相关项目
 
-[[unslothai-unsloth]] [[mksglu-context-mode]] [[xiaomingx-ai-money-maker-handbook]] [[hindsightai-hindsight]] [[ruvnet-ruflo]]
+[[nousresearch-hermes-agent]] [[hindsightai-hindsight]] [[langbot-app-langbot]] [[ruvnet-ruflo]] [[xiaomingx-ai-money-maker-handbook]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

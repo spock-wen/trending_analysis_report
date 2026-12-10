@@ -37,7 +37,7 @@ language: "Python"
 
 ## 相关项目
 
-[[unslothai-unsloth]] [[mksglu-context-mode]] [[alishahryar1-free-claude-code]] [[microsoft-vibevoice]] [[xiaomingx-ai-money-maker-handbook]]
+[[microsoft-vibevoice]] [[nousresearch-hermes-agent]] [[hindsightai-hindsight]] [[langbot-app-langbot]] [[ruvnet-ruflo]]
 
 **所属领域**: [[ai-agent]] [[education]] [[audio]]
 

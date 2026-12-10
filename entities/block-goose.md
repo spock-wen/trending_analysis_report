@@ -36,7 +36,7 @@ an open source, extensible AI agent that goes beyond code suggestions - install,
 
 ## 相关项目
 
-[[unslothai-unsloth]] [[mksglu-context-mode]] [[flectar-mail]] [[magnitudedev-magnitude]] [[ruvnet-ruflo]]
+[[nousresearch-hermes-agent]] [[flectar-mail]] [[hindsightai-hindsight]] [[astral-sh-uv]] [[zed-industries-gpui]]
 
 **所属领域**: [[ai-agent]]
 

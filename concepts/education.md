@@ -1,7 +1,7 @@
 ---
 title: "education"
 created: 2026-05-22
-updated: 2026-12-10
+updated: 2026-12-11
 type: concept
 tags: [education]
 confidence: medium
@@ -9,9 +9,9 @@ confidence: medium
 
 # education
 
-## 领域项目（共 42 个，今日上榜 3 个）
+## 领域项目（共 42 个，今日上榜 2 个）
 
-[[ruvnet-ruflo]] [[hindsightai-hindsight]] [[xiaomingx-ai-money-maker-handbook]] [[rohitg00-ai-engineering-from-scratch]] [[ggml-org-ggml]] [[michaelcade-90daysofdevops]] [[patchy631-ai-engineering-hub]] [[thu-maic-openmaic]] [[xiaolai-the-craft-of-selfteaching]] [[fastapi-fastapi]] [[mlabonne-llm-course]] [[huggingface-transformers]] [[tensorflow-tensorflow]] [[jamwithai-production-agentic-rag-course]] [[vectorize-io-hindsight]] [[cs341-illinois-coursebook]] [[nvidia-model-optimizer]] [[crosstalk-solutions-project-nomad]] [[higgsfield-ai-higgsfield]] [[tonhowtf-omniget]] [[radixark-miles]] [[kepano-obsidian-skills]] [[practical-tutorials-project-based-learning]] [[donnemartin-system-design-primer]] [[microsoft-generative-ai-for-beginners]] [[microsoft-ai-for-beginners]] [[paperswithbacktest-awesome-systematic-trading]] [[microsoft-ontology-playground]] [[pkuflyingpig-cs-self-learning]] [[byoungd-english-level-up-tips]] [[owainlewis-awesome-artificial-intelligence]] [[freecodecamp-freecodecamp]] [[mikeroyal-self-hosting-guide]] [[stefan-jansen-machine-learning-for-trading]] [[datatalksclub-data-engineering-zoomcamp]] [[lum1104-understand-anything]] [[microsoft-ai-agents-for-beginners]] [[nirdiamant-agents-towards-production]] [[datawhalechina-easy-vibe]] [[learningcircuit-local-deep-research]] [[shareai-lab-learn-claude-code]] [[microsoft-mcp-for-beginners]]
+[[hindsightai-hindsight]] [[xiaomingx-ai-money-maker-handbook]] [[ruvnet-ruflo]] [[rohitg00-ai-engineering-from-scratch]] [[ggml-org-ggml]] [[michaelcade-90daysofdevops]] [[patchy631-ai-engineering-hub]] [[thu-maic-openmaic]] [[xiaolai-the-craft-of-selfteaching]] [[fastapi-fastapi]] [[mlabonne-llm-course]] [[huggingface-transformers]] [[tensorflow-tensorflow]] [[jamwithai-production-agentic-rag-course]] [[vectorize-io-hindsight]] [[cs341-illinois-coursebook]] [[nvidia-model-optimizer]] [[crosstalk-solutions-project-nomad]] [[higgsfield-ai-higgsfield]] [[tonhowtf-omniget]] [[radixark-miles]] [[kepano-obsidian-skills]] [[practical-tutorials-project-based-learning]] [[donnemartin-system-design-primer]] [[microsoft-generative-ai-for-beginners]] [[microsoft-ai-for-beginners]] [[paperswithbacktest-awesome-systematic-trading]] [[microsoft-ontology-playground]] [[pkuflyingpig-cs-self-learning]] [[byoungd-english-level-up-tips]] [[owainlewis-awesome-artificial-intelligence]] [[freecodecamp-freecodecamp]] [[mikeroyal-self-hosting-guide]] [[stefan-jansen-machine-learning-for-trading]] [[datatalksclub-data-engineering-zoomcamp]] [[lum1104-understand-anything]] [[microsoft-ai-agents-for-beginners]] [[nirdiamant-agents-towards-production]] [[datawhalechina-easy-vibe]] [[learningcircuit-local-deep-research]] [[shareai-lab-learn-claude-code]] [[microsoft-mcp-for-beginners]]
 
 ## 语言分布
 
@@ -19,5 +19,5 @@ Python 12个, Jupyter Notebook 10个, TypeScript 7个, ? 4个, C++ 2个, CSS 1�
 
 ## 趋势观察
 
-42 个 education 领域项目被追踪，其中 3 个今日同时上榜，反映该领域持续活跃。
+42 个 education 领域项目被追踪，其中 2 个今日同时上榜，反映该领域持续活跃。
 

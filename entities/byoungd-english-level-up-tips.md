@@ -38,7 +38,7 @@ An advanced guide to learn English which might benefit you a lot 🎉 . 人生�
 
 ## 相关项目
 
-[[ruvnet-ruflo]] [[xiaomingx-ai-money-maker-handbook]] [[hindsightai-hindsight]] [[rohitg00-ai-engineering-from-scratch]]
+[[xiaomingx-ai-money-maker-handbook]] [[rohitg00-ai-engineering-from-scratch]] [[hindsightai-hindsight]] [[ruvnet-ruflo]]
 
 **所属领域**: [[education]]
 

@@ -34,7 +34,7 @@ A simple tool for coordinating several AI agents.
 
 ## 相关项目
 
-[[penpot-penpot]] [[unslothai-unsloth]] [[mksglu-context-mode]] [[ruvnet-ruflo]] [[bittersecurity-decepticon]]
+[[nousresearch-hermes-agent]] [[hindsightai-hindsight]] [[koala73-worldmonitor]] [[mksglu-context-mode]] [[penpot-penpot]]
 
 **所属领域**: [[ai-agent]]
 

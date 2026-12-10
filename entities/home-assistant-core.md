@@ -36,7 +36,7 @@ language: "Python"
 
 ## 相关项目
 
-[[affaan-m-ecc]] [[unslothai-unsloth]] [[hindsightai-hindsight]] [[toeverything-affine]] [[mjmirza-app-store-compliance]]
+[[mjmirza-app-store-compliance]] [[nousresearch-hermes-agent]] [[affaan-m-ecc]] [[hindsightai-hindsight]] [[langbot-app-langbot]]
 
 **所属领域**: [[security]]
 

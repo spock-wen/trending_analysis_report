@@ -34,7 +34,7 @@ Fix X/Twitter and Bluesky embeds! Use multiple images, videos, polls, translatio
 
 ## 相关项目
 
-[[unslothai-unsloth]] [[thesysdev-openui]] [[goharbor-harbor]] [[ruvnet-ruflo]] [[purpledoubled-locally-uncensored]]
+[[goharbor-harbor]] [[minimax-ai-minimax-code]] [[arnasdon-wacrm]] [[purpledoubled-locally-uncensored]] [[koala73-worldmonitor]]
 
 **所属领域**: [[image-gen]]
 

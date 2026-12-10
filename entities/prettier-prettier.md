@@ -34,5 +34,5 @@ Prettier is an opinionated code formatter.
 
 ## 相关项目
 
-[[nodejs-node]] [[mksglu-context-mode]] [[jackwener-opencli]]
+[[mksglu-context-mode]] [[nodejs-node]] [[jackwener-opencli]]
 

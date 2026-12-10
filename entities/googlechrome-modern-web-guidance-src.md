@@ -38,7 +38,7 @@ Keep your coding agent up to date with the latest web best practices
 
 ## 相关项目
 
-[[unslothai-unsloth]] [[mksglu-context-mode]] [[bittersecurity-decepticon]] [[lukasz-madon-awesome-remote-job]] [[thesysdev-openui]]
+[[lukasz-madon-awesome-remote-job]] [[nousresearch-hermes-agent]] [[hindsightai-hindsight]] [[chromedevtools-chrome-devtools-mcp]] [[minimax-ai-minimax-code]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

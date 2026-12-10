@@ -34,7 +34,7 @@ A free, open source, and extensible speech-to-text application that works comple
 
 ## 相关项目
 
-[[unslothai-unsloth]] [[mksglu-context-mode]] [[alishahryar1-free-claude-code]] [[flectar-mail]] [[microsoft-vibevoice]]
+[[microsoft-vibevoice]] [[nousresearch-hermes-agent]] [[flectar-mail]] [[hindsightai-hindsight]] [[debpalash-voicestudio]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

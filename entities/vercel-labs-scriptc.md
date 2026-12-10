@@ -34,5 +34,5 @@ TypeScript-to-Native Compiler
 
 ## 相关项目
 
-[[purpledoubled-locally-uncensored]] [[thesysdev-openui]] [[ruvnet-ruflo]] [[chromedevtools-chrome-devtools-mcp]]
+[[ruvnet-ruflo]] [[purpledoubled-locally-uncensored]] [[koala73-worldmonitor]] [[minimax-ai-minimax-code]]
 

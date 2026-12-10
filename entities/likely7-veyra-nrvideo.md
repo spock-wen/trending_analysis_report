@@ -35,7 +35,7 @@ Bring PS5 GTA6 to 120FPS with DLSS 5. An advanced Windows video player and captu
 
 ## 相关项目
 
-[[unslothai-unsloth]] [[mksglu-context-mode]] [[purpledoubled-locally-uncensored]] [[bitcoin-bitcoin]] [[goharbor-harbor]]
+[[niko1221-strata]] [[goharbor-harbor]] [[nousresearch-hermes-agent]] [[bitcoin-bitcoin]] [[hindsightai-hindsight]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
 

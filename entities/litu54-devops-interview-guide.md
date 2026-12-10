@@ -34,7 +34,7 @@ DevOps Interview Guide
 
 ## 相关项目
 
-[[ruvnet-ruflo]] [[tracer-cloud-opensre]] [[prometheus-prometheus]] [[firecrawl-firecrawl]]
+[[firecrawl-firecrawl]] [[koala73-worldmonitor]] [[ruvnet-ruflo]] [[prometheus-prometheus]]
 
 **所属领域**: [[devops]]
 

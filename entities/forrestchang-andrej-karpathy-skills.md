@@ -38,7 +38,7 @@ A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Kar
 
 ## 相关项目
 
-[[bittersecurity-decepticon]] [[unslothai-unsloth]] [[ruvnet-ruflo]] [[mksglu-context-mode]]
+[[mksglu-context-mode]] [[koala73-worldmonitor]] [[nousresearch-hermes-agent]] [[hindsightai-hindsight]]
 
 **所属领域**: [[ai-agent]]
 

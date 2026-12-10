@@ -35,7 +35,7 @@ DeepGEMM: clean and efficient BLAS kernel library on GPU
 
 ## 相关项目
 
-[[unslothai-unsloth]] [[mksglu-context-mode]] [[moonshotai-flashkda]] [[ruvnet-ruflo]] [[deepseek-ai-deepep]]
+[[nousresearch-hermes-agent]] [[deepseek-ai-deepep]] [[moonshotai-flashkda]] [[hindsightai-hindsight]] [[koala73-worldmonitor]]
 
 **所属领域**: [[ai-agent]]
 

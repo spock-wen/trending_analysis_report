@@ -35,7 +35,7 @@ language: "JavaScript"
 
 ## 相关项目
 
-[[nodejs-node]] [[unslothai-unsloth]] [[mksglu-context-mode]] [[prettier-prettier]] [[purpledoubled-locally-uncensored]]
+[[microsoft-vibevoice]] [[goharbor-harbor]] [[nousresearch-hermes-agent]] [[alishahryar1-free-claude-code]] [[hindsightai-hindsight]]
 
 **所属领域**: [[ai-agent]] [[image-gen]] [[audio]]
 

@@ -34,7 +34,7 @@ Self-Hosting Guide. Learn all about locally hosting (on premises & private web s
 
 ## 相关项目
 
-[[lukasz-madon-awesome-remote-job]] [[nousresearch-hermes-agent]] [[hindsightai-hindsight]] [[chromedevtools-chrome-devtools-mcp]] [[xiaomingx-ai-money-maker-handbook]]
+[[hindsightai-hindsight]] [[jackwener-opencli]] [[cloudflare-security-audit-skill]] [[chromedevtools-chrome-devtools-mcp]] [[xiaomingx-ai-money-maker-handbook]]
 
 **所属领域**: [[ai-agent]] [[web]] [[education]]
 

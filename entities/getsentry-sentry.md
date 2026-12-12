@@ -36,7 +36,7 @@ Developer-first error tracking and performance monitoring
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[hindsightai-hindsight]] [[langbot-app-langbot]] [[prometheus-prometheus]] [[ruvnet-ruflo]]
+[[forcedotcom-sf-skills]] [[hindsightai-hindsight]] [[prometheus-prometheus]] [[kkkkhazix-khazix-skills]] [[langbot-app-langbot]]
 
 **所属领域**: [[devops]]
 

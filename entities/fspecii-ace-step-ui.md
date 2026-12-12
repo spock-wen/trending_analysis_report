@@ -35,7 +35,7 @@ language: "JavaScript"
 
 ## 相关项目
 
-[[microsoft-vibevoice]] [[goharbor-harbor]] [[nousresearch-hermes-agent]] [[alishahryar1-free-claude-code]] [[hindsightai-hindsight]]
+[[unslothai-unsloth]] [[scenario-labs-skills]] [[cloudflare-security-audit-skill]] [[arnasdon-wacrm]] [[alishahryar1-free-claude-code]]
 
 **所属领域**: [[ai-agent]] [[image-gen]] [[audio]]
 

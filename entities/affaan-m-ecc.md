@@ -38,7 +38,7 @@ The agent harness performance optimization system. Skills, instincts, memory, se
 
 ## 相关项目
 
-[[mjmirza-app-store-compliance]] [[nousresearch-hermes-agent]] [[mvanhorn-last30days-skill]] [[tauricresearch-tradingagents]] [[hindsightai-hindsight]]
+[[bittersecurity-decepticon]] [[mjmirza-app-store-compliance]] [[cloudflare-security-audit-skill]] [[toeverything-affine]] [[nousresearch-hermes-agent]]
 
 **所属领域**: [[ai-agent]] [[security]] [[science]]
 

@@ -34,5 +34,5 @@ Open and extensible continuous delivery solution for Kubernetes. Powered by GitO
 
 ## 相关项目
 
-[[rancher-rancher]] [[goharbor-harbor]] [[helm-helm]] [[prometheus-prometheus]]
+[[goharbor-harbor]] [[weave-os-router]] [[prometheus-prometheus]] [[rancher-rancher]]
 

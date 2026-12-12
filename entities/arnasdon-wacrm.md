@@ -35,7 +35,7 @@ Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipeli
 
 ## 相关项目
 
-[[goharbor-harbor]] [[minimax-ai-minimax-code]] [[prometheus-prometheus]] [[purpledoubled-locally-uncensored]] [[koala73-worldmonitor]]
+[[unslothai-unsloth]] [[prometheus-prometheus]] [[minimax-ai-minimax-code]] [[universidade-livre-ciencia-da-computacao]] [[goharbor-harbor]]
 
 **所属领域**: [[data]] [[image-gen]]
 

@@ -38,7 +38,7 @@ A Claude Code skill bundle for bug hunting and external red-team work - 85 skill
 
 ## 相关项目
 
-[[niko1221-strata]] [[nousresearch-hermes-agent]] [[zeux-meshoptimizer]] [[agricidaniel-claude-seo]] [[hindsightai-hindsight]]
+[[obra-superpowers]] [[agricidaniel-claude-seo]] [[forcedotcom-sf-skills]] [[hindsightai-hindsight]] [[jackwener-opencli]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[devops]] [[erp]]
 

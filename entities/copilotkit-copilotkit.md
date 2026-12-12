@@ -36,7 +36,7 @@ The Frontend Stack for Agents & Generative UI. React, Angular, Mobile, Slack, an
 
 ## 相关项目
 
-[[lukasz-madon-awesome-remote-job]] [[nousresearch-hermes-agent]] [[hindsightai-hindsight]] [[chromedevtools-chrome-devtools-mcp]] [[minimax-ai-minimax-code]]
+[[jackwener-opencli]] [[cloudflare-security-audit-skill]] [[minimax-ai-minimax-code]] [[chromedevtools-chrome-devtools-mcp]] [[xiaomingx-ai-money-maker-handbook]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

@@ -34,7 +34,7 @@ language: "Jupyter Notebook"
 
 ## 相关项目
 
-[[lyogavin-airllm]] [[nousresearch-hermes-agent]] [[hindsightai-hindsight]] [[higgsfield-ai-higgsfield]] [[koala73-worldmonitor]]
+[[cloudflare-security-audit-skill]] [[lyogavin-airllm]] [[higgsfield-ai-higgsfield]] [[xiaolai-the-craft-of-selfteaching]] [[dietrichgebert-ponytail]]
 
 **所属领域**: [[ai-agent]]
 

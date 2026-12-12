@@ -37,7 +37,7 @@ Turn any PDF or image document into structured data for your AI. A powerful, lig
 
 ## 相关项目
 
-[[goharbor-harbor]] [[nousresearch-hermes-agent]] [[hindsightai-hindsight]] [[langbot-app-langbot]] [[prometheus-prometheus]]
+[[unslothai-unsloth]] [[forcedotcom-sf-skills]] [[hindsightai-hindsight]] [[prometheus-prometheus]] [[kkkkhazix-khazix-skills]]
 
 **所属领域**: [[ai-agent]] [[data]] [[image-gen]]
 

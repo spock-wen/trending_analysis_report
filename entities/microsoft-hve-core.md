@@ -36,7 +36,7 @@ A refined collection of Hypervelocity Engineering components (instructions, prom
 
 ## 相关项目
 
-[[niko1221-strata]] [[nousresearch-hermes-agent]] [[bwya77-vscode-dark-islands]] [[hindsightai-hindsight]] [[raphire-win11debloat]]
+[[jackwener-opencli]] [[zhaoxuya520-reverse-skill]] [[cloudflare-security-audit-skill]] [[bwya77-vscode-dark-islands]] [[niko1221-strata]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

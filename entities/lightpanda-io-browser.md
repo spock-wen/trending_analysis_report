@@ -38,7 +38,7 @@ Lightpanda: the headless browser designed for AI and automation
 
 ## 相关项目
 
-[[lukasz-madon-awesome-remote-job]] [[nousresearch-hermes-agent]] [[ashhart-tensorfold]] [[hindsightai-hindsight]] [[chromedevtools-chrome-devtools-mcp]]
+[[ghostty-org-ghostty]] [[jackwener-opencli]] [[cloudflare-security-audit-skill]] [[chromedevtools-chrome-devtools-mcp]] [[xiaomingx-ai-money-maker-handbook]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

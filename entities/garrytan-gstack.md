@@ -38,7 +38,7 @@ Use Garry Tan's exact Claude Code setup: 23 opinionated tools that serve as CEO,
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[hindsightai-hindsight]] [[minimax-ai-minimax-code]] [[purpledoubled-locally-uncensored]] [[koala73-worldmonitor]]
+[[cloudflare-security-audit-skill]] [[minimax-ai-minimax-code]] [[purpledoubled-locally-uncensored]] [[dietrichgebert-ponytail]] [[koala73-worldmonitor]]
 
 **所属领域**: [[ai-agent]]
 

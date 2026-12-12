@@ -34,7 +34,7 @@ An advanced Web Panel • Built for SagerNet/Sing-Box
 
 ## 相关项目
 
-[[goharbor-harbor]] [[lukasz-madon-awesome-remote-job]] [[rancher-rancher]] [[chromedevtools-chrome-devtools-mcp]] [[prometheus-prometheus]]
+[[prometheus-prometheus]] [[jackwener-opencli]] [[weave-os-router]] [[chromedevtools-chrome-devtools-mcp]] [[xiaomingx-ai-money-maker-handbook]]
 
 **所属领域**: [[web]]
 

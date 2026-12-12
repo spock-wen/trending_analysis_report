@@ -35,7 +35,7 @@ A platform for reproducible world model research and evaluation
 
 ## 相关项目
 
-[[goharbor-harbor]] [[nousresearch-hermes-agent]] [[mvanhorn-last30days-skill]] [[affaan-m-ecc]] [[tauricresearch-tradingagents]]
+[[unslothai-unsloth]] [[affaan-m-ecc]] [[forcedotcom-sf-skills]] [[hindsightai-hindsight]] [[kkkkhazix-khazix-skills]]
 
 **所属领域**: [[ai-agent]] [[image-gen]] [[science]]
 

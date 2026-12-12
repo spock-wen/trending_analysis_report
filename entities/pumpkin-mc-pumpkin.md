@@ -37,5 +37,5 @@ Empowering everyone to host fast and efficient Minecraft servers.
 
 ## 相关项目
 
-[[astral-sh-uv]] [[zed-industries-gpui]] [[magnitudedev-magnitude]] [[flectar-mail]]
+[[magnitudedev-magnitude]] [[zed-industries-gpui]] [[flectar-mail]] [[astral-sh-uv]]
 

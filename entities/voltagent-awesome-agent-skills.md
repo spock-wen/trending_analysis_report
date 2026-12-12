@@ -35,7 +35,7 @@ A curated collection of 1000+ agent skills from official dev teams and the commu
 
 ## 相关项目
 
-[[niko1221-strata]] [[nousresearch-hermes-agent]] [[hindsightai-hindsight]] [[purpledoubled-locally-uncensored]] [[koala73-worldmonitor]]
+[[jackwener-opencli]] [[cloudflare-security-audit-skill]] [[niko1221-strata]] [[purpledoubled-locally-uncensored]] [[dietrichgebert-ponytail]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

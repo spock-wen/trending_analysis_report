@@ -34,7 +34,7 @@ Huashu Design 3.0 · 在 agent 里打一句话，拿回能交付的设计：网�
 
 ## 相关项目
 
-[[cathrynlavery-diagram-design]] [[nousresearch-hermes-agent]] [[lukasz-madon-awesome-remote-job]] [[hindsightai-hindsight]] [[chromedevtools-chrome-devtools-mcp]]
+[[jackwener-opencli]] [[cloudflare-security-audit-skill]] [[chromedevtools-chrome-devtools-mcp]] [[xiaomingx-ai-money-maker-handbook]] [[lukasz-madon-awesome-remote-job]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

@@ -36,5 +36,5 @@ Multi-Joint dynamics with Contact. A general purpose physics simulator.
 
 ## 相关项目
 
-[[zeux-meshoptimizer]] [[niko1221-strata]] [[bitcoin-bitcoin]] [[jesdga95-basalt]]
+[[bitcoin-bitcoin]] [[zeux-meshoptimizer]] [[niko1221-strata]] [[jesdga95-basalt]]
 

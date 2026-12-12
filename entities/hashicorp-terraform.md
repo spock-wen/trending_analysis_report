@@ -35,7 +35,7 @@ Terraform enables you to safely and predictably create, change, and improve infr
 
 ## 相关项目
 
-[[goharbor-harbor]] [[nousresearch-hermes-agent]] [[rancher-rancher]] [[hindsightai-hindsight]] [[prometheus-prometheus]]
+[[prometheus-prometheus]] [[cloudflare-security-audit-skill]] [[weave-os-router]] [[goharbor-harbor]] [[xtool-org-xtool]]
 
 **所属领域**: [[ai-agent]] [[devops]]
 

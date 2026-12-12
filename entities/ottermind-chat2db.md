@@ -35,7 +35,7 @@ language: "Java"
 
 ## 相关项目
 
-[[niko1221-strata]] [[nousresearch-hermes-agent]] [[hindsightai-hindsight]] [[arnasdon-wacrm]] [[prometheus-prometheus]]
+[[prometheus-prometheus]] [[jackwener-opencli]] [[elastic-elasticsearch]] [[cloudflare-security-audit-skill]] [[arnasdon-wacrm]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]]
 

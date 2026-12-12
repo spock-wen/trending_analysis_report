@@ -34,7 +34,7 @@ WinUI app for building smaller, customized Windows 11 images.
 
 ## 相关项目
 
-[[jiafeimiao-k-cat-discimagestudio]] [[goharbor-harbor]] [[sonarr-sonarr]] [[k1tbyte-wand-enhancer]] [[arnasdon-wacrm]]
+[[unslothai-unsloth]] [[goharbor-harbor]] [[purpledoubled-locally-uncensored]] [[k1tbyte-wand-enhancer]] [[sonarr-sonarr]]
 
 **所属领域**: [[image-gen]]
 

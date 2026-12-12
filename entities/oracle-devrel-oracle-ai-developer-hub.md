@@ -34,7 +34,7 @@ Technical resources for AI developers to build applications, agents, and systems
 
 ## 相关项目
 
-[[lyogavin-airllm]] [[nousresearch-hermes-agent]] [[hindsightai-hindsight]] [[higgsfield-ai-higgsfield]] [[prometheus-prometheus]]
+[[prometheus-prometheus]] [[cloudflare-security-audit-skill]] [[arnasdon-wacrm]] [[lyogavin-airllm]] [[higgsfield-ai-higgsfield]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

@@ -36,7 +36,7 @@ language: "Python"
 
 ## 相关项目
 
-[[mjmirza-app-store-compliance]] [[nousresearch-hermes-agent]] [[affaan-m-ecc]] [[hindsightai-hindsight]] [[langbot-app-langbot]]
+[[bittersecurity-decepticon]] [[forcedotcom-sf-skills]] [[hindsightai-hindsight]] [[mjmirza-app-store-compliance]] [[kkkkhazix-khazix-skills]]
 
 **所属领域**: [[security]]
 

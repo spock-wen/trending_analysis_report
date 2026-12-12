@@ -35,7 +35,7 @@ language: "Python"
 
 ## 相关项目
 
-[[mjmirza-app-store-compliance]] [[nousresearch-hermes-agent]] [[affaan-m-ecc]] [[mvanhorn-last30days-skill]] [[tauricresearch-tradingagents]]
+[[bittersecurity-decepticon]] [[forcedotcom-sf-skills]] [[hindsightai-hindsight]] [[prometheus-prometheus]] [[kkkkhazix-khazix-skills]]
 
 **所属领域**: [[ai-agent]] [[data]] [[security]] [[science]]
 

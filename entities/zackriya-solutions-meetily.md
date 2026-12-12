@@ -37,7 +37,7 @@ Privacy first, AI meeting assistant with 4x faster Parakeet/Whisper live transcr
 
 ## 相关项目
 
-[[arnasdon-wacrm]] [[prometheus-prometheus]] [[koala73-worldmonitor]] [[mksglu-context-mode]] [[nousresearch-hermes-agent]]
+[[bittersecurity-decepticon]] [[prometheus-prometheus]] [[mjmirza-app-store-compliance]] [[jackwener-opencli]] [[cloudflare-security-audit-skill]]
 
 **所属领域**: [[ai-agent]] [[web]] [[data]] [[security]]
 

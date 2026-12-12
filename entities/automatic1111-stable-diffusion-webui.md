@@ -34,7 +34,7 @@ Stable Diffusion web UI
 
 ## 相关项目
 
-[[lukasz-madon-awesome-remote-job]] [[nousresearch-hermes-agent]] [[goharbor-harbor]] [[hindsightai-hindsight]] [[chromedevtools-chrome-devtools-mcp]]
+[[unslothai-unsloth]] [[forcedotcom-sf-skills]] [[hindsightai-hindsight]] [[jackwener-opencli]] [[kkkkhazix-khazix-skills]]
 
 **所属领域**: [[web]] [[image-gen]]
 

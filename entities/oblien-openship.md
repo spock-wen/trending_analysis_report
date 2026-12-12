@@ -37,7 +37,7 @@ Self-hosted deployment platform
 
 ## 相关项目
 
-[[minimax-ai-minimax-code]] [[prometheus-prometheus]] [[firecrawl-firecrawl]] [[purpledoubled-locally-uncensored]] [[koala73-worldmonitor]]
+[[prometheus-prometheus]] [[minimax-ai-minimax-code]] [[purpledoubled-locally-uncensored]] [[xtool-org-xtool]] [[koala73-worldmonitor]]
 
 **所属领域**: [[devops]]
 

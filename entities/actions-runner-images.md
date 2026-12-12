@@ -34,7 +34,7 @@ GitHub Actions runner images
 
 ## 相关项目
 
-[[niko1221-strata]] [[goharbor-harbor]] [[bwya77-vscode-dark-islands]] [[raphire-win11debloat]] [[zhaoxuya520-reverse-skill]]
+[[unslothai-unsloth]] [[jackwener-opencli]] [[zhaoxuya520-reverse-skill]] [[arnasdon-wacrm]] [[bwya77-vscode-dark-islands]]
 
 **所属领域**: [[cli]] [[image-gen]]
 

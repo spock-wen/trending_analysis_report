@@ -35,7 +35,7 @@ Desktop app to generate 3D models from images or prompt using local AI — runs 
 
 ## 相关项目
 
-[[goharbor-harbor]] [[nousresearch-hermes-agent]] [[hindsightai-hindsight]] [[minimax-ai-minimax-code]] [[arnasdon-wacrm]]
+[[unslothai-unsloth]] [[cloudflare-security-audit-skill]] [[minimax-ai-minimax-code]] [[arnasdon-wacrm]] [[goharbor-harbor]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
 

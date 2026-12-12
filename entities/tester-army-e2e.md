@@ -37,7 +37,7 @@ Next generation e2e testing framework for web and mobile apps.
 
 ## 相关项目
 
-[[lukasz-madon-awesome-remote-job]] [[goharbor-harbor]] [[chromedevtools-chrome-devtools-mcp]] [[minimax-ai-minimax-code]] [[arnasdon-wacrm]]
+[[unslothai-unsloth]] [[jackwener-opencli]] [[minimax-ai-minimax-code]] [[chromedevtools-chrome-devtools-mcp]] [[xiaomingx-ai-money-maker-handbook]]
 
 **所属领域**: [[web]] [[image-gen]]
 

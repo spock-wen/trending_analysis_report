@@ -35,7 +35,7 @@ Fault-tolerant, highly scalable GPU orchestration, and a machine learning framew
 
 ## 相关项目
 
-[[lyogavin-airllm]] [[nousresearch-hermes-agent]] [[hindsightai-hindsight]] [[xiaomingx-ai-money-maker-handbook]] [[koala73-worldmonitor]]
+[[hindsightai-hindsight]] [[cloudflare-security-audit-skill]] [[xiaomingx-ai-money-maker-handbook]] [[rohitg00-ai-engineering-from-scratch]] [[lyogavin-airllm]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

@@ -38,7 +38,7 @@ AI 时代的伯克希尔：基于 Claude Code / Codex 的价值投资研究框�
 
 ## 相关项目
 
-[[mvanhorn-last30days-skill]] [[nousresearch-hermes-agent]] [[affaan-m-ecc]] [[tauricresearch-tradingagents]] [[hindsightai-hindsight]]
+[[affaan-m-ecc]] [[forcedotcom-sf-skills]] [[hindsightai-hindsight]] [[kkkkhazix-khazix-skills]] [[cloudflare-security-audit-skill]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

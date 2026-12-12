@@ -35,7 +35,7 @@ Download Udemy and Hotmart courses, YouTube videos, music and books — 1,800+ s
 
 ## 相关项目
 
-[[niko1221-strata]] [[microsoft-vibevoice]] [[flectar-mail]] [[hindsightai-hindsight]] [[jackwener-opencli]]
+[[hindsightai-hindsight]] [[jackwener-opencli]] [[scenario-labs-skills]] [[zed-industries-gpui]] [[alishahryar1-free-claude-code]]
 
 **所属领域**: [[cli]] [[education]] [[audio]]
 

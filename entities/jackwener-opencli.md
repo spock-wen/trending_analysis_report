@@ -35,7 +35,7 @@ Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude
 
 ## 相关项目
 
-[[niko1221-strata]] [[lukasz-madon-awesome-remote-job]] [[nousresearch-hermes-agent]] [[hindsightai-hindsight]] [[chromedevtools-chrome-devtools-mcp]]
+[[cloudflare-security-audit-skill]] [[chromedevtools-chrome-devtools-mcp]] [[xiaomingx-ai-money-maker-handbook]] [[niko1221-strata]] [[lukasz-madon-awesome-remote-job]]
 
 **所属领域**: [[ai-agent]] [[web]] [[cli]]
 

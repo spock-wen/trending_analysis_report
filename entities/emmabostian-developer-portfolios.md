@@ -34,5 +34,5 @@ A list of developer portfolios for your inspiration
 
 ## 相关项目
 
-[[langbot-app-langbot]] [[forcedotcom-sf-skills]] [[nousresearch-hermes-agent]] [[hindsightai-hindsight]]
+[[forcedotcom-sf-skills]] [[hindsightai-hindsight]] [[langbot-app-langbot]] [[kkkkhazix-khazix-skills]]
 

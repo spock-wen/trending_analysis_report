@@ -35,7 +35,7 @@ Agentic AI Infrastructure for magnifying HUMAN capabilities.
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[hindsightai-hindsight]] [[minimax-ai-minimax-code]] [[prometheus-prometheus]] [[firecrawl-firecrawl]]
+[[prometheus-prometheus]] [[cloudflare-security-audit-skill]] [[minimax-ai-minimax-code]] [[purpledoubled-locally-uncensored]] [[xtool-org-xtool]]
 
 **所属领域**: [[ai-agent]] [[devops]]
 

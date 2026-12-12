@@ -38,7 +38,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[hindsightai-hindsight]] [[minimax-ai-minimax-code]] [[prometheus-prometheus]] [[firecrawl-firecrawl]]
+[[prometheus-prometheus]] [[hindsightai-hindsight]] [[cloudflare-security-audit-skill]] [[minimax-ai-minimax-code]] [[xiaomingx-ai-money-maker-handbook]]
 
 **所属领域**: [[ai-agent]] [[devops]] [[education]]
 

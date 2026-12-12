@@ -36,7 +36,7 @@ DFlash: Block Diffusion for Flash Speculative Decoding
 
 ## 相关项目
 
-[[goharbor-harbor]] [[nousresearch-hermes-agent]] [[hindsightai-hindsight]] [[langbot-app-langbot]] [[arnasdon-wacrm]]
+[[unslothai-unsloth]] [[forcedotcom-sf-skills]] [[hindsightai-hindsight]] [[kkkkhazix-khazix-skills]] [[langbot-app-langbot]]
 
 **所属领域**: [[image-gen]]
 

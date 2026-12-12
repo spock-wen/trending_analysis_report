@@ -38,7 +38,7 @@ Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes
 
 ## 相关项目
 
-[[goharbor-harbor]] [[nousresearch-hermes-agent]] [[mjmirza-app-store-compliance]] [[affaan-m-ecc]] [[rancher-rancher]]
+[[bittersecurity-decepticon]] [[prometheus-prometheus]] [[mjmirza-app-store-compliance]] [[cloudflare-security-audit-skill]] [[toeverything-affine]]
 
 **所属领域**: [[ai-agent]] [[security]]
 

@@ -34,7 +34,7 @@ Disk encryption with strong security based on TrueCrypt
 
 ## 相关项目
 
-[[openssl-openssl]] [[bittersecurity-decepticon]] [[mjmirza-app-store-compliance]] [[affaan-m-ecc]] [[mpv-player-mpv]]
+[[bittersecurity-decepticon]] [[mjmirza-app-store-compliance]] [[lz4-lz4]] [[cloudflare-security-audit-skill]] [[toeverything-affine]]
 
 **所属领域**: [[security]]
 

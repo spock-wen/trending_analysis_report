@@ -34,7 +34,7 @@ Pi extension for async subagent delegation with truncation, artifacts, and sessi
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[hindsightai-hindsight]] [[minimax-ai-minimax-code]] [[purpledoubled-locally-uncensored]] [[koala73-worldmonitor]]
+[[cloudflare-security-audit-skill]] [[minimax-ai-minimax-code]] [[purpledoubled-locally-uncensored]] [[dietrichgebert-ponytail]] [[koala73-worldmonitor]]
 
 **所属领域**: [[ai-agent]]
 

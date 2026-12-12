@@ -35,7 +35,7 @@ An advanced guide which might benefit you a lot 🎉 . 韩先凯的人生进阶�
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[hindsightai-hindsight]] [[koala73-worldmonitor]] [[prettier-prettier]] [[mksglu-context-mode]]
+[[cloudflare-security-audit-skill]] [[nodejs-node]] [[dietrichgebert-ponytail]] [[koala73-worldmonitor]] [[mksglu-context-mode]]
 
 **所属领域**: [[ai-agent]]
 

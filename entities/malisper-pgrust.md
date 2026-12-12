@@ -35,5 +35,5 @@ Postgres rewritten in Rust, now passing 100% of the Postgres regression tests
 
 ## 相关项目
 
-[[astral-sh-uv]] [[zed-industries-gpui]] [[magnitudedev-magnitude]] [[flectar-mail]]
+[[magnitudedev-magnitude]] [[zed-industries-gpui]] [[flectar-mail]] [[astral-sh-uv]]
 

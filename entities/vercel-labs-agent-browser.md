@@ -38,7 +38,7 @@ Browser automation CLI for AI agents
 
 ## 相关项目
 
-[[niko1221-strata]] [[lukasz-madon-awesome-remote-job]] [[nousresearch-hermes-agent]] [[flectar-mail]] [[hindsightai-hindsight]]
+[[jackwener-opencli]] [[cloudflare-security-audit-skill]] [[zed-industries-gpui]] [[chromedevtools-chrome-devtools-mcp]] [[xiaomingx-ai-money-maker-handbook]]
 
 **所属领域**: [[ai-agent]] [[web]] [[cli]]
 

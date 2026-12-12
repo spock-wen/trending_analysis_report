@@ -38,7 +38,7 @@ An agentic skills framework & software development methodology that works.
 
 ## 相关项目
 
-[[nvm-sh-nvm]] [[niko1221-strata]] [[mjmirza-app-store-compliance]] [[nousresearch-hermes-agent]] [[mattpocock-skills]]
+[[agricidaniel-claude-seo]] [[nvm-sh-nvm]] [[mjmirza-app-store-compliance]] [[jackwener-opencli]] [[cloudflare-security-audit-skill]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[erp]]
 

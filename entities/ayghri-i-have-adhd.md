@@ -38,7 +38,7 @@ A skill to stop your coding agent from burying the answer. ADHD-friendly output.
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[hindsightai-hindsight]] [[langbot-app-langbot]] [[koala73-worldmonitor]] [[mksglu-context-mode]]
+[[forcedotcom-sf-skills]] [[hindsightai-hindsight]] [[kkkkhazix-khazix-skills]] [[cloudflare-security-audit-skill]] [[langbot-app-langbot]]
 
 **所属领域**: [[ai-agent]]
 

@@ -38,7 +38,7 @@ Taste-Skill - gives your AI good taste. stops the AI from generating boring, gen
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[hindsightai-hindsight]] [[koala73-worldmonitor]] [[prettier-prettier]] [[mksglu-context-mode]]
+[[cloudflare-security-audit-skill]] [[nodejs-node]] [[dietrichgebert-ponytail]] [[koala73-worldmonitor]] [[mksglu-context-mode]]
 
 **所属领域**: [[ai-agent]]
 

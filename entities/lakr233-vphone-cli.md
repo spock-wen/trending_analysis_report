@@ -35,7 +35,7 @@ No description
 
 ## 相关项目
 
-[[niko1221-strata]] [[xtool-org-xtool]] [[manaflow-ai-cmux]] [[vorssaint-vorssaint-utils]] [[purpledoubled-locally-uncensored]]
+[[abue-ammar-tinycast]] [[jackwener-opencli]] [[niko1221-strata]] [[purpledoubled-locally-uncensored]] [[manaflow-ai-cmux]]
 
 **所属领域**: [[cli]]
 

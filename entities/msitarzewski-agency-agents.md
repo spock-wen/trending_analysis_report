@@ -38,7 +38,7 @@ A complete AI agency at your fingertips - From frontend wizards to Reddit commun
 
 ## 相关项目
 
-[[nvm-sh-nvm]] [[niko1221-strata]] [[mjmirza-app-store-compliance]] [[nousresearch-hermes-agent]] [[lukasz-madon-awesome-remote-job]]
+[[obra-superpowers]] [[nvm-sh-nvm]] [[mjmirza-app-store-compliance]] [[jackwener-opencli]] [[cloudflare-security-audit-skill]]
 
 **所属领域**: [[ai-agent]] [[web]] [[cli]]
 

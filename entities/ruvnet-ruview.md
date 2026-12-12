@@ -38,7 +38,7 @@ language: "Rust"
 
 ## 相关项目
 
-[[flectar-mail]] [[astral-sh-uv]] [[prometheus-prometheus]] [[zed-industries-gpui]] [[firecrawl-firecrawl]]
+[[prometheus-prometheus]] [[zed-industries-gpui]] [[astral-sh-uv]] [[xtool-org-xtool]] [[magnitudedev-magnitude]]
 
 **所属领域**: [[devops]]
 

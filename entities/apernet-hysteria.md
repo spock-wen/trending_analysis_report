@@ -35,5 +35,5 @@ Hysteria is a powerful, lightning fast and censorship resistant proxy.
 
 ## 相关项目
 
-[[rancher-rancher]] [[goharbor-harbor]] [[helm-helm]] [[prometheus-prometheus]]
+[[goharbor-harbor]] [[weave-os-router]] [[prometheus-prometheus]] [[rancher-rancher]]
 

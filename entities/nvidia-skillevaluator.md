@@ -36,7 +36,7 @@ Multi-tier framework for evaluating AI agent skills and plugins with quality gat
 
 ## 相关项目
 
-[[goharbor-harbor]] [[nousresearch-hermes-agent]] [[hindsightai-hindsight]] [[langbot-app-langbot]] [[prometheus-prometheus]]
+[[unslothai-unsloth]] [[forcedotcom-sf-skills]] [[hindsightai-hindsight]] [[prometheus-prometheus]] [[kkkkhazix-khazix-skills]]
 
 **所属领域**: [[ai-agent]] [[data]] [[image-gen]]
 

@@ -34,7 +34,7 @@ language: "HTML"
 
 ## 相关项目
 
-[[cathrynlavery-diagram-design]] [[lukasz-madon-awesome-remote-job]] [[hindsightai-hindsight]] [[chromedevtools-chrome-devtools-mcp]] [[alchaincyf-huashu-design]]
+[[hindsightai-hindsight]] [[jackwener-opencli]] [[ruvnet-ruflo]] [[chromedevtools-chrome-devtools-mcp]] [[alchaincyf-huashu-design]]
 
 **所属领域**: [[web]] [[education]]
 

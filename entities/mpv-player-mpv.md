@@ -34,7 +34,7 @@ language: "C"
 
 ## 相关项目
 
-[[niko1221-strata]] [[openssl-openssl]] [[purpledoubled-locally-uncensored]] [[lz4-lz4]] [[mksglu-context-mode]]
+[[lz4-lz4]] [[jackwener-opencli]] [[nginx-nginx]] [[niko1221-strata]] [[purpledoubled-locally-uncensored]]
 
 **所属领域**: [[cli]]
 

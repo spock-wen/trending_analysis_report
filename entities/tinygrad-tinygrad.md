@@ -34,5 +34,5 @@ You like pytorch? You like micrograd? You love tinygrad! ❤️
 
 ## 相关项目
 
-[[langbot-app-langbot]] [[forcedotcom-sf-skills]] [[nousresearch-hermes-agent]] [[hindsightai-hindsight]]
+[[forcedotcom-sf-skills]] [[hindsightai-hindsight]] [[langbot-app-langbot]] [[kkkkhazix-khazix-skills]]
 

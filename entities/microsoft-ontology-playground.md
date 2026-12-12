@@ -35,7 +35,7 @@ Free, open-source web app for learning about ontologies and Microsoft Fabric IQ.
 
 ## 相关项目
 
-[[lukasz-madon-awesome-remote-job]] [[hindsightai-hindsight]] [[chromedevtools-chrome-devtools-mcp]] [[minimax-ai-minimax-code]] [[purpledoubled-locally-uncensored]]
+[[hindsightai-hindsight]] [[jackwener-opencli]] [[minimax-ai-minimax-code]] [[chromedevtools-chrome-devtools-mcp]] [[xiaomingx-ai-money-maker-handbook]]
 
 **所属领域**: [[web]] [[education]]
 

@@ -38,7 +38,7 @@ Project NOMAD is an offline-first knowledge and education server. Wikipedia, tho
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[hindsightai-hindsight]] [[minimax-ai-minimax-code]] [[purpledoubled-locally-uncensored]] [[xiaomingx-ai-money-maker-handbook]]
+[[hindsightai-hindsight]] [[cloudflare-security-audit-skill]] [[minimax-ai-minimax-code]] [[xiaomingx-ai-money-maker-handbook]] [[rohitg00-ai-engineering-from-scratch]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

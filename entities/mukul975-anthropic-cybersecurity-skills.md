@@ -38,7 +38,7 @@ language: "Python"
 
 ## 相关项目
 
-[[niko1221-strata]] [[mjmirza-app-store-compliance]] [[nousresearch-hermes-agent]] [[affaan-m-ecc]] [[hindsightai-hindsight]]
+[[bittersecurity-decepticon]] [[forcedotcom-sf-skills]] [[hindsightai-hindsight]] [[jackwener-opencli]] [[kkkkhazix-khazix-skills]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[security]]
 

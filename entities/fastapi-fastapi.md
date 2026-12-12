@@ -34,7 +34,7 @@ FastAPI framework, high performance, easy to learn, fast to code, ready for prod
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[hindsightai-hindsight]] [[langbot-app-langbot]] [[ruvnet-ruflo]] [[xiaomingx-ai-money-maker-handbook]]
+[[forcedotcom-sf-skills]] [[hindsightai-hindsight]] [[kkkkhazix-khazix-skills]] [[xiaomingx-ai-money-maker-handbook]] [[langbot-app-langbot]]
 
 **所属领域**: [[education]]
 

@@ -34,7 +34,7 @@ The open and composable observability and data visualization platform. Visualize
 
 ## 相关项目
 
-[[minimax-ai-minimax-code]] [[prometheus-prometheus]] [[arnasdon-wacrm]] [[purpledoubled-locally-uncensored]] [[firecrawl-firecrawl]]
+[[prometheus-prometheus]] [[minimax-ai-minimax-code]] [[arnasdon-wacrm]] [[universidade-livre-ciencia-da-computacao]] [[purpledoubled-locally-uncensored]]
 
 **所属领域**: [[data]] [[devops]]
 

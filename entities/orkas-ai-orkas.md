@@ -34,7 +34,7 @@ Orkas is an open-source (MIT), local-first AI team for your desktop: a Commander
 
 ## 相关项目
 
-[[niko1221-strata]] [[nousresearch-hermes-agent]] [[hindsightai-hindsight]] [[purpledoubled-locally-uncensored]] [[koala73-worldmonitor]]
+[[jackwener-opencli]] [[cloudflare-security-audit-skill]] [[niko1221-strata]] [[purpledoubled-locally-uncensored]] [[nodejs-node]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

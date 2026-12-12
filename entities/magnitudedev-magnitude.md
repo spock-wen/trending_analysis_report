@@ -38,5 +38,5 @@ Open source inference engine that spreads models across your GPU, RAM, and SSD s
 
 ## 相关项目
 
-[[astral-sh-uv]] [[zed-industries-gpui]] [[flectar-mail]]
+[[zed-industries-gpui]] [[flectar-mail]] [[astral-sh-uv]]
 

@@ -35,5 +35,5 @@ Abseil Common Libraries (C++)
 
 ## 相关项目
 
-[[zeux-meshoptimizer]] [[niko1221-strata]] [[bitcoin-bitcoin]] [[jesdga95-basalt]]
+[[bitcoin-bitcoin]] [[zeux-meshoptimizer]] [[niko1221-strata]] [[jesdga95-basalt]]
 

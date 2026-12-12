@@ -34,7 +34,7 @@ Declarative Continuous Deployment for Kubernetes
 
 ## 相关项目
 
-[[goharbor-harbor]] [[rancher-rancher]] [[prometheus-prometheus]] [[firecrawl-firecrawl]] [[koala73-worldmonitor]]
+[[prometheus-prometheus]] [[weave-os-router]] [[goharbor-harbor]] [[xtool-org-xtool]] [[rancher-rancher]]
 
 **所属领域**: [[devops]]
 

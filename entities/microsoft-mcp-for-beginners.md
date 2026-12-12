@@ -34,7 +34,7 @@ This open-source curriculum introduces the fundamentals of Model Context Protoco
 
 ## 相关项目
 
-[[lyogavin-airllm]] [[nousresearch-hermes-agent]] [[hindsightai-hindsight]] [[higgsfield-ai-higgsfield]] [[xiaomingx-ai-money-maker-handbook]]
+[[hindsightai-hindsight]] [[cloudflare-security-audit-skill]] [[xiaomingx-ai-money-maker-handbook]] [[rohitg00-ai-engineering-from-scratch]] [[lyogavin-airllm]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

@@ -38,7 +38,7 @@ A spy satellite simulator in your browser, except the data is real. Live open so
 
 ## 相关项目
 
-[[lukasz-madon-awesome-remote-job]] [[chromedevtools-chrome-devtools-mcp]] [[arnasdon-wacrm]] [[prometheus-prometheus]] [[xiaomingx-ai-money-maker-handbook]]
+[[prometheus-prometheus]] [[jackwener-opencli]] [[cloudflare-security-audit-skill]] [[arnasdon-wacrm]] [[chromedevtools-chrome-devtools-mcp]]
 
 **所属领域**: [[web]] [[data]]
 

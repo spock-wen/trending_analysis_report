@@ -34,7 +34,7 @@ A simple tool for coordinating several AI agents.
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[hindsightai-hindsight]] [[koala73-worldmonitor]] [[mksglu-context-mode]] [[penpot-penpot]]
+[[cloudflare-security-audit-skill]] [[penpot-penpot]] [[dietrichgebert-ponytail]] [[koala73-worldmonitor]] [[mksglu-context-mode]]
 
 **所属领域**: [[ai-agent]]
 

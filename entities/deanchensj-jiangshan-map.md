@@ -35,5 +35,5 @@ language: "JavaScript"
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[nodejs-node]] [[jackwener-opencli]] [[prettier-prettier]]
+[[dietrichgebert-ponytail]] [[nodejs-node]] [[mksglu-context-mode]] [[cloudflare-security-audit-skill]]
 

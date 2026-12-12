@@ -38,7 +38,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[microsoft-vibevoice]] [[lukasz-madon-awesome-remote-job]] [[nousresearch-hermes-agent]] [[hindsightai-hindsight]] [[chromedevtools-chrome-devtools-mcp]]
+[[jackwener-opencli]] [[scenario-labs-skills]] [[cloudflare-security-audit-skill]] [[minimax-ai-minimax-code]] [[chromedevtools-chrome-devtools-mcp]]
 
 **所属领域**: [[ai-agent]] [[web]] [[audio]]
 

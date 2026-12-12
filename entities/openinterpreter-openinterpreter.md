@@ -36,7 +36,7 @@ A coding agent for open models like Kimi K3
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[flectar-mail]] [[zeux-meshoptimizer]] [[agricidaniel-claude-seo]] [[hindsightai-hindsight]]
+[[obra-superpowers]] [[agricidaniel-claude-seo]] [[cloudflare-security-audit-skill]] [[zed-industries-gpui]] [[astral-sh-uv]]
 
 **所属领域**: [[ai-agent]] [[erp]]
 

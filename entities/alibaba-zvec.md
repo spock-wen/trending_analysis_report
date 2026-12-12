@@ -37,7 +37,7 @@ A lightweight, lightning-fast, in-process vector database
 
 ## 相关项目
 
-[[niko1221-strata]] [[bitcoin-bitcoin]] [[arnasdon-wacrm]] [[prometheus-prometheus]] [[jesdga95-basalt]]
+[[prometheus-prometheus]] [[arnasdon-wacrm]] [[niko1221-strata]] [[jesdga95-basalt]] [[universidade-livre-ciencia-da-computacao]]
 
 **所属领域**: [[data]]
 

@@ -38,7 +38,7 @@ DeepSeek-native AI coding agent for your terminal. Engineered around prefix-cach
 
 ## 相关项目
 
-[[niko1221-strata]] [[goharbor-harbor]] [[nousresearch-hermes-agent]] [[rancher-rancher]] [[hindsightai-hindsight]]
+[[prometheus-prometheus]] [[jackwener-opencli]] [[cloudflare-security-audit-skill]] [[weave-os-router]] [[niko1221-strata]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

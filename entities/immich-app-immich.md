@@ -38,5 +38,5 @@ High performance self-hosted photo and video management solution.
 
 ## 相关项目
 
-[[ruvnet-ruflo]] [[purpledoubled-locally-uncensored]] [[koala73-worldmonitor]] [[minimax-ai-minimax-code]]
+[[minimax-ai-minimax-code]] [[purpledoubled-locally-uncensored]] [[koala73-worldmonitor]] [[ruvnet-ruflo]]
 

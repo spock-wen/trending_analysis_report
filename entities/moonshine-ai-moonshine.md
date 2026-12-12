@@ -34,7 +34,7 @@ Very low latency speech to text, intent recognition, and text to speech, for bui
 
 ## 相关项目
 
-[[niko1221-strata]] [[microsoft-vibevoice]] [[nousresearch-hermes-agent]] [[bitcoin-bitcoin]] [[hindsightai-hindsight]]
+[[scenario-labs-skills]] [[cloudflare-security-audit-skill]] [[mksglu-context-mode]] [[alishahryar1-free-claude-code]] [[niko1221-strata]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

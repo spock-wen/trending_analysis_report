@@ -35,5 +35,5 @@ Empowering everyone to build reliable and efficient software.
 
 ## 相关项目
 
-[[astral-sh-uv]] [[zed-industries-gpui]] [[magnitudedev-magnitude]] [[flectar-mail]]
+[[magnitudedev-magnitude]] [[zed-industries-gpui]] [[flectar-mail]] [[astral-sh-uv]]
 

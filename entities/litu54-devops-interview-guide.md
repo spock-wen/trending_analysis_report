@@ -34,7 +34,7 @@ DevOps Interview Guide
 
 ## 相关项目
 
-[[firecrawl-firecrawl]] [[koala73-worldmonitor]] [[ruvnet-ruflo]] [[prometheus-prometheus]]
+[[prometheus-prometheus]] [[xtool-org-xtool]] [[koala73-worldmonitor]] [[ruvnet-ruflo]]
 
 **所属领域**: [[devops]]
 

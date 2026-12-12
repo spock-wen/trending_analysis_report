@@ -34,7 +34,7 @@ eBPF-based Networking, Security, and Observability
 
 ## 相关项目
 
-[[goharbor-harbor]] [[mjmirza-app-store-compliance]] [[affaan-m-ecc]] [[rancher-rancher]] [[prometheus-prometheus]]
+[[bittersecurity-decepticon]] [[prometheus-prometheus]] [[mjmirza-app-store-compliance]] [[cloudflare-security-audit-skill]] [[toeverything-affine]]
 
 **所属领域**: [[devops]] [[security]]
 

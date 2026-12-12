@@ -38,7 +38,7 @@ TradingAgents: Towards Agentic Finance Research
 
 ## 相关项目
 
-[[mvanhorn-last30days-skill]] [[nousresearch-hermes-agent]] [[affaan-m-ecc]] [[hindsightai-hindsight]] [[minimax-ai-minimax-code]]
+[[affaan-m-ecc]] [[cloudflare-security-audit-skill]] [[minimax-ai-minimax-code]] [[nousresearch-hermes-agent]] [[purpledoubled-locally-uncensored]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

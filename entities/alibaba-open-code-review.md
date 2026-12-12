@@ -38,7 +38,7 @@ Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture c
 
 ## 相关项目
 
-[[goharbor-harbor]] [[nousresearch-hermes-agent]] [[rancher-rancher]] [[universidade-livre-ciencia-da-computacao]] [[hindsightai-hindsight]]
+[[prometheus-prometheus]] [[cloudflare-security-audit-skill]] [[weave-os-router]] [[arnasdon-wacrm]] [[universidade-livre-ciencia-da-computacao]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

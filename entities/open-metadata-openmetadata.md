@@ -34,7 +34,7 @@ OpenMetadata is a unified metadata platform for data discovery, data observabili
 
 ## 相关项目
 
-[[minimax-ai-minimax-code]] [[prometheus-prometheus]] [[arnasdon-wacrm]] [[purpledoubled-locally-uncensored]] [[firecrawl-firecrawl]]
+[[prometheus-prometheus]] [[minimax-ai-minimax-code]] [[arnasdon-wacrm]] [[universidade-livre-ciencia-da-computacao]] [[purpledoubled-locally-uncensored]]
 
 **所属领域**: [[data]] [[devops]]
 

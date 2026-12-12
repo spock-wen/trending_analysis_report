@@ -35,7 +35,7 @@ JavaScript API for Chrome and Firefox
 
 ## 相关项目
 
-[[lukasz-madon-awesome-remote-job]] [[chromedevtools-chrome-devtools-mcp]] [[minimax-ai-minimax-code]] [[purpledoubled-locally-uncensored]] [[xiaomingx-ai-money-maker-handbook]]
+[[jackwener-opencli]] [[minimax-ai-minimax-code]] [[chromedevtools-chrome-devtools-mcp]] [[xiaomingx-ai-money-maker-handbook]] [[lukasz-madon-awesome-remote-job]]
 
 **所属领域**: [[web]]
 

@@ -35,7 +35,7 @@ Code for Machine Learning for Algorithmic Trading, 2nd edition.
 
 ## 相关项目
 
-[[lyogavin-airllm]] [[hindsightai-hindsight]] [[higgsfield-ai-higgsfield]] [[xiaomingx-ai-money-maker-handbook]] [[xiaolai-the-craft-of-selfteaching]]
+[[hindsightai-hindsight]] [[xiaomingx-ai-money-maker-handbook]] [[lyogavin-airllm]] [[higgsfield-ai-higgsfield]] [[xiaolai-the-craft-of-selfteaching]]
 
 **所属领域**: [[education]]
 

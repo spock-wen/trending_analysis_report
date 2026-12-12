@@ -34,7 +34,7 @@ A one stop repository for generative AI research updates, interview resources, n
 
 ## 相关项目
 
-[[cathrynlavery-diagram-design]] [[nousresearch-hermes-agent]] [[lukasz-madon-awesome-remote-job]] [[mvanhorn-last30days-skill]] [[affaan-m-ecc]]
+[[affaan-m-ecc]] [[jackwener-opencli]] [[cloudflare-security-audit-skill]] [[tauricresearch-tradingagents]] [[chromedevtools-chrome-devtools-mcp]]
 
 **所属领域**: [[ai-agent]] [[web]] [[science]]
 

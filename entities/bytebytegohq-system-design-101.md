@@ -35,7 +35,7 @@ Explain complex systems using visuals and simple terms. Help you prepare for sys
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[koala73-worldmonitor]] [[nousresearch-hermes-agent]] [[hindsightai-hindsight]]
+[[dietrichgebert-ponytail]] [[koala73-worldmonitor]] [[mksglu-context-mode]] [[cloudflare-security-audit-skill]]
 
 **所属领域**: [[ai-agent]]
 

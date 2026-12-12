@@ -35,7 +35,7 @@ A Patch for GIMP 3+ for Photoshop Users
 
 ## 相关项目
 
-[[lukasz-madon-awesome-remote-job]] [[agricidaniel-claude-seo]] [[chromedevtools-chrome-devtools-mcp]] [[xiaomingx-ai-money-maker-handbook]] [[obra-superpowers]]
+[[obra-superpowers]] [[agricidaniel-claude-seo]] [[jackwener-opencli]] [[chromedevtools-chrome-devtools-mcp]] [[xiaomingx-ai-money-maker-handbook]]
 
 **所属领域**: [[web]] [[erp]]
 

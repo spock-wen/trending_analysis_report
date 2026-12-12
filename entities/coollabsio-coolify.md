@@ -34,7 +34,7 @@ An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that 
 
 ## 相关项目
 
-[[niko1221-strata]] [[swoole-typephp]] [[goharbor-harbor]] [[symfony-symfony]] [[grokability-snipe-it]]
+[[unslothai-unsloth]] [[symfony-symfony]] [[prometheus-prometheus]] [[jackwener-opencli]] [[arnasdon-wacrm]]
 
 **所属领域**: [[cli]] [[data]] [[devops]] [[image-gen]]
 

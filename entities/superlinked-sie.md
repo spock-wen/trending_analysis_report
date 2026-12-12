@@ -34,7 +34,7 @@ Open-source inference server and production cluster for all the models your agen
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[hindsightai-hindsight]] [[langbot-app-langbot]] [[koala73-worldmonitor]] [[mksglu-context-mode]]
+[[forcedotcom-sf-skills]] [[hindsightai-hindsight]] [[kkkkhazix-khazix-skills]] [[cloudflare-security-audit-skill]] [[langbot-app-langbot]]
 
 **所属领域**: [[ai-agent]]
 

@@ -34,7 +34,7 @@ qBittorrent BitTorrent client
 
 ## 相关项目
 
-[[niko1221-strata]] [[bitcoin-bitcoin]] [[jesdga95-basalt]] [[purpledoubled-locally-uncensored]] [[mksglu-context-mode]]
+[[jackwener-opencli]] [[niko1221-strata]] [[jesdga95-basalt]] [[bitcoin-bitcoin]] [[zeux-meshoptimizer]]
 
 **所属领域**: [[cli]]
 

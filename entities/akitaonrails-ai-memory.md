@@ -38,7 +38,7 @@ Solution for long term memory for agent coding CLIs and to facilitate handoff be
 
 ## 相关项目
 
-[[niko1221-strata]] [[nousresearch-hermes-agent]] [[flectar-mail]] [[hindsightai-hindsight]] [[jackwener-opencli]]
+[[jackwener-opencli]] [[cloudflare-security-audit-skill]] [[zed-industries-gpui]] [[niko1221-strata]] [[astral-sh-uv]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

@@ -37,7 +37,7 @@ Deepseek to API: A lightweight, high-performance full-stack middleware convertin
 
 ## 相关项目
 
-[[niko1221-strata]] [[goharbor-harbor]] [[nousresearch-hermes-agent]] [[rancher-rancher]] [[hindsightai-hindsight]]
+[[prometheus-prometheus]] [[jackwener-opencli]] [[cloudflare-security-audit-skill]] [[weave-os-router]] [[niko1221-strata]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

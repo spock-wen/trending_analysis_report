@@ -36,7 +36,7 @@ A lightweight, cloud-native GIS platform for visualizing, exploring, and analyzi
 
 ## 相关项目
 
-[[lukasz-madon-awesome-remote-job]] [[chromedevtools-chrome-devtools-mcp]] [[minimax-ai-minimax-code]] [[prometheus-prometheus]] [[arnasdon-wacrm]]
+[[prometheus-prometheus]] [[jackwener-opencli]] [[minimax-ai-minimax-code]] [[arnasdon-wacrm]] [[chromedevtools-chrome-devtools-mcp]]
 
 **所属领域**: [[web]] [[data]]
 

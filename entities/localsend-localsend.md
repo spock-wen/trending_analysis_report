@@ -35,7 +35,7 @@ An open-source cross-platform alternative to AirDrop
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[hindsightai-hindsight]] [[flutter-skills]] [[chen08209-flclash]] [[koala73-worldmonitor]]
+[[chen08209-flclash]] [[cloudflare-security-audit-skill]] [[flutter-skills]] [[flutter-flutter]] [[koala73-worldmonitor]]
 
 **所属领域**: [[ai-agent]]
 

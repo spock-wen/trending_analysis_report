@@ -34,5 +34,5 @@ Effortlessly compose, extend, and observe every service in real-time for the fir
 
 ## 相关项目
 
-[[astral-sh-uv]] [[zed-industries-gpui]] [[magnitudedev-magnitude]] [[flectar-mail]]
+[[magnitudedev-magnitude]] [[zed-industries-gpui]] [[flectar-mail]] [[astral-sh-uv]]
 

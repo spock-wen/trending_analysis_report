@@ -34,7 +34,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[hindsightai-hindsight]] [[minimax-ai-minimax-code]] [[prometheus-prometheus]] [[arnasdon-wacrm]]
+[[prometheus-prometheus]] [[cloudflare-security-audit-skill]] [[minimax-ai-minimax-code]] [[arnasdon-wacrm]] [[universidade-livre-ciencia-da-computacao]]
 
 **所属领域**: [[ai-agent]] [[data]] [[devops]]
 

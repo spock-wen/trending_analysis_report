@@ -34,7 +34,7 @@ Built from the ground up for speed. Flectar Mail delivers native performance, in
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[hindsightai-hindsight]] [[astral-sh-uv]] [[zed-industries-gpui]] [[koala73-worldmonitor]]
+[[cloudflare-security-audit-skill]] [[zed-industries-gpui]] [[astral-sh-uv]] [[magnitudedev-magnitude]] [[dietrichgebert-ponytail]]
 
 **所属领域**: [[ai-agent]]
 

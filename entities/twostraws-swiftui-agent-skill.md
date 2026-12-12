@@ -34,7 +34,7 @@ SwiftUI agent skill for Claude Code, Codex, and other AI tools.
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[koala73-worldmonitor]] [[nousresearch-hermes-agent]] [[hindsightai-hindsight]]
+[[dietrichgebert-ponytail]] [[koala73-worldmonitor]] [[mksglu-context-mode]] [[cloudflare-security-audit-skill]]
 
 **所属领域**: [[ai-agent]]
 

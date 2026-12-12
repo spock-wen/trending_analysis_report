@@ -35,7 +35,7 @@ language: "Rust"
 
 ## 相关项目
 
-[[niko1221-strata]] [[lukasz-madon-awesome-remote-job]] [[flectar-mail]] [[chromedevtools-chrome-devtools-mcp]] [[jackwener-opencli]]
+[[jackwener-opencli]] [[zed-industries-gpui]] [[chromedevtools-chrome-devtools-mcp]] [[xiaomingx-ai-money-maker-handbook]] [[niko1221-strata]]
 
 **所属领域**: [[web]] [[cli]]
 

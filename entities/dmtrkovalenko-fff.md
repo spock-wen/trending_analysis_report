@@ -34,7 +34,7 @@ The fastest and the most accurate file search toolkit for AI agents, Neovim, Rus
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[flectar-mail]] [[hindsightai-hindsight]] [[astral-sh-uv]] [[zed-industries-gpui]]
+[[cloudflare-security-audit-skill]] [[zed-industries-gpui]] [[astral-sh-uv]] [[magnitudedev-magnitude]] [[flectar-mail]]
 
 **所属领域**: [[ai-agent]]
 

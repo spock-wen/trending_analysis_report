@@ -36,5 +36,5 @@ Jenkins automation server
 
 ## 相关项目
 
-[[nationalsecurityagency-ghidra]] [[thealgorithms-java]] [[floci-io-floci]] [[elastic-elasticsearch]]
+[[thealgorithms-java]] [[nationalsecurityagency-ghidra]] [[elastic-elasticsearch]] [[floci-io-floci]]
 

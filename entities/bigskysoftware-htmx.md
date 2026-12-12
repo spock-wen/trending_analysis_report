@@ -34,7 +34,7 @@ language: "JavaScript"
 
 ## 相关项目
 
-[[lukasz-madon-awesome-remote-job]] [[chromedevtools-chrome-devtools-mcp]] [[xiaomingx-ai-money-maker-handbook]] [[prettier-prettier]] [[mksglu-context-mode]]
+[[jackwener-opencli]] [[cloudflare-security-audit-skill]] [[chromedevtools-chrome-devtools-mcp]] [[xiaomingx-ai-money-maker-handbook]] [[lukasz-madon-awesome-remote-job]]
 
 **所属领域**: [[web]]
 

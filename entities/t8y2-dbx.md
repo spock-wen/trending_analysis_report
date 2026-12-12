@@ -35,7 +35,7 @@ language: "Rust"
 
 ## 相关项目
 
-[[niko1221-strata]] [[nousresearch-hermes-agent]] [[flectar-mail]] [[hindsightai-hindsight]] [[jackwener-opencli]]
+[[prometheus-prometheus]] [[jackwener-opencli]] [[cloudflare-security-audit-skill]] [[zed-industries-gpui]] [[arnasdon-wacrm]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]]
 

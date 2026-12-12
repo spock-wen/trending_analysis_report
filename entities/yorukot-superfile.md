@@ -36,7 +36,7 @@ Pretty fancy and modern terminal file manager
 
 ## 相关项目
 
-[[niko1221-strata]] [[goharbor-harbor]] [[rancher-rancher]] [[prometheus-prometheus]] [[purpledoubled-locally-uncensored]]
+[[prometheus-prometheus]] [[jackwener-opencli]] [[weave-os-router]] [[niko1221-strata]] [[goharbor-harbor]]
 
 **所属领域**: [[cli]]
 

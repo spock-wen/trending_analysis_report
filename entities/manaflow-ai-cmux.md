@@ -37,7 +37,7 @@ Open source Ghostty-based macOS terminal with vertical tabs and notifications fo
 
 ## 相关项目
 
-[[niko1221-strata]] [[xtool-org-xtool]] [[nousresearch-hermes-agent]] [[hindsightai-hindsight]] [[vorssaint-vorssaint-utils]]
+[[abue-ammar-tinycast]] [[jackwener-opencli]] [[cloudflare-security-audit-skill]] [[niko1221-strata]] [[purpledoubled-locally-uncensored]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

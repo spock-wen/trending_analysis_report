@@ -34,7 +34,7 @@ Ruby on Rails
 
 ## 相关项目
 
-[[chatwoot-chatwoot]] [[nousresearch-hermes-agent]] [[we-promise-sure]] [[hindsightai-hindsight]] [[koala73-worldmonitor]]
+[[chatwoot-chatwoot]] [[cloudflare-security-audit-skill]] [[we-promise-sure]] [[docusealco-docuseal]] [[dietrichgebert-ponytail]]
 
 **所属领域**: [[ai-agent]]
 

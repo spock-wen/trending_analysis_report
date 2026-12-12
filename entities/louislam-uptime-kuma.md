@@ -35,7 +35,7 @@ A fancy self-hosted monitoring tool
 
 ## 相关项目
 
-[[prometheus-prometheus]] [[firecrawl-firecrawl]] [[koala73-worldmonitor]] [[prettier-prettier]] [[mksglu-context-mode]]
+[[prometheus-prometheus]] [[cloudflare-security-audit-skill]] [[xtool-org-xtool]] [[nodejs-node]] [[dietrichgebert-ponytail]]
 
 **所属领域**: [[devops]]
 

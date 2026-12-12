@@ -38,7 +38,7 @@ The agent that grows with you
 
 ## 相关项目
 
-[[mvanhorn-last30days-skill]] [[affaan-m-ecc]] [[tauricresearch-tradingagents]] [[hindsightai-hindsight]] [[langbot-app-langbot]]
+[[affaan-m-ecc]] [[forcedotcom-sf-skills]] [[hindsightai-hindsight]] [[kkkkhazix-khazix-skills]] [[cloudflare-security-audit-skill]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

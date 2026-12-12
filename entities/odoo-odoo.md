@@ -35,7 +35,7 @@ Odoo. Open Source Apps To Grow Your Business.
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[agricidaniel-claude-seo]] [[hindsightai-hindsight]] [[langbot-app-langbot]] [[obra-superpowers]]
+[[obra-superpowers]] [[agricidaniel-claude-seo]] [[forcedotcom-sf-skills]] [[hindsightai-hindsight]] [[kkkkhazix-khazix-skills]]
 
 **所属领域**: [[erp]]
 

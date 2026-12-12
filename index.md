@@ -1,7 +1,7 @@
 # GitHub Trending Wiki Index
 
 > 内容目录。所有 wiki 页面按类型分组，每条一行：wikilink + 摘要。
-> 最后更新：2026-12-11 | 总页面：952
+> 最后更新：2026-12-12 | 总页面：956
 
 ## Entities
 
@@ -178,7 +178,7 @@
 - [[cloudflare-cloudflare-os|cloudflare-os]] — Agent workspace built on Cloudflare Workers for creating doc...
 - [[cloudflare-computer|computer]] — Give your agent a computer 👾 🔥
 - [[cloudflare-quiche|quiche]] — 🥧 Savoury implementation of the QUIC transport protocol and ...
-- [[cloudflare-security-audit-skill|security-audit-skill]] — A coding-agent skill for multi-phase security audits with in... 🆕
+- [[cloudflare-security-audit-skill|security-audit-skill]] — A coding-agent skill for multi-phase security audits with in...
 - [[cloudflare-workerd|workerd]] — The JavaScript / Wasm runtime that powers Cloudflare Workers
 - [[clshortfuse-renodx|renodx]] — Renovation Engine for DirectX Games
 - [[cocoindex-io-cocoindex|cocoindex]] — Incremental engine for long horizon agents 🌟 Star if you lik... 🆕
@@ -235,7 +235,7 @@
 - [[derv82-wifit3|wifit3]] — Wifite but USB-only & cross-platform.
 - [[deusdata-codebase-memory-mcp|codebase-memory-mcp]] — High-performance code intelligence MCP server. Indexes codeb...
 - [[diegosouzapw-omniroute|OmniRoute]] — Never stop coding. Free MIT AI gateway: one endpoint, 352 pr...
-- [[dietrichgebert-ponytail|ponytail]] — Makes your AI agent think like the laziest senior dev in the... 🔥
+- [[dietrichgebert-ponytail|ponytail]] — Makes your AI agent think like the laziest senior dev in the...
 - [[different-ai-openwork|openwork]] — The open-source alternative to Claude Cowork (powered by ope...
 - [[digitalplatdev-freedomain|FreeDomain]] — DigitalPlat FreeDomain: Free Domain For Everyone 🔥
 - [[dimensionalos-dimos|dimos]] — The Dimensional Framework
@@ -374,7 +374,7 @@
 - [[hexo-ai-sia|sia]] — SIA is a Self Improving AI framework to autonomously improve...
 - [[heygen-com-hyperframes|hyperframes]] — Write HTML. Render video. Built for agents. 🔥
 - [[higgsfield-ai-higgsfield|higgsfield]] — Fault-tolerant, highly scalable GPU orchestration, and a mac... 🆕
-- [[hindsightai-hindsight|hindsight]] — Hindsight: Agent Memory That Learns 🆕
+- [[hindsightai-hindsight|hindsight]] — Hindsight: Agent Memory That Learns 🔥
 - [[hkuds-ai-trader|AI-Trader]] — "AI-Trader: 100% Fully-Automated Agent-Native Trading"
 - [[hkuds-cli-anything|CLI-Anything]] — "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub:... 🔥
 - [[hkuds-deeptutor|DeepTutor]] — DeepTutor: Lifelong Personalized Tutoring. https://deeptutor... 🔥
@@ -459,9 +459,10 @@
 - [[keycloak-keycloak|keycloak]] — Open Source Identity and Access Management For Modern Applic...
 - [[keygraphhq-shannon|shannon]] — Shannon Lite is an autonomous, white-box AI pentester for we...
 - [[kilo-org-kilocode|kilocode]] — Kilo is the all-in-one agentic engineering platform. Build, ...
+- [[kkkkhazix-khazix-skills|khazix-skills]] — 数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-a... 🆕
 - [[knadh-listmonk|listmonk]] — High performance, self-hosted, newsletter and mailing list m...
 - [[knockoutez-wigolo|wigolo]] — The go-to web for your AI coding agent — local-first search,... 🔥
-- [[koala73-worldmonitor|worldmonitor]] — Open-source real-time global intelligence dashboard, REST AP...
+- [[koala73-worldmonitor|worldmonitor]] — Open-source real-time global intelligence dashboard, REST AP... 🆕
 - [[kong-insomnia|insomnia]] — The open-source, cross-platform API client for GraphQL, REST... 🔥
 - [[kornia-kornia|kornia]] — 🐍 Geometric Computer Vision Library for Spatial AI 🆕
 - [[krahets-hello-algo|hello-algo]] — 《Hello 算法》：动画图解、一键运行的数据结构与算法教程。支持简中、繁中、English、日本語，提供 Python...
@@ -471,7 +472,7 @@
 - [[kyutai-labs-pocket-tts|pocket-tts]] — A TTS that fits in your CPU (and pocket)
 - [[ladybirdbrowser-ladybird|ladybird]] — Truly independent web browser
 - [[lakr233-vphone-cli|vphone-cli]] — No description
-- [[langbot-app-langbot|LangBot]] — AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、A... 🆕
+- [[langbot-app-langbot|LangBot]] — AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、A... 🔥
 - [[langchain-ai-deepagents|deepagents]] — Agent harness built with LangChain and LangGraph. Equipped w... 🆕
 - [[langchain-ai-langgraph|langgraph]] — 多 Agent 协作框架
 - [[langchain-ai-open-swe|open-swe]] — An Open-Source Asynchronous Coding Agent 🆕
@@ -538,6 +539,7 @@
 - [[melgarafael-deskcommcrm|DeskcommCRM]] — Open-source AI sales OS — self-hosted CRM with native AI age...
 - [[meloong-git-pcl|PCL]] — Minecraft 启动器 Plain Craft Launcher（PCL）。
 - [[mempalace-mempalace|mempalace]] — The best-benchmarked open-source AI memory system. And it's ...
+- [[mervinpraison-praisonai|PraisonAI]] — Private AI agents for highly regulated teams, and for anyone... 🆕
 - [[meshery-meshery|meshery]] — Meshery, the cloud native manager 🔥
 - [[meta-astryx|astryx]] — An open source design system that's fully customizable and a... 🔥
 - [[mg1937-asc|ASC]] — ASC is a super FAST Android decompiler front-end designed fo...
@@ -567,7 +569,7 @@
 - [[millionco-react-doctor|react-doctor]] — Your agent writes bad React. This catches it 🔥
 - [[minimax-ai-minimax-code|minimax-code]] — MiniMax Code: Delivering Intelligence Under Cost and Attenti... 🆕
 - [[mjmirza-app-store-compliance|app-store-compliance]] — Avoid common App Store and Google Play rejections. Open play... 🔥
-- [[mksglu-context-mode|context-mode]] — Free, local plugin that keeps tool output out of your coding... 🆕
+- [[mksglu-context-mode|context-mode]] — Free, local plugin that keeps tool output out of your coding... 🔥
 - [[mlabonne-llm-course|llm-course]] — Course to get into Large Language Models (LLMs) with roadmap...
 - [[mobile-dev-inc-maestro|Maestro]] — Painless E2E Automation for Mobile and Web
 - [[mobile-next-mobile-mcp|mobile-mcp]] — Model Context Protocol Server for Mobile Automation and Scra...
@@ -677,6 +679,7 @@
 - [[par274-sharpemu|sharpemu]] — An experimental PlayStation 5 emulator project.
 - [[pascalorg-editor|editor]] — Open-source 3D architectural editor with a local CLI, MCP to...
 - [[patchy631-ai-engineering-hub|ai-engineering-hub]] — In-depth tutorials on LLMs, RAGs and real-world AI agent app...
+- [[pathofbuildingcommunity-pathofbuilding-poe2|PathOfBuilding-PoE2]] — No description 🆕
 - [[pbakaus-impeccable|impeccable]] — The design vocabulary for your coding agent. Steer with poli... 🔥
 - [[peetzweg-opendisplay|opendisplay]] — Free, open-source Sidecar/Duet alternative — use your iPhone...
 - [[penpot-penpot|penpot]] — Penpot: The open-source design platform for Product teams th...
@@ -898,6 +901,7 @@
 - [[vxcontrol-pentagi|pentagi]] — Fully autonomous AI Agents system capable of performing comp...
 - [[warpdotdev-warp|warp]] — Warp is an agentic development environment, born out of the ... 🔥
 - [[we-promise-sure|sure]] — The personal finance app for everyone (by everyone) 🔥
+- [[weave-os-router|router]] — Model router for agentic systems. Routes every prompt to the... 🆕
 - [[webpack-webpack|webpack]] — A bundler for javascript and friends. Packs many modules int...
 - [[wei-shaw-sub2api|sub2api]] — Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，...
 - [[whiskeysockets-baileys|Baileys]] — Socket-based TS/JavaScript API for WhatsApp Web
@@ -911,9 +915,9 @@
 - [[xbtlin-ai-berkshire|ai-berkshire]] — AI 时代的伯克希尔：基于 Claude Code / Codex 的价值投资研究框架。巴菲特·芒格·段永平·李录四大师... 🔥
 - [[xerj-org-xerj|xerj]] — XERJ is the new way for AI to search data. Its autoindex cap... 🔥
 - [[xiaolai-the-craft-of-selfteaching|the-craft-of-selfteaching]] — One has no future if one couldn't teach themself.
-- [[xiaomingx-ai-money-maker-handbook|ai-money-maker-handbook]] — ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Mak... 🆕
+- [[xiaomingx-ai-money-maker-handbook|ai-money-maker-handbook]] — ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Mak... 🔥
 - [[xiaoyouchr-ghost-downloader-3|Ghost-Downloader-3]] — The only downloader you need. 下载器的集大成者。 🔥
-- [[xtool-org-xtool|xtool]] — Cross-platform Xcode replacement. Build and deploy iOS apps ... 🆕
+- [[xtool-org-xtool|xtool]] — Cross-platform Xcode replacement. Build and deploy iOS apps ...
 - [[yairm210-unciv|Unciv]] — Open-source Android/Desktop remake of Civ V
 - [[yeachan-heo-oh-my-codex|oh-my-codex]] — OmX - Oh My codeX: Your codex is not alone. Add hooks, agent...
 - [[yifanfeng97-hyper-extract|Hyper-Extract]] — Transform unstructured text into structured knowledge with L...

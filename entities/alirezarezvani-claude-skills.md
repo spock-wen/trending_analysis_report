@@ -37,7 +37,7 @@ language: "Python"
 
 ## 相关项目
 
-[[niko1221-strata]] [[mvanhorn-last30days-skill]] [[nousresearch-hermes-agent]] [[affaan-m-ecc]] [[zeux-meshoptimizer]]
+[[nousresearch-hermes-agent]] [[zeux-meshoptimizer]] [[elementalsouls-claude-bughunter]] [[koala73-worldmonitor]] [[tauricresearch-tradingagents]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[erp]] [[science]]
 

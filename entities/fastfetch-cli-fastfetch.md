@@ -35,7 +35,7 @@ A maintained, feature-rich and performance oriented, neofetch like system inform
 
 ## 相关项目
 
-[[niko1221-strata]] [[openssl-openssl]] [[nousresearch-hermes-agent]] [[hindsightai-hindsight]] [[purpledoubled-locally-uncensored]]
+[[lz4-lz4]] [[jackwener-opencli]] [[cloudflare-security-audit-skill]] [[nginx-nginx]] [[niko1221-strata]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

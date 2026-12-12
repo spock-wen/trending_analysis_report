@@ -1,20 +1,20 @@
 ---
 title: "koala73/worldmonitor"
 created: 2026-04-23
-updated: 2026-12-11
-last_active: 2026-12-11
+updated: 2026-12-12
+last_active: 2026-12-12
 type: tool
 tags: [typescript, ai-agent, devops]
-sources: [raw/trending/2026-12-11.json]
+sources: [raw/trending/2026-12-12.json]
 confidence: high
-trending_count_daily: 9
+trending_count_daily: 10
 trending_count_weekly: 2
 trending_count_monthly: 0
-consecutive_days: 1
+consecutive_days: 2
 first_trending: 2026-04-23
-last_trending: 2026-12-11
+last_trending: 2026-12-12
 peak_rank: 1
-total_stars: 92242
+total_stars: 92944
 language: "TypeScript"
 contested: true
 ---
@@ -24,22 +24,22 @@ contested: true
 Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.
 
 - 语言: TypeScript
-- 上榜次数: 9 次
-- 连续上榜: 1 天
+- 上榜次数: 10 次
+- 连续上榜: 2 天
 - 最高排名: #1
 - 链接: [koala73/worldmonitor](https://github.com/koala73/worldmonitor)
 
 ## 上榜历史
 
+  - 2026-12-12: #4, +675⭐
   - 2026-12-11: #9, +357⭐
   - 2026-07-25: #2, +2194⭐
   - 2026-07-24: #2, +3196⭐
   - 2026-07-23: #1, +4131⭐
-  - 2026-07-22: #1, +1167⭐
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[hindsightai-hindsight]] [[minimax-ai-minimax-code]] [[prometheus-prometheus]] [[firecrawl-firecrawl]]
+[[prometheus-prometheus]] [[cloudflare-security-audit-skill]] [[minimax-ai-minimax-code]] [[purpledoubled-locally-uncensored]] [[xtool-org-xtool]]
 
 **所属领域**: [[ai-agent]] [[devops]]
 

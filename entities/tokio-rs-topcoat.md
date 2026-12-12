@@ -35,7 +35,7 @@ A batteries-included framework for building web apps
 
 ## 相关项目
 
-[[lukasz-madon-awesome-remote-job]] [[flectar-mail]] [[chromedevtools-chrome-devtools-mcp]] [[jackwener-opencli]] [[astral-sh-uv]]
+[[jackwener-opencli]] [[zed-industries-gpui]] [[chromedevtools-chrome-devtools-mcp]] [[xiaomingx-ai-money-maker-handbook]] [[lukasz-madon-awesome-remote-job]]
 
 **所属领域**: [[web]]
 

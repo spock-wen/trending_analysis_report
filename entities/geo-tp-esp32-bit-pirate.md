@@ -34,7 +34,7 @@ A Hardware Hacking Tool with Web-Based CLI That Speaks Every Protocol
 
 ## 相关项目
 
-[[niko1221-strata]] [[lukasz-madon-awesome-remote-job]] [[bitcoin-bitcoin]] [[chromedevtools-chrome-devtools-mcp]] [[jesdga95-basalt]]
+[[jackwener-opencli]] [[mksglu-context-mode]] [[chromedevtools-chrome-devtools-mcp]] [[niko1221-strata]] [[xiaomingx-ai-money-maker-handbook]]
 
 **所属领域**: [[web]] [[cli]]
 

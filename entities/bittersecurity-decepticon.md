@@ -37,7 +37,7 @@ Autonomous Hacking Agent for Red Team
 
 ## 相关项目
 
-[[mjmirza-app-store-compliance]] [[nousresearch-hermes-agent]] [[affaan-m-ecc]] [[hindsightai-hindsight]] [[langbot-app-langbot]]
+[[forcedotcom-sf-skills]] [[hindsightai-hindsight]] [[mjmirza-app-store-compliance]] [[kkkkhazix-khazix-skills]] [[cloudflare-security-audit-skill]]
 
 **所属领域**: [[ai-agent]] [[security]]
 

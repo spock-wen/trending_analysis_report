@@ -34,7 +34,7 @@ Painless E2E Automation for Mobile and Web
 
 ## 相关项目
 
-[[ravindu644-droidspaces-oss]] [[nousresearch-hermes-agent]] [[lukasz-madon-awesome-remote-job]] [[android-skills]] [[mahlernim-google-timeline-visualizer]]
+[[android-skills]] [[jackwener-opencli]] [[cloudflare-security-audit-skill]] [[chromedevtools-chrome-devtools-mcp]] [[xiaomingx-ai-money-maker-handbook]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

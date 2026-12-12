@@ -37,7 +37,7 @@ No description
 
 ## 相关项目
 
-[[niko1221-strata]] [[nousresearch-hermes-agent]] [[bitcoin-bitcoin]] [[hindsightai-hindsight]] [[jesdga95-basalt]]
+[[cloudflare-security-audit-skill]] [[mksglu-context-mode]] [[niko1221-strata]] [[bitcoin-bitcoin]] [[zeux-meshoptimizer]]
 
 **所属领域**: [[ai-agent]]
 

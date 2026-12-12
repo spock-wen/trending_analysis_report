@@ -34,7 +34,7 @@ language: "HTML"
 
 ## 相关项目
 
-[[cathrynlavery-diagram-design]] [[lukasz-madon-awesome-remote-job]] [[goharbor-harbor]] [[chromedevtools-chrome-devtools-mcp]] [[arnasdon-wacrm]]
+[[unslothai-unsloth]] [[jackwener-opencli]] [[chromedevtools-chrome-devtools-mcp]] [[alchaincyf-huashu-design]] [[xiaomingx-ai-money-maker-handbook]]
 
 **所属领域**: [[web]] [[image-gen]]
 

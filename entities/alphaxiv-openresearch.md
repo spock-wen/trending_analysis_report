@@ -38,7 +38,7 @@ Turn your coding agents into research agents
 
 ## 相关项目
 
-[[mvanhorn-last30days-skill]] [[nousresearch-hermes-agent]] [[affaan-m-ecc]] [[flectar-mail]] [[tauricresearch-tradingagents]]
+[[affaan-m-ecc]] [[cloudflare-security-audit-skill]] [[tauricresearch-tradingagents]] [[zed-industries-gpui]] [[astral-sh-uv]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

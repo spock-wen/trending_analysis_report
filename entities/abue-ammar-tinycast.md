@@ -35,7 +35,7 @@ Tinycast — a tiny, fully native macOS launcher, hotkeys, and clipboard history
 
 ## 相关项目
 
-[[niko1221-strata]] [[xtool-org-xtool]] [[manaflow-ai-cmux]] [[vorssaint-vorssaint-utils]] [[purpledoubled-locally-uncensored]]
+[[jackwener-opencli]] [[niko1221-strata]] [[purpledoubled-locally-uncensored]] [[manaflow-ai-cmux]] [[xtool-org-xtool]]
 
 **所属领域**: [[cli]]
 

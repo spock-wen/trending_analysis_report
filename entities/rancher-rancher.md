@@ -35,7 +35,7 @@ Complete container management platform
 
 ## 相关项目
 
-[[prometheus-prometheus]] [[cloudflare-security-audit-skill]] [[weave-os-router]] [[goharbor-harbor]] [[dietrichgebert-ponytail]]
+[[mksglu-context-mode]] [[baarai-artex]] [[weave-os-router]] [[nousresearch-hermes-agent]] [[koala73-worldmonitor]]
 
 **所属领域**: [[ai-agent]]
 

@@ -34,7 +34,7 @@ A股自动选股系统 — 多种技术形态自动扫描，收盘后自动运�
 
 ## 相关项目
 
-[[forcedotcom-sf-skills]] [[hindsightai-hindsight]] [[kkkkhazix-khazix-skills]] [[cloudflare-security-audit-skill]] [[langbot-app-langbot]]
+[[mksglu-context-mode]] [[hindsightai-hindsight]] [[forcedotcom-sf-skills]] [[nousresearch-hermes-agent]] [[koala73-worldmonitor]]
 
 **所属领域**: [[ai-agent]]
 

@@ -38,7 +38,7 @@ Learn AI Engineering! Learn it. Build it. Ship it for others.
 
 ## 相关项目
 
-[[forcedotcom-sf-skills]] [[hindsightai-hindsight]] [[kkkkhazix-khazix-skills]] [[cloudflare-security-audit-skill]] [[xiaomingx-ai-money-maker-handbook]]
+[[mksglu-context-mode]] [[hindsightai-hindsight]] [[ruvnet-ruflo]] [[forcedotcom-sf-skills]] [[xiaomingx-ai-money-maker-handbook]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

@@ -36,7 +36,7 @@ OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixi
 
 ## 相关项目
 
-[[bittersecurity-decepticon]] [[mjmirza-app-store-compliance]] [[jackwener-opencli]] [[cloudflare-security-audit-skill]] [[minimax-ai-minimax-code]]
+[[mjmirza-app-store-compliance]] [[mksglu-context-mode]] [[xiaomingx-ai-money-maker-handbook]] [[copilotkit-openbot]] [[minimax-ai-minimax-code]]
 
 **所属领域**: [[ai-agent]] [[web]] [[cli]] [[security]]
 

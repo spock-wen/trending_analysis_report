@@ -36,7 +36,7 @@ RAGFlow is a leading open-source Retrieval-Augmented Generation (RAG) engine tha
 
 ## 相关项目
 
-[[unslothai-unsloth]] [[prometheus-prometheus]] [[cloudflare-security-audit-skill]] [[weave-os-router]] [[arnasdon-wacrm]]
+[[mksglu-context-mode]] [[baarai-artex]] [[copilotkit-openbot]] [[purpledoubled-locally-uncensored]] [[unslothai-unsloth]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
 

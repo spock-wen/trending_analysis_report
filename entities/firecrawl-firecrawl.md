@@ -38,7 +38,7 @@ Firecrawl is the knowledge infrastructure to make your agents smarter. It connec
 
 ## 相关项目
 
-[[prometheus-prometheus]] [[jackwener-opencli]] [[cloudflare-security-audit-skill]] [[minimax-ai-minimax-code]] [[chromedevtools-chrome-devtools-mcp]]
+[[mksglu-context-mode]] [[ruvnet-ruflo]] [[xtool-org-xtool]] [[xiaomingx-ai-money-maker-handbook]] [[copilotkit-openbot]]
 
 **所属领域**: [[ai-agent]] [[web]] [[devops]]
 

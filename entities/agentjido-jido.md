@@ -34,7 +34,7 @@ language: "Elixir"
 
 ## 相关项目
 
-[[cloudflare-security-audit-skill]] [[plausible-analytics]] [[teslamate-org-teslamate]] [[dietrichgebert-ponytail]] [[koala73-worldmonitor]]
+[[mksglu-context-mode]] [[plausible-analytics]] [[teslamate-org-teslamate]] [[nousresearch-hermes-agent]] [[koala73-worldmonitor]]
 
 **所属领域**: [[ai-agent]]
 

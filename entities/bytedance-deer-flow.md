@@ -38,7 +38,7 @@ An open-source long-horizon SuperAgent harness that researches, codes, and creat
 
 ## 相关项目
 
-[[affaan-m-ecc]] [[forcedotcom-sf-skills]] [[hindsightai-hindsight]] [[kkkkhazix-khazix-skills]] [[cloudflare-security-audit-skill]]
+[[mksglu-context-mode]] [[hindsightai-hindsight]] [[forcedotcom-sf-skills]] [[mvanhorn-last30days-skill]] [[affaan-m-ecc]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

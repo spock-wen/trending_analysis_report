@@ -36,7 +36,7 @@ Pretty fancy and modern terminal file manager
 
 ## 相关项目
 
-[[prometheus-prometheus]] [[jackwener-opencli]] [[weave-os-router]] [[niko1221-strata]] [[goharbor-harbor]]
+[[mksglu-context-mode]] [[baarai-artex]] [[purpledoubled-locally-uncensored]] [[weave-os-router]] [[goharbor-harbor]]
 
 **所属领域**: [[cli]]
 

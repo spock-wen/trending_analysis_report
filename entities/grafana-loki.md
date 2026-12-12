@@ -34,5 +34,5 @@ Like Prometheus, but for logs.
 
 ## 相关项目
 
-[[goharbor-harbor]] [[weave-os-router]] [[prometheus-prometheus]] [[rancher-rancher]]
+[[baarai-artex]] [[weave-os-router]] [[goharbor-harbor]] [[rancher-rancher]]
 

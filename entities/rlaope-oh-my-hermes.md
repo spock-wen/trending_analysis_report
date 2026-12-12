@@ -35,7 +35,7 @@ All in one plugin for Hermes Agent ⚚ the coding intelligence, a long-term memo
 
 ## 相关项目
 
-[[forcedotcom-sf-skills]] [[hindsightai-hindsight]] [[kkkkhazix-khazix-skills]] [[cloudflare-security-audit-skill]] [[langbot-app-langbot]]
+[[mksglu-context-mode]] [[hindsightai-hindsight]] [[forcedotcom-sf-skills]] [[nousresearch-hermes-agent]] [[koala73-worldmonitor]]
 
 **所属领域**: [[ai-agent]]
 

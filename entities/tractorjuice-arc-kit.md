@@ -34,7 +34,7 @@ Enterprise Architecture Governance & Vendor Procurement Toolkit
 
 ## 相关项目
 
-[[obra-superpowers]] [[agricidaniel-claude-seo]] [[jackwener-opencli]] [[chromedevtools-chrome-devtools-mcp]] [[alchaincyf-huashu-design]]
+[[agricidaniel-claude-seo]] [[zeux-meshoptimizer]] [[xiaomingx-ai-money-maker-handbook]] [[chromedevtools-chrome-devtools-mcp]] [[ripienaar-free-for-dev]]
 
 **所属领域**: [[web]] [[erp]]
 

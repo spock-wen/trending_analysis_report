@@ -38,7 +38,7 @@ Hindsight: Agent Memory That Learns
 
 ## 相关项目
 
-[[forcedotcom-sf-skills]] [[hindsightai-hindsight]] [[kkkkhazix-khazix-skills]] [[cloudflare-security-audit-skill]] [[xiaomingx-ai-money-maker-handbook]]
+[[rohitg00-ai-engineering-from-scratch]] [[mksglu-context-mode]] [[hindsightai-hindsight]] [[ruvnet-ruflo]] [[forcedotcom-sf-skills]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

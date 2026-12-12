@@ -34,7 +34,7 @@ Agent-driven research knowledge base. Agents collect, search, and synthesize web
 
 ## 相关项目
 
-[[affaan-m-ecc]] [[forcedotcom-sf-skills]] [[hindsightai-hindsight]] [[jackwener-opencli]] [[kkkkhazix-khazix-skills]]
+[[mksglu-context-mode]] [[hindsightai-hindsight]] [[forcedotcom-sf-skills]] [[xiaomingx-ai-money-maker-handbook]] [[chromedevtools-chrome-devtools-mcp]]
 
 **所属领域**: [[ai-agent]] [[web]] [[science]]
 

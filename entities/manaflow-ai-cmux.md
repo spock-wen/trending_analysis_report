@@ -37,7 +37,7 @@ Open source Ghostty-based macOS terminal with vertical tabs and notifications fo
 
 ## 相关项目
 
-[[abue-ammar-tinycast]] [[jackwener-opencli]] [[cloudflare-security-audit-skill]] [[niko1221-strata]] [[purpledoubled-locally-uncensored]]
+[[abue-ammar-tinycast]] [[mksglu-context-mode]] [[xtool-org-xtool]] [[purpledoubled-locally-uncensored]] [[vorssaint-vorssaint-utils]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

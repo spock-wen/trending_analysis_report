@@ -38,5 +38,5 @@ The only downloader you need. 下载器的集大成者。
 
 ## 相关项目
 
-[[forcedotcom-sf-skills]] [[hindsightai-hindsight]] [[langbot-app-langbot]] [[kkkkhazix-khazix-skills]]
+[[hindsightai-hindsight]] [[nousresearch-hermes-agent]] [[forcedotcom-sf-skills]] [[langbot-app-langbot]]
 

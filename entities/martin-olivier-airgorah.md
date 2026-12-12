@@ -34,7 +34,7 @@ A WiFi security auditing software
 
 ## 相关项目
 
-[[bittersecurity-decepticon]] [[mjmirza-app-store-compliance]] [[cloudflare-security-audit-skill]] [[toeverything-affine]] [[zed-industries-gpui]]
+[[mjmirza-app-store-compliance]] [[mksglu-context-mode]] [[magnitudedev-magnitude]] [[astral-sh-uv]] [[zed-industries-gpui]]
 
 **所属领域**: [[ai-agent]] [[security]]
 

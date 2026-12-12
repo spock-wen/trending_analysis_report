@@ -38,7 +38,7 @@ Stealth Chromium that passes every bot detection test. Drop-in Playwright replac
 
 ## 相关项目
 
-[[obra-superpowers]] [[agricidaniel-claude-seo]] [[bittersecurity-decepticon]] [[forcedotcom-sf-skills]] [[hindsightai-hindsight]]
+[[mjmirza-app-store-compliance]] [[agricidaniel-claude-seo]] [[hindsightai-hindsight]] [[zeux-meshoptimizer]] [[forcedotcom-sf-skills]]
 
 **所属领域**: [[web]] [[security]] [[erp]]
 

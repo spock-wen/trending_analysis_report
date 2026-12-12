@@ -38,7 +38,7 @@ A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devo
 
 ## 相关项目
 
-[[prometheus-prometheus]] [[jackwener-opencli]] [[chromedevtools-chrome-devtools-mcp]] [[alchaincyf-huashu-design]] [[xiaomingx-ai-money-maker-handbook]]
+[[ruvnet-ruflo]] [[xtool-org-xtool]] [[chromedevtools-chrome-devtools-mcp]] [[xiaomingx-ai-money-maker-handbook]] [[prometheus-prometheus]]
 
 **所属领域**: [[web]] [[devops]]
 

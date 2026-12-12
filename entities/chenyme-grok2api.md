@@ -35,7 +35,7 @@ Multi-account API gateway for Grok Build, Grok Web, and Grok Console
 
 ## 相关项目
 
-[[prometheus-prometheus]] [[jackwener-opencli]] [[weave-os-router]] [[chromedevtools-chrome-devtools-mcp]] [[xiaomingx-ai-money-maker-handbook]]
+[[mksglu-context-mode]] [[baarai-artex]] [[xiaomingx-ai-money-maker-handbook]] [[chromedevtools-chrome-devtools-mcp]] [[purpledoubled-locally-uncensored]]
 
 **所属领域**: [[web]] [[cli]]
 

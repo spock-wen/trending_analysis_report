@@ -34,7 +34,7 @@ language: "HTML"
 
 ## 相关项目
 
-[[unslothai-unsloth]] [[jackwener-opencli]] [[chromedevtools-chrome-devtools-mcp]] [[alchaincyf-huashu-design]] [[xiaomingx-ai-money-maker-handbook]]
+[[xiaomingx-ai-money-maker-handbook]] [[chromedevtools-chrome-devtools-mcp]] [[ripienaar-free-for-dev]] [[copilotkit-openbot]] [[lukasz-madon-awesome-remote-job]]
 
 **所属领域**: [[web]] [[image-gen]]
 

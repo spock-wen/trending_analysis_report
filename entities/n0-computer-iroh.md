@@ -37,5 +37,5 @@ IP addresses break, dial keys instead. Modular networking stack in Rust.
 
 ## 相关项目
 
-[[magnitudedev-magnitude]] [[zed-industries-gpui]] [[flectar-mail]] [[astral-sh-uv]]
+[[astral-sh-uv]] [[flectar-mail]] [[zed-industries-gpui]] [[magnitudedev-magnitude]]
 

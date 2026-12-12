@@ -37,7 +37,7 @@ A gallery that showcases on-device ML/GenAI use cases and allows people to try a
 
 ## 相关项目
 
-[[android-skills]] [[cloudflare-security-audit-skill]] [[bannedbook-fanqiang]] [[ravindu644-droidspaces-oss]] [[dietrichgebert-ponytail]]
+[[mksglu-context-mode]] [[ravindu644-droidspaces-oss]] [[mahlernim-google-timeline-visualizer]] [[bannedbook-fanqiang]] [[nousresearch-hermes-agent]]
 
 **所属领域**: [[ai-agent]]
 

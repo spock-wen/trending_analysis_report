@@ -38,7 +38,7 @@ language: "Python"
 
 ## 相关项目
 
-[[bittersecurity-decepticon]] [[forcedotcom-sf-skills]] [[hindsightai-hindsight]] [[jackwener-opencli]] [[kkkkhazix-khazix-skills]]
+[[mjmirza-app-store-compliance]] [[mksglu-context-mode]] [[hindsightai-hindsight]] [[forcedotcom-sf-skills]] [[purpledoubled-locally-uncensored]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[security]]
 

@@ -37,7 +37,7 @@ Talk to any LLM with hands-free voice interaction, voice interruption, and Live2
 
 ## 相关项目
 
-[[forcedotcom-sf-skills]] [[hindsightai-hindsight]] [[scenario-labs-skills]] [[kkkkhazix-khazix-skills]] [[cloudflare-security-audit-skill]]
+[[mksglu-context-mode]] [[hindsightai-hindsight]] [[debpalash-voicestudio]] [[forcedotcom-sf-skills]] [[microsoft-vibevoice]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

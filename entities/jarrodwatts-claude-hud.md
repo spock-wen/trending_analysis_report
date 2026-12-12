@@ -37,7 +37,7 @@ A Claude Code plugin that shows what's happening - context usage, active tools, 
 
 ## 相关项目
 
-[[scenario-labs-skills]] [[cloudflare-security-audit-skill]] [[alishahryar1-free-claude-code]] [[debpalash-voicestudio]] [[nodejs-node]]
+[[mksglu-context-mode]] [[debpalash-voicestudio]] [[microsoft-vibevoice]] [[scenario-labs-skills]] [[nousresearch-hermes-agent]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

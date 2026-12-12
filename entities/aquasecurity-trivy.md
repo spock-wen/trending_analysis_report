@@ -38,7 +38,7 @@ Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes
 
 ## 相关项目
 
-[[bittersecurity-decepticon]] [[prometheus-prometheus]] [[mjmirza-app-store-compliance]] [[cloudflare-security-audit-skill]] [[toeverything-affine]]
+[[mjmirza-app-store-compliance]] [[mksglu-context-mode]] [[baarai-artex]] [[weave-os-router]] [[nousresearch-hermes-agent]]
 
 **所属领域**: [[ai-agent]] [[security]]
 

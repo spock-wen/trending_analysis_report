@@ -35,7 +35,7 @@ The all-in-one local AI studio for your desktop: chat, image and video generatio
 
 ## 相关项目
 
-[[unslothai-unsloth]] [[jackwener-opencli]] [[cloudflare-security-audit-skill]] [[minimax-ai-minimax-code]] [[arnasdon-wacrm]]
+[[mksglu-context-mode]] [[copilotkit-openbot]] [[minimax-ai-minimax-code]] [[unslothai-unsloth]] [[nousresearch-hermes-agent]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[image-gen]]
 

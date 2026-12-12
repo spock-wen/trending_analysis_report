@@ -35,7 +35,7 @@ Why is this running? Trace any process, port, container, or file back to what st
 
 ## 相关项目
 
-[[prometheus-prometheus]] [[jackwener-opencli]] [[cloudflare-security-audit-skill]] [[weave-os-router]] [[niko1221-strata]]
+[[mksglu-context-mode]] [[baarai-artex]] [[purpledoubled-locally-uncensored]] [[weave-os-router]] [[nousresearch-hermes-agent]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

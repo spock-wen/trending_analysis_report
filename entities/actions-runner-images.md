@@ -34,7 +34,7 @@ GitHub Actions runner images
 
 ## 相关项目
 
-[[unslothai-unsloth]] [[jackwener-opencli]] [[zhaoxuya520-reverse-skill]] [[arnasdon-wacrm]] [[bwya77-vscode-dark-islands]]
+[[mksglu-context-mode]] [[purpledoubled-locally-uncensored]] [[copilotkit-openbot]] [[bwya77-vscode-dark-islands]] [[unslothai-unsloth]]
 
 **所属领域**: [[cli]] [[image-gen]]
 

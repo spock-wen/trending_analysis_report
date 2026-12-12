@@ -34,7 +34,7 @@ language: "Python"
 
 ## 相关项目
 
-[[forcedotcom-sf-skills]] [[hindsightai-hindsight]] [[cloudflare-security-audit-skill]] [[langbot-app-langbot]] [[dietrichgebert-ponytail]]
+[[mksglu-context-mode]] [[hindsightai-hindsight]] [[forcedotcom-sf-skills]] [[nousresearch-hermes-agent]] [[koala73-worldmonitor]]
 
 **所属领域**: [[ai-agent]]
 

@@ -34,7 +34,7 @@ A bundler for javascript and friends. Packs many modules into a few bundled asse
 
 ## 相关项目
 
-[[unslothai-unsloth]] [[jackwener-opencli]] [[cloudflare-security-audit-skill]] [[arnasdon-wacrm]] [[chromedevtools-chrome-devtools-mcp]]
+[[mksglu-context-mode]] [[twobirdsfly-hentai-park]] [[xiaomingx-ai-money-maker-handbook]] [[chromedevtools-chrome-devtools-mcp]] [[copilotkit-openbot]]
 
 **所属领域**: [[web]] [[image-gen]]
 

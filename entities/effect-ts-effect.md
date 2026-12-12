@@ -35,5 +35,5 @@ Build production-ready applications in TypeScript
 
 ## 相关项目
 
-[[minimax-ai-minimax-code]] [[purpledoubled-locally-uncensored]] [[koala73-worldmonitor]] [[ruvnet-ruflo]]
+[[minimax-ai-minimax-code]] [[twobirdsfly-hentai-park]] [[copilotkit-openbot]] [[koala73-worldmonitor]]
 

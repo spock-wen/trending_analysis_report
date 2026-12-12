@@ -38,7 +38,7 @@ Claude Agent SDK with a web browsing tool
 
 ## 相关项目
 
-[[jackwener-opencli]] [[cloudflare-security-audit-skill]] [[chromedevtools-chrome-devtools-mcp]] [[xiaomingx-ai-money-maker-handbook]] [[lukasz-madon-awesome-remote-job]]
+[[mksglu-context-mode]] [[xiaomingx-ai-money-maker-handbook]] [[chromedevtools-chrome-devtools-mcp]] [[lukasz-madon-awesome-remote-job]] [[nousresearch-hermes-agent]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

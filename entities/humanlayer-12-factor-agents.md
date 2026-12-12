@@ -35,7 +35,7 @@ What are the principles we can use to build LLM-powered software that is actuall
 
 ## 相关项目
 
-[[cloudflare-security-audit-skill]] [[minimax-ai-minimax-code]] [[purpledoubled-locally-uncensored]] [[dietrichgebert-ponytail]] [[koala73-worldmonitor]]
+[[mksglu-context-mode]] [[copilotkit-openbot]] [[minimax-ai-minimax-code]] [[nousresearch-hermes-agent]] [[koala73-worldmonitor]]
 
 **所属领域**: [[ai-agent]]
 

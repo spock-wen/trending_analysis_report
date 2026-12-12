@@ -34,7 +34,7 @@ CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. S
 
 ## 相关项目
 
-[[jackwener-opencli]] [[cloudflare-security-audit-skill]] [[zed-industries-gpui]] [[niko1221-strata]] [[astral-sh-uv]]
+[[mksglu-context-mode]] [[magnitudedev-magnitude]] [[purpledoubled-locally-uncensored]] [[astral-sh-uv]] [[zed-industries-gpui]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

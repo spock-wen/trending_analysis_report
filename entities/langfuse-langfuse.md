@@ -34,7 +34,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[prometheus-prometheus]] [[cloudflare-security-audit-skill]] [[minimax-ai-minimax-code]] [[arnasdon-wacrm]] [[universidade-livre-ciencia-da-computacao]]
+[[mksglu-context-mode]] [[ruvnet-ruflo]] [[prometheus-prometheus]] [[xtool-org-xtool]] [[copilotkit-openbot]]
 
 **所属领域**: [[ai-agent]] [[data]] [[devops]]
 

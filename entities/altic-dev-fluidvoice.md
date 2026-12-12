@@ -38,7 +38,7 @@ Fastest and only macOS Dictation app with on-device STT and custom trained AI en
 
 ## 相关项目
 
-[[abue-ammar-tinycast]] [[jackwener-opencli]] [[scenario-labs-skills]] [[cloudflare-security-audit-skill]] [[chromedevtools-chrome-devtools-mcp]]
+[[abue-ammar-tinycast]] [[manaflow-ai-cmux]] [[mksglu-context-mode]] [[xtool-org-xtool]] [[xiaomingx-ai-money-maker-handbook]]
 
 **所属领域**: [[ai-agent]] [[web]] [[audio]]
 

@@ -37,7 +37,7 @@ AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applicati
 
 ## 相关项目
 
-[[jackwener-opencli]] [[cloudflare-security-audit-skill]] [[minimax-ai-minimax-code]] [[chromedevtools-chrome-devtools-mcp]] [[xiaomingx-ai-money-maker-handbook]]
+[[mksglu-context-mode]] [[xiaomingx-ai-money-maker-handbook]] [[copilotkit-openbot]] [[minimax-ai-minimax-code]] [[chromedevtools-chrome-devtools-mcp]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

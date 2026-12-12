@@ -35,7 +35,7 @@ Get production-ready images, video, audio, and 3D from any AI agent: skills that
 
 ## 相关项目
 
-[[unslothai-unsloth]] [[forcedotcom-sf-skills]] [[hindsightai-hindsight]] [[kkkkhazix-khazix-skills]] [[cloudflare-security-audit-skill]]
+[[mksglu-context-mode]] [[hindsightai-hindsight]] [[debpalash-voicestudio]] [[forcedotcom-sf-skills]] [[copilotkit-openbot]]
 
 **所属领域**: [[ai-agent]] [[image-gen]] [[audio]]
 

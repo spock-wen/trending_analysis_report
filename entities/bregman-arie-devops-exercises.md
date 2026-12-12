@@ -34,7 +34,7 @@ Linux, Jenkins, AWS, SRE, Prometheus, Docker, Python, Ansible, Git, Kubernetes, 
 
 ## 相关项目
 
-[[forcedotcom-sf-skills]] [[hindsightai-hindsight]] [[prometheus-prometheus]] [[kkkkhazix-khazix-skills]] [[arnasdon-wacrm]]
+[[mksglu-context-mode]] [[hindsightai-hindsight]] [[prometheus-prometheus]] [[forcedotcom-sf-skills]] [[xtool-org-xtool]]
 
 **所属领域**: [[data]] [[devops]]
 

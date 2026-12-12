@@ -38,7 +38,7 @@ A complete AI agency at your fingertips - From frontend wizards to Reddit commun
 
 ## 相关项目
 
-[[obra-superpowers]] [[nvm-sh-nvm]] [[mjmirza-app-store-compliance]] [[jackwener-opencli]] [[cloudflare-security-audit-skill]]
+[[mksglu-context-mode]] [[xiaomingx-ai-money-maker-handbook]] [[mattpocock-skills]] [[chromedevtools-chrome-devtools-mcp]] [[nvm-sh-nvm]]
 
 **所属领域**: [[ai-agent]] [[web]] [[cli]]
 

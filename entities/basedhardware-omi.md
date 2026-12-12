@@ -34,7 +34,7 @@ AI that sees your screen, listens to your conversations and tells you what to do
 
 ## 相关项目
 
-[[chen08209-flclash]] [[cloudflare-security-audit-skill]] [[localsend-localsend]] [[flutter-skills]] [[flutter-flutter]]
+[[mksglu-context-mode]] [[localsend-localsend]] [[flutter-flutter]] [[nousresearch-hermes-agent]] [[chen08209-flclash]]
 
 **所属领域**: [[ai-agent]]
 

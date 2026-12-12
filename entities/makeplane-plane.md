@@ -38,7 +38,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[jackwener-opencli]] [[minimax-ai-minimax-code]] [[niko1221-strata]] [[purpledoubled-locally-uncensored]] [[koala73-worldmonitor]]
+[[mksglu-context-mode]] [[copilotkit-openbot]] [[minimax-ai-minimax-code]] [[purpledoubled-locally-uncensored]] [[koala73-worldmonitor]]
 
 **所属领域**: [[cli]]
 

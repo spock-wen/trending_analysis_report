@@ -34,7 +34,7 @@ Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅
 
 ## 相关项目
 
-[[prometheus-prometheus]] [[cloudflare-security-audit-skill]] [[weave-os-router]] [[goharbor-harbor]] [[rancher-rancher]]
+[[mksglu-context-mode]] [[baarai-artex]] [[weave-os-router]] [[nousresearch-hermes-agent]] [[goharbor-harbor]]
 
 **所属领域**: [[ai-agent]]
 

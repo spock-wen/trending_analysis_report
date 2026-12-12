@@ -38,7 +38,7 @@ AirLLM 2.8T LLM inference with single 4GB GPU
 
 ## 相关项目
 
-[[cloudflare-security-audit-skill]] [[higgsfield-ai-higgsfield]] [[xiaolai-the-craft-of-selfteaching]] [[dietrichgebert-ponytail]] [[patchy631-ai-engineering-hub]]
+[[mksglu-context-mode]] [[higgsfield-ai-higgsfield]] [[patchy631-ai-engineering-hub]] [[xiaolai-the-craft-of-selfteaching]] [[nousresearch-hermes-agent]]
 
 **所属领域**: [[ai-agent]]
 

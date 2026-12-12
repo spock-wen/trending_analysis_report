@@ -38,7 +38,7 @@ OpenAI Plugins
 
 ## 相关项目
 
-[[cloudflare-security-audit-skill]] [[nodejs-node]] [[dietrichgebert-ponytail]] [[koala73-worldmonitor]] [[mksglu-context-mode]]
+[[mksglu-context-mode]] [[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[nodejs-node]] [[cloudflare-security-audit-skill]]
 
 **所属领域**: [[ai-agent]]
 

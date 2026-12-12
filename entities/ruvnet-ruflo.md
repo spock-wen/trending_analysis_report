@@ -38,7 +38,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[prometheus-prometheus]] [[hindsightai-hindsight]] [[cloudflare-security-audit-skill]] [[minimax-ai-minimax-code]] [[xiaomingx-ai-money-maker-handbook]]
+[[rohitg00-ai-engineering-from-scratch]] [[mksglu-context-mode]] [[hindsightai-hindsight]] [[xtool-org-xtool]] [[prometheus-prometheus]]
 
 **所属领域**: [[ai-agent]] [[devops]] [[education]]
 

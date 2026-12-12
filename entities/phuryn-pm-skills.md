@@ -38,7 +38,7 @@ PM Skills Marketplace: 100+ agentic skills, commands, and plugins — from disco
 
 ## 相关项目
 
-[[jackwener-opencli]] [[cloudflare-security-audit-skill]] [[niko1221-strata]] [[purpledoubled-locally-uncensored]] [[dietrichgebert-ponytail]]
+[[mksglu-context-mode]] [[purpledoubled-locally-uncensored]] [[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[jackwener-opencli]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

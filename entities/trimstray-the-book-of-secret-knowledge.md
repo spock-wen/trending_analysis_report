@@ -35,7 +35,7 @@ A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners,
 
 ## 相关项目
 
-[[jackwener-opencli]] [[chromedevtools-chrome-devtools-mcp]] [[xiaomingx-ai-money-maker-handbook]] [[niko1221-strata]] [[lukasz-madon-awesome-remote-job]]
+[[mksglu-context-mode]] [[chromedevtools-chrome-devtools-mcp]] [[xiaomingx-ai-money-maker-handbook]] [[purpledoubled-locally-uncensored]] [[lukasz-madon-awesome-remote-job]]
 
 **所属领域**: [[web]] [[cli]]
 

@@ -35,7 +35,7 @@ language: "Python"
 
 ## 相关项目
 
-[[unslothai-unsloth]] [[forcedotcom-sf-skills]] [[hindsightai-hindsight]] [[kkkkhazix-khazix-skills]] [[cloudflare-security-audit-skill]]
+[[mksglu-context-mode]] [[hindsightai-hindsight]] [[forcedotcom-sf-skills]] [[copilotkit-openbot]] [[purpledoubled-locally-uncensored]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
 

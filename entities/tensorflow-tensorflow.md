@@ -35,7 +35,7 @@ An Open Source Machine Learning Framework for Everyone
 
 ## 相关项目
 
-[[hindsightai-hindsight]] [[niko1221-strata]] [[xiaomingx-ai-money-maker-handbook]] [[bitcoin-bitcoin]] [[zeux-meshoptimizer]]
+[[rohitg00-ai-engineering-from-scratch]] [[ruvnet-ruflo]] [[hindsightai-hindsight]] [[zeux-meshoptimizer]] [[xiaomingx-ai-money-maker-handbook]]
 
 **所属领域**: [[education]]
 

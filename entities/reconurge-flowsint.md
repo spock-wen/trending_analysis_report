@@ -37,7 +37,7 @@ A modern platform for visual, flexible, and extensible graph-based investigation
 
 ## 相关项目
 
-[[bittersecurity-decepticon]] [[mjmirza-app-store-compliance]] [[cloudflare-security-audit-skill]] [[minimax-ai-minimax-code]] [[toeverything-affine]]
+[[copilotkit-openbot]] [[minimax-ai-minimax-code]] [[bittersecurity-decepticon]] [[koala73-worldmonitor]] [[twobirdsfly-hentai-park]]
 
 **所属领域**: [[security]]
 

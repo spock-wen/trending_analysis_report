@@ -38,7 +38,7 @@ Avoid common App Store and Google Play rejections. Open playbook and pre-submiss
 
 ## 相关项目
 
-[[obra-superpowers]] [[bittersecurity-decepticon]] [[nvm-sh-nvm]] [[prometheus-prometheus]] [[jackwener-opencli]]
+[[mksglu-context-mode]] [[prometheus-prometheus]] [[mattpocock-skills]] [[purpledoubled-locally-uncensored]] [[nvm-sh-nvm]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]] [[security]]
 

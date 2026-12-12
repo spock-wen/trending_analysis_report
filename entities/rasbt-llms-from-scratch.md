@@ -36,7 +36,7 @@ Implement a ChatGPT-like LLM in PyTorch from scratch, step by step
 
 ## 相关项目
 
-[[cloudflare-security-audit-skill]] [[lyogavin-airllm]] [[higgsfield-ai-higgsfield]] [[xiaolai-the-craft-of-selfteaching]] [[dietrichgebert-ponytail]]
+[[mksglu-context-mode]] [[higgsfield-ai-higgsfield]] [[patchy631-ai-engineering-hub]] [[xiaolai-the-craft-of-selfteaching]] [[nousresearch-hermes-agent]]
 
 **所属领域**: [[ai-agent]]
 

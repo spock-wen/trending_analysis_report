@@ -34,7 +34,7 @@ Technical resources for AI developers to build applications, agents, and systems
 
 ## 相关项目
 
-[[prometheus-prometheus]] [[cloudflare-security-audit-skill]] [[arnasdon-wacrm]] [[lyogavin-airllm]] [[higgsfield-ai-higgsfield]]
+[[mksglu-context-mode]] [[higgsfield-ai-higgsfield]] [[prometheus-prometheus]] [[patchy631-ai-engineering-hub]] [[arnasdon-wacrm]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

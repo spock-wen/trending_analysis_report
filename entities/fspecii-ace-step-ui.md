@@ -35,7 +35,7 @@ language: "JavaScript"
 
 ## 相关项目
 
-[[unslothai-unsloth]] [[scenario-labs-skills]] [[cloudflare-security-audit-skill]] [[arnasdon-wacrm]] [[alishahryar1-free-claude-code]]
+[[mksglu-context-mode]] [[twobirdsfly-hentai-park]] [[debpalash-voicestudio]] [[copilotkit-openbot]] [[purpledoubled-locally-uncensored]]
 
 **所属领域**: [[ai-agent]] [[image-gen]] [[audio]]
 

@@ -38,7 +38,7 @@ The Postgres development platform. Supabase gives you a dedicated Postgres datab
 
 ## 相关项目
 
-[[prometheus-prometheus]] [[jackwener-opencli]] [[cloudflare-security-audit-skill]] [[minimax-ai-minimax-code]] [[arnasdon-wacrm]]
+[[mksglu-context-mode]] [[prometheus-prometheus]] [[xiaomingx-ai-money-maker-handbook]] [[copilotkit-openbot]] [[minimax-ai-minimax-code]]
 
 **所属领域**: [[ai-agent]] [[web]] [[data]]
 

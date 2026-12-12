@@ -34,7 +34,7 @@ eBPF-based Networking, Security, and Observability
 
 ## 相关项目
 
-[[bittersecurity-decepticon]] [[prometheus-prometheus]] [[mjmirza-app-store-compliance]] [[cloudflare-security-audit-skill]] [[toeverything-affine]]
+[[ruvnet-ruflo]] [[baarai-artex]] [[xtool-org-xtool]] [[prometheus-prometheus]] [[weave-os-router]]
 
 **所属领域**: [[devops]] [[security]]
 

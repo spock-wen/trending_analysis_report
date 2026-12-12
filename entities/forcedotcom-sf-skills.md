@@ -35,7 +35,7 @@ Salesforce's curated collection of agent skills for building applications. Optim
 
 ## 相关项目
 
-[[hindsightai-hindsight]] [[kkkkhazix-khazix-skills]] [[cloudflare-security-audit-skill]] [[langbot-app-langbot]] [[dietrichgebert-ponytail]]
+[[mksglu-context-mode]] [[hindsightai-hindsight]] [[langbot-app-langbot]] [[nousresearch-hermes-agent]] [[koala73-worldmonitor]]
 
 **所属领域**: [[ai-agent]]
 

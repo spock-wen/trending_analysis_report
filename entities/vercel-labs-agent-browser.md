@@ -38,7 +38,7 @@ Browser automation CLI for AI agents
 
 ## 相关项目
 
-[[jackwener-opencli]] [[cloudflare-security-audit-skill]] [[zed-industries-gpui]] [[chromedevtools-chrome-devtools-mcp]] [[xiaomingx-ai-money-maker-handbook]]
+[[mksglu-context-mode]] [[magnitudedev-magnitude]] [[xiaomingx-ai-money-maker-handbook]] [[chromedevtools-chrome-devtools-mcp]] [[purpledoubled-locally-uncensored]]
 
 **所属领域**: [[ai-agent]] [[web]] [[cli]]
 

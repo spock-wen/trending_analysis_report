@@ -37,7 +37,7 @@ Self-hosted deployment platform
 
 ## 相关项目
 
-[[prometheus-prometheus]] [[minimax-ai-minimax-code]] [[purpledoubled-locally-uncensored]] [[xtool-org-xtool]] [[koala73-worldmonitor]]
+[[ruvnet-ruflo]] [[xtool-org-xtool]] [[prometheus-prometheus]] [[copilotkit-openbot]] [[minimax-ai-minimax-code]]
 
 **所属领域**: [[devops]]
 

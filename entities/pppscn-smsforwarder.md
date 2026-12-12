@@ -34,7 +34,7 @@ language: "Kotlin"
 
 ## 相关项目
 
-[[android-skills]] [[jackwener-opencli]] [[chromedevtools-chrome-devtools-mcp]] [[xiaomingx-ai-money-maker-handbook]] [[lukasz-madon-awesome-remote-job]]
+[[xiaomingx-ai-money-maker-handbook]] [[ravindu644-droidspaces-oss]] [[chromedevtools-chrome-devtools-mcp]] [[mahlernim-google-timeline-visualizer]] [[lukasz-madon-awesome-remote-job]]
 
 **所属领域**: [[web]]
 

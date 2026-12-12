@@ -38,7 +38,7 @@ A meta-skill that designs domain-specific agent teams, defines specialized agent
 
 ## 相关项目
 
-[[jackwener-opencli]] [[cloudflare-security-audit-skill]] [[chromedevtools-chrome-devtools-mcp]] [[alchaincyf-huashu-design]] [[xiaomingx-ai-money-maker-handbook]]
+[[mksglu-context-mode]] [[xiaomingx-ai-money-maker-handbook]] [[chromedevtools-chrome-devtools-mcp]] [[ripienaar-free-for-dev]] [[lukasz-madon-awesome-remote-job]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

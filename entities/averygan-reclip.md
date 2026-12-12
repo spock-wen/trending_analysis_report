@@ -36,7 +36,7 @@ Download videos from almost any website. Lightweight, self-hosted media download
 
 ## 相关项目
 
-[[jackwener-opencli]] [[chromedevtools-chrome-devtools-mcp]] [[alchaincyf-huashu-design]] [[xiaomingx-ai-money-maker-handbook]] [[lukasz-madon-awesome-remote-job]]
+[[mksglu-context-mode]] [[chromedevtools-chrome-devtools-mcp]] [[xiaomingx-ai-money-maker-handbook]] [[ripienaar-free-for-dev]] [[purpledoubled-locally-uncensored]]
 
 **所属领域**: [[web]] [[cli]]
 

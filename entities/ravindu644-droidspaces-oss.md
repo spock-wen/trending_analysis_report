@@ -34,7 +34,7 @@ A lightweight, LXC-like container runtime for Android and Linux. Run full Linux 
 
 ## 相关项目
 
-[[android-skills]] [[cloudflare-security-audit-skill]] [[bannedbook-fanqiang]] [[dietrichgebert-ponytail]] [[mahlernim-google-timeline-visualizer]]
+[[mksglu-context-mode]] [[mahlernim-google-timeline-visualizer]] [[bannedbook-fanqiang]] [[nousresearch-hermes-agent]] [[koala73-worldmonitor]]
 
 **所属领域**: [[ai-agent]]
 

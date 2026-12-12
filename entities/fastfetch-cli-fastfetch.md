@@ -35,7 +35,7 @@ A maintained, feature-rich and performance oriented, neofetch like system inform
 
 ## 相关项目
 
-[[lz4-lz4]] [[jackwener-opencli]] [[cloudflare-security-audit-skill]] [[nginx-nginx]] [[niko1221-strata]]
+[[mksglu-context-mode]] [[twobirdsfly-hentai-park]] [[purpledoubled-locally-uncensored]] [[nousresearch-hermes-agent]] [[openssl-openssl]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

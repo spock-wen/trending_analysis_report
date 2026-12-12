@@ -34,7 +34,7 @@ The world's most flexible commerce platform.
 
 ## 相关项目
 
-[[obra-superpowers]] [[agricidaniel-claude-seo]] [[minimax-ai-minimax-code]] [[purpledoubled-locally-uncensored]] [[zeux-meshoptimizer]]
+[[agricidaniel-claude-seo]] [[zeux-meshoptimizer]] [[copilotkit-openbot]] [[minimax-ai-minimax-code]] [[elementalsouls-claude-bughunter]]
 
 **所属领域**: [[erp]]
 

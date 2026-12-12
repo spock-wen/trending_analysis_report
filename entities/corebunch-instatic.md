@@ -37,7 +37,7 @@ The open-source alternative to Webflow, Framer and WordPress. Agentic self-hoste
 
 ## 相关项目
 
-[[prometheus-prometheus]] [[jackwener-opencli]] [[cloudflare-security-audit-skill]] [[minimax-ai-minimax-code]] [[arnasdon-wacrm]]
+[[mksglu-context-mode]] [[prometheus-prometheus]] [[xiaomingx-ai-money-maker-handbook]] [[copilotkit-openbot]] [[minimax-ai-minimax-code]]
 
 **所属领域**: [[ai-agent]] [[web]] [[data]]
 

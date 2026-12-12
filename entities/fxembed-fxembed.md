@@ -34,7 +34,7 @@ Fix X/Twitter and Bluesky embeds! Use multiple images, videos, polls, translatio
 
 ## 相关项目
 
-[[unslothai-unsloth]] [[minimax-ai-minimax-code]] [[goharbor-harbor]] [[purpledoubled-locally-uncensored]] [[koala73-worldmonitor]]
+[[purpledoubled-locally-uncensored]] [[minimax-ai-minimax-code]] [[copilotkit-openbot]] [[unslothai-unsloth]] [[koala73-worldmonitor]]
 
 **所属领域**: [[image-gen]]
 

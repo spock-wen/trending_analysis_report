@@ -38,7 +38,7 @@ VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice D
 
 ## 相关项目
 
-[[unslothai-unsloth]] [[forcedotcom-sf-skills]] [[hindsightai-hindsight]] [[scenario-labs-skills]] [[kkkkhazix-khazix-skills]]
+[[hindsightai-hindsight]] [[debpalash-voicestudio]] [[forcedotcom-sf-skills]] [[copilotkit-openbot]] [[purpledoubled-locally-uncensored]]
 
 **所属领域**: [[image-gen]] [[audio]]
 

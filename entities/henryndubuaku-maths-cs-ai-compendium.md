@@ -36,7 +36,7 @@ Become a cracked AI/ML Research Engineer
 
 ## 相关项目
 
-[[affaan-m-ecc]] [[cloudflare-security-audit-skill]] [[minimax-ai-minimax-code]] [[tauricresearch-tradingagents]] [[nousresearch-hermes-agent]]
+[[mksglu-context-mode]] [[copilotkit-openbot]] [[minimax-ai-minimax-code]] [[mvanhorn-last30days-skill]] [[affaan-m-ecc]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

@@ -35,7 +35,7 @@ Download Udemy and Hotmart courses, YouTube videos, music and books — 1,800+ s
 
 ## 相关项目
 
-[[hindsightai-hindsight]] [[jackwener-opencli]] [[scenario-labs-skills]] [[zed-industries-gpui]] [[alishahryar1-free-claude-code]]
+[[rohitg00-ai-engineering-from-scratch]] [[mksglu-context-mode]] [[hindsightai-hindsight]] [[ruvnet-ruflo]] [[magnitudedev-magnitude]]
 
 **所属领域**: [[cli]] [[education]] [[audio]]
 

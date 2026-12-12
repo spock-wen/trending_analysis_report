@@ -35,7 +35,7 @@ Bonsai Demo
 
 ## 相关项目
 
-[[obra-superpowers]] [[nvm-sh-nvm]] [[mjmirza-app-store-compliance]] [[jackwener-opencli]] [[cloudflare-security-audit-skill]]
+[[mksglu-context-mode]] [[mattpocock-skills]] [[purpledoubled-locally-uncensored]] [[nvm-sh-nvm]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

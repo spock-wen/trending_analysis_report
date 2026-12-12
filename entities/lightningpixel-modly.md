@@ -35,7 +35,7 @@ Desktop app to generate 3D models from images or prompt using local AI — runs 
 
 ## 相关项目
 
-[[unslothai-unsloth]] [[cloudflare-security-audit-skill]] [[minimax-ai-minimax-code]] [[arnasdon-wacrm]] [[goharbor-harbor]]
+[[mksglu-context-mode]] [[copilotkit-openbot]] [[minimax-ai-minimax-code]] [[purpledoubled-locally-uncensored]] [[unslothai-unsloth]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
 

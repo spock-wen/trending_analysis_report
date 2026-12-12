@@ -1,7 +1,7 @@
 # GitHub Trending Wiki Index
 
 > 内容目录。所有 wiki 页面按类型分组，每条一行：wikilink + 摘要。
-> 最后更新：2026-12-12 | 总页面：956
+> 最后更新：2026-12-13 | 总页面：958
 
 ## Entities
 
@@ -115,6 +115,7 @@
 - [[awslabs-aidlc-workflows|aidlc-workflows]] — AI-Driven Life Cycle (AI-DLC) adaptive workflow steering rul...
 - [[axorax-awesome-free-apps|awesome-free-apps]] — Curated list of the best free apps for PC and mobile 🔥
 - [[ayghri-i-have-adhd|i-have-adhd]] — A skill to stop your coding agent from burying the answer. A... 🆕
+- [[baarai-artex|ARTEX]] — ARTEX: AI autonomous penetration testing system. Self-hosted... 🆕
 - [[backnotprop-plannotator|plannotator]] — The workspace to stay in the loop and on top of agents - sha... 🔥
 - [[bannedbook-fanqiang|fanqiang]] — 翻墙-科学上网 🆕
 - [[basecamp-omarchy|omarchy]] — Beautiful, Modern & Opinionated Linux 🔥
@@ -178,7 +179,7 @@
 - [[cloudflare-cloudflare-os|cloudflare-os]] — Agent workspace built on Cloudflare Workers for creating doc...
 - [[cloudflare-computer|computer]] — Give your agent a computer 👾 🔥
 - [[cloudflare-quiche|quiche]] — 🥧 Savoury implementation of the QUIC transport protocol and ...
-- [[cloudflare-security-audit-skill|security-audit-skill]] — A coding-agent skill for multi-phase security audits with in...
+- [[cloudflare-security-audit-skill|security-audit-skill]] — A coding-agent skill for multi-phase security audits with in... 🆕
 - [[cloudflare-workerd|workerd]] — The JavaScript / Wasm runtime that powers Cloudflare Workers
 - [[clshortfuse-renodx|renodx]] — Renovation Engine for DirectX Games
 - [[cocoindex-io-cocoindex|cocoindex]] — Incremental engine for long horizon agents 🌟 Star if you lik... 🆕
@@ -197,7 +198,7 @@
 - [[continuedev-continue|continue]] — open-source coding agent
 - [[coollabsio-coolify|coolify]] — An open-source, self-hostable PaaS alternative to Vercel, He...
 - [[copilotkit-copilotkit|CopilotKit]] — The Frontend Stack for Agents & Generative UI. React, Angula...
-- [[copilotkit-openbot|OpenBot]] — Open-source AI coworkers that each get a computer of their o...
+- [[copilotkit-openbot|OpenBot]] — The open, self-hostable alternative to closed AI bots. Produ...
 - [[coplaydev-unity-mcp|unity-mcp]] — Unity MCP acts as a bridge between AI assistants and your Un... 🆕
 - [[cordiverse-cordis|cordis]] — Meta-Framework of Spatiotemporal Composability 🔥
 - [[corebunch-instatic|Instatic]] — The open-source alternative to Webflow, Framer and WordPress... 🆕
@@ -235,7 +236,7 @@
 - [[derv82-wifit3|wifit3]] — Wifite but USB-only & cross-platform.
 - [[deusdata-codebase-memory-mcp|codebase-memory-mcp]] — High-performance code intelligence MCP server. Indexes codeb...
 - [[diegosouzapw-omniroute|OmniRoute]] — Never stop coding. Free MIT AI gateway: one endpoint, 352 pr...
-- [[dietrichgebert-ponytail|ponytail]] — Makes your AI agent think like the laziest senior dev in the...
+- [[dietrichgebert-ponytail|ponytail]] — Makes your AI agent think like the laziest senior dev in the... 🆕
 - [[different-ai-openwork|openwork]] — The open-source alternative to Claude Cowork (powered by ope...
 - [[digitalplatdev-freedomain|FreeDomain]] — DigitalPlat FreeDomain: Free Domain For Everyone 🔥
 - [[dimensionalos-dimos|dimos]] — The Dimensional Framework
@@ -459,10 +460,10 @@
 - [[keycloak-keycloak|keycloak]] — Open Source Identity and Access Management For Modern Applic...
 - [[keygraphhq-shannon|shannon]] — Shannon Lite is an autonomous, white-box AI pentester for we...
 - [[kilo-org-kilocode|kilocode]] — Kilo is the all-in-one agentic engineering platform. Build, ...
-- [[kkkkhazix-khazix-skills|khazix-skills]] — 数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-a... 🆕
+- [[kkkkhazix-khazix-skills|khazix-skills]] — 数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-a...
 - [[knadh-listmonk|listmonk]] — High performance, self-hosted, newsletter and mailing list m...
 - [[knockoutez-wigolo|wigolo]] — The go-to web for your AI coding agent — local-first search,... 🔥
-- [[koala73-worldmonitor|worldmonitor]] — Open-source real-time global intelligence dashboard, REST AP... 🆕
+- [[koala73-worldmonitor|worldmonitor]] — Open-source real-time global intelligence dashboard, REST AP... 🔥
 - [[kong-insomnia|insomnia]] — The open-source, cross-platform API client for GraphQL, REST... 🔥
 - [[kornia-kornia|kornia]] — 🐍 Geometric Computer Vision Library for Spatial AI 🆕
 - [[krahets-hello-algo|hello-algo]] — 《Hello 算法》：动画图解、一键运行的数据结构与算法教程。支持简中、繁中、English、日本語，提供 Python...
@@ -539,7 +540,7 @@
 - [[melgarafael-deskcommcrm|DeskcommCRM]] — Open-source AI sales OS — self-hosted CRM with native AI age...
 - [[meloong-git-pcl|PCL]] — Minecraft 启动器 Plain Craft Launcher（PCL）。
 - [[mempalace-mempalace|mempalace]] — The best-benchmarked open-source AI memory system. And it's ...
-- [[mervinpraison-praisonai|PraisonAI]] — Private AI agents for highly regulated teams, and for anyone... 🆕
+- [[mervinpraison-praisonai|PraisonAI]] — Private AI agents for highly regulated teams, and for anyone...
 - [[meshery-meshery|meshery]] — Meshery, the cloud native manager 🔥
 - [[meta-astryx|astryx]] — An open source design system that's fully customizable and a... 🔥
 - [[mg1937-asc|ASC]] — ASC is a super FAST Android decompiler front-end designed fo...
@@ -863,6 +864,7 @@
 - [[tursodatabase-turso|turso]] — Turso is an in-process SQL database, compatible with SQLite. 🔥
 - [[tw93-pake|Pake]] — 🤱🏻 Turn any webpage into a desktop app with one command. 🆕
 - [[twentyhq-twenty|twenty]] — The open alternative to Salesforce, designed for AI.
+- [[twobirdsfly-hentai-park|Hentai-Park]] — 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护... 🆕
 - [[twostraws-swiftui-agent-skill|SwiftUI-Agent-Skill]] — SwiftUI agent skill for Claude Code, Codex, and other AI too...
 - [[uber-adr|ADR]] — ADR secures enterprise AI agents through observability, secu... 🆕
 - [[unclebob-swarm-forge|swarm-forge]] — A simple tool for coordinating several AI agents.
@@ -932,7 +934,7 @@
 - [[z4nzu-hackingtool|hackingtool]] — ALL IN ONE Hacking Tool For Hackers 🔥
 - [[zackriya-solutions-meetily|meetily]] — Privacy first, AI meeting assistant with 4x faster Parakeet/... 🔥
 - [[zai-org-glm-5|GLM-5]] — GLM-5: From Vibe Coding to Agentic Engineering 🆕
-- [[zed-industries-gpui|gpui]] — A GPU-accelerated, open-source UI framework for Rust that co... 🆕
+- [[zed-industries-gpui|gpui]] — A GPU-accelerated, open-source UI framework for Rust that co... 🔥
 - [[zed-industries-zed|zed]] — Code at the speed of thought – Zed is a high-performance, mu... 🆕
 - [[zedeus-nitter|nitter]] — Alternative Twitter front-end
 - [[zeux-meshoptimizer|meshoptimizer]] — Mesh optimization library that makes meshes smaller and fast...

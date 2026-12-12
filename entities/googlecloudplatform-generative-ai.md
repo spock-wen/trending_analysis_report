@@ -36,7 +36,7 @@ Sample code and notebooks for Generative AI on Google Cloud, with Gemini on Vert
 
 ## 相关项目
 
-[[cloudflare-security-audit-skill]] [[lyogavin-airllm]] [[higgsfield-ai-higgsfield]] [[xiaolai-the-craft-of-selfteaching]] [[dietrichgebert-ponytail]]
+[[mksglu-context-mode]] [[higgsfield-ai-higgsfield]] [[patchy631-ai-engineering-hub]] [[xiaolai-the-craft-of-selfteaching]] [[nousresearch-hermes-agent]]
 
 **所属领域**: [[ai-agent]]
 

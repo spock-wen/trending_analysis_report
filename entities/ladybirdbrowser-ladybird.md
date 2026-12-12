@@ -36,7 +36,7 @@ Truly independent web browser
 
 ## 相关项目
 
-[[jackwener-opencli]] [[chromedevtools-chrome-devtools-mcp]] [[niko1221-strata]] [[xiaomingx-ai-money-maker-handbook]] [[lukasz-madon-awesome-remote-job]]
+[[zeux-meshoptimizer]] [[xiaomingx-ai-money-maker-handbook]] [[niko1221-strata]] [[jesdga95-basalt]] [[bitcoin-bitcoin]]
 
 **所属领域**: [[web]]
 

@@ -35,7 +35,7 @@ OpenAI Codex 桌面端/CLI 的可视化管理工具，具有Provider/API 切换�
 
 ## 相关项目
 
-[[jackwener-opencli]] [[cloudflare-security-audit-skill]] [[zed-industries-gpui]] [[niko1221-strata]] [[astral-sh-uv]]
+[[mksglu-context-mode]] [[magnitudedev-magnitude]] [[purpledoubled-locally-uncensored]] [[astral-sh-uv]] [[zed-industries-gpui]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

@@ -35,7 +35,7 @@ language: "Rust"
 
 ## 相关项目
 
-[[prometheus-prometheus]] [[jackwener-opencli]] [[cloudflare-security-audit-skill]] [[zed-industries-gpui]] [[arnasdon-wacrm]]
+[[mksglu-context-mode]] [[prometheus-prometheus]] [[magnitudedev-magnitude]] [[purpledoubled-locally-uncensored]] [[astral-sh-uv]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]]
 

@@ -38,7 +38,7 @@ Repository for skills to assist AI coding agents with .NET and C#
 
 ## 相关项目
 
-[[cloudflare-security-audit-skill]] [[ntdevlabs-tiny11builder]] [[k1tbyte-wand-enhancer]] [[sonarr-sonarr]] [[dietrichgebert-ponytail]]
+[[mksglu-context-mode]] [[sonarr-sonarr]] [[ntdevlabs-tiny11builder]] [[k1tbyte-wand-enhancer]] [[nousresearch-hermes-agent]]
 
 **所属领域**: [[ai-agent]]
 

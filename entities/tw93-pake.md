@@ -35,7 +35,7 @@ language: "Rust"
 
 ## 相关项目
 
-[[jackwener-opencli]] [[zed-industries-gpui]] [[chromedevtools-chrome-devtools-mcp]] [[xiaomingx-ai-money-maker-handbook]] [[niko1221-strata]]
+[[mksglu-context-mode]] [[magnitudedev-magnitude]] [[xiaomingx-ai-money-maker-handbook]] [[chromedevtools-chrome-devtools-mcp]] [[purpledoubled-locally-uncensored]]
 
 **所属领域**: [[web]] [[cli]]
 

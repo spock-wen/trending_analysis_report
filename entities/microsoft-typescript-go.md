@@ -35,5 +35,5 @@ Staging repo for development of native port of TypeScript
 
 ## 相关项目
 
-[[goharbor-harbor]] [[weave-os-router]] [[prometheus-prometheus]] [[rancher-rancher]]
+[[baarai-artex]] [[weave-os-router]] [[goharbor-harbor]] [[rancher-rancher]]
 

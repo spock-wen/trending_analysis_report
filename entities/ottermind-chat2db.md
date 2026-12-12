@@ -35,7 +35,7 @@ language: "Java"
 
 ## 相关项目
 
-[[prometheus-prometheus]] [[jackwener-opencli]] [[elastic-elasticsearch]] [[cloudflare-security-audit-skill]] [[arnasdon-wacrm]]
+[[mksglu-context-mode]] [[prometheus-prometheus]] [[purpledoubled-locally-uncensored]] [[arnasdon-wacrm]] [[floci-io-floci]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]]
 

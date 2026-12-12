@@ -38,7 +38,7 @@ A skill file for removing AI tells from prose
 
 ## 相关项目
 
-[[dietrichgebert-ponytail]] [[koala73-worldmonitor]] [[mksglu-context-mode]] [[cloudflare-security-audit-skill]]
+[[mksglu-context-mode]] [[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[dietrichgebert-ponytail]]
 
 **所属领域**: [[ai-agent]]
 

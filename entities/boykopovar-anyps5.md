@@ -38,5 +38,5 @@ Tool for automatic PS5 executables porting to Linux and Windows
 
 ## 相关项目
 
-[[bitcoin-bitcoin]] [[zeux-meshoptimizer]] [[niko1221-strata]] [[jesdga95-basalt]]
+[[niko1221-strata]] [[zeux-meshoptimizer]] [[jesdga95-basalt]] [[bitcoin-bitcoin]]
 

@@ -35,7 +35,7 @@ No description
 
 ## 相关项目
 
-[[abue-ammar-tinycast]] [[jackwener-opencli]] [[niko1221-strata]] [[purpledoubled-locally-uncensored]] [[manaflow-ai-cmux]]
+[[abue-ammar-tinycast]] [[manaflow-ai-cmux]] [[mksglu-context-mode]] [[xtool-org-xtool]] [[purpledoubled-locally-uncensored]]
 
 **所属领域**: [[cli]]
 

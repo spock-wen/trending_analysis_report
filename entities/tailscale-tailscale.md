@@ -34,7 +34,7 @@ The easiest, most secure way to use WireGuard and 2FA.
 
 ## 相关项目
 
-[[prometheus-prometheus]] [[cloudflare-security-audit-skill]] [[weave-os-router]] [[goharbor-harbor]] [[rancher-rancher]]
+[[mksglu-context-mode]] [[baarai-artex]] [[weave-os-router]] [[nousresearch-hermes-agent]] [[goharbor-harbor]]
 
 **所属领域**: [[ai-agent]]
 

@@ -38,7 +38,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[jackwener-opencli]] [[scenario-labs-skills]] [[cloudflare-security-audit-skill]] [[minimax-ai-minimax-code]] [[chromedevtools-chrome-devtools-mcp]]
+[[mksglu-context-mode]] [[debpalash-voicestudio]] [[xiaomingx-ai-money-maker-handbook]] [[copilotkit-openbot]] [[minimax-ai-minimax-code]]
 
 **所属领域**: [[ai-agent]] [[web]] [[audio]]
 

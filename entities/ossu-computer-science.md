@@ -34,7 +34,7 @@ language: "HTML"
 
 ## 相关项目
 
-[[jackwener-opencli]] [[chromedevtools-chrome-devtools-mcp]] [[alchaincyf-huashu-design]] [[xiaomingx-ai-money-maker-handbook]] [[lukasz-madon-awesome-remote-job]]
+[[xiaomingx-ai-money-maker-handbook]] [[chromedevtools-chrome-devtools-mcp]] [[ripienaar-free-for-dev]] [[lukasz-madon-awesome-remote-job]] [[alchaincyf-huashu-design]]
 
 **所属领域**: [[web]]
 

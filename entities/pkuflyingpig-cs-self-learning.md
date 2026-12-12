@@ -34,7 +34,7 @@ language: "HTML"
 
 ## 相关项目
 
-[[hindsightai-hindsight]] [[jackwener-opencli]] [[ruvnet-ruflo]] [[chromedevtools-chrome-devtools-mcp]] [[alchaincyf-huashu-design]]
+[[rohitg00-ai-engineering-from-scratch]] [[ruvnet-ruflo]] [[hindsightai-hindsight]] [[xiaomingx-ai-money-maker-handbook]] [[chromedevtools-chrome-devtools-mcp]]
 
 **所属领域**: [[web]] [[education]]
 

@@ -38,7 +38,7 @@ PDF Parser for AI-ready data. Automate PDF accessibility. Open-source.
 
 ## 相关项目
 
-[[prometheus-prometheus]] [[elastic-elasticsearch]] [[cloudflare-security-audit-skill]] [[arnasdon-wacrm]] [[thealgorithms-java]]
+[[mksglu-context-mode]] [[prometheus-prometheus]] [[arnasdon-wacrm]] [[floci-io-floci]] [[thealgorithms-java]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

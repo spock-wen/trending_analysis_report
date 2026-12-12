@@ -36,7 +36,7 @@ an open source, extensible AI agent that goes beyond code suggestions - install,
 
 ## 相关项目
 
-[[cloudflare-security-audit-skill]] [[zed-industries-gpui]] [[astral-sh-uv]] [[magnitudedev-magnitude]] [[flectar-mail]]
+[[mksglu-context-mode]] [[magnitudedev-magnitude]] [[astral-sh-uv]] [[zed-industries-gpui]] [[nousresearch-hermes-agent]]
 
 **所属领域**: [[ai-agent]]
 

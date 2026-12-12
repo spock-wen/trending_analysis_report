@@ -35,7 +35,7 @@ MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints
 
 ## 相关项目
 
-[[cloudflare-security-audit-skill]] [[purpledoubled-locally-uncensored]] [[dietrichgebert-ponytail]] [[koala73-worldmonitor]] [[mksglu-context-mode]]
+[[mksglu-context-mode]] [[copilotkit-openbot]] [[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[twobirdsfly-hentai-park]]
 
 **所属领域**: [[ai-agent]]
 

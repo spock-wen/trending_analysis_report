@@ -34,7 +34,7 @@ A new type of shell
 
 ## 相关项目
 
-[[jackwener-opencli]] [[zed-industries-gpui]] [[niko1221-strata]] [[astral-sh-uv]] [[purpledoubled-locally-uncensored]]
+[[mksglu-context-mode]] [[magnitudedev-magnitude]] [[purpledoubled-locally-uncensored]] [[astral-sh-uv]] [[zed-industries-gpui]]
 
 **所属领域**: [[cli]]
 

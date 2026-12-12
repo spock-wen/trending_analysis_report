@@ -34,7 +34,7 @@ A Hardware Hacking Tool with Web-Based CLI That Speaks Every Protocol
 
 ## 相关项目
 
-[[jackwener-opencli]] [[mksglu-context-mode]] [[chromedevtools-chrome-devtools-mcp]] [[niko1221-strata]] [[xiaomingx-ai-money-maker-handbook]]
+[[mksglu-context-mode]] [[zeux-meshoptimizer]] [[xiaomingx-ai-money-maker-handbook]] [[niko1221-strata]] [[jesdga95-basalt]]
 
 **所属领域**: [[web]] [[cli]]
 

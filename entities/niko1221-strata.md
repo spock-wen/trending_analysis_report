@@ -36,7 +36,7 @@ Big AI models on any consumer hardware: one-click install for Windows / Linux / 
 
 ## 相关项目
 
-[[jackwener-opencli]] [[cloudflare-security-audit-skill]] [[mksglu-context-mode]] [[bitcoin-bitcoin]] [[zeux-meshoptimizer]]
+[[mksglu-context-mode]] [[zeux-meshoptimizer]] [[jesdga95-basalt]] [[bitcoin-bitcoin]] [[purpledoubled-locally-uncensored]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

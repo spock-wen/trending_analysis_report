@@ -35,7 +35,7 @@ A batteries-included framework for building web apps
 
 ## 相关项目
 
-[[jackwener-opencli]] [[zed-industries-gpui]] [[chromedevtools-chrome-devtools-mcp]] [[xiaomingx-ai-money-maker-handbook]] [[lukasz-madon-awesome-remote-job]]
+[[magnitudedev-magnitude]] [[xiaomingx-ai-money-maker-handbook]] [[chromedevtools-chrome-devtools-mcp]] [[astral-sh-uv]] [[lukasz-madon-awesome-remote-job]]
 
 **所属领域**: [[web]]
 

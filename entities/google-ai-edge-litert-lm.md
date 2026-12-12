@@ -37,7 +37,7 @@ No description
 
 ## 相关项目
 
-[[cloudflare-security-audit-skill]] [[mksglu-context-mode]] [[niko1221-strata]] [[bitcoin-bitcoin]] [[zeux-meshoptimizer]]
+[[mksglu-context-mode]] [[zeux-meshoptimizer]] [[niko1221-strata]] [[jesdga95-basalt]] [[bitcoin-bitcoin]]
 
 **所属领域**: [[ai-agent]]
 

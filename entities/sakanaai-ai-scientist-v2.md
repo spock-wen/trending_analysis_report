@@ -35,7 +35,7 @@ The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic T
 
 ## 相关项目
 
-[[obra-superpowers]] [[agricidaniel-claude-seo]] [[affaan-m-ecc]] [[forcedotcom-sf-skills]] [[hindsightai-hindsight]]
+[[mksglu-context-mode]] [[hindsightai-hindsight]] [[zeux-meshoptimizer]] [[forcedotcom-sf-skills]] [[agricidaniel-claude-seo]]
 
 **所属领域**: [[ai-agent]] [[erp]] [[science]]
 

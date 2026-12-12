@@ -36,7 +36,7 @@ A refined collection of Hypervelocity Engineering components (instructions, prom
 
 ## 相关项目
 
-[[jackwener-opencli]] [[zhaoxuya520-reverse-skill]] [[cloudflare-security-audit-skill]] [[bwya77-vscode-dark-islands]] [[niko1221-strata]]
+[[mksglu-context-mode]] [[twobirdsfly-hentai-park]] [[purpledoubled-locally-uncensored]] [[actions-runner-images]] [[nousresearch-hermes-agent]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

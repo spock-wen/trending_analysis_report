@@ -36,7 +36,7 @@ like netcat, but over Tailscale's data plane, without Tailscale's control plane
 
 ## 相关项目
 
-[[prometheus-prometheus]] [[cloudflare-security-audit-skill]] [[weave-os-router]] [[arnasdon-wacrm]] [[universidade-livre-ciencia-da-computacao]]
+[[mksglu-context-mode]] [[baarai-artex]] [[prometheus-prometheus]] [[arnasdon-wacrm]] [[weave-os-router]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

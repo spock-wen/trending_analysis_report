@@ -36,7 +36,7 @@ A lightweight, cloud-native GIS platform for visualizing, exploring, and analyzi
 
 ## 相关项目
 
-[[prometheus-prometheus]] [[jackwener-opencli]] [[minimax-ai-minimax-code]] [[arnasdon-wacrm]] [[chromedevtools-chrome-devtools-mcp]]
+[[mksglu-context-mode]] [[prometheus-prometheus]] [[xiaomingx-ai-money-maker-handbook]] [[copilotkit-openbot]] [[minimax-ai-minimax-code]]
 
 **所属领域**: [[web]] [[data]]
 

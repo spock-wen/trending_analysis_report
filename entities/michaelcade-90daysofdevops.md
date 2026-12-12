@@ -34,7 +34,7 @@ This repository started out as a learning in public project for myself and has n
 
 ## 相关项目
 
-[[obra-superpowers]] [[nvm-sh-nvm]] [[mjmirza-app-store-compliance]] [[jackwener-opencli]] [[prometheus-prometheus]]
+[[rohitg00-ai-engineering-from-scratch]] [[mksglu-context-mode]] [[ruvnet-ruflo]] [[xtool-org-xtool]] [[prometheus-prometheus]]
 
 **所属领域**: [[cli]] [[devops]] [[education]]
 

@@ -37,7 +37,7 @@ language: "Python"
 
 ## 相关项目
 
-[[forcedotcom-sf-skills]] [[hindsightai-hindsight]] [[scenario-labs-skills]] [[kkkkhazix-khazix-skills]] [[cloudflare-security-audit-skill]]
+[[rohitg00-ai-engineering-from-scratch]] [[mksglu-context-mode]] [[hindsightai-hindsight]] [[ruvnet-ruflo]] [[forcedotcom-sf-skills]]
 
 **所属领域**: [[ai-agent]] [[education]] [[audio]]
 

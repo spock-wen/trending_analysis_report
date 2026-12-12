@@ -36,7 +36,7 @@ ConardLi's open-source Skills collection, featuring web design, knowledge retrie
 
 ## 相关项目
 
-[[unslothai-unsloth]] [[jackwener-opencli]] [[cloudflare-security-audit-skill]] [[arnasdon-wacrm]] [[chromedevtools-chrome-devtools-mcp]]
+[[mksglu-context-mode]] [[twobirdsfly-hentai-park]] [[xiaomingx-ai-money-maker-handbook]] [[chromedevtools-chrome-devtools-mcp]] [[copilotkit-openbot]]
 
 **所属领域**: [[ai-agent]] [[web]] [[image-gen]]
 

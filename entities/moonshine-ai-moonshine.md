@@ -34,7 +34,7 @@ Very low latency speech to text, intent recognition, and text to speech, for bui
 
 ## 相关项目
 
-[[scenario-labs-skills]] [[cloudflare-security-audit-skill]] [[mksglu-context-mode]] [[alishahryar1-free-claude-code]] [[niko1221-strata]]
+[[mksglu-context-mode]] [[zeux-meshoptimizer]] [[debpalash-voicestudio]] [[niko1221-strata]] [[jesdga95-basalt]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

@@ -36,5 +36,5 @@ Your own search engine
 
 ## 相关项目
 
-[[goharbor-harbor]] [[weave-os-router]] [[prometheus-prometheus]] [[rancher-rancher]]
+[[baarai-artex]] [[weave-os-router]] [[goharbor-harbor]] [[rancher-rancher]]
 

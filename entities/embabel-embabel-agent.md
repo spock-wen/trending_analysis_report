@@ -34,7 +34,7 @@ Agent framework for the JVM. Pronounced Em-BAY-bel /ɛmˈbeɪbəl/
 
 ## 相关项目
 
-[[android-skills]] [[cloudflare-security-audit-skill]] [[bannedbook-fanqiang]] [[ravindu644-droidspaces-oss]] [[dietrichgebert-ponytail]]
+[[mksglu-context-mode]] [[ravindu644-droidspaces-oss]] [[mahlernim-google-timeline-visualizer]] [[bannedbook-fanqiang]] [[nousresearch-hermes-agent]]
 
 **所属领域**: [[ai-agent]]
 

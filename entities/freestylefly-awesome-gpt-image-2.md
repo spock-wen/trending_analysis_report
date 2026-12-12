@@ -38,7 +38,7 @@ Prompt as Code | GPT Image 2 / 2.5 提示词与案例库，530+ 个案例、20+ 
 
 ## 相关项目
 
-[[unslothai-unsloth]] [[cloudflare-security-audit-skill]] [[arnasdon-wacrm]] [[goharbor-harbor]] [[purpledoubled-locally-uncensored]]
+[[mksglu-context-mode]] [[twobirdsfly-hentai-park]] [[copilotkit-openbot]] [[purpledoubled-locally-uncensored]] [[unslothai-unsloth]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
 

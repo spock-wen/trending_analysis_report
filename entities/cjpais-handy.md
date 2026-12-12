@@ -34,7 +34,7 @@ A free, open source, and extensible speech-to-text application that works comple
 
 ## 相关项目
 
-[[scenario-labs-skills]] [[cloudflare-security-audit-skill]] [[zed-industries-gpui]] [[alishahryar1-free-claude-code]] [[debpalash-voicestudio]]
+[[mksglu-context-mode]] [[debpalash-voicestudio]] [[magnitudedev-magnitude]] [[astral-sh-uv]] [[microsoft-vibevoice]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

@@ -35,7 +35,7 @@ MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[copilotkit-openbot]] [[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[twobirdsfly-hentai-park]]
+[[koala73-worldmonitor]] [[nousresearch-hermes-agent]] [[twobirdsfly-hentai-park]] [[keygraphhq-shannon]] [[alexsjones-llmfit]]
 
 **所属领域**: [[ai-agent]]
 

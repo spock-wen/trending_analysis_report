@@ -34,7 +34,7 @@ Claude Code Dedicated Development Harness - Achieving High-Quality Development T
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[mattpocock-skills]] [[purpledoubled-locally-uncensored]] [[nvm-sh-nvm]] [[obra-superpowers]]
+[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[twobirdsfly-hentai-park]] [[obra-superpowers]] [[nvm-sh-nvm]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

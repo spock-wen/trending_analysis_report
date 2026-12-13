@@ -34,7 +34,7 @@ Claude Code toolkit - agents, commands, skills, rules, and hooks for productive 
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[twobirdsfly-hentai-park]] [[purpledoubled-locally-uncensored]] [[nousresearch-hermes-agent]] [[koala73-worldmonitor]]
+[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[twobirdsfly-hentai-park]] [[nodejs-node]] [[purpledoubled-locally-uncensored]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

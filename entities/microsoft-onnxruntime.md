@@ -35,7 +35,7 @@ ONNX Runtime: cross-platform, high performance ML inferencing and training accel
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[zeux-meshoptimizer]] [[niko1221-strata]] [[jesdga95-basalt]] [[bitcoin-bitcoin]]
+[[nousresearch-hermes-agent]] [[niko1221-strata]] [[koala73-worldmonitor]] [[zeux-meshoptimizer]] [[bitcoin-bitcoin]]
 
 **所属领域**: [[ai-agent]]
 

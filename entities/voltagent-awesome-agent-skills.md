@@ -35,7 +35,7 @@ A curated collection of 1000+ agent skills from official dev teams and the commu
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[purpledoubled-locally-uncensored]] [[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[jackwener-opencli]]
+[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[twobirdsfly-hentai-park]] [[purpledoubled-locally-uncensored]] [[keygraphhq-shannon]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

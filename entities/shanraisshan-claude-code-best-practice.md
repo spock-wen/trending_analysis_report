@@ -38,7 +38,7 @@ from vibe coding to agentic engineering - practice makes claude perfect
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[xiaomingx-ai-money-maker-handbook]] [[chromedevtools-chrome-devtools-mcp]] [[ripienaar-free-for-dev]] [[lukasz-madon-awesome-remote-job]]
+[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[alchaincyf-huashu-design]] [[ripienaar-free-for-dev]] [[cathrynlavery-diagram-design]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

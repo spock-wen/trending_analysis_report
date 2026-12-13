@@ -34,7 +34,7 @@ Perplexica is an AI-powered answering engine.
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[zeux-meshoptimizer]] [[agricidaniel-claude-seo]] [[copilotkit-openbot]] [[minimax-ai-minimax-code]]
+[[elementalsouls-claude-bughunter]] [[koala73-worldmonitor]] [[nousresearch-hermes-agent]] [[zeux-meshoptimizer]] [[twobirdsfly-hentai-park]]
 
 **所属领域**: [[ai-agent]] [[erp]]
 

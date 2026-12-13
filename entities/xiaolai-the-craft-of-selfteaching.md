@@ -34,7 +34,7 @@ One has no future if one couldn't teach themself.
 
 ## 相关项目
 
-[[rohitg00-ai-engineering-from-scratch]] [[mksglu-context-mode]] [[hindsightai-hindsight]] [[higgsfield-ai-higgsfield]] [[xiaomingx-ai-money-maker-handbook]]
+[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[hindsightai-hindsight]] [[rohitg00-ai-engineering-from-scratch]] [[lyogavin-airllm]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

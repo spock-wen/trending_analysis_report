@@ -38,7 +38,7 @@ language: "Python"
 
 ## 相关项目
 
-[[mjmirza-app-store-compliance]] [[mksglu-context-mode]] [[hindsightai-hindsight]] [[forcedotcom-sf-skills]] [[purpledoubled-locally-uncensored]]
+[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[bittersecurity-decepticon]] [[twobirdsfly-hentai-park]] [[purpledoubled-locally-uncensored]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[security]]
 

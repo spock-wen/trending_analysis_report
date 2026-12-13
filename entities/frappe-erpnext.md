@@ -34,7 +34,7 @@ Free and Open Source Enterprise Resource Planning (ERP)
 
 ## 相关项目
 
-[[agricidaniel-claude-seo]] [[zeux-meshoptimizer]] [[hindsightai-hindsight]] [[forcedotcom-sf-skills]] [[elementalsouls-claude-bughunter]]
+[[elementalsouls-claude-bughunter]] [[nousresearch-hermes-agent]] [[zeux-meshoptimizer]] [[obra-superpowers]] [[agricidaniel-claude-seo]]
 
 **所属领域**: [[erp]]
 

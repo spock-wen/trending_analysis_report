@@ -38,7 +38,7 @@ Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learnin
 
 ## 相关项目
 
-[[rohitg00-ai-engineering-from-scratch]] [[mksglu-context-mode]] [[hindsightai-hindsight]] [[ruvnet-ruflo]] [[xiaomingx-ai-money-maker-handbook]]
+[[koala73-worldmonitor]] [[nousresearch-hermes-agent]] [[hindsightai-hindsight]] [[rohitg00-ai-engineering-from-scratch]] [[twobirdsfly-hentai-park]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[education]]
 

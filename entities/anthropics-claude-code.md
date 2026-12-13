@@ -38,7 +38,7 @@ Claude Code is an agentic coding tool that lives in your terminal, understands y
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[copilotkit-openbot]] [[minimax-ai-minimax-code]] [[purpledoubled-locally-uncensored]] [[nousresearch-hermes-agent]]
+[[koala73-worldmonitor]] [[nousresearch-hermes-agent]] [[twobirdsfly-hentai-park]] [[purpledoubled-locally-uncensored]] [[keygraphhq-shannon]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

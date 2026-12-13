@@ -34,7 +34,7 @@ GitHub Actions runner images
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[purpledoubled-locally-uncensored]] [[copilotkit-openbot]] [[bwya77-vscode-dark-islands]] [[unslothai-unsloth]]
+[[unslothai-unsloth]] [[twobirdsfly-hentai-park]] [[purpledoubled-locally-uncensored]] [[bwya77-vscode-dark-islands]] [[raphire-win11debloat]]
 
 **所属领域**: [[cli]] [[image-gen]]
 

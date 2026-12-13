@@ -38,7 +38,7 @@ Use Codex from Claude Code to review code or delegate tasks.
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[nodejs-node]] [[cloudflare-security-audit-skill]]
+[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[nodejs-node]] [[keygraphhq-shannon]] [[alexsjones-llmfit]]
 
 **所属领域**: [[ai-agent]]
 

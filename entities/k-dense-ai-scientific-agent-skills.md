@@ -38,7 +38,7 @@ Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science,
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[hindsightai-hindsight]] [[prometheus-prometheus]] [[forcedotcom-sf-skills]] [[mvanhorn-last30days-skill]]
+[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[prometheus-prometheus]] [[affaan-m-ecc]] [[universidade-livre-ciencia-da-computacao]]
 
 **所属领域**: [[ai-agent]] [[data]] [[science]]
 

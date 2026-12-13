@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-07",
+  "week_start": "2026-12-07",
+  "week_end": "2026-12-13",
+  "scraped_at": "2026-12-13T12:00:20.020091",
+  "period": "weekly",
+  "count": 17,
+  "projects": [
+    {
+      "rank": 1,
+      "repo": "magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "language": "Rust",
+      "stars_this_period": 8325,
+      "total_stars": 18475,
+      "url": "https://github.com/magnitudedev/magnitude"
+    },
+    {
+      "rank": 2,
+      "repo": "jesdga95/basalt",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "language": "C++",
+      "stars_this_period": 3362,
+      "total_stars": 6492,
+      "url": "https://github.com/jesdga95/basalt"
+    },
+    {
+      "rank": 3,
+      "repo": "BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars_this_period": 3784,
+      "total_stars": 11309,
+      "url": "https://github.com/BitterSecurity/Decepticon"
+    },
+    {
+      "rank": 4,
+      "repo": "langbot-app/LangBot",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "language": "Python",
+      "stars_this_period": 4248,
+      "total_stars": 24010,
+      "url": "https://github.com/langbot-app/LangBot"
+    },
+    {
+      "rank": 5,
+      "repo": "thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars_this_period": 5302,
+      "total_stars": 23172,
+      "url": "https://github.com/thesysdev/openui"
+    },
+    {
+      "rank": 6,
+      "repo": "Niko1221/Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "language": "C++",
+      "stars_this_period": 9798,
+      "total_stars": 61709,
+      "url": "https://github.com/Niko1221/Strata"
+    },
+    {
+      "rank": 7,
+      "repo": "andrewyng/openworker",
+      "description": "",
+      "language": "Python",
+      "stars_this_period": 2656,
+      "total_stars": 23353,
+      "url": "https://github.com/andrewyng/openworker"
+    },
+    {
+      "rank": 8,
+      "repo": "Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "language": "TypeScript",
+      "stars_this_period": 2254,
+      "total_stars": 33905,
+      "url": "https://github.com/Infisical/infisical"
+    },
+    {
+      "rank": 9,
+      "repo": "stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "language": "TypeScript",
+      "stars_this_period": 19818,
+      "total_stars": 178000,
+      "url": "https://github.com/stablyai/orca"
+    },
+    {
+      "rank": 10,
+      "repo": "mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "language": "JavaScript",
+      "stars_this_period": 2655,
+      "total_stars": 38020,
+      "url": "https://github.com/mksglu/context-mode"
+    },
+    {
+      "rank": 11,
+      "repo": "jundot/omlx",
+      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "language": "Python",
+      "stars_this_period": 1245,
+      "total_stars": 25593,
+      "url": "https://github.com/jundot/omlx"
+    },
+    {
+      "rank": 12,
+      "repo": "VoltAgent/awesome-design-md",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "language": "",
+      "stars_this_period": 5515,
+      "total_stars": 139742,
+      "url": "https://github.com/VoltAgent/awesome-design-md"
+    },
+    {
+      "rank": 13,
+      "repo": "PurpleDoubleD/locally-uncensored",
+      "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+      "language": "TypeScript",
+      "stars_this_period": 3177,
+      "total_stars": 8230,
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored"
+    },
+    {
+      "rank": 14,
+      "repo": "unslothai/unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "language": "Python",
+      "stars_this_period": 2659,
+      "total_stars": 83698,
+      "url": "https://github.com/unslothai/unsloth"
+    },
+    {
+      "rank": 15,
+      "repo": "bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "language": "C++",
+      "stars_this_period": 1291,
+      "total_stars": 92399,
+      "url": "https://github.com/bitcoin/bitcoin"
+    },
+    {
+      "rank": 16,
+      "repo": "koala73/worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "language": "TypeScript",
+      "stars_this_period": 1817,
+      "total_stars": 93614,
+      "url": "https://github.com/koala73/worldmonitor"
+    },
+    {
+      "rank": 17,
+      "repo": "ArnasDon/wacrm",
+      "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+      "language": "TypeScript",
+      "stars_this_period": 1389,
+      "total_stars": 4594,
+      "url": "https://github.com/ArnasDon/wacrm"
+    }
+  ]
+}

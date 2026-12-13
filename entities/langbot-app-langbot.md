@@ -37,17 +37,7 @@ AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[hindsightai-hindsight]] [[forcedotcom-sf-skills]] [[nousresearch-hermes-agent]] [[koala73-worldmonitor]]
+[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[keygraphhq-shannon]] [[alexsjones-llmfit]] [[mervinpraison-praisonai]]
 
 **所属领域**: [[ai-agent]]
-
-
-## ⚠️ 描述变更（2026-12-13）
-
-该项目描述近期发生过重大变化，可能存在定位调整：
-
-- **旧描述**: AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica
-- **新描述**: AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica
-
-> 此标记由 P1 Contradiction Detection 自动生成，需人工审核。
 

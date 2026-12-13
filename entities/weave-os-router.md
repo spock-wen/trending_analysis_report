@@ -35,7 +35,7 @@ Model router for agentic systems. Routes every prompt to the right model in <50m
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[baarai-artex]] [[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[goharbor-harbor]]
+[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[rancher-rancher]] [[keygraphhq-shannon]] [[abhinavxd-libredesk]]
 
 **所属领域**: [[ai-agent]]
 

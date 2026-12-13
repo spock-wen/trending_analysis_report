@@ -35,7 +35,7 @@ A platform for reproducible world model research and evaluation
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[hindsightai-hindsight]] [[forcedotcom-sf-skills]] [[copilotkit-openbot]] [[purpledoubled-locally-uncensored]]
+[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[unslothai-unsloth]] [[twobirdsfly-hentai-park]] [[affaan-m-ecc]]
 
 **所属领域**: [[ai-agent]] [[image-gen]] [[science]]
 

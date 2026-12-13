@@ -38,7 +38,7 @@ The open-source AI voice studio. Clone, dictate, create.
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[debpalash-voicestudio]] [[copilotkit-openbot]] [[minimax-ai-minimax-code]] [[microsoft-vibevoice]]
+[[koala73-worldmonitor]] [[nousresearch-hermes-agent]] [[twobirdsfly-hentai-park]] [[microsoft-vibevoice]] [[scenario-labs-skills]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

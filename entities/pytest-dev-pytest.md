@@ -34,5 +34,5 @@ The pytest framework makes it easy to write small tests, yet scales to support c
 
 ## 相关项目
 
-[[hindsightai-hindsight]] [[nousresearch-hermes-agent]] [[forcedotcom-sf-skills]] [[langbot-app-langbot]]
+[[antoniaci-blackbird]] [[nousresearch-hermes-agent]] [[shiyu-coder-kronos]] [[mervinpraison-praisonai]]
 

@@ -36,7 +36,7 @@ Rust-based platform for the Web
 
 ## 相关项目
 
-[[magnitudedev-magnitude]] [[xiaomingx-ai-money-maker-handbook]] [[chromedevtools-chrome-devtools-mcp]] [[astral-sh-uv]] [[lukasz-madon-awesome-remote-job]]
+[[magnitudedev-magnitude]] [[flectar-mail]] [[zed-industries-gpui]] [[alexsjones-llmfit]] [[keygraphhq-shannon]]
 
 **所属领域**: [[web]]
 

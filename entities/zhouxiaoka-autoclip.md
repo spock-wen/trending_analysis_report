@@ -38,7 +38,7 @@ AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MC
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[hindsightai-hindsight]] [[forcedotcom-sf-skills]] [[purpledoubled-locally-uncensored]] [[nousresearch-hermes-agent]]
+[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[twobirdsfly-hentai-park]] [[purpledoubled-locally-uncensored]] [[keygraphhq-shannon]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

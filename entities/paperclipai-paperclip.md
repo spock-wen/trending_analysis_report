@@ -38,7 +38,7 @@ The open-source app everyone uses to manage agents at work
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[copilotkit-openbot]] [[minimax-ai-minimax-code]] [[purpledoubled-locally-uncensored]] [[mvanhorn-last30days-skill]]
+[[koala73-worldmonitor]] [[nousresearch-hermes-agent]] [[twobirdsfly-hentai-park]] [[affaan-m-ecc]] [[purpledoubled-locally-uncensored]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[science]]
 

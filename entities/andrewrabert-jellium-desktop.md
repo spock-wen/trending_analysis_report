@@ -34,7 +34,7 @@ An unofficial desktop client for Jellyfin
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[magnitudedev-magnitude]] [[purpledoubled-locally-uncensored]] [[astral-sh-uv]] [[zed-industries-gpui]]
+[[magnitudedev-magnitude]] [[twobirdsfly-hentai-park]] [[purpledoubled-locally-uncensored]] [[flectar-mail]] [[zed-industries-gpui]]
 
 **所属领域**: [[cli]]
 

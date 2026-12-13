@@ -34,7 +34,7 @@ Painless E2E Automation for Mobile and Web
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[ravindu644-droidspaces-oss]] [[xiaomingx-ai-money-maker-handbook]] [[chromedevtools-chrome-devtools-mcp]] [[mahlernim-google-timeline-visualizer]]
+[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[jackwener-opencli]] [[mahlernim-google-timeline-visualizer]] [[keygraphhq-shannon]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

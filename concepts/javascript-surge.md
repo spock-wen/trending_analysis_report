@@ -1,7 +1,7 @@
 ---
 title: "JavaScript Ecosystem Surge"
 created: 2026-07-03
-updated: 2026-12-13
+updated: 2026-12-14
 type: concept
 tags: [javascript, surge]
 confidence: medium
@@ -11,11 +11,11 @@ confidence: medium
 
 ## 信号概述
 
-2026-12-13 检测到 JavaScript 领域有 3 个项目同时上榜，表明该语言生态近期活跃度显著上升。
+2026-12-14 检测到 JavaScript 领域有 3 个项目同时上榜，表明该语言生态近期活跃度显著上升。
 
 ## 上榜项目（3 个）
 
-[[mksglu-context-mode]] [[cloudflare-security-audit-skill]] [[dietrichgebert-ponytail]]
+[[mksglu-context-mode]] [[dietrichgebert-ponytail]] [[cloudflare-security-audit-skill]]
 
 ## 语言分布
 

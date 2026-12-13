@@ -36,7 +36,7 @@ ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更�
 
 ## 相关项目
 
-[[rohitg00-ai-engineering-from-scratch]] [[mksglu-context-mode]] [[hindsightai-hindsight]] [[ruvnet-ruflo]] [[chromedevtools-chrome-devtools-mcp]]
+[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[hindsightai-hindsight]] [[rohitg00-ai-engineering-from-scratch]] [[diolinux-photogimp]]
 
 **所属领域**: [[ai-agent]] [[web]] [[education]]
 

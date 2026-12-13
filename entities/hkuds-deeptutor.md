@@ -38,7 +38,7 @@ DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.
 
 ## 相关项目
 
-[[hindsightai-hindsight]] [[forcedotcom-sf-skills]] [[xiaomingx-ai-money-maker-handbook]] [[chromedevtools-chrome-devtools-mcp]] [[lukasz-madon-awesome-remote-job]]
+[[nousresearch-hermes-agent]] [[jackwener-opencli]] [[keygraphhq-shannon]] [[chromedevtools-chrome-devtools-mcp]] [[mervinpraison-praisonai]]
 
 **所属领域**: [[web]]
 

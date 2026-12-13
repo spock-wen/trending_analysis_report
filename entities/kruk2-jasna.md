@@ -35,5 +35,5 @@ Video restoration tool
 
 ## 相关项目
 
-[[hindsightai-hindsight]] [[nousresearch-hermes-agent]] [[forcedotcom-sf-skills]] [[langbot-app-langbot]]
+[[antoniaci-blackbird]] [[nousresearch-hermes-agent]] [[shiyu-coder-kronos]] [[mervinpraison-praisonai]]
 

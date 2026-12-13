@@ -38,7 +38,7 @@ claude-red is a curated library of offensive security skills designed for the Cl
 
 ## 相关项目
 
-[[mjmirza-app-store-compliance]] [[mksglu-context-mode]] [[hindsightai-hindsight]] [[prometheus-prometheus]] [[forcedotcom-sf-skills]]
+[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[prometheus-prometheus]] [[bittersecurity-decepticon]] [[twobirdsfly-hentai-park]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]] [[security]]
 

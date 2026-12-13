@@ -37,7 +37,7 @@ Open-source framework for the research and development of foundation models.
 
 ## 相关项目
 
-[[hindsightai-hindsight]] [[forcedotcom-sf-skills]] [[mvanhorn-last30days-skill]] [[affaan-m-ecc]] [[tauricresearch-tradingagents]]
+[[nousresearch-hermes-agent]] [[affaan-m-ecc]] [[tauricresearch-tradingagents]] [[mervinpraison-praisonai]] [[mvanhorn-last30days-skill]]
 
 **所属领域**: [[science]]
 

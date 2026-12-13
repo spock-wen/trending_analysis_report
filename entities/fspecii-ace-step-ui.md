@@ -35,7 +35,7 @@ language: "JavaScript"
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[twobirdsfly-hentai-park]] [[debpalash-voicestudio]] [[copilotkit-openbot]] [[purpledoubled-locally-uncensored]]
+[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[unslothai-unsloth]] [[twobirdsfly-hentai-park]] [[nodejs-node]]
 
 **所属领域**: [[ai-agent]] [[image-gen]] [[audio]]
 

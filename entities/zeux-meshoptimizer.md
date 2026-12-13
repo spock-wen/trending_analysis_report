@@ -36,7 +36,7 @@ Mesh optimization library that makes meshes smaller and faster to render
 
 ## 相关项目
 
-[[agricidaniel-claude-seo]] [[niko1221-strata]] [[jesdga95-basalt]] [[bitcoin-bitcoin]] [[elementalsouls-claude-bughunter]]
+[[elementalsouls-claude-bughunter]] [[niko1221-strata]] [[bitcoin-bitcoin]] [[obra-superpowers]] [[agricidaniel-claude-seo]]
 
 **所属领域**: [[erp]]
 

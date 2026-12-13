@@ -38,5 +38,5 @@ A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通
 
 ## 相关项目
 
-[[hindsightai-hindsight]] [[nousresearch-hermes-agent]] [[forcedotcom-sf-skills]] [[langbot-app-langbot]]
+[[antoniaci-blackbird]] [[nousresearch-hermes-agent]] [[shiyu-coder-kronos]] [[mervinpraison-praisonai]]
 

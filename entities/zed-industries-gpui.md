@@ -36,7 +36,7 @@ A GPU-accelerated, open-source UI framework for Rust that combines immediate and
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[magnitudedev-magnitude]] [[astral-sh-uv]] [[nousresearch-hermes-agent]] [[koala73-worldmonitor]]
+[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[magnitudedev-magnitude]] [[flectar-mail]] [[keygraphhq-shannon]]
 
 **所属领域**: [[ai-agent]]
 

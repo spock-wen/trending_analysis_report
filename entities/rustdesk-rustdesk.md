@@ -35,5 +35,5 @@ An open-source remote desktop application designed for self-hosting, as an alter
 
 ## 相关项目
 
-[[astral-sh-uv]] [[flectar-mail]] [[zed-industries-gpui]] [[magnitudedev-magnitude]]
+[[flectar-mail]] [[zed-industries-gpui]] [[alexsjones-llmfit]] [[magnitudedev-magnitude]]
 

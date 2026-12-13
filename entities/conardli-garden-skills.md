@@ -36,7 +36,7 @@ ConardLi's open-source Skills collection, featuring web design, knowledge retrie
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[twobirdsfly-hentai-park]] [[xiaomingx-ai-money-maker-handbook]] [[chromedevtools-chrome-devtools-mcp]] [[copilotkit-openbot]]
+[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[unslothai-unsloth]] [[twobirdsfly-hentai-park]] [[nodejs-node]]
 
 **所属领域**: [[ai-agent]] [[web]] [[image-gen]]
 

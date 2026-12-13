@@ -34,7 +34,7 @@ Free and open-source macOS menu bar toolkit.
 
 ## 相关项目
 
-[[abue-ammar-tinycast]] [[manaflow-ai-cmux]] [[mksglu-context-mode]] [[xtool-org-xtool]] [[nousresearch-hermes-agent]]
+[[nousresearch-hermes-agent]] [[manaflow-ai-cmux]] [[koala73-worldmonitor]] [[keygraphhq-shannon]] [[alexsjones-llmfit]]
 
 **所属领域**: [[ai-agent]]
 

@@ -34,7 +34,7 @@ A good looking terminal emulator which mimics the old cathode display...
 
 ## 相关项目
 
-[[jackwener-opencli]] [[mksglu-context-mode]] [[twobirdsfly-hentai-park]] [[purpledoubled-locally-uncensored]]
+[[mksglu-context-mode]] [[alexsjones-llmfit]] [[twobirdsfly-hentai-park]] [[purpledoubled-locally-uncensored]]
 
 **所属领域**: [[cli]]
 

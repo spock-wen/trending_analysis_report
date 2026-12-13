@@ -36,7 +36,7 @@ Visualize your year in travel using your Google Location History (Timeline) data
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[prometheus-prometheus]] [[ravindu644-droidspaces-oss]] [[bannedbook-fanqiang]] [[arnasdon-wacrm]]
+[[prometheus-prometheus]] [[mksglu-context-mode]] [[universidade-livre-ciencia-da-computacao]] [[arnasdon-wacrm]] [[bannedbook-fanqiang]]
 
 **所属领域**: [[data]]
 

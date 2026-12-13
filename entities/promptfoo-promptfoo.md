@@ -36,7 +36,7 @@ Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanni
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[ruvnet-ruflo]] [[xtool-org-xtool]] [[prometheus-prometheus]] [[copilotkit-openbot]]
+[[koala73-worldmonitor]] [[nousresearch-hermes-agent]] [[prometheus-prometheus]] [[twobirdsfly-hentai-park]] [[purpledoubled-locally-uncensored]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[devops]]
 

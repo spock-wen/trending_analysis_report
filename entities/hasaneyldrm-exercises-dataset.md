@@ -38,7 +38,7 @@ language: "HTML"
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[prometheus-prometheus]] [[xiaomingx-ai-money-maker-handbook]] [[chromedevtools-chrome-devtools-mcp]] [[ripienaar-free-for-dev]]
+[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[prometheus-prometheus]] [[alchaincyf-huashu-design]] [[ripienaar-free-for-dev]]
 
 **所属领域**: [[ai-agent]] [[web]] [[data]]
 

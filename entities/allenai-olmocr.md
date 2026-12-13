@@ -34,7 +34,7 @@ Toolkit for linearizing PDFs for LLM datasets/training
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[hindsightai-hindsight]] [[prometheus-prometheus]] [[forcedotcom-sf-skills]] [[arnasdon-wacrm]]
+[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[prometheus-prometheus]] [[universidade-livre-ciencia-da-computacao]] [[keygraphhq-shannon]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

@@ -34,7 +34,7 @@ Training neural networks on Apple Neural Engine via reverse-engineered private A
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[pookjw-hermesenabler]] [[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[dietrichgebert-ponytail]]
+[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[pookjw-hermesenabler]] [[keygraphhq-shannon]] [[alexsjones-llmfit]]
 
 **所属领域**: [[ai-agent]]
 

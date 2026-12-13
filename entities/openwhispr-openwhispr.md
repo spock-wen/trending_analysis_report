@@ -34,7 +34,7 @@ Voice-to-text dictation app with local (Nvidia Parakeet/Whisper) and cloud model
 
 ## 相关项目
 
-[[mjmirza-app-store-compliance]] [[mksglu-context-mode]] [[twobirdsfly-hentai-park]] [[debpalash-voicestudio]] [[microsoft-vibevoice]]
+[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[bittersecurity-decepticon]] [[twobirdsfly-hentai-park]] [[nodejs-node]]
 
 **所属领域**: [[ai-agent]] [[security]] [[audio]]
 

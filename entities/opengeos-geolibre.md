@@ -36,7 +36,7 @@ A lightweight, cloud-native GIS platform for visualizing, exploring, and analyzi
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[prometheus-prometheus]] [[xiaomingx-ai-money-maker-handbook]] [[copilotkit-openbot]] [[minimax-ai-minimax-code]]
+[[koala73-worldmonitor]] [[prometheus-prometheus]] [[twobirdsfly-hentai-park]] [[universidade-livre-ciencia-da-computacao]] [[keygraphhq-shannon]]
 
 **所属领域**: [[web]] [[data]]
 

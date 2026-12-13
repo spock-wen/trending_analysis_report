@@ -35,7 +35,7 @@ Introduction to Autonomous Robots
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[cs341-illinois-coursebook]] [[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[dietrichgebert-ponytail]]
+[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[keygraphhq-shannon]] [[cs341-illinois-coursebook]] [[alexsjones-llmfit]]
 
 **所属领域**: [[ai-agent]]
 

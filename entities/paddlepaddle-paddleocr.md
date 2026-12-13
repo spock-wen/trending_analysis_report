@@ -37,7 +37,7 @@ Turn any PDF or image document into structured data for your AI. A powerful, lig
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[hindsightai-hindsight]] [[prometheus-prometheus]] [[forcedotcom-sf-skills]] [[copilotkit-openbot]]
+[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[prometheus-prometheus]] [[unslothai-unsloth]] [[twobirdsfly-hentai-park]]
 
 **所属领域**: [[ai-agent]] [[data]] [[image-gen]]
 

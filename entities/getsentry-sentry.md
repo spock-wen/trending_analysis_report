@@ -36,7 +36,7 @@ Developer-first error tracking and performance monitoring
 
 ## 相关项目
 
-[[ruvnet-ruflo]] [[hindsightai-hindsight]] [[xtool-org-xtool]] [[forcedotcom-sf-skills]] [[prometheus-prometheus]]
+[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[prometheus-prometheus]] [[xtool-org-xtool]] [[mervinpraison-praisonai]]
 
 **所属领域**: [[devops]]
 

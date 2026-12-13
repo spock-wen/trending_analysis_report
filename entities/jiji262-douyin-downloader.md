@@ -34,7 +34,7 @@ A practical Douyin downloader for both single-item and profile batch downloads, 
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[hindsightai-hindsight]] [[prometheus-prometheus]] [[forcedotcom-sf-skills]] [[xiaomingx-ai-money-maker-handbook]]
+[[nousresearch-hermes-agent]] [[jackwener-opencli]] [[prometheus-prometheus]] [[universidade-livre-ciencia-da-computacao]] [[keygraphhq-shannon]]
 
 **所属领域**: [[web]] [[data]]
 

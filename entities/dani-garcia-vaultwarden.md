@@ -36,5 +36,5 @@ Unofficial Bitwarden compatible server written in Rust, formerly known as bitwar
 
 ## 相关项目
 
-[[astral-sh-uv]] [[flectar-mail]] [[zed-industries-gpui]] [[magnitudedev-magnitude]]
+[[flectar-mail]] [[zed-industries-gpui]] [[alexsjones-llmfit]] [[magnitudedev-magnitude]]
 

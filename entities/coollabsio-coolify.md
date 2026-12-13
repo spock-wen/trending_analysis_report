@@ -34,7 +34,7 @@ An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that 
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[symfony-symfony]] [[prometheus-prometheus]] [[xtool-org-xtool]] [[purpledoubled-locally-uncensored]]
+[[koala73-worldmonitor]] [[prometheus-prometheus]] [[unslothai-unsloth]] [[twobirdsfly-hentai-park]] [[grokability-snipe-it]]
 
 **所属领域**: [[cli]] [[data]] [[devops]] [[image-gen]]
 

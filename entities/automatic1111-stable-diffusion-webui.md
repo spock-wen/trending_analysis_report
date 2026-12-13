@@ -34,7 +34,7 @@ Stable Diffusion web UI
 
 ## 相关项目
 
-[[hindsightai-hindsight]] [[forcedotcom-sf-skills]] [[xiaomingx-ai-money-maker-handbook]] [[chromedevtools-chrome-devtools-mcp]] [[copilotkit-openbot]]
+[[nousresearch-hermes-agent]] [[jackwener-opencli]] [[unslothai-unsloth]] [[twobirdsfly-hentai-park]] [[purpledoubled-locally-uncensored]]
 
 **所属领域**: [[web]] [[image-gen]]
 

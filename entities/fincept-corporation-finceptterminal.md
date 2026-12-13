@@ -35,7 +35,7 @@ FinceptTerminal is a modern finance application offering advanced market analyti
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[hindsightai-hindsight]] [[prometheus-prometheus]] [[forcedotcom-sf-skills]] [[purpledoubled-locally-uncensored]]
+[[nousresearch-hermes-agent]] [[prometheus-prometheus]] [[twobirdsfly-hentai-park]] [[affaan-m-ecc]] [[purpledoubled-locally-uncensored]]
 
 **所属领域**: [[cli]] [[data]] [[science]]
 

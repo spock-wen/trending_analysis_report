@@ -34,7 +34,7 @@ A living pixel-art station where real AI agents do real work. Local-first deskto
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[nodejs-node]] [[cloudflare-security-audit-skill]]
+[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[nodejs-node]] [[keygraphhq-shannon]] [[alexsjones-llmfit]]
 
 **所属领域**: [[ai-agent]]
 

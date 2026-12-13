@@ -35,7 +35,7 @@ Local-first session intelligence and analytics for coding agents, supporting Cla
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[baarai-artex]] [[prometheus-prometheus]] [[arnasdon-wacrm]] [[weave-os-router]]
+[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[prometheus-prometheus]] [[rancher-rancher]] [[universidade-livre-ciencia-da-computacao]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

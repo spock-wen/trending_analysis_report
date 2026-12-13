@@ -35,7 +35,7 @@ Complete container management platform
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[baarai-artex]] [[weave-os-router]] [[nousresearch-hermes-agent]] [[koala73-worldmonitor]]
+[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[keygraphhq-shannon]] [[abhinavxd-libredesk]] [[alexsjones-llmfit]]
 
 **所属领域**: [[ai-agent]]
 

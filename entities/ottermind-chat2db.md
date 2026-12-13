@@ -35,7 +35,7 @@ language: "Java"
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[prometheus-prometheus]] [[purpledoubled-locally-uncensored]] [[arnasdon-wacrm]] [[floci-io-floci]]
+[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[prometheus-prometheus]] [[nationalsecurityagency-ghidra]] [[twobirdsfly-hentai-park]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]]
 

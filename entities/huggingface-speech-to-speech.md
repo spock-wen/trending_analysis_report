@@ -37,7 +37,7 @@ Build local voice agents with open-source models
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[hindsightai-hindsight]] [[debpalash-voicestudio]] [[forcedotcom-sf-skills]] [[microsoft-vibevoice]]
+[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[microsoft-vibevoice]] [[scenario-labs-skills]] [[keygraphhq-shannon]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

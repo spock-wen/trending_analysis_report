@@ -35,7 +35,7 @@ Beads - A memory upgrade for your coding agent
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[baarai-artex]] [[weave-os-router]] [[nousresearch-hermes-agent]] [[goharbor-harbor]]
+[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[rancher-rancher]] [[keygraphhq-shannon]] [[abhinavxd-libredesk]]
 
 **所属领域**: [[ai-agent]]
 

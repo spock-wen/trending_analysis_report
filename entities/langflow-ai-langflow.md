@@ -34,7 +34,7 @@ Langflow is a powerful tool for building and deploying AI-powered agents and wor
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[hindsightai-hindsight]] [[xtool-org-xtool]] [[forcedotcom-sf-skills]] [[ruvnet-ruflo]]
+[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[prometheus-prometheus]] [[keygraphhq-shannon]] [[alexsjones-llmfit]]
 
 **所属领域**: [[ai-agent]] [[devops]]
 

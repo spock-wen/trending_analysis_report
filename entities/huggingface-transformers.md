@@ -37,7 +37,7 @@ language: "Python"
 
 ## 相关项目
 
-[[rohitg00-ai-engineering-from-scratch]] [[mksglu-context-mode]] [[hindsightai-hindsight]] [[ruvnet-ruflo]] [[forcedotcom-sf-skills]]
+[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[hindsightai-hindsight]] [[rohitg00-ai-engineering-from-scratch]] [[microsoft-vibevoice]]
 
 **所属领域**: [[ai-agent]] [[education]] [[audio]]
 

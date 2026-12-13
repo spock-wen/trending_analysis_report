@@ -36,7 +36,7 @@ The Prometheus monitoring system and time series database.
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[baarai-artex]] [[xtool-org-xtool]] [[ruvnet-ruflo]] [[arnasdon-wacrm]]
+[[koala73-worldmonitor]] [[rancher-rancher]] [[universidade-livre-ciencia-da-computacao]] [[abhinavxd-libredesk]] [[arnasdon-wacrm]]
 
 **所属领域**: [[data]] [[devops]]
 

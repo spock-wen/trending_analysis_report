@@ -38,7 +38,7 @@ Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, 
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[hindsightai-hindsight]] [[forcedotcom-sf-skills]] [[copilotkit-openbot]] [[purpledoubled-locally-uncensored]]
+[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[twobirdsfly-hentai-park]] [[purpledoubled-locally-uncensored]] [[keygraphhq-shannon]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
 

@@ -36,7 +36,7 @@ A coding agent for open models like Kimi K3
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[zeux-meshoptimizer]] [[agricidaniel-claude-seo]] [[magnitudedev-magnitude]] [[astral-sh-uv]]
+[[elementalsouls-claude-bughunter]] [[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[zeux-meshoptimizer]] [[magnitudedev-magnitude]]
 
 **所属领域**: [[ai-agent]] [[erp]]
 

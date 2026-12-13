@@ -34,7 +34,7 @@ language: "HTML"
 
 ## 相关项目
 
-[[xiaomingx-ai-money-maker-handbook]] [[chromedevtools-chrome-devtools-mcp]] [[ripienaar-free-for-dev]] [[lukasz-madon-awesome-remote-job]] [[alchaincyf-huashu-design]]
+[[alchaincyf-huashu-design]] [[ripienaar-free-for-dev]] [[cathrynlavery-diagram-design]] [[keygraphhq-shannon]] [[chromedevtools-chrome-devtools-mcp]]
 
 **所属领域**: [[web]]
 

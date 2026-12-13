@@ -38,7 +38,7 @@ language: "Python"
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[hindsightai-hindsight]] [[prometheus-prometheus]] [[forcedotcom-sf-skills]] [[mvanhorn-last30days-skill]]
+[[nousresearch-hermes-agent]] [[prometheus-prometheus]] [[affaan-m-ecc]] [[universidade-livre-ciencia-da-computacao]] [[tauricresearch-tradingagents]]
 
 **所属领域**: [[data]] [[science]]
 

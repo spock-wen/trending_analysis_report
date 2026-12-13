@@ -35,7 +35,7 @@ A fancy self-hosted monitoring tool
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[ruvnet-ruflo]] [[xtool-org-xtool]] [[prometheus-prometheus]] [[koala73-worldmonitor]]
+[[koala73-worldmonitor]] [[prometheus-prometheus]] [[nodejs-node]] [[xtool-org-xtool]] [[dietrichgebert-ponytail]]
 
 **所属领域**: [[devops]]
 

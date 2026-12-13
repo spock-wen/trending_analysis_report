@@ -37,7 +37,7 @@ Ansible is a radically simple IT automation platform that makes your application
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[hindsightai-hindsight]] [[xtool-org-xtool]] [[forcedotcom-sf-skills]] [[xiaomingx-ai-money-maker-handbook]]
+[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[jackwener-opencli]] [[prometheus-prometheus]] [[keygraphhq-shannon]]
 
 **所属领域**: [[ai-agent]] [[web]] [[devops]]
 

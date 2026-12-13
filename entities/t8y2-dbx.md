@@ -35,7 +35,7 @@ language: "Rust"
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[prometheus-prometheus]] [[magnitudedev-magnitude]] [[purpledoubled-locally-uncensored]] [[astral-sh-uv]]
+[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[prometheus-prometheus]] [[magnitudedev-magnitude]] [[twobirdsfly-hentai-park]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]]
 

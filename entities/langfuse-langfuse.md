@@ -34,7 +34,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[ruvnet-ruflo]] [[prometheus-prometheus]] [[xtool-org-xtool]] [[copilotkit-openbot]]
+[[koala73-worldmonitor]] [[nousresearch-hermes-agent]] [[prometheus-prometheus]] [[twobirdsfly-hentai-park]] [[universidade-livre-ciencia-da-computacao]]
 
 **所属领域**: [[ai-agent]] [[data]] [[devops]]
 

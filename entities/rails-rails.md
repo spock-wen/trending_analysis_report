@@ -34,7 +34,7 @@ Ruby on Rails
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[we-promise-sure]] [[chatwoot-chatwoot]] [[nousresearch-hermes-agent]] [[koala73-worldmonitor]]
+[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[we-promise-sure]] [[keygraphhq-shannon]] [[alexsjones-llmfit]]
 
 **所属领域**: [[ai-agent]]
 

@@ -34,7 +34,7 @@ language: "Elixir"
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[plausible-analytics]] [[teslamate-org-teslamate]] [[nousresearch-hermes-agent]] [[koala73-worldmonitor]]
+[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[teslamate-org-teslamate]] [[keygraphhq-shannon]] [[alexsjones-llmfit]]
 
 **所属领域**: [[ai-agent]]
 

@@ -37,7 +37,7 @@ SOTA Open Source TTS
 
 ## 相关项目
 
-[[hindsightai-hindsight]] [[debpalash-voicestudio]] [[forcedotcom-sf-skills]] [[microsoft-vibevoice]] [[scenario-labs-skills]]
+[[nousresearch-hermes-agent]] [[microsoft-vibevoice]] [[scenario-labs-skills]] [[debpalash-voicestudio]] [[alishahryar1-free-claude-code]]
 
 **所属领域**: [[audio]]
 

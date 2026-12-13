@@ -36,7 +36,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[mjmirza-app-store-compliance]] [[mksglu-context-mode]] [[copilotkit-openbot]] [[minimax-ai-minimax-code]] [[nousresearch-hermes-agent]]
+[[koala73-worldmonitor]] [[nousresearch-hermes-agent]] [[bittersecurity-decepticon]] [[twobirdsfly-hentai-park]] [[keygraphhq-shannon]]
 
 **所属领域**: [[ai-agent]] [[security]]
 

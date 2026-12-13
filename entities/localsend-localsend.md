@@ -35,7 +35,7 @@ An open-source cross-platform alternative to AirDrop
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[flutter-flutter]] [[nousresearch-hermes-agent]] [[chen08209-flclash]] [[koala73-worldmonitor]]
+[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[flutter-flutter]] [[chen08209-flclash]] [[keygraphhq-shannon]]
 
 **所属领域**: [[ai-agent]]
 

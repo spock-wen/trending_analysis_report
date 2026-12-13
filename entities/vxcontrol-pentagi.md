@@ -38,7 +38,7 @@ Fully autonomous AI Agents system capable of performing complex penetration test
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[baarai-artex]] [[weave-os-router]] [[nousresearch-hermes-agent]] [[goharbor-harbor]]
+[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[rancher-rancher]] [[keygraphhq-shannon]] [[abhinavxd-libredesk]]
 
 **所属领域**: [[ai-agent]]
 

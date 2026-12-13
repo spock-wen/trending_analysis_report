@@ -1,20 +1,20 @@
 ---
 title: "shiyu-coder/Kronos"
 created: 2026-04-10
-updated: 2026-11-04
-last_active: 2026-11-04
+updated: 2026-12-14
+last_active: 2026-12-14
 type: tool
-tags: [python, rising]
-sources: [raw/trending/2026-11-04.json]
+tags: [python]
+sources: [raw/trending/2026-12-14.json]
 confidence: high
-trending_count_daily: 27
+trending_count_daily: 28
 trending_count_weekly: 0
 trending_count_monthly: 0
-consecutive_days: 3
+consecutive_days: 1
 first_trending: 2026-04-10
-last_trending: 2026-11-04
+last_trending: 2026-12-14
 peak_rank: 2
-total_stars: 46490
+total_stars: 49046
 language: "Python"
 ---
 
@@ -23,20 +23,20 @@ language: "Python"
 Kronos: A Foundation Model for the Language of Financial Markets
 
 - 语言: Python
-- 上榜次数: 27 次
-- 连续上榜: 3 天
+- 上榜次数: 28 次
+- 连续上榜: 1 天
 - 最高排名: #2
 - 链接: [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos)
 
 ## 上榜历史
 
+  - 2026-12-14: #9, +65⭐
   - 2026-11-04: #12, +503⭐
   - 2026-11-03: #8, +855⭐
   - 2026-11-02: #3, +611⭐
   - 2026-10-22: #9, +570⭐
-  - 2026-10-21: #12, +719⭐
 
 ## 相关项目
 
-[[hindsightai-hindsight]] [[nousresearch-hermes-agent]] [[forcedotcom-sf-skills]] [[langbot-app-langbot]]
+[[antoniaci-blackbird]] [[nousresearch-hermes-agent]] [[mervinpraison-praisonai]]
 

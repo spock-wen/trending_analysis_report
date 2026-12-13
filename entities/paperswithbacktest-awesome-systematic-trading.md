@@ -38,7 +38,7 @@ A curated list of awesome libraries, packages, strategies, books, blogs, tutoria
 
 ## 相关项目
 
-[[rohitg00-ai-engineering-from-scratch]] [[ruvnet-ruflo]] [[hindsightai-hindsight]] [[forcedotcom-sf-skills]] [[xiaomingx-ai-money-maker-handbook]]
+[[nousresearch-hermes-agent]] [[rohitg00-ai-engineering-from-scratch]] [[hindsightai-hindsight]] [[affaan-m-ecc]] [[tauricresearch-tradingagents]]
 
 **所属领域**: [[education]] [[science]]
 

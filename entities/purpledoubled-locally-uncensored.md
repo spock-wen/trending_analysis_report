@@ -35,7 +35,7 @@ The all-in-one local AI studio for your desktop: chat, image and video generatio
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[copilotkit-openbot]] [[minimax-ai-minimax-code]] [[unslothai-unsloth]] [[nousresearch-hermes-agent]]
+[[koala73-worldmonitor]] [[nousresearch-hermes-agent]] [[unslothai-unsloth]] [[twobirdsfly-hentai-park]] [[keygraphhq-shannon]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[image-gen]]
 

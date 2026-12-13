@@ -37,7 +37,7 @@ FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Juni
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[zeux-meshoptimizer]] [[agricidaniel-claude-seo]] [[elementalsouls-claude-bughunter]] [[obra-superpowers]]
+[[elementalsouls-claude-bughunter]] [[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[zeux-meshoptimizer]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]] [[erp]]
 

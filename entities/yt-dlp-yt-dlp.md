@@ -34,7 +34,7 @@ A feature-rich command-line audio/video downloader
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[hindsightai-hindsight]] [[debpalash-voicestudio]] [[forcedotcom-sf-skills]] [[purpledoubled-locally-uncensored]]
+[[nousresearch-hermes-agent]] [[twobirdsfly-hentai-park]] [[microsoft-vibevoice]] [[purpledoubled-locally-uncensored]] [[scenario-labs-skills]]
 
 **所属领域**: [[cli]] [[audio]]
 

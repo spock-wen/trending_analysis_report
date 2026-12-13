@@ -34,7 +34,7 @@ The library for web and native user interfaces.
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[xiaomingx-ai-money-maker-handbook]] [[chromedevtools-chrome-devtools-mcp]] [[lukasz-madon-awesome-remote-job]] [[jackwener-opencli]]
+[[nodejs-node]] [[keygraphhq-shannon]] [[chromedevtools-chrome-devtools-mcp]] [[dietrichgebert-ponytail]] [[jackwener-opencli]]
 
 **所属领域**: [[web]]
 

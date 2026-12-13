@@ -34,7 +34,7 @@ Very low latency speech to text, intent recognition, and text to speech, for bui
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[zeux-meshoptimizer]] [[debpalash-voicestudio]] [[niko1221-strata]] [[jesdga95-basalt]]
+[[nousresearch-hermes-agent]] [[niko1221-strata]] [[koala73-worldmonitor]] [[zeux-meshoptimizer]] [[bitcoin-bitcoin]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

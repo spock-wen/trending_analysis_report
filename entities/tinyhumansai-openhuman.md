@@ -38,7 +38,7 @@ Your Personal AI super intelligence. A brain that builds a local-first memory of
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[magnitudedev-magnitude]] [[astral-sh-uv]] [[zed-industries-gpui]] [[mvanhorn-last30days-skill]]
+[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[magnitudedev-magnitude]] [[affaan-m-ecc]] [[flectar-mail]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

@@ -34,7 +34,7 @@ A Hardware Hacking Tool with Web-Based CLI That Speaks Every Protocol
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[zeux-meshoptimizer]] [[xiaomingx-ai-money-maker-handbook]] [[niko1221-strata]] [[jesdga95-basalt]]
+[[niko1221-strata]] [[zeux-meshoptimizer]] [[bitcoin-bitcoin]] [[twobirdsfly-hentai-park]] [[purpledoubled-locally-uncensored]]
 
 **所属领域**: [[web]] [[cli]]
 

@@ -36,7 +36,7 @@ language: "JavaScript"
 
 ## 相关项目
 
-[[rohitg00-ai-engineering-from-scratch]] [[mksglu-context-mode]] [[hindsightai-hindsight]] [[prometheus-prometheus]] [[xiaomingx-ai-money-maker-handbook]]
+[[prometheus-prometheus]] [[hindsightai-hindsight]] [[rohitg00-ai-engineering-from-scratch]] [[nodejs-node]] [[universidade-livre-ciencia-da-computacao]]
 
 **所属领域**: [[data]] [[education]]
 

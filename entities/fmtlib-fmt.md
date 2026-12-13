@@ -37,5 +37,5 @@ A modern formatting library
 
 ## 相关项目
 
-[[niko1221-strata]] [[zeux-meshoptimizer]] [[jesdga95-basalt]] [[bitcoin-bitcoin]]
+[[niko1221-strata]] [[zeux-meshoptimizer]] [[bitcoin-bitcoin]] [[jesdga95-basalt]]
 

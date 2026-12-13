@@ -34,7 +34,7 @@ language: "C"
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[purpledoubled-locally-uncensored]] [[openssl-openssl]] [[lz4-lz4]] [[twobirdsfly-hentai-park]]
+[[openssl-openssl]] [[twobirdsfly-hentai-park]] [[lz4-lz4]] [[nginx-nginx]] [[purpledoubled-locally-uncensored]]
 
 **所属领域**: [[cli]]
 

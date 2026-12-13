@@ -36,7 +36,7 @@ Truly independent web browser
 
 ## 相关项目
 
-[[zeux-meshoptimizer]] [[xiaomingx-ai-money-maker-handbook]] [[niko1221-strata]] [[jesdga95-basalt]] [[bitcoin-bitcoin]]
+[[niko1221-strata]] [[zeux-meshoptimizer]] [[bitcoin-bitcoin]] [[keygraphhq-shannon]] [[chromedevtools-chrome-devtools-mcp]]
 
 **所属领域**: [[web]]
 

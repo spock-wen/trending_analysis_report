@@ -38,7 +38,7 @@ A complete AI agency at your fingertips - From frontend wizards to Reddit commun
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[xiaomingx-ai-money-maker-handbook]] [[mattpocock-skills]] [[chromedevtools-chrome-devtools-mcp]] [[nvm-sh-nvm]]
+[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[twobirdsfly-hentai-park]] [[obra-superpowers]] [[nvm-sh-nvm]]
 
 **所属领域**: [[ai-agent]] [[web]] [[cli]]
 

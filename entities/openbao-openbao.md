@@ -35,7 +35,7 @@ OpenBao is a software solution to manage, store, and distribute sensitive data i
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[baarai-artex]] [[prometheus-prometheus]] [[arnasdon-wacrm]] [[weave-os-router]]
+[[prometheus-prometheus]] [[rancher-rancher]] [[universidade-livre-ciencia-da-computacao]] [[abhinavxd-libredesk]] [[arnasdon-wacrm]]
 
 **所属领域**: [[data]]
 

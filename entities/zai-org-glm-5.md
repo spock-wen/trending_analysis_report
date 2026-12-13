@@ -35,7 +35,7 @@ GLM-5: From Vibe Coding to Agentic Engineering
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[dietrichgebert-ponytail]]
+[[keygraphhq-shannon]] [[nousresearch-hermes-agent]] [[alexsjones-llmfit]] [[koala73-worldmonitor]]
 
 **所属领域**: [[ai-agent]]
 

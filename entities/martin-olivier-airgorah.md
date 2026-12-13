@@ -34,7 +34,7 @@ A WiFi security auditing software
 
 ## 相关项目
 
-[[mjmirza-app-store-compliance]] [[mksglu-context-mode]] [[magnitudedev-magnitude]] [[astral-sh-uv]] [[zed-industries-gpui]]
+[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[bittersecurity-decepticon]] [[magnitudedev-magnitude]] [[twobirdsfly-hentai-park]]
 
 **所属领域**: [[ai-agent]] [[security]]
 

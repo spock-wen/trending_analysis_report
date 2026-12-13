@@ -35,7 +35,7 @@ Agent framework and applications built upon Qwen>=3.0, featuring Function Callin
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[hindsightai-hindsight]] [[zeux-meshoptimizer]] [[forcedotcom-sf-skills]] [[xiaomingx-ai-money-maker-handbook]]
+[[elementalsouls-claude-bughunter]] [[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[jackwener-opencli]] [[zeux-meshoptimizer]]
 
 **所属领域**: [[ai-agent]] [[web]] [[erp]]
 

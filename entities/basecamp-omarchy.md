@@ -38,7 +38,7 @@ Beautiful, Modern & Opinionated Linux
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[mattpocock-skills]] [[purpledoubled-locally-uncensored]] [[nvm-sh-nvm]] [[obra-superpowers]]
+[[twobirdsfly-hentai-park]] [[obra-superpowers]] [[nvm-sh-nvm]] [[purpledoubled-locally-uncensored]] [[alexsjones-llmfit]]
 
 **所属领域**: [[cli]]
 

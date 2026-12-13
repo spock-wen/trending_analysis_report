@@ -36,5 +36,5 @@ Modern Docker Management, Designed for Everyone
 
 ## 相关项目
 
-[[baarai-artex]] [[weave-os-router]] [[goharbor-harbor]] [[rancher-rancher]]
+[[abhinavxd-libredesk]] [[weave-os-router]] [[rancher-rancher]] [[baarai-artex]]
 

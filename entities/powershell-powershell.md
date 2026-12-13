@@ -34,7 +34,7 @@ PowerShell for every system!
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[purpledoubled-locally-uncensored]] [[sonarr-sonarr]] [[ntdevlabs-tiny11builder]] [[k1tbyte-wand-enhancer]]
+[[twobirdsfly-hentai-park]] [[jiafeimiao-k-cat-discimagestudio]] [[ntdevlabs-tiny11builder]] [[purpledoubled-locally-uncensored]] [[alexsjones-llmfit]]
 
 **所属领域**: [[cli]]
 

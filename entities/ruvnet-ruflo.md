@@ -38,7 +38,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[rohitg00-ai-engineering-from-scratch]] [[mksglu-context-mode]] [[hindsightai-hindsight]] [[xtool-org-xtool]] [[prometheus-prometheus]]
+[[koala73-worldmonitor]] [[nousresearch-hermes-agent]] [[prometheus-prometheus]] [[hindsightai-hindsight]] [[twobirdsfly-hentai-park]]
 
 **所属领域**: [[ai-agent]] [[devops]] [[education]]
 

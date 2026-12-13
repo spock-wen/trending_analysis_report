@@ -36,7 +36,7 @@ Pretty fancy and modern terminal file manager
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[baarai-artex]] [[purpledoubled-locally-uncensored]] [[weave-os-router]] [[goharbor-harbor]]
+[[twobirdsfly-hentai-park]] [[rancher-rancher]] [[purpledoubled-locally-uncensored]] [[abhinavxd-libredesk]] [[alexsjones-llmfit]]
 
 **所属领域**: [[cli]]
 

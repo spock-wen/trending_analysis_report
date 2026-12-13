@@ -35,7 +35,7 @@ The LLVM Project is a collection of modular and reusable compiler and toolchain 
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[dietrichgebert-ponytail]]
+[[keygraphhq-shannon]] [[nousresearch-hermes-agent]] [[alexsjones-llmfit]] [[koala73-worldmonitor]]
 
 **所属领域**: [[ai-agent]]
 

@@ -35,7 +35,7 @@ No description
 
 ## 相关项目
 
-[[agricidaniel-claude-seo]] [[zeux-meshoptimizer]] [[copilotkit-openbot]] [[minimax-ai-minimax-code]] [[elementalsouls-claude-bughunter]]
+[[elementalsouls-claude-bughunter]] [[koala73-worldmonitor]] [[zeux-meshoptimizer]] [[twobirdsfly-hentai-park]] [[obra-superpowers]]
 
 **所属领域**: [[erp]]
 

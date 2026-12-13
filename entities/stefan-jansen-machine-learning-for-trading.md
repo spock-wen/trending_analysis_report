@@ -35,7 +35,7 @@ Code for Machine Learning for Algorithmic Trading, 2nd edition.
 
 ## 相关项目
 
-[[rohitg00-ai-engineering-from-scratch]] [[ruvnet-ruflo]] [[hindsightai-hindsight]] [[higgsfield-ai-higgsfield]] [[xiaomingx-ai-money-maker-handbook]]
+[[rohitg00-ai-engineering-from-scratch]] [[hindsightai-hindsight]] [[lyogavin-airllm]] [[patchy631-ai-engineering-hub]] [[ruvnet-ruflo]]
 
 **所属领域**: [[education]]
 

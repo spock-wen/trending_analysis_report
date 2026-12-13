@@ -38,7 +38,7 @@ language: "Rust"
 
 ## 相关项目
 
-[[ruvnet-ruflo]] [[xtool-org-xtool]] [[magnitudedev-magnitude]] [[prometheus-prometheus]] [[astral-sh-uv]]
+[[koala73-worldmonitor]] [[prometheus-prometheus]] [[magnitudedev-magnitude]] [[flectar-mail]] [[zed-industries-gpui]]
 
 **所属领域**: [[devops]]
 

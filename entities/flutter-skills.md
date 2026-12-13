@@ -34,7 +34,7 @@ No description
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[localsend-localsend]] [[flutter-flutter]] [[nousresearch-hermes-agent]] [[chen08209-flclash]]
+[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[flutter-flutter]] [[chen08209-flclash]] [[keygraphhq-shannon]]
 
 **所属领域**: [[ai-agent]]
 

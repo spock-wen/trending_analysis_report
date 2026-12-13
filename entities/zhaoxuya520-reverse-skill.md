@@ -38,7 +38,7 @@ Reverse Engineering / Authorized Penetration Testing / Security Research Skill R
 
 ## 相关项目
 
-[[mjmirza-app-store-compliance]] [[mksglu-context-mode]] [[twobirdsfly-hentai-park]] [[purpledoubled-locally-uncensored]] [[mvanhorn-last30days-skill]]
+[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[mvanhorn-last30days-skill]] [[bittersecurity-decepticon]] [[twobirdsfly-hentai-park]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[security]] [[science]]
 

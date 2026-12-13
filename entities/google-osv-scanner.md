@@ -34,7 +34,7 @@ Vulnerability scanner written in Go which uses the data provided by https://osv.
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[baarai-artex]] [[prometheus-prometheus]] [[xiaomingx-ai-money-maker-handbook]] [[chromedevtools-chrome-devtools-mcp]]
+[[prometheus-prometheus]] [[rancher-rancher]] [[universidade-livre-ciencia-da-computacao]] [[keygraphhq-shannon]] [[abhinavxd-libredesk]]
 
 **所属领域**: [[web]] [[data]]
 

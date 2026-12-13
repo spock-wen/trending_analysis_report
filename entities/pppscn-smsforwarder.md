@@ -34,7 +34,7 @@ language: "Kotlin"
 
 ## 相关项目
 
-[[xiaomingx-ai-money-maker-handbook]] [[ravindu644-droidspaces-oss]] [[chromedevtools-chrome-devtools-mcp]] [[mahlernim-google-timeline-visualizer]] [[lukasz-madon-awesome-remote-job]]
+[[jackwener-opencli]] [[mahlernim-google-timeline-visualizer]] [[keygraphhq-shannon]] [[chromedevtools-chrome-devtools-mcp]] [[bannedbook-fanqiang]]
 
 **所属领域**: [[web]]
 

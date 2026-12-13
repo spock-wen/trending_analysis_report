@@ -38,7 +38,7 @@ The #1 agentic social search engine. AI agent skill that researches any topic ac
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[hindsightai-hindsight]] [[forcedotcom-sf-skills]] [[affaan-m-ecc]] [[tauricresearch-tradingagents]]
+[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[affaan-m-ecc]] [[keygraphhq-shannon]] [[alexsjones-llmfit]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

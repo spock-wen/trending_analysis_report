@@ -38,7 +38,7 @@ Academic Research Skills for Claude Code: research → write → review → revi
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[hindsightai-hindsight]] [[forcedotcom-sf-skills]] [[mvanhorn-last30days-skill]] [[affaan-m-ecc]]
+[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[affaan-m-ecc]] [[keygraphhq-shannon]] [[alexsjones-llmfit]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

@@ -38,7 +38,7 @@ Turn your coding agents into research agents
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[magnitudedev-magnitude]] [[astral-sh-uv]] [[zed-industries-gpui]] [[mvanhorn-last30days-skill]]
+[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[magnitudedev-magnitude]] [[affaan-m-ecc]] [[flectar-mail]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

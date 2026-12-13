@@ -35,7 +35,7 @@ Run x86-64 Windows PC games on jailed iOS via FEX-Emu + Wine + DXMT
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[nousresearch-hermes-agent]] [[openssl-openssl]] [[koala73-worldmonitor]] [[lz4-lz4]]
+[[openssl-openssl]] [[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[mpv-player-mpv]] [[lz4-lz4]]
 
 **所属领域**: [[ai-agent]]
 

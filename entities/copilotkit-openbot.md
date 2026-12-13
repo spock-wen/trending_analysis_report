@@ -16,7 +16,6 @@ last_trending: 2026-12-13
 peak_rank: 4
 total_stars: 15512
 language: "TypeScript"
-contested: true
 ---
 
 # CopilotKit/OpenBot
@@ -39,17 +38,7 @@ The open, self-hostable alternative to closed AI bots. Production-ready, fully c
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[purpledoubled-locally-uncensored]] [[minimax-ai-minimax-code]] [[unslothai-unsloth]] [[nousresearch-hermes-agent]]
+[[koala73-worldmonitor]] [[nousresearch-hermes-agent]] [[unslothai-unsloth]] [[twobirdsfly-hentai-park]] [[purpledoubled-locally-uncensored]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
-
-
-## ⚠️ 描述变更（2026-12-13）
-
-该项目描述近期发生过重大变化，可能存在定位调整：
-
-- **旧描述**: Open-source AI coworkers that each get a computer of their own: a browser, files and tools, with every action decided before it happens and recorded after. Bring any AG-UI agent.
-- **新描述**: The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.
-
-> 此标记由 P1 Contradiction Detection 自动生成，需人工审核。
 

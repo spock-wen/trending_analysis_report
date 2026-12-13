@@ -38,7 +38,7 @@ Scale computer-use 2.0 with open-source drivers, cross-OS fleets, and benchmarks
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[prometheus-prometheus]] [[magnitudedev-magnitude]] [[copilotkit-openbot]] [[purpledoubled-locally-uncensored]]
+[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[prometheus-prometheus]] [[unslothai-unsloth]] [[magnitudedev-magnitude]]
 
 **所属领域**: [[ai-agent]] [[data]] [[image-gen]]
 

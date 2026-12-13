@@ -34,7 +34,7 @@ End-to-end, code-first tutorials for building production-grade GenAI agents. Fro
 
 ## 相关项目
 
-[[rohitg00-ai-engineering-from-scratch]] [[mksglu-context-mode]] [[ruvnet-ruflo]] [[higgsfield-ai-higgsfield]] [[xtool-org-xtool]]
+[[elementalsouls-claude-bughunter]] [[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[prometheus-prometheus]] [[hindsightai-hindsight]]
 
 **所属领域**: [[ai-agent]] [[devops]] [[education]] [[erp]]
 

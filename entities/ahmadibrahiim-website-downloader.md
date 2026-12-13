@@ -34,7 +34,7 @@ language: "HTML"
 
 ## 相关项目
 
-[[xiaomingx-ai-money-maker-handbook]] [[chromedevtools-chrome-devtools-mcp]] [[ripienaar-free-for-dev]] [[copilotkit-openbot]] [[lukasz-madon-awesome-remote-job]]
+[[unslothai-unsloth]] [[twobirdsfly-hentai-park]] [[copilotkit-openbot]] [[alchaincyf-huashu-design]] [[ripienaar-free-for-dev]]
 
 **所属领域**: [[web]] [[image-gen]]
 

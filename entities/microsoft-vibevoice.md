@@ -38,7 +38,7 @@ Open-Source Frontier Voice AI
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[hindsightai-hindsight]] [[debpalash-voicestudio]] [[forcedotcom-sf-skills]] [[scenario-labs-skills]]
+[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[scenario-labs-skills]] [[keygraphhq-shannon]] [[debpalash-voicestudio]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

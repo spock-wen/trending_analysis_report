@@ -34,5 +34,5 @@ Model Context Protocol Servers
 
 ## 相关项目
 
-[[minimax-ai-minimax-code]] [[twobirdsfly-hentai-park]] [[copilotkit-openbot]] [[koala73-worldmonitor]]
+[[keygraphhq-shannon]] [[koala73-worldmonitor]] [[copilotkit-openbot]] [[twobirdsfly-hentai-park]]
 

@@ -38,7 +38,7 @@ TradingAgents: Towards Agentic Finance Research
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[copilotkit-openbot]] [[minimax-ai-minimax-code]] [[mvanhorn-last30days-skill]] [[affaan-m-ecc]]
+[[koala73-worldmonitor]] [[nousresearch-hermes-agent]] [[twobirdsfly-hentai-park]] [[affaan-m-ecc]] [[keygraphhq-shannon]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

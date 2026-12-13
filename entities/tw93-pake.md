@@ -35,7 +35,7 @@ language: "Rust"
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[magnitudedev-magnitude]] [[xiaomingx-ai-money-maker-handbook]] [[chromedevtools-chrome-devtools-mcp]] [[purpledoubled-locally-uncensored]]
+[[magnitudedev-magnitude]] [[twobirdsfly-hentai-park]] [[purpledoubled-locally-uncensored]] [[flectar-mail]] [[zed-industries-gpui]]
 
 **所属领域**: [[web]] [[cli]]
 

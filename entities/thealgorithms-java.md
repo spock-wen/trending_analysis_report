@@ -34,5 +34,5 @@ All Algorithms implemented in Java
 
 ## 相关项目
 
-[[elastic-elasticsearch]] [[nationalsecurityagency-ghidra]] [[floci-io-floci]]
+[[elastic-elasticsearch]] [[floci-io-floci]] [[nationalsecurityagency-ghidra]]
 

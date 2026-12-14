@@ -1,7 +1,7 @@
 # GitHub Trending Wiki Index
 
 > 内容目录。所有 wiki 页面按类型分组，每条一行：wikilink + 摘要。
-> 最后更新：2026-12-14 | 总页面：960
+> 最后更新：2026-12-15 | 总页面：962
 
 ## Entities
 
@@ -45,7 +45,7 @@
 - [[akitaonrails-ai-memory|ai-memory]] — Solution for long term memory for agent coding CLIs and to f...
 - [[alchaincyf-huashu-design|huashu-design]] — Huashu Design 3.0 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / 可编辑...
 - [[alchaincyf-zhangxuefeng-skill|zhangxuefeng-skill]] — 张雪峰.skill — 张雪峰的认知操作系统。高考志愿/考研/职业规划的实战思维框架。由女娲.skill生成。
-- [[alexsjones-llmfit|llmfit]] — Hundreds of models & providers. One command to find what run...
+- [[alexsjones-llmfit|llmfit]] — Hundreds of models & providers. One command to find what run... 🆕
 - [[alexzhang13-rlm|rlm]] — General plug-and-play inference library for Recursive Langua...
 - [[alibaba-open-code-review|open-code-review]] — Secure, fast, efficient, battle-tested at Alibaba's scale. H... 🔥
 - [[alibaba-opensandbox|OpenSandbox]] — OpenSandbox is a general-purpose sandbox platform for AI app... 🆕
@@ -87,7 +87,7 @@
 - [[anthropics-skills|skills]] — Public repository for Agent Skills 🔥
 - [[antirez-ds4|ds4]] — DeepSeek 4 Flash and PRO local inference engine for Metal, C...
 - [[antoinezambelli-forge|forge]] — A Python framework for self-hosted LLM tool-calling and mult...
-- [[antoniaci-blackbird|blackbird]] — An OSINT tool to search for accounts by username and email i... 🆕
+- [[antoniaci-blackbird|blackbird]] — An OSINT tool to search for accounts by username and email i...
 - [[apache-cassandra|cassandra]] — Open source transactional distributed database. Linear scala...
 - [[apache-maka|maka]] — Apache Maka (Incubating) is a local-first AI agent workspace... 🆕
 - [[apache-maven|maven]] — Apache Maven core
@@ -375,7 +375,7 @@
 - [[henryndubuaku-maths-cs-ai-compendium|maths-cs-ai-compendium]] — Become a cracked AI/ML Research Engineer
 - [[hesreallyhim-awesome-claude-code|awesome-claude-code]] — A hand-picked collection of the finest of resources for the ...
 - [[hexo-ai-sia|sia]] — SIA is a Self Improving AI framework to autonomously improve...
-- [[heygen-com-hyperframes|hyperframes]] — Write HTML. Render video. Built for agents. 🔥
+- [[heygen-com-hyperframes|hyperframes]] — Open-source AI video editor: edit your own footage, or creat...
 - [[higgsfield-ai-higgsfield|higgsfield]] — Fault-tolerant, highly scalable GPU orchestration, and a mac... 🆕
 - [[hindsightai-hindsight|hindsight]] — Hindsight: Agent Memory That Learns 🔥
 - [[hkuds-ai-trader|AI-Trader]] — "AI-Trader: 100% Fully-Automated Agent-Native Trading"
@@ -391,6 +391,7 @@
 - [[home-assistant-core|core]] — 🏡 Open source home automation that puts local control and pr... 🆕
 - [[homeassistant-ai-ha-mcp|ha-mcp]] — Configure and automate Home Assistant with Claude, ChatGPT, ... 🔥
 - [[homebrew-brewui|BrewUI]] — 📺 Homebrew's official macOS GUI
+- [[horizon-rust-horizon|horizon]] — Minecraft 26.3 rewritten in Rust. 🆕
 - [[hsliuping-tradingagents-cn|TradingAgents-CN]] — 基于多智能体LLM的中文金融交易框架 - TradingAgents中文增强版 🔥
 - [[huangruiteng-loopx|loopx]] — Lightweight loop engineering state kernel for long-running A... 🆕
 - [[huggingface-ml-intern|ml-intern]] — 🤗 ml-intern: an open-source ML engineer that reads papers, t... 🔥
@@ -460,7 +461,7 @@
 - [[kenn-io-agentsview|agentsview]] — Local-first session intelligence and analytics for coding ag...
 - [[kepano-obsidian-skills|obsidian-skills]] — Agent skills for Obsidian. Teach your agent to use Obsidian ...
 - [[keycloak-keycloak|keycloak]] — Open Source Identity and Access Management For Modern Applic...
-- [[keygraphhq-shannon|shannon]] — Shannon is an AI pentester for web applications and APIs. It...
+- [[keygraphhq-shannon|shannon]] — Shannon is an AI pentester for web applications and APIs. It... 🆕
 - [[kilo-org-kilocode|kilocode]] — Kilo is the all-in-one agentic engineering platform. Build, ...
 - [[kkkkhazix-khazix-skills|khazix-skills]] — 数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-a...
 - [[knadh-listmonk|listmonk]] — High performance, self-hosted, newsletter and mailing list m...
@@ -610,7 +611,7 @@
 - [[nirdiamant-agents-towards-production|agents-towards-production]] — End-to-end, code-first tutorials for building production-gra...
 - [[nodejs-node|node]] — Node.js JavaScript runtime ✨🐢🚀✨
 - [[nomadamas-k-skill|k-skill]] — 한국인을 위한 스킬 모음집 - 에이전트를 한국인으로 🆕
-- [[nousresearch-hermes-agent|hermes-agent]] — The agent that grows with you 🆕
+- [[nousresearch-hermes-agent|hermes-agent]] — The agent that grows with you 🔥
 - [[ntdevlabs-tiny11builder|tiny11builder]] — WinUI app for building smaller, customized Windows 11 images...
 - [[nushell-nushell|nushell]] — A new type of shell
 - [[nutlope-hallmark|hallmark]] — Anti-AI-slop design skill for Claude Code, Cursor, and Codex... 🔥
@@ -642,8 +643,9 @@
 - [[openai-codex-security|codex-security]] — OpenAI's Codex Security CLI and TypeScript SDK for finding, ... 🔥
 - [[openai-codex|codex]] — Lightweight coding agent that runs in your terminal 🆕
 - [[openai-openai-agents-python|openai-agents-python]] — A lightweight, powerful framework for multi-agent workflows 🆕
+- [[openai-openai-cookbook|openai-cookbook]] — Examples and guides for using the OpenAI API 🆕
 - [[openai-plugins|plugins]] — OpenAI Plugins 🆕
-- [[openai-skills|skills]] — Skills Catalog for Codex 🔥
+- [[openai-skills|skills]] — Skills Catalog for Codex
 - [[openbao-openbao|openbao]] — OpenBao is a software solution to manage, store, and distrib... 🆕
 - [[openbmb-chatdev|ChatDev]] — ChatDev 2.0: Dev All through LLM-powered Multi-Agent Collabo...
 - [[openbmb-voxcpm|VoxCPM]] — VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generati...
@@ -866,7 +868,7 @@
 - [[tursodatabase-turso|turso]] — Turso is an in-process SQL database, compatible with SQLite. 🔥
 - [[tw93-pake|Pake]] — 🤱🏻 Turn any webpage into a desktop app with one command. 🆕
 - [[twentyhq-twenty|twenty]] — The open alternative to Salesforce, designed for AI.
-- [[twobirdsfly-hentai-park|Hentai-Park]] — 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护... 🆕
+- [[twobirdsfly-hentai-park|Hentai-Park]] — 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护... 🔥
 - [[twostraws-swiftui-agent-skill|SwiftUI-Agent-Skill]] — SwiftUI agent skill for Claude Code, Codex, and other AI too...
 - [[uber-adr|ADR]] — ADR secures enterprise AI agents through observability, secu... 🆕
 - [[unclebob-swarm-forge|swarm-forge]] — A simple tool for coordinating several AI agents.

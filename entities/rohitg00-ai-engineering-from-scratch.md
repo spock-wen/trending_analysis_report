@@ -38,7 +38,7 @@ Learn AI Engineering! Learn it. Build it. Ship it for others.
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[hindsightai-hindsight]] [[keygraphhq-shannon]] [[alexsjones-llmfit]]
+[[shiyu-coder-kronos]] [[heygen-com-hyperframes]] [[hindsightai-hindsight]] [[nousresearch-hermes-agent]] [[xiaomingx-ai-money-maker-handbook]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

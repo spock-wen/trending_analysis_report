@@ -34,5 +34,5 @@ Free and Open Source Machine Translation API. Self-hosted, offline capable and e
 
 ## 相关项目
 
-[[antoniaci-blackbird]] [[nousresearch-hermes-agent]] [[shiyu-coder-kronos]] [[mervinpraison-praisonai]]
+[[shiyu-coder-kronos]] [[openai-skills]] [[nousresearch-hermes-agent]] [[alishahryar1-free-claude-code]]
 

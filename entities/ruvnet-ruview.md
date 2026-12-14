@@ -38,7 +38,7 @@ language: "Rust"
 
 ## 相关项目
 
-[[koala73-worldmonitor]] [[prometheus-prometheus]] [[magnitudedev-magnitude]] [[flectar-mail]] [[zed-industries-gpui]]
+[[koala73-worldmonitor]] [[zed-industries-gpui]] [[alexsjones-llmfit]] [[xtool-org-xtool]] [[horizon-rust-horizon]]
 
 **所属领域**: [[devops]]
 

@@ -38,7 +38,7 @@ CLI tool for configuring and monitoring Claude Code
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[prometheus-prometheus]] [[twobirdsfly-hentai-park]] [[purpledoubled-locally-uncensored]]
+[[shiyu-coder-kronos]] [[heygen-com-hyperframes]] [[koala73-worldmonitor]] [[nousresearch-hermes-agent]] [[alexsjones-llmfit]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[devops]]
 

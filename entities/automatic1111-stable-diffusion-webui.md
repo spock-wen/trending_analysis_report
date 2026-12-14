@@ -34,7 +34,7 @@ Stable Diffusion web UI
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[jackwener-opencli]] [[unslothai-unsloth]] [[twobirdsfly-hentai-park]] [[purpledoubled-locally-uncensored]]
+[[shiyu-coder-kronos]] [[heygen-com-hyperframes]] [[copilotkit-openbot]] [[nousresearch-hermes-agent]] [[xiaomingx-ai-money-maker-handbook]]
 
 **所属领域**: [[web]] [[image-gen]]
 

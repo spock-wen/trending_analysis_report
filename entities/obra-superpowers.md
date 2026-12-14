@@ -38,7 +38,7 @@ An agentic skills framework & software development methodology that works.
 
 ## 相关项目
 
-[[elementalsouls-claude-bughunter]] [[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[zeux-meshoptimizer]] [[twobirdsfly-hentai-park]]
+[[heygen-com-hyperframes]] [[zeux-meshoptimizer]] [[elementalsouls-claude-bughunter]] [[agricidaniel-claude-seo]] [[nousresearch-hermes-agent]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[erp]]
 

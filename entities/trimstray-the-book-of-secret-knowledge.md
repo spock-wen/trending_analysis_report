@@ -35,7 +35,7 @@ A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners,
 
 ## 相关项目
 
-[[twobirdsfly-hentai-park]] [[purpledoubled-locally-uncensored]] [[keygraphhq-shannon]] [[alexsjones-llmfit]] [[chromedevtools-chrome-devtools-mcp]]
+[[heygen-com-hyperframes]] [[alexsjones-llmfit]] [[keygraphhq-shannon]] [[mksglu-context-mode]] [[qbittorrent-qbittorrent]]
 
 **所属领域**: [[web]] [[cli]]
 

@@ -35,5 +35,5 @@ Code at the speed of thought – Zed is a high-performance, multiplayer code edi
 
 ## 相关项目
 
-[[flectar-mail]] [[zed-industries-gpui]] [[alexsjones-llmfit]] [[magnitudedev-magnitude]]
+[[magnitudedev-magnitude]] [[zed-industries-gpui]] [[alexsjones-llmfit]] [[horizon-rust-horizon]]
 

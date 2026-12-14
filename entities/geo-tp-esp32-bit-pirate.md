@@ -34,7 +34,7 @@ A Hardware Hacking Tool with Web-Based CLI That Speaks Every Protocol
 
 ## 相关项目
 
-[[niko1221-strata]] [[zeux-meshoptimizer]] [[bitcoin-bitcoin]] [[twobirdsfly-hentai-park]] [[purpledoubled-locally-uncensored]]
+[[zeux-meshoptimizer]] [[heygen-com-hyperframes]] [[bitcoin-bitcoin]] [[alexsjones-llmfit]] [[jesdga95-basalt]]
 
 **所属领域**: [[web]] [[cli]]
 

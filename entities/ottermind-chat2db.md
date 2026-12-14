@@ -35,7 +35,7 @@ language: "Java"
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[prometheus-prometheus]] [[nationalsecurityagency-ghidra]] [[twobirdsfly-hentai-park]]
+[[heygen-com-hyperframes]] [[arnasdon-wacrm]] [[nousresearch-hermes-agent]] [[alexsjones-llmfit]] [[elastic-elasticsearch]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]]
 

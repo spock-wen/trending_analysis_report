@@ -35,7 +35,7 @@ Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[twobirdsfly-hentai-park]] [[nodejs-node]] [[purpledoubled-locally-uncensored]]
+[[heygen-com-hyperframes]] [[nodejs-node]] [[nousresearch-hermes-agent]] [[alexsjones-llmfit]] [[xiaomingx-ai-money-maker-handbook]]
 
 **所属领域**: [[ai-agent]] [[web]] [[cli]]
 

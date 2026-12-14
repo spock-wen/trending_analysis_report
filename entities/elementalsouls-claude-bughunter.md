@@ -38,7 +38,7 @@ A Claude Code skill bundle for bug hunting and external red-team work - 85 skill
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[prometheus-prometheus]] [[zeux-meshoptimizer]] [[twobirdsfly-hentai-park]]
+[[shiyu-coder-kronos]] [[heygen-com-hyperframes]] [[koala73-worldmonitor]] [[zeux-meshoptimizer]] [[agricidaniel-claude-seo]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[devops]] [[erp]]
 

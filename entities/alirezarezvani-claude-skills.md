@@ -37,7 +37,7 @@ language: "Python"
 
 ## 相关项目
 
-[[elementalsouls-claude-bughunter]] [[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[zeux-meshoptimizer]] [[twobirdsfly-hentai-park]]
+[[shiyu-coder-kronos]] [[heygen-com-hyperframes]] [[zeux-meshoptimizer]] [[elementalsouls-claude-bughunter]] [[agricidaniel-claude-seo]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[erp]] [[science]]
 

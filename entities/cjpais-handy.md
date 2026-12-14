@@ -34,7 +34,7 @@ A free, open source, and extensible speech-to-text application that works comple
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[magnitudedev-magnitude]] [[microsoft-vibevoice]] [[scenario-labs-skills]]
+[[heygen-com-hyperframes]] [[debpalash-voicestudio]] [[zed-industries-gpui]] [[alexsjones-llmfit]] [[nousresearch-hermes-agent]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

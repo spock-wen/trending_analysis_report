@@ -37,7 +37,7 @@ Agent for collecting, processing, aggregating, and writing metrics, logs, and ot
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[prometheus-prometheus]] [[rancher-rancher]] [[universidade-livre-ciencia-da-computacao]]
+[[heygen-com-hyperframes]] [[arnasdon-wacrm]] [[nousresearch-hermes-agent]] [[keygraphhq-shannon]] [[weave-os-router]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

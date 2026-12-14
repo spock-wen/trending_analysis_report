@@ -38,7 +38,7 @@ A complete AI agency at your fingertips - From frontend wizards to Reddit commun
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[twobirdsfly-hentai-park]] [[obra-superpowers]] [[nvm-sh-nvm]]
+[[heygen-com-hyperframes]] [[nousresearch-hermes-agent]] [[alexsjones-llmfit]] [[xiaomingx-ai-money-maker-handbook]] [[keygraphhq-shannon]]
 
 **所属领域**: [[ai-agent]] [[web]] [[cli]]
 

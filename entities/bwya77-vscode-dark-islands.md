@@ -34,7 +34,7 @@ VSCode theme based off the easemate IDE and Jetbrains islands theme
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[twobirdsfly-hentai-park]] [[purpledoubled-locally-uncensored]] [[keygraphhq-shannon]]
+[[heygen-com-hyperframes]] [[nousresearch-hermes-agent]] [[alexsjones-llmfit]] [[actions-runner-images]] [[zhaoxuya520-reverse-skill]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

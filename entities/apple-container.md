@@ -38,7 +38,7 @@ A tool for creating and running Linux containers using lightweight virtual machi
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[manaflow-ai-cmux]] [[koala73-worldmonitor]] [[vorssaint-vorssaint-utils]] [[keygraphhq-shannon]]
+[[heygen-com-hyperframes]] [[nousresearch-hermes-agent]] [[xtool-org-xtool]] [[keygraphhq-shannon]] [[vorssaint-vorssaint-utils]]
 
 **所属领域**: [[ai-agent]]
 

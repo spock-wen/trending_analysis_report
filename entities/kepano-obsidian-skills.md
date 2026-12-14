@@ -35,7 +35,7 @@ Agent skills for Obsidian. Teach your agent to use Obsidian CLI and open formats
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[hindsightai-hindsight]] [[rohitg00-ai-engineering-from-scratch]] [[twobirdsfly-hentai-park]]
+[[heygen-com-hyperframes]] [[hindsightai-hindsight]] [[alexsjones-llmfit]] [[nousresearch-hermes-agent]] [[keygraphhq-shannon]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[education]]
 

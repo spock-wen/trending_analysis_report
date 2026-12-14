@@ -34,7 +34,7 @@ language: "C"
 
 ## 相关项目
 
-[[openssl-openssl]] [[twobirdsfly-hentai-park]] [[lz4-lz4]] [[nginx-nginx]] [[purpledoubled-locally-uncensored]]
+[[alexsjones-llmfit]] [[openssl-openssl]] [[nginx-nginx]] [[mksglu-context-mode]] [[qbittorrent-qbittorrent]]
 
 **所属领域**: [[cli]]
 

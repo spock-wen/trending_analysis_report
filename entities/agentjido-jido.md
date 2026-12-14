@@ -34,7 +34,7 @@ language: "Elixir"
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[teslamate-org-teslamate]] [[keygraphhq-shannon]] [[alexsjones-llmfit]]
+[[heygen-com-hyperframes]] [[nousresearch-hermes-agent]] [[keygraphhq-shannon]] [[plausible-analytics]] [[teslamate-org-teslamate]]
 
 **所属领域**: [[ai-agent]]
 

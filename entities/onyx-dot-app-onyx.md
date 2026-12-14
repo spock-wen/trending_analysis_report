@@ -38,7 +38,7 @@ Open Source AI Platform - AI Chat with advanced features that works with every L
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[keygraphhq-shannon]] [[alexsjones-llmfit]] [[mervinpraison-praisonai]]
+[[shiyu-coder-kronos]] [[heygen-com-hyperframes]] [[nousresearch-hermes-agent]] [[keygraphhq-shannon]] [[openai-skills]]
 
 **所属领域**: [[ai-agent]]
 

@@ -35,7 +35,7 @@ language: "JavaScript"
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[nodejs-node]] [[keygraphhq-shannon]] [[alexsjones-llmfit]]
+[[heygen-com-hyperframes]] [[nodejs-node]] [[nousresearch-hermes-agent]] [[cloudflare-security-audit-skill]] [[keygraphhq-shannon]]
 
 **所属领域**: [[ai-agent]]
 

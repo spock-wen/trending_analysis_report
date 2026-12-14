@@ -35,7 +35,7 @@ JavaScript API for Chrome and Firefox
 
 ## 相关项目
 
-[[koala73-worldmonitor]] [[twobirdsfly-hentai-park]] [[keygraphhq-shannon]] [[chromedevtools-chrome-devtools-mcp]] [[jackwener-opencli]]
+[[heygen-com-hyperframes]] [[koala73-worldmonitor]] [[keygraphhq-shannon]] [[twobirdsfly-hentai-park]] [[xiaomingx-ai-money-maker-handbook]]
 
 **所属领域**: [[web]]
 

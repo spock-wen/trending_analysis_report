@@ -38,5 +38,5 @@ Kronos: A Foundation Model for the Language of Financial Markets
 
 ## 相关项目
 
-[[antoniaci-blackbird]] [[nousresearch-hermes-agent]] [[mervinpraison-praisonai]]
+[[openai-skills]] [[nousresearch-hermes-agent]] [[alishahryar1-free-claude-code]]
 

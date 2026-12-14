@@ -35,7 +35,7 @@ Unofficial Python API and agentic skill for Google NotebookLM. Full programmatic
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[jackwener-opencli]] [[twobirdsfly-hentai-park]] [[purpledoubled-locally-uncensored]]
+[[shiyu-coder-kronos]] [[heygen-com-hyperframes]] [[nousresearch-hermes-agent]] [[alexsjones-llmfit]] [[xiaomingx-ai-money-maker-handbook]]
 
 **所属领域**: [[ai-agent]] [[web]] [[cli]]
 

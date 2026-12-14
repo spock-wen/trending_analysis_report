@@ -34,7 +34,7 @@ No description
 
 ## 相关项目
 
-[[elementalsouls-claude-bughunter]] [[koala73-worldmonitor]] [[zeux-meshoptimizer]] [[twobirdsfly-hentai-park]] [[obra-superpowers]]
+[[heygen-com-hyperframes]] [[zeux-meshoptimizer]] [[koala73-worldmonitor]] [[elementalsouls-claude-bughunter]] [[agricidaniel-claude-seo]]
 
 **所属领域**: [[erp]]
 

@@ -34,7 +34,7 @@ AI You Control: Choose your models. Own your data. Eliminate vendor lock-in.
 
 ## 相关项目
 
-[[koala73-worldmonitor]] [[nousresearch-hermes-agent]] [[prometheus-prometheus]] [[twobirdsfly-hentai-park]] [[universidade-livre-ciencia-da-computacao]]
+[[heygen-com-hyperframes]] [[koala73-worldmonitor]] [[arnasdon-wacrm]] [[nousresearch-hermes-agent]] [[keygraphhq-shannon]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

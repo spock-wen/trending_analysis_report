@@ -38,5 +38,5 @@ Automation foundation model for tiny devices: 2-bit, 8-29 MB, tool calls, struct
 
 ## 相关项目
 
-[[antoniaci-blackbird]] [[nousresearch-hermes-agent]] [[shiyu-coder-kronos]] [[mervinpraison-praisonai]]
+[[shiyu-coder-kronos]] [[openai-skills]] [[nousresearch-hermes-agent]] [[alishahryar1-free-claude-code]]
 

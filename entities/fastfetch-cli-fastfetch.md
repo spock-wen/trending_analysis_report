@@ -35,7 +35,7 @@ A maintained, feature-rich and performance oriented, neofetch like system inform
 
 ## 相关项目
 
-[[openssl-openssl]] [[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[twobirdsfly-hentai-park]] [[mpv-player-mpv]]
+[[heygen-com-hyperframes]] [[mpv-player-mpv]] [[nousresearch-hermes-agent]] [[alexsjones-llmfit]] [[openssl-openssl]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

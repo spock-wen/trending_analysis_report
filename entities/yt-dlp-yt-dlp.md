@@ -34,7 +34,7 @@ A feature-rich command-line audio/video downloader
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[twobirdsfly-hentai-park]] [[microsoft-vibevoice]] [[purpledoubled-locally-uncensored]] [[scenario-labs-skills]]
+[[shiyu-coder-kronos]] [[debpalash-voicestudio]] [[alexsjones-llmfit]] [[nousresearch-hermes-agent]] [[scenario-labs-skills]]
 
 **所属领域**: [[cli]] [[audio]]
 

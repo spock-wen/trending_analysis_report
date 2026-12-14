@@ -36,7 +36,7 @@ Cross-platform GUI written in Rust using ADB to debloat non-rooted Android devic
 
 ## 相关项目
 
-[[unslothai-unsloth]] [[bittersecurity-decepticon]] [[magnitudedev-magnitude]] [[twobirdsfly-hentai-park]] [[purpledoubled-locally-uncensored]]
+[[copilotkit-openbot]] [[zed-industries-gpui]] [[alexsjones-llmfit]] [[unslothai-unsloth]] [[cloudflare-security-audit-skill]]
 
 **所属领域**: [[security]] [[image-gen]]
 

@@ -34,7 +34,7 @@ language: "Kotlin"
 
 ## 相关项目
 
-[[jackwener-opencli]] [[mahlernim-google-timeline-visualizer]] [[keygraphhq-shannon]] [[chromedevtools-chrome-devtools-mcp]] [[bannedbook-fanqiang]]
+[[ravindu644-droidspaces-oss]] [[mahlernim-google-timeline-visualizer]] [[heygen-com-hyperframes]] [[android-skills]] [[keygraphhq-shannon]]
 
 **所属领域**: [[web]]
 

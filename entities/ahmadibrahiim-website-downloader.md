@@ -34,7 +34,7 @@ language: "HTML"
 
 ## 相关项目
 
-[[unslothai-unsloth]] [[twobirdsfly-hentai-park]] [[copilotkit-openbot]] [[alchaincyf-huashu-design]] [[ripienaar-free-for-dev]]
+[[heygen-com-hyperframes]] [[copilotkit-openbot]] [[averygan-reclip]] [[cathrynlavery-diagram-design]] [[keygraphhq-shannon]]
 
 **所属领域**: [[web]] [[image-gen]]
 

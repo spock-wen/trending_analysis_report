@@ -38,7 +38,7 @@ language: "Python"
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[prometheus-prometheus]] [[affaan-m-ecc]] [[universidade-livre-ciencia-da-computacao]] [[tauricresearch-tradingagents]]
+[[shiyu-coder-kronos]] [[arnasdon-wacrm]] [[mvanhorn-last30days-skill]] [[nousresearch-hermes-agent]] [[universidade-livre-ciencia-da-computacao]]
 
 **所属领域**: [[data]] [[science]]
 

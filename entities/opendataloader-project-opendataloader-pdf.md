@@ -38,7 +38,7 @@ PDF Parser for AI-ready data. Automate PDF accessibility. Open-source.
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[prometheus-prometheus]] [[nationalsecurityagency-ghidra]] [[universidade-livre-ciencia-da-computacao]]
+[[heygen-com-hyperframes]] [[arnasdon-wacrm]] [[nousresearch-hermes-agent]] [[elastic-elasticsearch]] [[keygraphhq-shannon]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

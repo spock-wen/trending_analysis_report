@@ -38,7 +38,7 @@ Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[prometheus-prometheus]] [[bittersecurity-decepticon]] [[twobirdsfly-hentai-park]]
+[[shiyu-coder-kronos]] [[heygen-com-hyperframes]] [[arnasdon-wacrm]] [[nousresearch-hermes-agent]] [[keygraphhq-shannon]]
 
 **所属领域**: [[ai-agent]] [[data]] [[security]]
 

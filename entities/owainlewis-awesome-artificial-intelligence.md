@@ -35,7 +35,7 @@ A curated list of Artificial Intelligence (AI) courses, books, video lectures an
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[hindsightai-hindsight]] [[rohitg00-ai-engineering-from-scratch]] [[affaan-m-ecc]]
+[[heygen-com-hyperframes]] [[hindsightai-hindsight]] [[mvanhorn-last30days-skill]] [[nousresearch-hermes-agent]] [[keygraphhq-shannon]]
 
 **所属领域**: [[ai-agent]] [[education]] [[science]]
 

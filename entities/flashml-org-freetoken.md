@@ -35,7 +35,7 @@ FreeToken brings datacenter-scale model serving to your desktop. Run massive mod
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[prometheus-prometheus]] [[universidade-livre-ciencia-da-computacao]] [[arnasdon-wacrm]] [[mervinpraison-praisonai]]
+[[shiyu-coder-kronos]] [[arnasdon-wacrm]] [[nousresearch-hermes-agent]] [[universidade-livre-ciencia-da-computacao]] [[prometheus-prometheus]]
 
 **所属领域**: [[data]]
 

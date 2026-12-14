@@ -35,7 +35,7 @@ Multi-account API gateway for Grok Build, Grok Web, and Grok Console
 
 ## 相关项目
 
-[[twobirdsfly-hentai-park]] [[rancher-rancher]] [[purpledoubled-locally-uncensored]] [[keygraphhq-shannon]] [[abhinavxd-libredesk]]
+[[heygen-com-hyperframes]] [[alexsjones-llmfit]] [[keygraphhq-shannon]] [[weave-os-router]] [[alishahryar1-free-claude-code]]
 
 **所属领域**: [[web]] [[cli]]
 

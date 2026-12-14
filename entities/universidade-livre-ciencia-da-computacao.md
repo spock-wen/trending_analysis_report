@@ -34,7 +34,7 @@ language: ""
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[prometheus-prometheus]] [[arnasdon-wacrm]]
+[[prometheus-prometheus]] [[arnasdon-wacrm]] [[mksglu-context-mode]]
 
 **所属领域**: [[data]]
 

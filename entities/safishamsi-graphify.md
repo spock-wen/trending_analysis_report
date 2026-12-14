@@ -34,7 +34,7 @@ AI coding assistant skill (Claude Code, Codex, OpenCode, Cursor, Gemini CLI, and
 
 ## 相关项目
 
-[[prometheus-prometheus]] [[twobirdsfly-hentai-park]] [[mervinpraison-praisonai]] [[ruvnet-ruflo]] [[koala73-worldmonitor]]
+[[mvanhorn-last30days-skill]] [[xtool-org-xtool]] [[purpledoubled-locally-uncensored]] [[twobirdsfly-hentai-park]] [[shiyu-coder-kronos]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]] [[devops]] [[image-gen]] [[science]]
 

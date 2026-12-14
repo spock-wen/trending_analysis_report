@@ -34,7 +34,7 @@ language: "Python"
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[prometheus-prometheus]] [[keygraphhq-shannon]] [[alexsjones-llmfit]]
+[[shiyu-coder-kronos]] [[heygen-com-hyperframes]] [[koala73-worldmonitor]] [[nousresearch-hermes-agent]] [[xtool-org-xtool]]
 
 **所属领域**: [[ai-agent]] [[devops]]
 

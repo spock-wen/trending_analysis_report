@@ -34,7 +34,7 @@ Open-source Android/Desktop remake of Civ V
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[mahlernim-google-timeline-visualizer]] [[keygraphhq-shannon]] [[alexsjones-llmfit]]
+[[ravindu644-droidspaces-oss]] [[mahlernim-google-timeline-visualizer]] [[heygen-com-hyperframes]] [[nousresearch-hermes-agent]] [[android-skills]]
 
 **所属领域**: [[ai-agent]]
 

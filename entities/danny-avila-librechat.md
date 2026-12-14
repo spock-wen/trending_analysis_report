@@ -34,7 +34,7 @@ Enhanced ChatGPT Clone: Features Agents, MCP, Skills, DeepSeek, Anthropic, AWS, 
 
 ## 相关项目
 
-[[elementalsouls-claude-bughunter]] [[koala73-worldmonitor]] [[nousresearch-hermes-agent]] [[zeux-meshoptimizer]] [[twobirdsfly-hentai-park]]
+[[heygen-com-hyperframes]] [[koala73-worldmonitor]] [[zeux-meshoptimizer]] [[elementalsouls-claude-bughunter]] [[agricidaniel-claude-seo]]
 
 **所属领域**: [[ai-agent]] [[erp]]
 

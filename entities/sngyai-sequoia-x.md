@@ -34,7 +34,7 @@ A股自动选股系统 — 多种技术形态自动扫描，收盘后自动运�
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[keygraphhq-shannon]] [[alexsjones-llmfit]] [[mervinpraison-praisonai]]
+[[shiyu-coder-kronos]] [[heygen-com-hyperframes]] [[nousresearch-hermes-agent]] [[keygraphhq-shannon]] [[openai-skills]]
 
 **所属领域**: [[ai-agent]]
 

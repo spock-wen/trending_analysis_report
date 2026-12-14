@@ -34,7 +34,7 @@ No description
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[flutter-flutter]] [[chen08209-flclash]] [[keygraphhq-shannon]]
+[[flutter-flutter]] [[heygen-com-hyperframes]] [[nousresearch-hermes-agent]] [[keygraphhq-shannon]] [[chen08209-flclash]]
 
 **所属领域**: [[ai-agent]]
 

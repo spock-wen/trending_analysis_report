@@ -35,7 +35,7 @@ OpenAI Codex 桌面端/CLI 的可视化管理工具，具有Provider/API 切换�
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[magnitudedev-magnitude]] [[twobirdsfly-hentai-park]] [[purpledoubled-locally-uncensored]]
+[[heygen-com-hyperframes]] [[zed-industries-gpui]] [[alexsjones-llmfit]] [[nousresearch-hermes-agent]] [[keygraphhq-shannon]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

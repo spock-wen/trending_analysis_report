@@ -34,7 +34,7 @@ A WiFi security auditing software
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[bittersecurity-decepticon]] [[magnitudedev-magnitude]] [[twobirdsfly-hentai-park]]
+[[heygen-com-hyperframes]] [[zed-industries-gpui]] [[alexsjones-llmfit]] [[nousresearch-hermes-agent]] [[keygraphhq-shannon]]
 
 **所属领域**: [[ai-agent]] [[security]]
 

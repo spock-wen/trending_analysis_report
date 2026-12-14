@@ -35,7 +35,7 @@ Agent framework and applications built upon Qwen>=3.0, featuring Function Callin
 
 ## 相关项目
 
-[[elementalsouls-claude-bughunter]] [[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[jackwener-opencli]] [[zeux-meshoptimizer]]
+[[shiyu-coder-kronos]] [[heygen-com-hyperframes]] [[zeux-meshoptimizer]] [[elementalsouls-claude-bughunter]] [[agricidaniel-claude-seo]]
 
 **所属领域**: [[ai-agent]] [[web]] [[erp]]
 

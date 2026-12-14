@@ -34,7 +34,7 @@ Curated list of project-based tutorials
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[rohitg00-ai-engineering-from-scratch]] [[hindsightai-hindsight]] [[mervinpraison-praisonai]] [[ruvnet-ruflo]]
+[[shiyu-coder-kronos]] [[hindsightai-hindsight]] [[nousresearch-hermes-agent]] [[xiaomingx-ai-money-maker-handbook]] [[ruvnet-ruflo]]
 
 **所属领域**: [[education]]
 

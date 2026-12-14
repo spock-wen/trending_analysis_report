@@ -36,7 +36,7 @@ An open-source, GPU-accelerated physics simulation engine built upon NVIDIA Warp
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[affaan-m-ecc]] [[tauricresearch-tradingagents]] [[mervinpraison-praisonai]] [[mvanhorn-last30days-skill]]
+[[shiyu-coder-kronos]] [[mvanhorn-last30days-skill]] [[nousresearch-hermes-agent]] [[affaan-m-ecc]] [[tauricresearch-tradingagents]]
 
 **所属领域**: [[science]]
 

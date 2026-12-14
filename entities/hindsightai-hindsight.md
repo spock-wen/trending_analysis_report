@@ -36,7 +36,7 @@ Hindsight: Agent Memory That Learns
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[rohitg00-ai-engineering-from-scratch]] [[keygraphhq-shannon]] [[alexsjones-llmfit]]
+[[shiyu-coder-kronos]] [[heygen-com-hyperframes]] [[nousresearch-hermes-agent]] [[xiaomingx-ai-money-maker-handbook]] [[keygraphhq-shannon]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

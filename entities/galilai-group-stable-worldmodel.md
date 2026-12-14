@@ -35,7 +35,7 @@ A platform for reproducible world model research and evaluation
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[unslothai-unsloth]] [[twobirdsfly-hentai-park]] [[affaan-m-ecc]]
+[[shiyu-coder-kronos]] [[heygen-com-hyperframes]] [[copilotkit-openbot]] [[mvanhorn-last30days-skill]] [[nousresearch-hermes-agent]]
 
 **所属领域**: [[ai-agent]] [[image-gen]] [[science]]
 

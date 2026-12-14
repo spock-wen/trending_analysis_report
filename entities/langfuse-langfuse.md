@@ -34,7 +34,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[koala73-worldmonitor]] [[nousresearch-hermes-agent]] [[prometheus-prometheus]] [[twobirdsfly-hentai-park]] [[universidade-livre-ciencia-da-computacao]]
+[[heygen-com-hyperframes]] [[koala73-worldmonitor]] [[arnasdon-wacrm]] [[nousresearch-hermes-agent]] [[xtool-org-xtool]]
 
 **所属领域**: [[ai-agent]] [[data]] [[devops]]
 

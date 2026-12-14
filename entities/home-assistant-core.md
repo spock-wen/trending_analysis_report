@@ -36,7 +36,7 @@ language: "Python"
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[bittersecurity-decepticon]] [[twobirdsfly-hentai-park]] [[mervinpraison-praisonai]] [[mjmirza-app-store-compliance]]
+[[shiyu-coder-kronos]] [[nousresearch-hermes-agent]] [[cloudflare-security-audit-skill]] [[mjmirza-app-store-compliance]] [[twobirdsfly-hentai-park]]
 
 **所属领域**: [[security]]
 

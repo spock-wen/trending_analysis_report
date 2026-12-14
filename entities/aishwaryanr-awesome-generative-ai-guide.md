@@ -34,7 +34,7 @@ A one stop repository for generative AI research updates, interview resources, n
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[alchaincyf-huashu-design]] [[affaan-m-ecc]] [[ripienaar-free-for-dev]]
+[[heygen-com-hyperframes]] [[averygan-reclip]] [[cathrynlavery-diagram-design]] [[nousresearch-hermes-agent]] [[mvanhorn-last30days-skill]]
 
 **所属领域**: [[ai-agent]] [[web]] [[science]]
 

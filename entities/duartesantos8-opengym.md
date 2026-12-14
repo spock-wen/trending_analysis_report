@@ -36,7 +36,7 @@ Self-hosted gym & body-weight tracker — plan routines, log workouts (supersets
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[prometheus-prometheus]] [[nodejs-node]] [[universidade-livre-ciencia-da-computacao]]
+[[heygen-com-hyperframes]] [[nodejs-node]] [[arnasdon-wacrm]] [[nousresearch-hermes-agent]] [[cloudflare-security-audit-skill]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

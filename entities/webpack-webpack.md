@@ -34,7 +34,7 @@ A bundler for javascript and friends. Packs many modules into a few bundled asse
 
 ## 相关项目
 
-[[unslothai-unsloth]] [[twobirdsfly-hentai-park]] [[nodejs-node]] [[purpledoubled-locally-uncensored]] [[keygraphhq-shannon]]
+[[heygen-com-hyperframes]] [[copilotkit-openbot]] [[nodejs-node]] [[xiaomingx-ai-money-maker-handbook]] [[cloudflare-security-audit-skill]]
 
 **所属领域**: [[web]] [[image-gen]]
 

@@ -36,7 +36,7 @@ Learn how to design large-scale systems. Prep for the system design interview. I
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[rohitg00-ai-engineering-from-scratch]] [[hindsightai-hindsight]] [[mervinpraison-praisonai]] [[ruvnet-ruflo]]
+[[shiyu-coder-kronos]] [[hindsightai-hindsight]] [[nousresearch-hermes-agent]] [[xiaomingx-ai-money-maker-handbook]] [[ruvnet-ruflo]]
 
 **所属领域**: [[education]]
 

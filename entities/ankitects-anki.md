@@ -35,5 +35,5 @@ Anki is a smart spaced repetition flashcard program
 
 ## 相关项目
 
-[[flectar-mail]] [[zed-industries-gpui]] [[alexsjones-llmfit]] [[magnitudedev-magnitude]]
+[[magnitudedev-magnitude]] [[zed-industries-gpui]] [[alexsjones-llmfit]] [[horizon-rust-horizon]]
 

@@ -34,7 +34,7 @@ language: "Python"
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[hindsightai-hindsight]] [[bittersecurity-decepticon]] [[twobirdsfly-hentai-park]]
+[[shiyu-coder-kronos]] [[heygen-com-hyperframes]] [[hindsightai-hindsight]] [[mvanhorn-last30days-skill]] [[nousresearch-hermes-agent]]
 
 **所属领域**: [[ai-agent]] [[security]] [[education]] [[science]]
 

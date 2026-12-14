@@ -34,5 +34,5 @@ No description
 
 ## 相关项目
 
-[[mpv-player-mpv]] [[openssl-openssl]] [[lz4-lz4]] [[nginx-nginx]]
+[[mpv-player-mpv]] [[nginx-nginx]] [[genymobile-scrcpy]] [[openssl-openssl]]
 

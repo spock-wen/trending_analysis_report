@@ -36,7 +36,7 @@ The ultimate RAG for your monorepo. Query, understand, and edit multi-language c
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[keygraphhq-shannon]] [[alexsjones-llmfit]] [[mervinpraison-praisonai]]
+[[shiyu-coder-kronos]] [[heygen-com-hyperframes]] [[nousresearch-hermes-agent]] [[keygraphhq-shannon]] [[openai-skills]]
 
 **所属领域**: [[ai-agent]]
 

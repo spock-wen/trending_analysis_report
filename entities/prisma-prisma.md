@@ -36,7 +36,7 @@ Next-generation ORM for Node.js & TypeScript | PostgreSQL, MySQL, MariaDB, SQL S
 
 ## 相关项目
 
-[[koala73-worldmonitor]] [[prometheus-prometheus]] [[unslothai-unsloth]] [[twobirdsfly-hentai-park]] [[universidade-livre-ciencia-da-computacao]]
+[[heygen-com-hyperframes]] [[koala73-worldmonitor]] [[copilotkit-openbot]] [[arnasdon-wacrm]] [[keygraphhq-shannon]]
 
 **所属领域**: [[data]] [[image-gen]]
 

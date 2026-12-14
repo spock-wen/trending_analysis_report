@@ -36,7 +36,7 @@ language: "Python"
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[prometheus-prometheus]] [[universidade-livre-ciencia-da-computacao]] [[arnasdon-wacrm]] [[mervinpraison-praisonai]]
+[[shiyu-coder-kronos]] [[arnasdon-wacrm]] [[nousresearch-hermes-agent]] [[universidade-livre-ciencia-da-computacao]] [[prometheus-prometheus]]
 
 **所属领域**: [[data]]
 

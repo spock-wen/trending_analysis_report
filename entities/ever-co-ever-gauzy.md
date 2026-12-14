@@ -38,7 +38,7 @@ Ever® Gauzy™ - Open Business Management Platform (ERP/CRM/HRM/ATS/PM) - https
 
 ## 相关项目
 
-[[elementalsouls-claude-bughunter]] [[koala73-worldmonitor]] [[zeux-meshoptimizer]] [[twobirdsfly-hentai-park]] [[obra-superpowers]]
+[[heygen-com-hyperframes]] [[koala73-worldmonitor]] [[zeux-meshoptimizer]] [[elementalsouls-claude-bughunter]] [[agricidaniel-claude-seo]]
 
 **所属领域**: [[web]] [[erp]]
 

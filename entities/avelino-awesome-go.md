@@ -34,5 +34,5 @@ A curated list of awesome Go frameworks, libraries and software
 
 ## 相关项目
 
-[[abhinavxd-libredesk]] [[weave-os-router]] [[rancher-rancher]] [[baarai-artex]]
+[[baarai-artex]] [[rancher-rancher]] [[weave-os-router]] [[abhinavxd-libredesk]]
 

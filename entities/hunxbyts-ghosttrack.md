@@ -38,5 +38,5 @@ Useful tool to track location or mobile number
 
 ## 相关项目
 
-[[antoniaci-blackbird]] [[nousresearch-hermes-agent]] [[shiyu-coder-kronos]] [[mervinpraison-praisonai]]
+[[shiyu-coder-kronos]] [[openai-skills]] [[nousresearch-hermes-agent]] [[alishahryar1-free-claude-code]]
 

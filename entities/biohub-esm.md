@@ -34,5 +34,5 @@ No description
 
 ## 相关项目
 
-[[higgsfield-ai-higgsfield]] [[patchy631-ai-engineering-hub]] [[xiaolai-the-craft-of-selfteaching]] [[lyogavin-airllm]]
+[[patchy631-ai-engineering-hub]] [[lyogavin-airllm]] [[xiaolai-the-craft-of-selfteaching]] [[openai-openai-cookbook]]
 

@@ -35,7 +35,7 @@ Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS
 
 ## 相关项目
 
-[[rancher-rancher]] [[keygraphhq-shannon]] [[abhinavxd-libredesk]] [[chromedevtools-chrome-devtools-mcp]] [[baarai-artex]]
+[[heygen-com-hyperframes]] [[keygraphhq-shannon]] [[weave-os-router]] [[alishahryar1-free-claude-code]] [[baarai-artex]]
 
 **所属领域**: [[web]]
 

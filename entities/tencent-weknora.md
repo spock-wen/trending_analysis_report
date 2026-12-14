@@ -35,7 +35,7 @@ Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an 
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[rancher-rancher]] [[keygraphhq-shannon]] [[abhinavxd-libredesk]]
+[[heygen-com-hyperframes]] [[nousresearch-hermes-agent]] [[keygraphhq-shannon]] [[weave-os-router]] [[alishahryar1-free-claude-code]]
 
 **所属领域**: [[ai-agent]]
 

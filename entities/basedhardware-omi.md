@@ -34,7 +34,7 @@ AI that sees your screen, listens to your conversations and tells you what to do
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[flutter-flutter]] [[chen08209-flclash]] [[keygraphhq-shannon]]
+[[flutter-flutter]] [[heygen-com-hyperframes]] [[flutter-skills]] [[nousresearch-hermes-agent]] [[keygraphhq-shannon]]
 
 **所属领域**: [[ai-agent]]
 

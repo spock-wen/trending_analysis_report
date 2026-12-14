@@ -34,5 +34,5 @@ Prettier is an opinionated code formatter.
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[nodejs-node]] [[dietrichgebert-ponytail]] [[cloudflare-security-audit-skill]]
+[[cloudflare-security-audit-skill]] [[dietrichgebert-ponytail]] [[nodejs-node]] [[mksglu-context-mode]]
 

@@ -35,5 +35,5 @@ Empowering everyone to build reliable and efficient software.
 
 ## 相关项目
 
-[[flectar-mail]] [[zed-industries-gpui]] [[alexsjones-llmfit]] [[magnitudedev-magnitude]]
+[[magnitudedev-magnitude]] [[zed-industries-gpui]] [[alexsjones-llmfit]] [[horizon-rust-horizon]]
 

@@ -38,7 +38,7 @@ Fastest and only macOS Dictation app with on-device STT and custom trained AI en
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[manaflow-ai-cmux]] [[koala73-worldmonitor]] [[microsoft-vibevoice]] [[vorssaint-vorssaint-utils]]
+[[heygen-com-hyperframes]] [[debpalash-voicestudio]] [[nousresearch-hermes-agent]] [[scenario-labs-skills]] [[xtool-org-xtool]]
 
 **所属领域**: [[ai-agent]] [[web]] [[audio]]
 

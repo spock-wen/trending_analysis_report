@@ -35,7 +35,7 @@ language: "Rust"
 
 ## 相关项目
 
-[[magnitudedev-magnitude]] [[twobirdsfly-hentai-park]] [[purpledoubled-locally-uncensored]] [[flectar-mail]] [[zed-industries-gpui]]
+[[heygen-com-hyperframes]] [[zed-industries-gpui]] [[alexsjones-llmfit]] [[keygraphhq-shannon]] [[horizon-rust-horizon]]
 
 **所属领域**: [[web]] [[cli]]
 

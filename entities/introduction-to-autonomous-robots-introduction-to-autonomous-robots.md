@@ -35,7 +35,7 @@ Introduction to Autonomous Robots
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[keygraphhq-shannon]] [[cs341-illinois-coursebook]] [[alexsjones-llmfit]]
+[[heygen-com-hyperframes]] [[nousresearch-hermes-agent]] [[keygraphhq-shannon]] [[cs341-illinois-coursebook]] [[alishahryar1-free-claude-code]]
 
 **所属领域**: [[ai-agent]]
 

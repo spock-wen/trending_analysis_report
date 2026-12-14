@@ -34,7 +34,7 @@ End-to-end, code-first tutorials for building production-grade GenAI agents. Fro
 
 ## 相关项目
 
-[[elementalsouls-claude-bughunter]] [[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[prometheus-prometheus]] [[hindsightai-hindsight]]
+[[xtool-org-xtool]] [[patchy631-ai-engineering-hub]] [[obra-superpowers]] [[hindsightai-hindsight]] [[agricidaniel-claude-seo]]
 
 **所属领域**: [[ai-agent]] [[devops]] [[education]] [[erp]]
 

@@ -1,20 +1,20 @@
 ---
 title: "AlexsJones/llmfit"
 created: 2026-07-22
-updated: 2026-12-14
-last_active: 2026-12-14
+updated: 2026-12-15
+last_active: 2026-12-15
 type: tool
 tags: [rust, ai-agent, cli]
-sources: [raw/trending/2026-12-14.json]
+sources: [raw/trending/2026-12-15.json]
 confidence: high
-trending_count_daily: 4
+trending_count_daily: 5
 trending_count_weekly: 1
 trending_count_monthly: 0
-consecutive_days: 1
+consecutive_days: 2
 first_trending: 2026-07-22
-last_trending: 2026-12-14
+last_trending: 2026-12-15
 peak_rank: 6
-total_stars: 40159
+total_stars: 40721
 language: "Rust"
 ---
 
@@ -23,13 +23,14 @@ language: "Rust"
 Hundreds of models & providers. One command to find what runs on your hardware.
 
 - 语言: Rust
-- 上榜次数: 4 次
-- 连续上榜: 1 天
+- 上榜次数: 5 次
+- 连续上榜: 2 天
 - 最高排名: #6
 - 链接: [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit)
 
 ## 上榜历史
 
+  - 2026-12-15: #8, +553⭐
   - 2026-12-14: #7, +193⭐
   - 2026-09-11: #6, +247⭐
   - 2026-08-18: #6, +239⭐
@@ -37,7 +38,7 @@ Hundreds of models & providers. One command to find what runs on your hardware.
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[magnitudedev-magnitude]] [[twobirdsfly-hentai-park]] [[purpledoubled-locally-uncensored]]
+[[heygen-com-hyperframes]] [[zed-industries-gpui]] [[nousresearch-hermes-agent]] [[keygraphhq-shannon]] [[horizon-rust-horizon]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

@@ -35,5 +35,5 @@ An open-source remote desktop application designed for self-hosting, as an alter
 
 ## 相关项目
 
-[[flectar-mail]] [[zed-industries-gpui]] [[alexsjones-llmfit]] [[magnitudedev-magnitude]]
+[[magnitudedev-magnitude]] [[zed-industries-gpui]] [[alexsjones-llmfit]] [[horizon-rust-horizon]]
 

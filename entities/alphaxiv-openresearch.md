@@ -38,7 +38,7 @@ Turn your coding agents into research agents
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[magnitudedev-magnitude]] [[affaan-m-ecc]] [[flectar-mail]]
+[[heygen-com-hyperframes]] [[zed-industries-gpui]] [[mvanhorn-last30days-skill]] [[alexsjones-llmfit]] [[nousresearch-hermes-agent]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

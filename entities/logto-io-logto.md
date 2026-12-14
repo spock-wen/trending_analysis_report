@@ -35,7 +35,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[koala73-worldmonitor]] [[nousresearch-hermes-agent]] [[prometheus-prometheus]] [[twobirdsfly-hentai-park]] [[keygraphhq-shannon]]
+[[heygen-com-hyperframes]] [[koala73-worldmonitor]] [[nousresearch-hermes-agent]] [[xtool-org-xtool]] [[keygraphhq-shannon]]
 
 **所属领域**: [[ai-agent]] [[devops]]
 

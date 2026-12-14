@@ -37,7 +37,7 @@ No description
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[niko1221-strata]] [[koala73-worldmonitor]] [[zeux-meshoptimizer]] [[bitcoin-bitcoin]]
+[[zeux-meshoptimizer]] [[heygen-com-hyperframes]] [[bitcoin-bitcoin]] [[nousresearch-hermes-agent]] [[jesdga95-basalt]]
 
 **所属领域**: [[ai-agent]]
 

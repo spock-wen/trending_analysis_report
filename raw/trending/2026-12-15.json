@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-15",
+  "scraped_at": "2026-12-15T07:00:09.876571",
+  "period": "daily",
+  "count": 13,
+  "projects": [
+    {
+      "rank": 1,
+      "repo": "heygen-com/hyperframes",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "language": "TypeScript",
+      "stars_today": 1923,
+      "total_stars": 104011,
+      "url": "https://github.com/heygen-com/hyperframes"
+    },
+    {
+      "rank": 2,
+      "repo": "mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "language": "JavaScript",
+      "stars_today": 1524,
+      "total_stars": 40270,
+      "url": "https://github.com/mksglu/context-mode"
+    },
+    {
+      "rank": 3,
+      "repo": "abhinavxd/libredesk",
+      "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "language": "Go",
+      "stars_today": 773,
+      "total_stars": 4919,
+      "url": "https://github.com/abhinavxd/libredesk"
+    },
+    {
+      "rank": 4,
+      "repo": "horizon-rust/horizon",
+      "description": "Minecraft 26.3 rewritten in Rust.",
+      "language": "Rust",
+      "stars_today": 131,
+      "total_stars": 12829,
+      "url": "https://github.com/horizon-rust/horizon"
+    },
+    {
+      "rank": 5,
+      "repo": "openai/skills",
+      "description": "Skills Catalog for Codex",
+      "language": "Python",
+      "stars_today": 185,
+      "total_stars": 29828,
+      "url": "https://github.com/openai/skills"
+    },
+    {
+      "rank": 6,
+      "repo": "Alishahryar1/free-claude-code",
+      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "language": "Python",
+      "stars_today": 500,
+      "total_stars": 79974,
+      "url": "https://github.com/Alishahryar1/free-claude-code"
+    },
+    {
+      "rank": 7,
+      "repo": "twobirdsfly/Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "language": "TypeScript",
+      "stars_today": 3388,
+      "total_stars": 14862,
+      "url": "https://github.com/twobirdsfly/Hentai-Park"
+    },
+    {
+      "rank": 8,
+      "repo": "AlexsJones/llmfit",
+      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "language": "Rust",
+      "stars_today": 553,
+      "total_stars": 40721,
+      "url": "https://github.com/AlexsJones/llmfit"
+    },
+    {
+      "rank": 9,
+      "repo": "KeygraphHQ/shannon",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "language": "TypeScript",
+      "stars_today": 672,
+      "total_stars": 54030,
+      "url": "https://github.com/KeygraphHQ/shannon"
+    },
+    {
+      "rank": 10,
+      "repo": "NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "language": "Python",
+      "stars_today": 676,
+      "total_stars": 272264,
+      "url": "https://github.com/NousResearch/hermes-agent"
+    },
+    {
+      "rank": 11,
+      "repo": "qbittorrent/qBittorrent",
+      "description": "qBittorrent BitTorrent client",
+      "language": "C++",
+      "stars_today": 110,
+      "total_stars": 42579,
+      "url": "https://github.com/qbittorrent/qBittorrent"
+    },
+    {
+      "rank": 12,
+      "repo": "openai/openai-cookbook",
+      "description": "Examples and guides for using the OpenAI API",
+      "language": "Jupyter Notebook",
+      "stars_today": 70,
+      "total_stars": 78093,
+      "url": "https://github.com/openai/openai-cookbook"
+    },
+    {
+      "rank": 13,
+      "repo": "Genymobile/scrcpy",
+      "description": "Display and control your Android device",
+      "language": "C",
+      "stars_today": 310,
+      "total_stars": 157746,
+      "url": "https://github.com/Genymobile/scrcpy"
+    }
+  ]
+}

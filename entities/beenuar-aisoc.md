@@ -34,7 +34,7 @@ Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[unslothai-unsloth]] [[bittersecurity-decepticon]] [[twobirdsfly-hentai-park]]
+[[shiyu-coder-kronos]] [[heygen-com-hyperframes]] [[copilotkit-openbot]] [[nousresearch-hermes-agent]] [[unslothai-unsloth]]
 
 **所属领域**: [[ai-agent]] [[security]] [[image-gen]]
 

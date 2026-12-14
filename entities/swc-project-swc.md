@@ -36,7 +36,7 @@ Rust-based platform for the Web
 
 ## 相关项目
 
-[[magnitudedev-magnitude]] [[flectar-mail]] [[zed-industries-gpui]] [[alexsjones-llmfit]] [[keygraphhq-shannon]]
+[[heygen-com-hyperframes]] [[zed-industries-gpui]] [[alexsjones-llmfit]] [[keygraphhq-shannon]] [[horizon-rust-horizon]]
 
 **所属领域**: [[web]]
 

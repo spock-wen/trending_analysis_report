@@ -34,7 +34,7 @@ eBPF-based Networking, Security, and Observability
 
 ## 相关项目
 
-[[koala73-worldmonitor]] [[prometheus-prometheus]] [[bittersecurity-decepticon]] [[twobirdsfly-hentai-park]] [[rancher-rancher]]
+[[koala73-worldmonitor]] [[xtool-org-xtool]] [[cloudflare-security-audit-skill]] [[weave-os-router]] [[mjmirza-app-store-compliance]]
 
 **所属领域**: [[devops]] [[security]]
 

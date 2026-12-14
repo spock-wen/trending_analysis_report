@@ -35,7 +35,7 @@ The all-in-one local AI studio for your desktop: chat, image and video generatio
 
 ## 相关项目
 
-[[koala73-worldmonitor]] [[nousresearch-hermes-agent]] [[unslothai-unsloth]] [[twobirdsfly-hentai-park]] [[keygraphhq-shannon]]
+[[heygen-com-hyperframes]] [[koala73-worldmonitor]] [[copilotkit-openbot]] [[nousresearch-hermes-agent]] [[alexsjones-llmfit]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[image-gen]]
 

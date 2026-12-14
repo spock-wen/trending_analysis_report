@@ -34,7 +34,7 @@ A practical Douyin downloader for both single-item and profile batch downloads, 
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[jackwener-opencli]] [[prometheus-prometheus]] [[universidade-livre-ciencia-da-computacao]] [[keygraphhq-shannon]]
+[[shiyu-coder-kronos]] [[heygen-com-hyperframes]] [[arnasdon-wacrm]] [[nousresearch-hermes-agent]] [[xiaomingx-ai-money-maker-handbook]]
 
 **所属领域**: [[web]] [[data]]
 

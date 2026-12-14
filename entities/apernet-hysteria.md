@@ -35,5 +35,5 @@ Hysteria is a powerful, lightning fast and censorship resistant proxy.
 
 ## 相关项目
 
-[[abhinavxd-libredesk]] [[weave-os-router]] [[rancher-rancher]] [[baarai-artex]]
+[[baarai-artex]] [[rancher-rancher]] [[weave-os-router]] [[abhinavxd-libredesk]]
 

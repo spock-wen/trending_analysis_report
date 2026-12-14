@@ -34,7 +34,7 @@ The open and composable observability and data visualization platform. Visualize
 
 ## 相关项目
 
-[[koala73-worldmonitor]] [[prometheus-prometheus]] [[twobirdsfly-hentai-park]] [[universidade-livre-ciencia-da-computacao]] [[keygraphhq-shannon]]
+[[heygen-com-hyperframes]] [[koala73-worldmonitor]] [[arnasdon-wacrm]] [[xtool-org-xtool]] [[keygraphhq-shannon]]
 
 **所属领域**: [[data]] [[devops]]
 

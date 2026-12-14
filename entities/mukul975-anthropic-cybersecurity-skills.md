@@ -38,7 +38,7 @@ language: "Python"
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[bittersecurity-decepticon]] [[twobirdsfly-hentai-park]] [[purpledoubled-locally-uncensored]]
+[[shiyu-coder-kronos]] [[heygen-com-hyperframes]] [[nousresearch-hermes-agent]] [[alexsjones-llmfit]] [[keygraphhq-shannon]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[security]]
 

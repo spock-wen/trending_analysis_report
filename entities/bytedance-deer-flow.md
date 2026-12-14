@@ -38,7 +38,7 @@ An open-source long-horizon SuperAgent harness that researches, codes, and creat
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[affaan-m-ecc]] [[keygraphhq-shannon]] [[alexsjones-llmfit]]
+[[shiyu-coder-kronos]] [[heygen-com-hyperframes]] [[mvanhorn-last30days-skill]] [[nousresearch-hermes-agent]] [[keygraphhq-shannon]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

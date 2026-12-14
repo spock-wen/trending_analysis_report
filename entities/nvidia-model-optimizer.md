@@ -36,7 +36,7 @@ A unified library of SOTA model optimization techniques like quantization, disti
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[prometheus-prometheus]] [[hindsightai-hindsight]] [[rohitg00-ai-engineering-from-scratch]]
+[[shiyu-coder-kronos]] [[heygen-com-hyperframes]] [[koala73-worldmonitor]] [[hindsightai-hindsight]] [[nousresearch-hermes-agent]]
 
 **所属领域**: [[ai-agent]] [[devops]] [[education]]
 

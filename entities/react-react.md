@@ -34,7 +34,7 @@ The library for web and native user interfaces.
 
 ## 相关项目
 
-[[nodejs-node]] [[keygraphhq-shannon]] [[chromedevtools-chrome-devtools-mcp]] [[dietrichgebert-ponytail]] [[jackwener-opencli]]
+[[heygen-com-hyperframes]] [[nodejs-node]] [[xiaomingx-ai-money-maker-handbook]] [[cloudflare-security-audit-skill]] [[keygraphhq-shannon]]
 
 **所属领域**: [[web]]
 

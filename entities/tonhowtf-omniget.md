@@ -35,7 +35,7 @@ Download Udemy and Hotmart courses, YouTube videos, music and books — 1,800+ s
 
 ## 相关项目
 
-[[rohitg00-ai-engineering-from-scratch]] [[hindsightai-hindsight]] [[magnitudedev-magnitude]] [[twobirdsfly-hentai-park]] [[microsoft-vibevoice]]
+[[debpalash-voicestudio]] [[hindsightai-hindsight]] [[zed-industries-gpui]] [[alexsjones-llmfit]] [[scenario-labs-skills]]
 
 **所属领域**: [[cli]] [[education]] [[audio]]
 

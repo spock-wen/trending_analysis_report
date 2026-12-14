@@ -34,7 +34,7 @@ A curated list of awesome remote jobs and resources. Inspired by https://github.
 
 ## 相关项目
 
-[[keygraphhq-shannon]] [[jackwener-opencli]] [[chromedevtools-chrome-devtools-mcp]] [[xiaomingx-ai-money-maker-handbook]]
+[[heygen-com-hyperframes]] [[keygraphhq-shannon]] [[xiaomingx-ai-money-maker-handbook]] [[alishahryar1-free-claude-code]]
 
 **所属领域**: [[web]]
 

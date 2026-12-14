@@ -35,7 +35,7 @@ language: "Rust"
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[prometheus-prometheus]] [[magnitudedev-magnitude]] [[twobirdsfly-hentai-park]]
+[[heygen-com-hyperframes]] [[zed-industries-gpui]] [[arnasdon-wacrm]] [[alexsjones-llmfit]] [[nousresearch-hermes-agent]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]]
 

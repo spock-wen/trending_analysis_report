@@ -37,7 +37,7 @@ language: "Python"
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[hindsightai-hindsight]] [[rohitg00-ai-engineering-from-scratch]] [[microsoft-vibevoice]]
+[[shiyu-coder-kronos]] [[heygen-com-hyperframes]] [[hindsightai-hindsight]] [[debpalash-voicestudio]] [[nousresearch-hermes-agent]]
 
 **所属领域**: [[ai-agent]] [[education]] [[audio]]
 

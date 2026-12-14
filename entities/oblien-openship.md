@@ -37,7 +37,7 @@ Self-hosted deployment platform
 
 ## 相关项目
 
-[[koala73-worldmonitor]] [[prometheus-prometheus]] [[twobirdsfly-hentai-park]] [[keygraphhq-shannon]] [[xtool-org-xtool]]
+[[heygen-com-hyperframes]] [[koala73-worldmonitor]] [[xtool-org-xtool]] [[keygraphhq-shannon]] [[ruvnet-ruflo]]
 
 **所属领域**: [[devops]]
 

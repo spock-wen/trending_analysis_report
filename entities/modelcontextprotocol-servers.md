@@ -34,5 +34,5 @@ Model Context Protocol Servers
 
 ## 相关项目
 
-[[keygraphhq-shannon]] [[koala73-worldmonitor]] [[copilotkit-openbot]] [[twobirdsfly-hentai-park]]
+[[heygen-com-hyperframes]] [[twobirdsfly-hentai-park]] [[keygraphhq-shannon]] [[koala73-worldmonitor]]
 

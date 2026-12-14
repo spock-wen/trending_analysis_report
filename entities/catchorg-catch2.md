@@ -35,5 +35,5 @@ A modern, C++-native, test framework for unit-tests, TDD and BDD - using C++14, 
 
 ## 相关项目
 
-[[niko1221-strata]] [[zeux-meshoptimizer]] [[bitcoin-bitcoin]] [[jesdga95-basalt]]
+[[zeux-meshoptimizer]] [[qbittorrent-qbittorrent]] [[bitcoin-bitcoin]] [[jesdga95-basalt]]
 

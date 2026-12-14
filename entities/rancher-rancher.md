@@ -35,7 +35,7 @@ Complete container management platform
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[keygraphhq-shannon]] [[abhinavxd-libredesk]] [[alexsjones-llmfit]]
+[[heygen-com-hyperframes]] [[nousresearch-hermes-agent]] [[keygraphhq-shannon]] [[weave-os-router]] [[abhinavxd-libredesk]]
 
 **所属领域**: [[ai-agent]]
 

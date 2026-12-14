@@ -34,7 +34,7 @@ real time face swap and one-click video deepfake with only a single image
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[unslothai-unsloth]] [[twobirdsfly-hentai-park]] [[purpledoubled-locally-uncensored]] [[alexsjones-llmfit]]
+[[shiyu-coder-kronos]] [[copilotkit-openbot]] [[alexsjones-llmfit]] [[nousresearch-hermes-agent]] [[purpledoubled-locally-uncensored]]
 
 **所属领域**: [[cli]] [[image-gen]]
 

@@ -35,7 +35,7 @@ Create Reddit Videos with just✨ one command ✨
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[twobirdsfly-hentai-park]] [[purpledoubled-locally-uncensored]] [[alexsjones-llmfit]] [[mervinpraison-praisonai]]
+[[shiyu-coder-kronos]] [[alexsjones-llmfit]] [[nousresearch-hermes-agent]] [[mksglu-context-mode]] [[qbittorrent-qbittorrent]]
 
 **所属领域**: [[cli]]
 

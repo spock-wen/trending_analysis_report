@@ -35,7 +35,7 @@ language: "JavaScript"
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[unslothai-unsloth]] [[twobirdsfly-hentai-park]] [[nodejs-node]]
+[[heygen-com-hyperframes]] [[copilotkit-openbot]] [[nodejs-node]] [[debpalash-voicestudio]] [[nousresearch-hermes-agent]]
 
 **所属领域**: [[ai-agent]] [[image-gen]] [[audio]]
 

@@ -36,7 +36,7 @@ A collection of DESIGN.md files analysis by popular brand design systems. Drop o
 
 ## 相关项目
 
-[[keygraphhq-shannon]] [[nousresearch-hermes-agent]] [[alexsjones-llmfit]] [[koala73-worldmonitor]]
+[[heygen-com-hyperframes]] [[keygraphhq-shannon]] [[nousresearch-hermes-agent]] [[alishahryar1-free-claude-code]]
 
 **所属领域**: [[ai-agent]]
 

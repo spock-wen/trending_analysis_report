@@ -35,7 +35,7 @@ A Patch for GIMP 3+ for Photoshop Users
 
 ## 相关项目
 
-[[elementalsouls-claude-bughunter]] [[zeux-meshoptimizer]] [[obra-superpowers]] [[agricidaniel-claude-seo]] [[keygraphhq-shannon]]
+[[heygen-com-hyperframes]] [[zeux-meshoptimizer]] [[elementalsouls-claude-bughunter]] [[agricidaniel-claude-seo]] [[keygraphhq-shannon]]
 
 **所属领域**: [[web]] [[erp]]
 

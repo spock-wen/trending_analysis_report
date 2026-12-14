@@ -36,7 +36,7 @@ Graphics Creation Tools
 
 ## 相关项目
 
-[[openssl-openssl]] [[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[mpv-player-mpv]] [[lz4-lz4]]
+[[heygen-com-hyperframes]] [[mpv-player-mpv]] [[nousresearch-hermes-agent]] [[openssl-openssl]] [[keygraphhq-shannon]]
 
 **所属领域**: [[ai-agent]]
 

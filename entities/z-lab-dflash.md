@@ -36,7 +36,7 @@ DFlash: Block Diffusion for Flash Speculative Decoding
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[unslothai-unsloth]] [[twobirdsfly-hentai-park]] [[purpledoubled-locally-uncensored]] [[mervinpraison-praisonai]]
+[[shiyu-coder-kronos]] [[copilotkit-openbot]] [[nousresearch-hermes-agent]] [[purpledoubled-locally-uncensored]] [[twobirdsfly-hentai-park]]
 
 **所属领域**: [[image-gen]]
 

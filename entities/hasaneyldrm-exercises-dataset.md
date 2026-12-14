@@ -38,7 +38,7 @@ language: "HTML"
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[prometheus-prometheus]] [[alchaincyf-huashu-design]] [[ripienaar-free-for-dev]]
+[[heygen-com-hyperframes]] [[averygan-reclip]] [[cathrynlavery-diagram-design]] [[nousresearch-hermes-agent]] [[arnasdon-wacrm]]
 
 **所属领域**: [[ai-agent]] [[web]] [[data]]
 

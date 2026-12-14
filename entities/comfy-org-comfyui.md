@@ -38,7 +38,7 @@ The most powerful and modular diffusion model GUI, api and backend with a graph/
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[unslothai-unsloth]] [[twobirdsfly-hentai-park]] [[purpledoubled-locally-uncensored]] [[mervinpraison-praisonai]]
+[[shiyu-coder-kronos]] [[copilotkit-openbot]] [[nousresearch-hermes-agent]] [[purpledoubled-locally-uncensored]] [[twobirdsfly-hentai-park]]
 
 **所属领域**: [[image-gen]]
 

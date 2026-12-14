@@ -35,7 +35,7 @@ A TTS that fits in your CPU (and pocket)
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[microsoft-vibevoice]] [[scenario-labs-skills]] [[keygraphhq-shannon]]
+[[shiyu-coder-kronos]] [[heygen-com-hyperframes]] [[debpalash-voicestudio]] [[nousresearch-hermes-agent]] [[scenario-labs-skills]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

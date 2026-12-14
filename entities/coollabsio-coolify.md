@@ -34,7 +34,7 @@ An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that 
 
 ## 相关项目
 
-[[koala73-worldmonitor]] [[prometheus-prometheus]] [[unslothai-unsloth]] [[twobirdsfly-hentai-park]] [[grokability-snipe-it]]
+[[copilotkit-openbot]] [[koala73-worldmonitor]] [[symfony-symfony]] [[arnasdon-wacrm]] [[alexsjones-llmfit]]
 
 **所属领域**: [[cli]] [[data]] [[devops]] [[image-gen]]
 

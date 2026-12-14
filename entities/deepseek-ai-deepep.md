@@ -35,7 +35,7 @@ DeepEP: an efficient expert-parallel communication library
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[deepseek-ai-deepgemm]] [[moonshotai-flashkda]] [[keygraphhq-shannon]]
+[[heygen-com-hyperframes]] [[nousresearch-hermes-agent]] [[deepseek-ai-deepgemm]] [[keygraphhq-shannon]] [[moonshotai-flashkda]]
 
 **所属领域**: [[ai-agent]]
 

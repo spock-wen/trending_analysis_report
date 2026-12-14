@@ -34,7 +34,7 @@ An unofficial desktop client for Jellyfin
 
 ## 相关项目
 
-[[magnitudedev-magnitude]] [[twobirdsfly-hentai-park]] [[purpledoubled-locally-uncensored]] [[flectar-mail]] [[zed-industries-gpui]]
+[[zed-industries-gpui]] [[alexsjones-llmfit]] [[horizon-rust-horizon]] [[magnitudedev-magnitude]] [[mksglu-context-mode]]
 
 **所属领域**: [[cli]]
 

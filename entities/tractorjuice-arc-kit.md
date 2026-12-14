@@ -34,7 +34,7 @@ Enterprise Architecture Governance & Vendor Procurement Toolkit
 
 ## 相关项目
 
-[[elementalsouls-claude-bughunter]] [[zeux-meshoptimizer]] [[alchaincyf-huashu-design]] [[obra-superpowers]] [[ripienaar-free-for-dev]]
+[[heygen-com-hyperframes]] [[zeux-meshoptimizer]] [[elementalsouls-claude-bughunter]] [[averygan-reclip]] [[cathrynlavery-diagram-design]]
 
 **所属领域**: [[web]] [[erp]]
 

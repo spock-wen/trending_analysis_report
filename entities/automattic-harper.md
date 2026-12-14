@@ -36,7 +36,7 @@ Offline, privacy-first grammar checker. Fast, open-source, Rust-powered
 
 ## 相关项目
 
-[[bittersecurity-decepticon]] [[magnitudedev-magnitude]] [[twobirdsfly-hentai-park]] [[flectar-mail]] [[zed-industries-gpui]]
+[[zed-industries-gpui]] [[alexsjones-llmfit]] [[cloudflare-security-audit-skill]] [[mjmirza-app-store-compliance]] [[horizon-rust-horizon]]
 
 **所属领域**: [[security]]
 

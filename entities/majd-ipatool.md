@@ -35,7 +35,7 @@ Command-line tool that allows searching and downloading app packages (known as i
 
 ## 相关项目
 
-[[twobirdsfly-hentai-park]] [[rancher-rancher]] [[purpledoubled-locally-uncensored]] [[abhinavxd-libredesk]] [[alexsjones-llmfit]]
+[[alexsjones-llmfit]] [[weave-os-router]] [[mksglu-context-mode]] [[abhinavxd-libredesk]] [[baarai-artex]]
 
 **所属领域**: [[cli]]
 

@@ -34,7 +34,7 @@ language: "Zig"
 
 ## 相关项目
 
-[[ashhart-tensorfold]] [[twobirdsfly-hentai-park]] [[purpledoubled-locally-uncensored]] [[lightpanda-io-browser]] [[alexsjones-llmfit]]
+[[alexsjones-llmfit]] [[lightpanda-io-browser]] [[ashhart-tensorfold]] [[mksglu-context-mode]] [[qbittorrent-qbittorrent]]
 
 **所属领域**: [[cli]]
 

@@ -38,5 +38,5 @@ Open source inference engine that spreads models across your GPU, RAM, and SSD s
 
 ## 相关项目
 
-[[flectar-mail]] [[zed-industries-gpui]] [[alexsjones-llmfit]]
+[[zed-industries-gpui]] [[alexsjones-llmfit]] [[horizon-rust-horizon]]
 

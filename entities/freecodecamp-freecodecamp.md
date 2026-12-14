@@ -38,7 +38,7 @@ freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming,
 
 ## 相关项目
 
-[[koala73-worldmonitor]] [[rohitg00-ai-engineering-from-scratch]] [[hindsightai-hindsight]] [[twobirdsfly-hentai-park]] [[keygraphhq-shannon]]
+[[heygen-com-hyperframes]] [[koala73-worldmonitor]] [[hindsightai-hindsight]] [[keygraphhq-shannon]] [[ruvnet-ruflo]]
 
 **所属领域**: [[education]]
 

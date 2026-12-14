@@ -34,7 +34,7 @@ This repository started out as a learning in public project for myself and has n
 
 ## 相关项目
 
-[[koala73-worldmonitor]] [[prometheus-prometheus]] [[hindsightai-hindsight]] [[rohitg00-ai-engineering-from-scratch]] [[twobirdsfly-hentai-park]]
+[[koala73-worldmonitor]] [[hindsightai-hindsight]] [[alexsjones-llmfit]] [[xtool-org-xtool]] [[xiaomingx-ai-money-maker-handbook]]
 
 **所属领域**: [[cli]] [[devops]] [[education]]
 

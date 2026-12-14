@@ -38,7 +38,7 @@ A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devo
 
 ## 相关项目
 
-[[koala73-worldmonitor]] [[prometheus-prometheus]] [[alchaincyf-huashu-design]] [[cathrynlavery-diagram-design]] [[keygraphhq-shannon]]
+[[heygen-com-hyperframes]] [[koala73-worldmonitor]] [[averygan-reclip]] [[cathrynlavery-diagram-design]] [[xtool-org-xtool]]
 
 **所属领域**: [[web]] [[devops]]
 

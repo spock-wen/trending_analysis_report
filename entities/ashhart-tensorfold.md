@@ -35,7 +35,7 @@ LLM Inference Engine for Metal, CUDA and Vulkan.
 
 ## 相关项目
 
-[[koala73-worldmonitor]] [[nousresearch-hermes-agent]] [[keygraphhq-shannon]] [[lightpanda-io-browser]] [[alexsjones-llmfit]]
+[[heygen-com-hyperframes]] [[nousresearch-hermes-agent]] [[lightpanda-io-browser]] [[keygraphhq-shannon]] [[ghostty-org-ghostty]]
 
 **所属领域**: [[ai-agent]]
 

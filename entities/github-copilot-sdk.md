@@ -38,7 +38,7 @@ Multi-platform SDK for integrating GitHub Copilot Agent into apps and services
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[nationalsecurityagency-ghidra]] [[keygraphhq-shannon]] [[alexsjones-llmfit]]
+[[heygen-com-hyperframes]] [[nousresearch-hermes-agent]] [[elastic-elasticsearch]] [[keygraphhq-shannon]] [[nationalsecurityagency-ghidra]]
 
 **所属领域**: [[ai-agent]]
 

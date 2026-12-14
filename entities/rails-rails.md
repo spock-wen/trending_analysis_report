@@ -34,7 +34,7 @@ Ruby on Rails
 
 ## 相关项目
 
-[[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[we-promise-sure]] [[keygraphhq-shannon]] [[alexsjones-llmfit]]
+[[we-promise-sure]] [[heygen-com-hyperframes]] [[nousresearch-hermes-agent]] [[keygraphhq-shannon]] [[chatwoot-chatwoot]]
 
 **所属领域**: [[ai-agent]]
 

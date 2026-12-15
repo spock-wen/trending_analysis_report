@@ -34,7 +34,7 @@ One has no future if one couldn't teach themself.
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[hindsightai-hindsight]] [[nousresearch-hermes-agent]] [[keygraphhq-shannon]] [[ruvnet-ruflo]]
+[[openai-plugins]] [[ruvnet-ruflo]] [[lyogavin-airllm]] [[nousresearch-hermes-agent]] [[xiaomingx-ai-money-maker-handbook]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

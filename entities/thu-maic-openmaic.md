@@ -38,7 +38,7 @@ Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learnin
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[koala73-worldmonitor]] [[hindsightai-hindsight]] [[nousresearch-hermes-agent]] [[alexsjones-llmfit]]
+[[openai-plugins]] [[ruvnet-ruflo]] [[keygraphhq-shannon]] [[nousresearch-hermes-agent]] [[rohitg00-ai-engineering-from-scratch]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[education]]
 

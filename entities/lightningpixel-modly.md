@@ -35,7 +35,7 @@ Desktop app to generate 3D models from images or prompt using local AI — runs 
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[koala73-worldmonitor]] [[copilotkit-openbot]] [[nousresearch-hermes-agent]] [[keygraphhq-shannon]]
+[[openai-plugins]] [[keygraphhq-shannon]] [[unslothai-unsloth]] [[nousresearch-hermes-agent]] [[purpledoubled-locally-uncensored]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
 

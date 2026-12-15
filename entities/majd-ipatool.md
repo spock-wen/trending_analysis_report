@@ -35,7 +35,7 @@ Command-line tool that allows searching and downloading app packages (known as i
 
 ## 相关项目
 
-[[alexsjones-llmfit]] [[weave-os-router]] [[mksglu-context-mode]] [[abhinavxd-libredesk]] [[baarai-artex]]
+[[baarai-artex]] [[abhinavxd-libredesk]] [[weave-os-router]] [[rancher-rancher]] [[mksglu-context-mode]]
 
 **所属领域**: [[cli]]
 

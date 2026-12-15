@@ -34,7 +34,7 @@ Self-Hosting Guide. Learn all about locally hosting (on premises & private web s
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[hindsightai-hindsight]] [[nousresearch-hermes-agent]] [[keygraphhq-shannon]] [[ruvnet-ruflo]]
+[[openai-plugins]] [[ruvnet-ruflo]] [[keygraphhq-shannon]] [[alishahryar1-free-claude-code]] [[nousresearch-hermes-agent]]
 
 **所属领域**: [[ai-agent]] [[web]] [[education]]
 

@@ -34,7 +34,7 @@ Stable Diffusion web UI
 
 ## 相关项目
 
-[[shiyu-coder-kronos]] [[heygen-com-hyperframes]] [[copilotkit-openbot]] [[nousresearch-hermes-agent]] [[xiaomingx-ai-money-maker-handbook]]
+[[bittersecurity-decepticon]] [[keygraphhq-shannon]] [[alishahryar1-free-claude-code]] [[nousresearch-hermes-agent]] [[purpledoubled-locally-uncensored]]
 
 **所属领域**: [[web]] [[image-gen]]
 

@@ -38,7 +38,7 @@ Open-source live-chat, email support, omni-channel desk. An alternative to Inter
 
 ## 相关项目
 
-[[we-promise-sure]] [[heygen-com-hyperframes]] [[nousresearch-hermes-agent]] [[keygraphhq-shannon]] [[docusealco-docuseal]]
+[[openai-plugins]] [[nousresearch-hermes-agent]] [[rails-rails]] [[docusealco-docuseal]] [[we-promise-sure]]
 
 **所属领域**: [[ai-agent]]
 

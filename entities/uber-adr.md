@@ -35,7 +35,7 @@ ADR secures enterprise AI agents through observability, security benchmarking, a
 
 ## 相关项目
 
-[[shiyu-coder-kronos]] [[heygen-com-hyperframes]] [[koala73-worldmonitor]] [[zeux-meshoptimizer]] [[elementalsouls-claude-bughunter]]
+[[openai-plugins]] [[bittersecurity-decepticon]] [[ruvnet-ruflo]] [[elementalsouls-claude-bughunter]] [[alishahryar1-free-claude-code]]
 
 **所属领域**: [[ai-agent]] [[devops]] [[security]] [[erp]]
 

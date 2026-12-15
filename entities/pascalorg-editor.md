@@ -38,7 +38,7 @@ Open-source 3D architectural editor with a local CLI, MCP tools, and practical w
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[koala73-worldmonitor]] [[nousresearch-hermes-agent]] [[alexsjones-llmfit]] [[keygraphhq-shannon]]
+[[openai-plugins]] [[keygraphhq-shannon]] [[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[mksglu-context-mode]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

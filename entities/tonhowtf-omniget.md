@@ -35,7 +35,7 @@ Download Udemy and Hotmart courses, YouTube videos, music and books — 1,800+ s
 
 ## 相关项目
 
-[[debpalash-voicestudio]] [[hindsightai-hindsight]] [[zed-industries-gpui]] [[alexsjones-llmfit]] [[scenario-labs-skills]]
+[[ruvnet-ruflo]] [[zed-industries-gpui]] [[horizon-rust-horizon]] [[alishahryar1-free-claude-code]] [[scenario-labs-skills]]
 
 **所属领域**: [[cli]] [[education]] [[audio]]
 

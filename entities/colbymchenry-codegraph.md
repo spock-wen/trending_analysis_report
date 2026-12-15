@@ -38,7 +38,7 @@ Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, C
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[mpv-player-mpv]] [[nousresearch-hermes-agent]] [[openssl-openssl]] [[keygraphhq-shannon]]
+[[openai-plugins]] [[nginx-nginx]] [[genymobile-scrcpy]] [[mpv-player-mpv]] [[nousresearch-hermes-agent]]
 
 **所属领域**: [[ai-agent]]
 

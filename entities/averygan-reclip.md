@@ -36,7 +36,7 @@ Download videos from almost any website. Lightweight, self-hosted media download
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[cathrynlavery-diagram-design]] [[alexsjones-llmfit]] [[keygraphhq-shannon]] [[alchaincyf-huashu-design]]
+[[ripienaar-free-for-dev]] [[keygraphhq-shannon]] [[alishahryar1-free-claude-code]] [[alchaincyf-huashu-design]] [[cathrynlavery-diagram-design]]
 
 **所属领域**: [[web]] [[cli]]
 

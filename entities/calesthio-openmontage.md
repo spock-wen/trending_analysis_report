@@ -38,7 +38,7 @@ World's first open-source, agentic video production system. 12 production pipeli
 
 ## 相关项目
 
-[[shiyu-coder-kronos]] [[heygen-com-hyperframes]] [[arnasdon-wacrm]] [[nousresearch-hermes-agent]] [[keygraphhq-shannon]]
+[[openai-plugins]] [[bittersecurity-decepticon]] [[alishahryar1-free-claude-code]] [[nousresearch-hermes-agent]] [[prometheus-prometheus]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

@@ -36,7 +36,7 @@ ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更�
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[hindsightai-hindsight]] [[nousresearch-hermes-agent]] [[keygraphhq-shannon]] [[ruvnet-ruflo]]
+[[openai-plugins]] [[ruvnet-ruflo]] [[keygraphhq-shannon]] [[alishahryar1-free-claude-code]] [[nousresearch-hermes-agent]]
 
 **所属领域**: [[ai-agent]] [[web]] [[education]]
 

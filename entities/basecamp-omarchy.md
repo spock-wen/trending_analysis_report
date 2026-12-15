@@ -38,7 +38,7 @@ Beautiful, Modern & Opinionated Linux
 
 ## 相关项目
 
-[[alexsjones-llmfit]] [[mjmirza-app-store-compliance]] [[mattpocock-skills]] [[mksglu-context-mode]] [[qbittorrent-qbittorrent]]
+[[mksglu-context-mode]] [[mjmirza-app-store-compliance]] [[twobirdsfly-hentai-park]] [[obra-superpowers]] [[nvm-sh-nvm]]
 
 **所属领域**: [[cli]]
 

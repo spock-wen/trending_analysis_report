@@ -38,7 +38,7 @@ Repository for skills to assist AI coding agents with .NET and C#
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[nousresearch-hermes-agent]] [[jiafeimiao-k-cat-discimagestudio]] [[keygraphhq-shannon]] [[sonarr-sonarr]]
+[[openai-plugins]] [[jiafeimiao-k-cat-discimagestudio]] [[ntdevlabs-tiny11builder]] [[nousresearch-hermes-agent]] [[sonarr-sonarr]]
 
 **所属领域**: [[ai-agent]]
 

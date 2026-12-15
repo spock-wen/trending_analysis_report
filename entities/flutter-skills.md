@@ -34,7 +34,7 @@ No description
 
 ## 相关项目
 
-[[flutter-flutter]] [[heygen-com-hyperframes]] [[nousresearch-hermes-agent]] [[keygraphhq-shannon]] [[chen08209-flclash]]
+[[openai-plugins]] [[flutter-flutter]] [[nousresearch-hermes-agent]] [[localsend-localsend]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]]
 

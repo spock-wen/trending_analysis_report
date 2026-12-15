@@ -38,7 +38,7 @@ AirLLM 2.8T LLM inference with single 4GB GPU
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[nousresearch-hermes-agent]] [[keygraphhq-shannon]] [[xiaolai-the-craft-of-selfteaching]] [[patchy631-ai-engineering-hub]]
+[[openai-plugins]] [[nousresearch-hermes-agent]] [[xiaolai-the-craft-of-selfteaching]] [[openai-openai-cookbook]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]]
 

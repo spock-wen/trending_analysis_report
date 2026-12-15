@@ -38,7 +38,7 @@ Firecrawl is the knowledge infrastructure to make your agents smarter. It connec
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[koala73-worldmonitor]] [[nousresearch-hermes-agent]] [[xtool-org-xtool]] [[keygraphhq-shannon]]
+[[openai-plugins]] [[ruvnet-ruflo]] [[keygraphhq-shannon]] [[alishahryar1-free-claude-code]] [[nousresearch-hermes-agent]]
 
 **所属领域**: [[ai-agent]] [[web]] [[devops]]
 

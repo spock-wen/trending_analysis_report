@@ -35,7 +35,7 @@ Terraform enables you to safely and predictably create, change, and improve infr
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[koala73-worldmonitor]] [[nousresearch-hermes-agent]] [[xtool-org-xtool]] [[keygraphhq-shannon]]
+[[openai-plugins]] [[ruvnet-ruflo]] [[baarai-artex]] [[abhinavxd-libredesk]] [[nousresearch-hermes-agent]]
 
 **所属领域**: [[ai-agent]] [[devops]]
 

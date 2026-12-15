@@ -38,7 +38,7 @@ A curated list of awesome libraries, packages, strategies, books, blogs, tutoria
 
 ## 相关项目
 
-[[shiyu-coder-kronos]] [[hindsightai-hindsight]] [[mvanhorn-last30days-skill]] [[nousresearch-hermes-agent]] [[xiaomingx-ai-money-maker-handbook]]
+[[bittersecurity-decepticon]] [[ruvnet-ruflo]] [[alishahryar1-free-claude-code]] [[nousresearch-hermes-agent]] [[rohitg00-ai-engineering-from-scratch]]
 
 **所属领域**: [[education]] [[science]]
 

@@ -38,7 +38,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[koala73-worldmonitor]] [[hindsightai-hindsight]] [[nousresearch-hermes-agent]] [[xtool-org-xtool]]
+[[openai-plugins]] [[keygraphhq-shannon]] [[nousresearch-hermes-agent]] [[prometheus-prometheus]] [[rohitg00-ai-engineering-from-scratch]]
 
 **所属领域**: [[ai-agent]] [[devops]] [[education]]
 

@@ -34,7 +34,7 @@ language: "Python"
 
 ## 相关项目
 
-[[shiyu-coder-kronos]] [[heygen-com-hyperframes]] [[hindsightai-hindsight]] [[mvanhorn-last30days-skill]] [[nousresearch-hermes-agent]]
+[[openai-plugins]] [[bittersecurity-decepticon]] [[ruvnet-ruflo]] [[alishahryar1-free-claude-code]] [[nousresearch-hermes-agent]]
 
 **所属领域**: [[ai-agent]] [[security]] [[education]] [[science]]
 

@@ -38,7 +38,7 @@ language: "Python"
 
 ## 相关项目
 
-[[shiyu-coder-kronos]] [[heygen-com-hyperframes]] [[nousresearch-hermes-agent]] [[alexsjones-llmfit]] [[xiaomingx-ai-money-maker-handbook]]
+[[openai-plugins]] [[bittersecurity-decepticon]] [[keygraphhq-shannon]] [[alishahryar1-free-claude-code]] [[nousresearch-hermes-agent]]
 
 **所属领域**: [[ai-agent]] [[web]] [[cli]]
 

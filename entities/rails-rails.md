@@ -34,7 +34,7 @@ Ruby on Rails
 
 ## 相关项目
 
-[[we-promise-sure]] [[heygen-com-hyperframes]] [[nousresearch-hermes-agent]] [[keygraphhq-shannon]] [[chatwoot-chatwoot]]
+[[chatwoot-chatwoot]] [[openai-plugins]] [[nousresearch-hermes-agent]] [[docusealco-docuseal]] [[we-promise-sure]]
 
 **所属领域**: [[ai-agent]]
 

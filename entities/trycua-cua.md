@@ -38,7 +38,7 @@ Scale computer-use 2.0 with open-source drivers, cross-OS fleets, and benchmarks
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[copilotkit-openbot]] [[zed-industries-gpui]] [[arnasdon-wacrm]] [[alexsjones-llmfit]]
+[[openai-plugins]] [[zed-industries-gpui]] [[horizon-rust-horizon]] [[unslothai-unsloth]] [[nousresearch-hermes-agent]]
 
 **所属领域**: [[ai-agent]] [[data]] [[image-gen]]
 

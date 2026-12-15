@@ -35,7 +35,7 @@ Generate any location from the real world in Minecraft with a high level of deta
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[zed-industries-gpui]] [[alexsjones-llmfit]] [[nousresearch-hermes-agent]] [[keygraphhq-shannon]]
+[[openai-plugins]] [[zed-industries-gpui]] [[horizon-rust-horizon]] [[nousresearch-hermes-agent]] [[danieldaeschle-rusty-teams]]
 
 **所属领域**: [[ai-agent]]
 

@@ -38,7 +38,7 @@ A complete AI agency at your fingertips - From frontend wizards to Reddit commun
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[nousresearch-hermes-agent]] [[alexsjones-llmfit]] [[xiaomingx-ai-money-maker-handbook]] [[keygraphhq-shannon]]
+[[openai-plugins]] [[keygraphhq-shannon]] [[alishahryar1-free-claude-code]] [[nousresearch-hermes-agent]] [[mksglu-context-mode]]
 
 **所属领域**: [[ai-agent]] [[web]] [[cli]]
 

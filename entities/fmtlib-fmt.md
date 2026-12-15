@@ -37,5 +37,5 @@ A modern formatting library
 
 ## 相关项目
 
-[[zeux-meshoptimizer]] [[qbittorrent-qbittorrent]] [[bitcoin-bitcoin]] [[jesdga95-basalt]]
+[[bitcoin-bitcoin]] [[zeux-meshoptimizer]] [[qbittorrent-qbittorrent]] [[jesdga95-basalt]]
 

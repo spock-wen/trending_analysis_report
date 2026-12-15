@@ -36,7 +36,7 @@ language: "Python"
 
 ## 相关项目
 
-[[shiyu-coder-kronos]] [[nousresearch-hermes-agent]] [[cloudflare-security-audit-skill]] [[mjmirza-app-store-compliance]] [[twobirdsfly-hentai-park]]
+[[bittersecurity-decepticon]] [[alishahryar1-free-claude-code]] [[nousresearch-hermes-agent]] [[cloudflare-security-audit-skill]] [[shiyu-coder-kronos]]
 
 **所属领域**: [[security]]
 

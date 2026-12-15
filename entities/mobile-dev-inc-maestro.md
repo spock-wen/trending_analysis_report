@@ -34,7 +34,7 @@ Painless E2E Automation for Mobile and Web
 
 ## 相关项目
 
-[[ravindu644-droidspaces-oss]] [[mahlernim-google-timeline-visualizer]] [[heygen-com-hyperframes]] [[nousresearch-hermes-agent]] [[android-skills]]
+[[openai-plugins]] [[keygraphhq-shannon]] [[alishahryar1-free-claude-code]] [[bannedbook-fanqiang]] [[nousresearch-hermes-agent]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

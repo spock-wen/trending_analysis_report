@@ -35,7 +35,7 @@ Run x86-64 Windows PC games on jailed iOS via FEX-Emu + Wine + DXMT
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[mpv-player-mpv]] [[nousresearch-hermes-agent]] [[openssl-openssl]] [[keygraphhq-shannon]]
+[[openai-plugins]] [[nginx-nginx]] [[genymobile-scrcpy]] [[mpv-player-mpv]] [[nousresearch-hermes-agent]]
 
 **所属领域**: [[ai-agent]]
 

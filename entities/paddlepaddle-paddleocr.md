@@ -37,7 +37,7 @@ Turn any PDF or image document into structured data for your AI. A powerful, lig
 
 ## 相关项目
 
-[[shiyu-coder-kronos]] [[heygen-com-hyperframes]] [[copilotkit-openbot]] [[arnasdon-wacrm]] [[nousresearch-hermes-agent]]
+[[openai-plugins]] [[bittersecurity-decepticon]] [[alishahryar1-free-claude-code]] [[unslothai-unsloth]] [[nousresearch-hermes-agent]]
 
 **所属领域**: [[ai-agent]] [[data]] [[image-gen]]
 

@@ -34,7 +34,7 @@ Agent framework for the JVM. Pronounced Em-BAY-bel /ɛmˈbeɪbəl/
 
 ## 相关项目
 
-[[ravindu644-droidspaces-oss]] [[mahlernim-google-timeline-visualizer]] [[heygen-com-hyperframes]] [[nousresearch-hermes-agent]] [[android-skills]]
+[[openai-plugins]] [[bannedbook-fanqiang]] [[nousresearch-hermes-agent]] [[mahlernim-google-timeline-visualizer]] [[android-skills]]
 
 **所属领域**: [[ai-agent]]
 

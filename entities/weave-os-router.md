@@ -35,7 +35,7 @@ Model router for agentic systems. Routes every prompt to the right model in <50m
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[nousresearch-hermes-agent]] [[keygraphhq-shannon]] [[abhinavxd-libredesk]] [[baarai-artex]]
+[[openai-plugins]] [[baarai-artex]] [[abhinavxd-libredesk]] [[nousresearch-hermes-agent]] [[rancher-rancher]]
 
 **所属领域**: [[ai-agent]]
 

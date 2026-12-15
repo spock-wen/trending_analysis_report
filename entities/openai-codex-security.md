@@ -36,7 +36,7 @@ OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixi
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[koala73-worldmonitor]] [[nousresearch-hermes-agent]] [[alexsjones-llmfit]] [[keygraphhq-shannon]]
+[[openai-plugins]] [[bittersecurity-decepticon]] [[keygraphhq-shannon]] [[alishahryar1-free-claude-code]] [[nousresearch-hermes-agent]]
 
 **所属领域**: [[ai-agent]] [[web]] [[cli]] [[security]]
 

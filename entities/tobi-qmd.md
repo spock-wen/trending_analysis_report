@@ -35,7 +35,7 @@ mini cli search engine for your docs, knowledge bases, meeting notes, whatever. 
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[koala73-worldmonitor]] [[alexsjones-llmfit]] [[keygraphhq-shannon]] [[mksglu-context-mode]]
+[[keygraphhq-shannon]] [[koala73-worldmonitor]] [[mksglu-context-mode]] [[twobirdsfly-hentai-park]] [[obra-superpowers]]
 
 **所属领域**: [[cli]]
 

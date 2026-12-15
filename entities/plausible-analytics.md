@@ -35,7 +35,7 @@ Open source, privacy-first web analytics. Lightweight, cookie-free Google Analyt
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[arnasdon-wacrm]] [[xiaomingx-ai-money-maker-handbook]] [[keygraphhq-shannon]] [[universidade-livre-ciencia-da-computacao]]
+[[agentjido-jido]] [[bittersecurity-decepticon]] [[keygraphhq-shannon]] [[alishahryar1-free-claude-code]] [[xiaomingx-ai-money-maker-handbook]]
 
 **所属领域**: [[web]] [[data]] [[security]]
 

@@ -37,7 +37,7 @@ A straightforward method for training your LLM, from downloading data to generat
 
 ## 相关项目
 
-[[shiyu-coder-kronos]] [[heygen-com-hyperframes]] [[arnasdon-wacrm]] [[nousresearch-hermes-agent]] [[keygraphhq-shannon]]
+[[openai-plugins]] [[bittersecurity-decepticon]] [[alishahryar1-free-claude-code]] [[nousresearch-hermes-agent]] [[prometheus-prometheus]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

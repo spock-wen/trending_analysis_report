@@ -36,5 +36,5 @@ No description
 
 ## 相关项目
 
-[[shiyu-coder-kronos]] [[openai-skills]] [[nousresearch-hermes-agent]] [[alishahryar1-free-claude-code]]
+[[bittersecurity-decepticon]] [[nousresearch-hermes-agent]] [[alishahryar1-free-claude-code]] [[shiyu-coder-kronos]]
 

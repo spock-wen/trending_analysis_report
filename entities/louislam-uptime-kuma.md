@@ -35,7 +35,7 @@ A fancy self-hosted monitoring tool
 
 ## 相关项目
 
-[[koala73-worldmonitor]] [[nodejs-node]] [[xtool-org-xtool]] [[cloudflare-security-audit-skill]] [[ruvnet-ruflo]]
+[[openai-plugins]] [[ruvnet-ruflo]] [[prometheus-prometheus]] [[cloudflare-security-audit-skill]] [[koala73-worldmonitor]]
 
 **所属领域**: [[devops]]
 

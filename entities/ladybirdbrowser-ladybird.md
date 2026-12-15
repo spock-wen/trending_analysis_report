@@ -36,7 +36,7 @@ Truly independent web browser
 
 ## 相关项目
 
-[[zeux-meshoptimizer]] [[heygen-com-hyperframes]] [[bitcoin-bitcoin]] [[jesdga95-basalt]] [[keygraphhq-shannon]]
+[[qbittorrent-qbittorrent]] [[keygraphhq-shannon]] [[zeux-meshoptimizer]] [[alishahryar1-free-claude-code]] [[jesdga95-basalt]]
 
 **所属领域**: [[web]]
 

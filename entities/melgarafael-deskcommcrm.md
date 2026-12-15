@@ -37,7 +37,7 @@ Open-source AI sales OS — self-hosted CRM with native AI agents + WhatsApp (WA
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[koala73-worldmonitor]] [[zeux-meshoptimizer]] [[elementalsouls-claude-bughunter]] [[agricidaniel-claude-seo]]
+[[openai-plugins]] [[elementalsouls-claude-bughunter]] [[keygraphhq-shannon]] [[zeux-meshoptimizer]] [[nousresearch-hermes-agent]]
 
 **所属领域**: [[ai-agent]] [[erp]]
 

@@ -34,7 +34,7 @@ Training neural networks on Apple Neural Engine via reverse-engineered private A
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[nousresearch-hermes-agent]] [[keygraphhq-shannon]] [[pookjw-hermesenabler]] [[alishahryar1-free-claude-code]]
+[[pookjw-hermesenabler]] [[openai-plugins]] [[nousresearch-hermes-agent]] [[obra-superpowers]] [[mattpocock-skills]]
 
 **所属领域**: [[ai-agent]]
 

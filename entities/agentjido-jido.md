@@ -34,7 +34,7 @@ language: "Elixir"
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[nousresearch-hermes-agent]] [[keygraphhq-shannon]] [[plausible-analytics]] [[teslamate-org-teslamate]]
+[[openai-plugins]] [[nousresearch-hermes-agent]] [[plausible-analytics]] [[obra-superpowers]] [[teslamate-org-teslamate]]
 
 **所属领域**: [[ai-agent]]
 

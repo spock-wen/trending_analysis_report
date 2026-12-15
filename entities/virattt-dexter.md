@@ -38,7 +38,7 @@ An autonomous agent for deep financial research
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[koala73-worldmonitor]] [[mvanhorn-last30days-skill]] [[nousresearch-hermes-agent]] [[keygraphhq-shannon]]
+[[openai-plugins]] [[keygraphhq-shannon]] [[nousresearch-hermes-agent]] [[mvanhorn-last30days-skill]] [[koala73-worldmonitor]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

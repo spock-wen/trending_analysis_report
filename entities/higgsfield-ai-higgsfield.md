@@ -35,7 +35,7 @@ Fault-tolerant, highly scalable GPU orchestration, and a machine learning framew
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[hindsightai-hindsight]] [[nousresearch-hermes-agent]] [[keygraphhq-shannon]] [[xiaolai-the-craft-of-selfteaching]]
+[[openai-plugins]] [[ruvnet-ruflo]] [[lyogavin-airllm]] [[nousresearch-hermes-agent]] [[xiaomingx-ai-money-maker-handbook]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

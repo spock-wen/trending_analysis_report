@@ -38,7 +38,7 @@ The open, self-hostable alternative to closed AI bots. Production-ready, fully c
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[koala73-worldmonitor]] [[nousresearch-hermes-agent]] [[keygraphhq-shannon]] [[purpledoubled-locally-uncensored]]
+[[openai-plugins]] [[keygraphhq-shannon]] [[unslothai-unsloth]] [[nousresearch-hermes-agent]] [[purpledoubled-locally-uncensored]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
 

@@ -34,7 +34,7 @@ Disk encryption with strong security based on TrueCrypt
 
 ## 相关项目
 
-[[mpv-player-mpv]] [[openssl-openssl]] [[cloudflare-security-audit-skill]] [[nginx-nginx]] [[mjmirza-app-store-compliance]]
+[[bittersecurity-decepticon]] [[nginx-nginx]] [[genymobile-scrcpy]] [[mpv-player-mpv]] [[cloudflare-security-audit-skill]]
 
 **所属领域**: [[security]]
 

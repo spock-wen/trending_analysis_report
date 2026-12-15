@@ -38,7 +38,7 @@ Multi-platform SDK for integrating GitHub Copilot Agent into apps and services
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[nousresearch-hermes-agent]] [[elastic-elasticsearch]] [[keygraphhq-shannon]] [[nationalsecurityagency-ghidra]]
+[[openai-plugins]] [[floci-io-floci]] [[elastic-elasticsearch]] [[thealgorithms-java]] [[nousresearch-hermes-agent]]
 
 **所属领域**: [[ai-agent]]
 

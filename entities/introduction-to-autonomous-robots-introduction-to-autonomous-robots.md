@@ -35,7 +35,7 @@ Introduction to Autonomous Robots
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[nousresearch-hermes-agent]] [[keygraphhq-shannon]] [[cs341-illinois-coursebook]] [[alishahryar1-free-claude-code]]
+[[openai-plugins]] [[nousresearch-hermes-agent]] [[cs341-illinois-coursebook]] [[obra-superpowers]] [[mattpocock-skills]]
 
 **所属领域**: [[ai-agent]]
 

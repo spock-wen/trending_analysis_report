@@ -1,7 +1,7 @@
 # GitHub Trending Wiki Index
 
 > 内容目录。所有 wiki 页面按类型分组，每条一行：wikilink + 摘要。
-> 最后更新：2026-12-15 | 总页面：962
+> 最后更新：2026-12-16 | 总页面：963
 
 ## Entities
 
@@ -130,7 +130,7 @@
 - [[bilawalsidhu-gods-eye-view|gods-eye-view]] — A spy satellite simulator in your browser, except the data i... 🔥
 - [[biohub-esm|esm]] — No description
 - [[bitcoin-bitcoin|bitcoin]] — Bitcoin Core integration/staging tree 🔥
-- [[bittersecurity-decepticon|Decepticon]] — Autonomous Hacking Agent for Red Team 🔥
+- [[bittersecurity-decepticon|Decepticon]] — Autonomous Hacking Agent for Red Team
 - [[blader-humanizer|humanizer]] — Agent skill that removes signs of AI-generated writing from ... 🔥
 - [[blaizzy-mlx-vlm|mlx-vlm]] — MLX-VLM is a package for inference and fine-tuning of Vision...
 - [[blakeblackshear-frigate|frigate]] — NVR with realtime local object detection for IP cameras 🆕
@@ -215,6 +215,7 @@
 - [[czlonkowski-n8n-mcp|n8n-mcp]] — A MCP for Claude Desktop / Claude Code / Windsurf / Cursor t...
 - [[d4vinci-scrapling|Scrapling]] — 🕷️ The BEST Web Scraping framework that handles everything f... 🔥
 - [[dani-garcia-vaultwarden|vaultwarden]] — Unofficial Bitwarden compatible server written in Rust, form...
+- [[danieldaeschle-rusty-teams|rusty-teams]] — A fast, native Microsoft Teams chat client. 🆕
 - [[danielmiessler-lifeos|LifeOS]] — ⛰️A General Hill-climbing AI harness that helps you move fro...
 - [[danielmiessler-personal_ai_infrastructure|Personal_AI_Infrastructure]] — Agentic AI Infrastructure for magnifying HUMAN capabilities.
 - [[danny-avila-librechat|LibreChat]] — Enhanced ChatGPT Clone: Features Agents, MCP, Skills, DeepSe...
@@ -375,7 +376,7 @@
 - [[henryndubuaku-maths-cs-ai-compendium|maths-cs-ai-compendium]] — Become a cracked AI/ML Research Engineer
 - [[hesreallyhim-awesome-claude-code|awesome-claude-code]] — A hand-picked collection of the finest of resources for the ...
 - [[hexo-ai-sia|sia]] — SIA is a Self Improving AI framework to autonomously improve...
-- [[heygen-com-hyperframes|hyperframes]] — Open-source AI video editor: edit your own footage, or creat...
+- [[heygen-com-hyperframes|hyperframes]] — Open-source AI video editor: edit your own footage, or creat... 🆕
 - [[higgsfield-ai-higgsfield|higgsfield]] — Fault-tolerant, highly scalable GPU orchestration, and a mac... 🆕
 - [[hindsightai-hindsight|hindsight]] — Hindsight: Agent Memory That Learns 🔥
 - [[hkuds-ai-trader|AI-Trader]] — "AI-Trader: 100% Fully-Automated Agent-Native Trading"
@@ -531,7 +532,7 @@
 - [[martin-olivier-airgorah|airgorah]] — A WiFi security auditing software
 - [[masterking32-masterdnsvpn|MasterDnsVPN]] — Advanced DNS tunneling VPN for censorship bypass, optimized ... 🔥
 - [[mattermost-mattermost|mattermost]] — Mattermost is an open source platform for secure collaborati... 🆕
-- [[mattpocock-skills|skills]] — Skills for Real Engineers. Straight from my .agents director... 🆕
+- [[mattpocock-skills|skills]] — Skills for Real Engineers. Straight from my .agents director...
 - [[mauriceboe-trek|TREK]] — A self-hosted travel/trip planner with real-time collaborati... 🆕
 - [[max-sixty-worktrunk|worktrunk]] — Worktrunk is a CLI for Git worktree management, designed for... 🔥
 - [[maziyarpanahi-openmed|openmed]] — open-source healthcare ai 🔥
@@ -628,7 +629,7 @@
 - [[nvlabs-sana|Sana]] — SANA: Efficient High-Resolution Image Synthesis with Linear ...
 - [[nvm-sh-nvm|nvm]] — Node Version Manager - POSIX-compliant bash script to manage...
 - [[oblien-openship|openship]] — Self-hosted deployment platform
-- [[obra-superpowers|superpowers]] — An agentic skills framework & software development methodolo... 🔥
+- [[obra-superpowers|superpowers]] — An agentic skills framework & software development methodolo...
 - [[ocornut-imgui|imgui]] — Dear ImGui: Bloat-free Graphical User interface for C++ with...
 - [[odoo-odoo|odoo]] — Odoo. Open Source Apps To Grow Your Business.
 - [[ogulcancelik-herdr|herdr]] — agent multiplexer that lives in your terminal. 🔥
@@ -643,8 +644,8 @@
 - [[openai-codex-security|codex-security]] — OpenAI's Codex Security CLI and TypeScript SDK for finding, ... 🔥
 - [[openai-codex|codex]] — Lightweight coding agent that runs in your terminal 🆕
 - [[openai-openai-agents-python|openai-agents-python]] — A lightweight, powerful framework for multi-agent workflows 🆕
-- [[openai-openai-cookbook|openai-cookbook]] — Examples and guides for using the OpenAI API 🆕
-- [[openai-plugins|plugins]] — OpenAI Plugins 🆕
+- [[openai-openai-cookbook|openai-cookbook]] — Examples and guides for using the OpenAI API
+- [[openai-plugins|plugins]] — OpenAI Plugins
 - [[openai-skills|skills]] — Skills Catalog for Codex
 - [[openbao-openbao|openbao]] — OpenBao is a software solution to manage, store, and distrib... 🆕
 - [[openbmb-chatdev|ChatDev]] — ChatDev 2.0: Dev All through LLM-powered Multi-Agent Collabo...

@@ -38,7 +38,7 @@ Your Personal AI super intelligence. A brain that builds a local-first memory of
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[zed-industries-gpui]] [[mvanhorn-last30days-skill]] [[alexsjones-llmfit]] [[nousresearch-hermes-agent]]
+[[openai-plugins]] [[zed-industries-gpui]] [[horizon-rust-horizon]] [[nousresearch-hermes-agent]] [[mvanhorn-last30days-skill]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

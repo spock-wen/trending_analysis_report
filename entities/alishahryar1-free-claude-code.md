@@ -38,7 +38,7 @@ Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harne
 
 ## 相关项目
 
-[[shiyu-coder-kronos]] [[heygen-com-hyperframes]] [[debpalash-voicestudio]] [[nousresearch-hermes-agent]] [[alexsjones-llmfit]]
+[[openai-plugins]] [[bittersecurity-decepticon]] [[keygraphhq-shannon]] [[scenario-labs-skills]] [[microsoft-vibevoice]]
 
 **所属领域**: [[ai-agent]] [[web]] [[cli]] [[audio]]
 

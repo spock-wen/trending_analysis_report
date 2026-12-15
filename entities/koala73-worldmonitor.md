@@ -38,7 +38,7 @@ Open-source real-time global intelligence dashboard, REST API, and MCP server �
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[nousresearch-hermes-agent]] [[xtool-org-xtool]] [[keygraphhq-shannon]] [[ruvnet-ruflo]]
+[[openai-plugins]] [[ruvnet-ruflo]] [[keygraphhq-shannon]] [[nousresearch-hermes-agent]] [[prometheus-prometheus]]
 
 **所属领域**: [[ai-agent]] [[devops]]
 

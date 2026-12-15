@@ -34,7 +34,7 @@ Amnezia VPN Client (Desktop+Mobile)
 
 ## 相关项目
 
-[[zeux-meshoptimizer]] [[bitcoin-bitcoin]] [[alexsjones-llmfit]] [[jesdga95-basalt]] [[cloudflare-security-audit-skill]]
+[[bittersecurity-decepticon]] [[qbittorrent-qbittorrent]] [[zeux-meshoptimizer]] [[cloudflare-security-audit-skill]] [[mksglu-context-mode]]
 
 **所属领域**: [[cli]] [[security]]
 

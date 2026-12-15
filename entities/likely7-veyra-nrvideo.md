@@ -35,7 +35,7 @@ Bring PS5 GTA6 to 120FPS with DLSS 5. An advanced Windows video player and captu
 
 ## 相关项目
 
-[[zeux-meshoptimizer]] [[heygen-com-hyperframes]] [[bitcoin-bitcoin]] [[copilotkit-openbot]] [[nousresearch-hermes-agent]]
+[[openai-plugins]] [[qbittorrent-qbittorrent]] [[zeux-meshoptimizer]] [[unslothai-unsloth]] [[nousresearch-hermes-agent]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
 

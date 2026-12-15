@@ -35,7 +35,7 @@ An open-source cross-platform alternative to AirDrop
 
 ## 相关项目
 
-[[flutter-flutter]] [[heygen-com-hyperframes]] [[flutter-skills]] [[nousresearch-hermes-agent]] [[keygraphhq-shannon]]
+[[openai-plugins]] [[flutter-skills]] [[flutter-flutter]] [[nousresearch-hermes-agent]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]]
 

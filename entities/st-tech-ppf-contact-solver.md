@@ -34,7 +34,7 @@ A contact solver for physics-based simulations involving 👚 shells, 🪵 solid
 
 ## 相关项目
 
-[[shiyu-coder-kronos]] [[alexsjones-llmfit]] [[nousresearch-hermes-agent]] [[mksglu-context-mode]] [[qbittorrent-qbittorrent]]
+[[bittersecurity-decepticon]] [[alishahryar1-free-claude-code]] [[nousresearch-hermes-agent]] [[shiyu-coder-kronos]] [[mksglu-context-mode]]
 
 **所属领域**: [[cli]]
 

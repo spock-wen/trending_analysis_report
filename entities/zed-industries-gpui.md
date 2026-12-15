@@ -36,7 +36,7 @@ A GPU-accelerated, open-source UI framework for Rust that combines immediate and
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[alexsjones-llmfit]] [[nousresearch-hermes-agent]] [[keygraphhq-shannon]] [[horizon-rust-horizon]]
+[[openai-plugins]] [[horizon-rust-horizon]] [[nousresearch-hermes-agent]] [[danieldaeschle-rusty-teams]] [[alexsjones-llmfit]]
 
 **所属领域**: [[ai-agent]]
 

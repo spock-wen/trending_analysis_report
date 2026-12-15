@@ -35,7 +35,7 @@ The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic T
 
 ## 相关项目
 
-[[shiyu-coder-kronos]] [[heygen-com-hyperframes]] [[zeux-meshoptimizer]] [[elementalsouls-claude-bughunter]] [[agricidaniel-claude-seo]]
+[[openai-plugins]] [[bittersecurity-decepticon]] [[elementalsouls-claude-bughunter]] [[alishahryar1-free-claude-code]] [[zeux-meshoptimizer]]
 
 **所属领域**: [[ai-agent]] [[erp]] [[science]]
 

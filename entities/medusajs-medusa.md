@@ -34,7 +34,7 @@ The world's most flexible commerce platform.
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[zeux-meshoptimizer]] [[koala73-worldmonitor]] [[elementalsouls-claude-bughunter]] [[agricidaniel-claude-seo]]
+[[elementalsouls-claude-bughunter]] [[keygraphhq-shannon]] [[zeux-meshoptimizer]] [[koala73-worldmonitor]] [[agricidaniel-claude-seo]]
 
 **所属领域**: [[erp]]
 

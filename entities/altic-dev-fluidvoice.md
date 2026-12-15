@@ -38,7 +38,7 @@ Fastest and only macOS Dictation app with on-device STT and custom trained AI en
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[debpalash-voicestudio]] [[nousresearch-hermes-agent]] [[scenario-labs-skills]] [[xtool-org-xtool]]
+[[openai-plugins]] [[manaflow-ai-cmux]] [[keygraphhq-shannon]] [[alishahryar1-free-claude-code]] [[scenario-labs-skills]]
 
 **所属领域**: [[ai-agent]] [[web]] [[audio]]
 

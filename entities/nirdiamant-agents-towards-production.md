@@ -34,7 +34,7 @@ End-to-end, code-first tutorials for building production-grade GenAI agents. Fro
 
 ## 相关项目
 
-[[xtool-org-xtool]] [[patchy631-ai-engineering-hub]] [[obra-superpowers]] [[hindsightai-hindsight]] [[agricidaniel-claude-seo]]
+[[openai-plugins]] [[ruvnet-ruflo]] [[lyogavin-airllm]] [[elementalsouls-claude-bughunter]] [[zeux-meshoptimizer]]
 
 **所属领域**: [[ai-agent]] [[devops]] [[education]] [[erp]]
 

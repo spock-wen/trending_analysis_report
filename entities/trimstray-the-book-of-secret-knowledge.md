@@ -35,7 +35,7 @@ A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners,
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[alexsjones-llmfit]] [[keygraphhq-shannon]] [[mksglu-context-mode]] [[qbittorrent-qbittorrent]]
+[[keygraphhq-shannon]] [[alishahryar1-free-claude-code]] [[mksglu-context-mode]] [[twobirdsfly-hentai-park]] [[obra-superpowers]]
 
 **所属领域**: [[web]] [[cli]]
 

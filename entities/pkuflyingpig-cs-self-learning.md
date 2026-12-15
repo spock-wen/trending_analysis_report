@@ -34,7 +34,7 @@ language: "HTML"
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[hindsightai-hindsight]] [[averygan-reclip]] [[cathrynlavery-diagram-design]] [[keygraphhq-shannon]]
+[[ruvnet-ruflo]] [[ripienaar-free-for-dev]] [[keygraphhq-shannon]] [[alishahryar1-free-claude-code]] [[alchaincyf-huashu-design]]
 
 **所属领域**: [[web]] [[education]]
 

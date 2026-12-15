@@ -34,5 +34,5 @@ OpenToonz - An open-source full-featured 2D animation creation software
 
 ## 相关项目
 
-[[zeux-meshoptimizer]] [[qbittorrent-qbittorrent]] [[bitcoin-bitcoin]] [[jesdga95-basalt]]
+[[bitcoin-bitcoin]] [[zeux-meshoptimizer]] [[qbittorrent-qbittorrent]] [[jesdga95-basalt]]
 

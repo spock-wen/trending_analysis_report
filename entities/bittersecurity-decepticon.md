@@ -1,20 +1,20 @@
 ---
 title: "BitterSecurity/Decepticon"
 created: 2026-12-07
-updated: 2026-12-10
-last_active: 2026-12-10
+updated: 2026-12-16
+last_active: 2026-12-16
 type: tool
-tags: [python, ai-agent, security, rising]
-sources: [raw/trending/2026-12-10.json]
+tags: [python, ai-agent, security]
+sources: [raw/trending/2026-12-16.json]
 confidence: high
-trending_count_daily: 4
+trending_count_daily: 5
 trending_count_weekly: 0
 trending_count_monthly: 0
-consecutive_days: 4
+consecutive_days: 1
 first_trending: 2026-12-07
-last_trending: 2026-12-10
-peak_rank: 2
-total_stars: 9887
+last_trending: 2026-12-16
+peak_rank: 1
+total_stars: 15900
 language: "Python"
 ---
 
@@ -23,13 +23,14 @@ language: "Python"
 Autonomous Hacking Agent for Red Team
 
 - 语言: Python
-- 上榜次数: 4 次
-- 连续上榜: 4 天
-- 最高排名: #2
+- 上榜次数: 5 次
+- 连续上榜: 1 天
+- 最高排名: #1
 - 链接: [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
 
 ## 上榜历史
 
+  - 2026-12-16: #1, +1689⭐
   - 2026-12-10: #2, +602⭐
   - 2026-12-09: #12, +713⭐
   - 2026-12-08: #16, +751⭐
@@ -37,7 +38,7 @@ Autonomous Hacking Agent for Red Team
 
 ## 相关项目
 
-[[shiyu-coder-kronos]] [[heygen-com-hyperframes]] [[nousresearch-hermes-agent]] [[keygraphhq-shannon]] [[cloudflare-security-audit-skill]]
+[[openai-plugins]] [[alishahryar1-free-claude-code]] [[nousresearch-hermes-agent]] [[cloudflare-security-audit-skill]] [[shiyu-coder-kronos]]
 
 **所属领域**: [[ai-agent]] [[security]]
 

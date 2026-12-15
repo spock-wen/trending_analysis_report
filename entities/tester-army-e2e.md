@@ -37,7 +37,7 @@ Next generation e2e testing framework for web and mobile apps.
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[koala73-worldmonitor]] [[copilotkit-openbot]] [[keygraphhq-shannon]] [[purpledoubled-locally-uncensored]]
+[[keygraphhq-shannon]] [[alishahryar1-free-claude-code]] [[purpledoubled-locally-uncensored]] [[koala73-worldmonitor]] [[copilotkit-openbot]]
 
 **所属领域**: [[web]] [[image-gen]]
 

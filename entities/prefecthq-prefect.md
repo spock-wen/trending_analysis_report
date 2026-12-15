@@ -34,7 +34,7 @@ Prefect is a workflow orchestration framework for building resilient data pipeli
 
 ## 相关项目
 
-[[shiyu-coder-kronos]] [[arnasdon-wacrm]] [[nousresearch-hermes-agent]] [[universidade-livre-ciencia-da-computacao]] [[prometheus-prometheus]]
+[[bittersecurity-decepticon]] [[alishahryar1-free-claude-code]] [[nousresearch-hermes-agent]] [[prometheus-prometheus]] [[universidade-livre-ciencia-da-computacao]]
 
 **所属领域**: [[data]]
 

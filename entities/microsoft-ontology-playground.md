@@ -35,7 +35,7 @@ Free, open-source web app for learning about ontologies and Microsoft Fabric IQ.
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[koala73-worldmonitor]] [[hindsightai-hindsight]] [[keygraphhq-shannon]] [[ruvnet-ruflo]]
+[[ruvnet-ruflo]] [[keygraphhq-shannon]] [[alishahryar1-free-claude-code]] [[rohitg00-ai-engineering-from-scratch]] [[koala73-worldmonitor]]
 
 **所属领域**: [[web]] [[education]]
 

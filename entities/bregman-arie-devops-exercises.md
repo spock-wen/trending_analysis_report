@@ -34,7 +34,7 @@ Linux, Jenkins, AWS, SRE, Prometheus, Docker, Python, Ansible, Git, Kubernetes, 
 
 ## 相关项目
 
-[[shiyu-coder-kronos]] [[koala73-worldmonitor]] [[arnasdon-wacrm]] [[nousresearch-hermes-agent]] [[xtool-org-xtool]]
+[[bittersecurity-decepticon]] [[ruvnet-ruflo]] [[alishahryar1-free-claude-code]] [[nousresearch-hermes-agent]] [[prometheus-prometheus]]
 
 **所属领域**: [[data]] [[devops]]
 

@@ -34,7 +34,7 @@ Free and open-source macOS menu bar toolkit.
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[nousresearch-hermes-agent]] [[abue-ammar-tinycast]] [[xtool-org-xtool]] [[keygraphhq-shannon]]
+[[openai-plugins]] [[manaflow-ai-cmux]] [[nousresearch-hermes-agent]] [[abue-ammar-tinycast]] [[xtool-org-xtool]]
 
 **所属领域**: [[ai-agent]]
 

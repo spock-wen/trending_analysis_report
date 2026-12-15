@@ -38,7 +38,7 @@ Worktrunk is a CLI for Git worktree management, designed for parallel AI agent w
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[zed-industries-gpui]] [[alexsjones-llmfit]] [[nousresearch-hermes-agent]] [[keygraphhq-shannon]]
+[[openai-plugins]] [[zed-industries-gpui]] [[horizon-rust-horizon]] [[nousresearch-hermes-agent]] [[danieldaeschle-rusty-teams]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

@@ -35,7 +35,7 @@ A batteries-included framework for building web apps
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[zed-industries-gpui]] [[alexsjones-llmfit]] [[keygraphhq-shannon]] [[horizon-rust-horizon]]
+[[zed-industries-gpui]] [[keygraphhq-shannon]] [[horizon-rust-horizon]] [[alishahryar1-free-claude-code]] [[danieldaeschle-rusty-teams]]
 
 **所属领域**: [[web]]
 

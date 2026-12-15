@@ -36,7 +36,7 @@ No description
 
 ## 相关项目
 
-[[ravindu644-droidspaces-oss]] [[mahlernim-google-timeline-visualizer]] [[heygen-com-hyperframes]] [[nousresearch-hermes-agent]] [[keygraphhq-shannon]]
+[[openai-plugins]] [[bannedbook-fanqiang]] [[nousresearch-hermes-agent]] [[mahlernim-google-timeline-visualizer]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]]
 

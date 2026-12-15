@@ -38,7 +38,7 @@ Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor, Cline, Copilot, An
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[nodejs-node]] [[nousresearch-hermes-agent]] [[alexsjones-llmfit]] [[cloudflare-security-audit-skill]]
+[[openai-plugins]] [[nousresearch-hermes-agent]] [[cloudflare-security-audit-skill]] [[mksglu-context-mode]] [[twobirdsfly-hentai-park]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

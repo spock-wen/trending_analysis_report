@@ -35,7 +35,7 @@ LLM Inference Engine for Metal, CUDA and Vulkan.
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[nousresearch-hermes-agent]] [[lightpanda-io-browser]] [[keygraphhq-shannon]] [[ghostty-org-ghostty]]
+[[openai-plugins]] [[lightpanda-io-browser]] [[nousresearch-hermes-agent]] [[ghostty-org-ghostty]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]]
 

@@ -34,7 +34,7 @@ In-depth tutorials on LLMs, RAGs and real-world AI agent applications.
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[hindsightai-hindsight]] [[nousresearch-hermes-agent]] [[keygraphhq-shannon]] [[xiaolai-the-craft-of-selfteaching]]
+[[openai-plugins]] [[ruvnet-ruflo]] [[lyogavin-airllm]] [[nousresearch-hermes-agent]] [[rohitg00-ai-engineering-from-scratch]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

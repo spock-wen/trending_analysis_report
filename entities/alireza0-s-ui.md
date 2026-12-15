@@ -34,7 +34,7 @@ An advanced Web Panel • Built for SagerNet/Sing-Box
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[keygraphhq-shannon]] [[weave-os-router]] [[alishahryar1-free-claude-code]] [[baarai-artex]]
+[[keygraphhq-shannon]] [[baarai-artex]] [[abhinavxd-libredesk]] [[alishahryar1-free-claude-code]] [[weave-os-router]]
 
 **所属领域**: [[web]]
 

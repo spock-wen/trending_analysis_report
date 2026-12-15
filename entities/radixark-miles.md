@@ -34,7 +34,7 @@ Miles is an enterprise-facing reinforcement learning framework for LLM and VLM p
 
 ## 相关项目
 
-[[shiyu-coder-kronos]] [[heygen-com-hyperframes]] [[hindsightai-hindsight]] [[zeux-meshoptimizer]] [[elementalsouls-claude-bughunter]]
+[[openai-plugins]] [[bittersecurity-decepticon]] [[ruvnet-ruflo]] [[elementalsouls-claude-bughunter]] [[alishahryar1-free-claude-code]]
 
 **所属领域**: [[ai-agent]] [[education]] [[erp]]
 

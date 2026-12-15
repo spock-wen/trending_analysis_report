@@ -35,7 +35,7 @@ Complete container management platform
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[nousresearch-hermes-agent]] [[keygraphhq-shannon]] [[weave-os-router]] [[abhinavxd-libredesk]]
+[[openai-plugins]] [[baarai-artex]] [[abhinavxd-libredesk]] [[nousresearch-hermes-agent]] [[weave-os-router]]
 
 **所属领域**: [[ai-agent]]
 

@@ -38,7 +38,7 @@ A coding-agent skill for multi-phase security audits with independently verified
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[nodejs-node]] [[nousresearch-hermes-agent]] [[keygraphhq-shannon]] [[mjmirza-app-store-compliance]]
+[[openai-plugins]] [[bittersecurity-decepticon]] [[nousresearch-hermes-agent]] [[mksglu-context-mode]] [[mjmirza-app-store-compliance]]
 
 **所属领域**: [[ai-agent]] [[security]]
 

@@ -38,7 +38,7 @@ PDF Parser for AI-ready data. Automate PDF accessibility. Open-source.
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[arnasdon-wacrm]] [[nousresearch-hermes-agent]] [[elastic-elasticsearch]] [[keygraphhq-shannon]]
+[[openai-plugins]] [[floci-io-floci]] [[elastic-elasticsearch]] [[thealgorithms-java]] [[nousresearch-hermes-agent]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

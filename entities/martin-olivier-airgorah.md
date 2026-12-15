@@ -34,7 +34,7 @@ A WiFi security auditing software
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[zed-industries-gpui]] [[alexsjones-llmfit]] [[nousresearch-hermes-agent]] [[keygraphhq-shannon]]
+[[openai-plugins]] [[bittersecurity-decepticon]] [[zed-industries-gpui]] [[horizon-rust-horizon]] [[nousresearch-hermes-agent]]
 
 **所属领域**: [[ai-agent]] [[security]]
 

@@ -37,7 +37,7 @@ web development for the rest of us
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[nodejs-node]] [[xiaomingx-ai-money-maker-handbook]] [[cloudflare-security-audit-skill]] [[keygraphhq-shannon]]
+[[openai-plugins]] [[keygraphhq-shannon]] [[alishahryar1-free-claude-code]] [[xiaomingx-ai-money-maker-handbook]] [[cloudflare-security-audit-skill]]
 
 **所属领域**: [[web]]
 

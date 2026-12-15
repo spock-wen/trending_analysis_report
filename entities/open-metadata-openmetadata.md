@@ -34,7 +34,7 @@ OpenMetadata is a unified metadata platform for data discovery, data observabili
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[koala73-worldmonitor]] [[arnasdon-wacrm]] [[xtool-org-xtool]] [[keygraphhq-shannon]]
+[[ruvnet-ruflo]] [[keygraphhq-shannon]] [[prometheus-prometheus]] [[universidade-livre-ciencia-da-computacao]] [[arnasdon-wacrm]]
 
 **所属领域**: [[data]] [[devops]]
 

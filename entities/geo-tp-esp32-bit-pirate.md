@@ -34,7 +34,7 @@ A Hardware Hacking Tool with Web-Based CLI That Speaks Every Protocol
 
 ## 相关项目
 
-[[zeux-meshoptimizer]] [[heygen-com-hyperframes]] [[bitcoin-bitcoin]] [[alexsjones-llmfit]] [[jesdga95-basalt]]
+[[qbittorrent-qbittorrent]] [[keygraphhq-shannon]] [[zeux-meshoptimizer]] [[alishahryar1-free-claude-code]] [[mksglu-context-mode]]
 
 **所属领域**: [[web]] [[cli]]
 

@@ -34,7 +34,7 @@ GitHub Actions runner images
 
 ## 相关项目
 
-[[copilotkit-openbot]] [[alexsjones-llmfit]] [[bwya77-vscode-dark-islands]] [[zhaoxuya520-reverse-skill]] [[raphire-win11debloat]]
+[[unslothai-unsloth]] [[bwya77-vscode-dark-islands]] [[purpledoubled-locally-uncensored]] [[raphire-win11debloat]] [[copilotkit-openbot]]
 
 **所属领域**: [[cli]] [[image-gen]]
 

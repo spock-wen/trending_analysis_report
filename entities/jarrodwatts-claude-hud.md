@@ -37,7 +37,7 @@ A Claude Code plugin that shows what's happening - context usage, active tools, 
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[debpalash-voicestudio]] [[nodejs-node]] [[nousresearch-hermes-agent]] [[scenario-labs-skills]]
+[[openai-plugins]] [[alishahryar1-free-claude-code]] [[scenario-labs-skills]] [[microsoft-vibevoice]] [[nousresearch-hermes-agent]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

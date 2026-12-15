@@ -34,5 +34,5 @@ Like Prometheus, but for logs.
 
 ## 相关项目
 
-[[baarai-artex]] [[rancher-rancher]] [[weave-os-router]] [[abhinavxd-libredesk]]
+[[baarai-artex]] [[abhinavxd-libredesk]] [[rancher-rancher]] [[weave-os-router]]
 

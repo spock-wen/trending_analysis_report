@@ -38,7 +38,7 @@ Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[averygan-reclip]] [[nousresearch-hermes-agent]] [[keygraphhq-shannon]] [[alchaincyf-huashu-design]]
+[[openai-plugins]] [[ripienaar-free-for-dev]] [[keygraphhq-shannon]] [[alishahryar1-free-claude-code]] [[nousresearch-hermes-agent]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

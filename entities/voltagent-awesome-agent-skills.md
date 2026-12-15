@@ -35,7 +35,7 @@ A curated collection of 1000+ agent skills from official dev teams and the commu
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[alexsjones-llmfit]] [[nousresearch-hermes-agent]] [[keygraphhq-shannon]] [[mksglu-context-mode]]
+[[openai-plugins]] [[nousresearch-hermes-agent]] [[mksglu-context-mode]] [[twobirdsfly-hentai-park]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

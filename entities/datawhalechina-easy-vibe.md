@@ -36,7 +36,7 @@ language: "JavaScript"
 
 ## 相关项目
 
-[[nodejs-node]] [[arnasdon-wacrm]] [[hindsightai-hindsight]] [[xiaomingx-ai-money-maker-handbook]] [[cloudflare-security-audit-skill]]
+[[openai-plugins]] [[ruvnet-ruflo]] [[prometheus-prometheus]] [[universidade-livre-ciencia-da-computacao]] [[arnasdon-wacrm]]
 
 **所属领域**: [[data]] [[education]]
 

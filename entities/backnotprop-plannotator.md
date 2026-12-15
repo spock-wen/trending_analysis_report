@@ -38,7 +38,7 @@ The workspace to stay in the loop and on top of agents - shape, decide, plan, an
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[koala73-worldmonitor]] [[nousresearch-hermes-agent]] [[alexsjones-llmfit]] [[keygraphhq-shannon]]
+[[openai-plugins]] [[keygraphhq-shannon]] [[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[mksglu-context-mode]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

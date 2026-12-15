@@ -36,5 +36,5 @@ Local inference engine optimized for NVIDIA Blackwell
 
 ## 相关项目
 
-[[zeux-meshoptimizer]] [[qbittorrent-qbittorrent]] [[bitcoin-bitcoin]]
+[[bitcoin-bitcoin]] [[zeux-meshoptimizer]] [[qbittorrent-qbittorrent]]
 

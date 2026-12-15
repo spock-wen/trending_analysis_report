@@ -36,7 +36,7 @@ Show usage stats for OpenAI Codex and Claude Code, without having to login.
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[nousresearch-hermes-agent]] [[xtool-org-xtool]] [[keygraphhq-shannon]] [[vorssaint-vorssaint-utils]]
+[[openai-plugins]] [[manaflow-ai-cmux]] [[nousresearch-hermes-agent]] [[abue-ammar-tinycast]] [[xtool-org-xtool]]
 
 **所属领域**: [[ai-agent]]
 

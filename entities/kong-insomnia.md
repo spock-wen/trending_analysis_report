@@ -36,7 +36,7 @@ The open-source, cross-platform API client for GraphQL, REST, WebSockets, SSE an
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[koala73-worldmonitor]] [[alexsjones-llmfit]] [[keygraphhq-shannon]] [[mksglu-context-mode]]
+[[keygraphhq-shannon]] [[alishahryar1-free-claude-code]] [[koala73-worldmonitor]] [[mksglu-context-mode]] [[twobirdsfly-hentai-park]]
 
 **所属领域**: [[web]] [[cli]]
 

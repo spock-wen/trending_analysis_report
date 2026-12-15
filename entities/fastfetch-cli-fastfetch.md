@@ -35,7 +35,7 @@ A maintained, feature-rich and performance oriented, neofetch like system inform
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[mpv-player-mpv]] [[nousresearch-hermes-agent]] [[alexsjones-llmfit]] [[openssl-openssl]]
+[[openai-plugins]] [[nginx-nginx]] [[genymobile-scrcpy]] [[mpv-player-mpv]] [[nousresearch-hermes-agent]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

@@ -37,7 +37,7 @@ Privacy first, AI meeting assistant with 4x faster Parakeet/Whisper live transcr
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[zed-industries-gpui]] [[arnasdon-wacrm]] [[alexsjones-llmfit]] [[nousresearch-hermes-agent]]
+[[openai-plugins]] [[nousresearch-hermes-agent]] [[universidade-livre-ciencia-da-computacao]] [[danieldaeschle-rusty-teams]] [[alexsjones-llmfit]]
 
 **所属领域**: [[ai-agent]] [[web]] [[data]] [[security]]
 

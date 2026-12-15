@@ -37,7 +37,7 @@ Unrestricted Open-source alternative to AI video platforms — Free AI image & v
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[copilotkit-openbot]] [[nodejs-node]] [[nousresearch-hermes-agent]] [[cloudflare-security-audit-skill]]
+[[openai-plugins]] [[unslothai-unsloth]] [[nousresearch-hermes-agent]] [[cloudflare-security-audit-skill]] [[copilotkit-openbot]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
 

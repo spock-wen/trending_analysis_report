@@ -36,7 +36,7 @@ A refined collection of Hypervelocity Engineering components (instructions, prom
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[nousresearch-hermes-agent]] [[alexsjones-llmfit]] [[actions-runner-images]] [[bwya77-vscode-dark-islands]]
+[[openai-plugins]] [[mattpocock-skills]] [[bwya77-vscode-dark-islands]] [[nousresearch-hermes-agent]] [[raphire-win11debloat]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

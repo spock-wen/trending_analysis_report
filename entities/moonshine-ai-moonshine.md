@@ -34,7 +34,7 @@ Very low latency speech to text, intent recognition, and text to speech, for bui
 
 ## 相关项目
 
-[[zeux-meshoptimizer]] [[heygen-com-hyperframes]] [[bitcoin-bitcoin]] [[debpalash-voicestudio]] [[nousresearch-hermes-agent]]
+[[openai-plugins]] [[qbittorrent-qbittorrent]] [[zeux-meshoptimizer]] [[alishahryar1-free-claude-code]] [[scenario-labs-skills]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

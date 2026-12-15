@@ -34,7 +34,7 @@ language: "C"
 
 ## 相关项目
 
-[[alexsjones-llmfit]] [[openssl-openssl]] [[nginx-nginx]] [[mksglu-context-mode]] [[qbittorrent-qbittorrent]]
+[[nginx-nginx]] [[genymobile-scrcpy]] [[mksglu-context-mode]] [[openssl-openssl]] [[twobirdsfly-hentai-park]]
 
 **所属领域**: [[cli]]
 

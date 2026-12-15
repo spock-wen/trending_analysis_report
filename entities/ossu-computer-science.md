@@ -34,7 +34,7 @@ language: "HTML"
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[averygan-reclip]] [[cathrynlavery-diagram-design]] [[keygraphhq-shannon]] [[alchaincyf-huashu-design]]
+[[ripienaar-free-for-dev]] [[keygraphhq-shannon]] [[alishahryar1-free-claude-code]] [[alchaincyf-huashu-design]] [[xiaomingx-ai-money-maker-handbook]]
 
 **所属领域**: [[web]]
 

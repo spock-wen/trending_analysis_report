@@ -37,7 +37,7 @@ A modern platform for visual, flexible, and extensible graph-based investigation
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[koala73-worldmonitor]] [[keygraphhq-shannon]] [[cloudflare-security-audit-skill]] [[mjmirza-app-store-compliance]]
+[[bittersecurity-decepticon]] [[keygraphhq-shannon]] [[cloudflare-security-audit-skill]] [[koala73-worldmonitor]] [[mjmirza-app-store-compliance]]
 
 **所属领域**: [[security]]
 

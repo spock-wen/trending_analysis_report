@@ -36,7 +36,7 @@ ConardLi's open-source Skills collection, featuring web design, knowledge retrie
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[copilotkit-openbot]] [[nodejs-node]] [[nousresearch-hermes-agent]] [[xiaomingx-ai-money-maker-handbook]]
+[[openai-plugins]] [[keygraphhq-shannon]] [[alishahryar1-free-claude-code]] [[unslothai-unsloth]] [[nousresearch-hermes-agent]]
 
 **所属领域**: [[ai-agent]] [[web]] [[image-gen]]
 

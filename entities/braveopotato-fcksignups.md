@@ -36,7 +36,7 @@ A list of tools that are open-source, in-browser, and require no-signups!
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[koala73-worldmonitor]] [[keygraphhq-shannon]] [[twobirdsfly-hentai-park]] [[xiaomingx-ai-money-maker-handbook]]
+[[keygraphhq-shannon]] [[alishahryar1-free-claude-code]] [[koala73-worldmonitor]] [[twobirdsfly-hentai-park]] [[xiaomingx-ai-money-maker-handbook]]
 
 **所属领域**: [[web]]
 

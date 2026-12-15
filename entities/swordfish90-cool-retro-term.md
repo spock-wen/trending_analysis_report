@@ -34,7 +34,7 @@ A good looking terminal emulator which mimics the old cathode display...
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[qbittorrent-qbittorrent]] [[alexsjones-llmfit]] [[alishahryar1-free-claude-code]]
+[[twobirdsfly-hentai-park]] [[obra-superpowers]] [[mksglu-context-mode]] [[mattpocock-skills]]
 
 **所属领域**: [[cli]]
 

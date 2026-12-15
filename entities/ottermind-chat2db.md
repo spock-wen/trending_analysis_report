@@ -35,7 +35,7 @@ language: "Java"
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[arnasdon-wacrm]] [[nousresearch-hermes-agent]] [[alexsjones-llmfit]] [[elastic-elasticsearch]]
+[[openai-plugins]] [[floci-io-floci]] [[elastic-elasticsearch]] [[thealgorithms-java]] [[nousresearch-hermes-agent]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]]
 

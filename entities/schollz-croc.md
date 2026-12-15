@@ -35,5 +35,5 @@ Easily and securely send things from one computer to another 🐊 📦
 
 ## 相关项目
 
-[[baarai-artex]] [[rancher-rancher]] [[weave-os-router]] [[abhinavxd-libredesk]]
+[[baarai-artex]] [[abhinavxd-libredesk]] [[rancher-rancher]] [[weave-os-router]]
 

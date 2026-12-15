@@ -36,7 +36,7 @@ Big AI models on any consumer hardware: one-click install for Windows / Linux / 
 
 ## 相关项目
 
-[[zeux-meshoptimizer]] [[heygen-com-hyperframes]] [[bitcoin-bitcoin]] [[nousresearch-hermes-agent]] [[alexsjones-llmfit]]
+[[openai-plugins]] [[qbittorrent-qbittorrent]] [[zeux-meshoptimizer]] [[nousresearch-hermes-agent]] [[mksglu-context-mode]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

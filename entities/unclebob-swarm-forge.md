@@ -34,7 +34,7 @@ A simple tool for coordinating several AI agents.
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[nousresearch-hermes-agent]] [[keygraphhq-shannon]] [[penpot-penpot]] [[alishahryar1-free-claude-code]]
+[[openai-plugins]] [[nousresearch-hermes-agent]] [[penpot-penpot]] [[obra-superpowers]] [[mattpocock-skills]]
 
 **所属领域**: [[ai-agent]]
 

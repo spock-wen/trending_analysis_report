@@ -36,7 +36,7 @@ Sample code and notebooks for Generative AI on Google Cloud, with Gemini on Vert
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[nousresearch-hermes-agent]] [[keygraphhq-shannon]] [[xiaolai-the-craft-of-selfteaching]] [[patchy631-ai-engineering-hub]]
+[[openai-plugins]] [[lyogavin-airllm]] [[nousresearch-hermes-agent]] [[xiaolai-the-craft-of-selfteaching]] [[openai-openai-cookbook]]
 
 **所属领域**: [[ai-agent]]
 

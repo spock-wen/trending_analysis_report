@@ -34,7 +34,7 @@ This repository started out as a learning in public project for myself and has n
 
 ## 相关项目
 
-[[koala73-worldmonitor]] [[hindsightai-hindsight]] [[alexsjones-llmfit]] [[xtool-org-xtool]] [[xiaomingx-ai-money-maker-handbook]]
+[[ruvnet-ruflo]] [[prometheus-prometheus]] [[rohitg00-ai-engineering-from-scratch]] [[koala73-worldmonitor]] [[mksglu-context-mode]]
 
 **所属领域**: [[cli]] [[devops]] [[education]]
 

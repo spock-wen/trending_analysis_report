@@ -36,5 +36,5 @@ Curated list of the best free apps for PC and mobile
 
 ## 相关项目
 
-[[cloudflare-security-audit-skill]] [[dietrichgebert-ponytail]] [[nodejs-node]] [[mksglu-context-mode]]
+[[openai-plugins]] [[cloudflare-security-audit-skill]] [[dietrichgebert-ponytail]] [[mksglu-context-mode]]
 

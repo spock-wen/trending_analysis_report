@@ -35,7 +35,7 @@ language: "JavaScript"
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[copilotkit-openbot]] [[nodejs-node]] [[debpalash-voicestudio]] [[nousresearch-hermes-agent]]
+[[openai-plugins]] [[unslothai-unsloth]] [[alishahryar1-free-claude-code]] [[scenario-labs-skills]] [[microsoft-vibevoice]]
 
 **所属领域**: [[ai-agent]] [[image-gen]] [[audio]]
 

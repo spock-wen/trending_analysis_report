@@ -37,5 +37,5 @@ language: "Rust"
 
 ## 相关项目
 
-[[magnitudedev-magnitude]] [[zed-industries-gpui]] [[alexsjones-llmfit]] [[horizon-rust-horizon]]
+[[horizon-rust-horizon]] [[zed-industries-gpui]] [[danieldaeschle-rusty-teams]] [[alexsjones-llmfit]]
 

@@ -34,7 +34,7 @@ Claude Desktop for Debian-based Linux distributions
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[nousresearch-hermes-agent]] [[alexsjones-llmfit]] [[keygraphhq-shannon]] [[mjmirza-app-store-compliance]]
+[[openai-plugins]] [[nousresearch-hermes-agent]] [[mksglu-context-mode]] [[mjmirza-app-store-compliance]] [[twobirdsfly-hentai-park]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

@@ -36,7 +36,7 @@ The open agent skills tool - npx skills
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[koala73-worldmonitor]] [[nousresearch-hermes-agent]] [[keygraphhq-shannon]] [[twobirdsfly-hentai-park]]
+[[openai-plugins]] [[keygraphhq-shannon]] [[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[twobirdsfly-hentai-park]]
 
 **所属领域**: [[ai-agent]]
 

@@ -35,7 +35,7 @@ No description
 
 ## 相关项目
 
-[[copilotkit-openbot]] [[sonarr-sonarr]] [[purpledoubled-locally-uncensored]] [[k1tbyte-wand-enhancer]] [[ntdevlabs-tiny11builder]]
+[[ntdevlabs-tiny11builder]] [[sonarr-sonarr]] [[purpledoubled-locally-uncensored]] [[copilotkit-openbot]] [[twobirdsfly-hentai-park]]
 
 **所属领域**: [[image-gen]]
 

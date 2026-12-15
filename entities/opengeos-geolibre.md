@@ -36,7 +36,7 @@ A lightweight, cloud-native GIS platform for visualizing, exploring, and analyzi
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[koala73-worldmonitor]] [[arnasdon-wacrm]] [[keygraphhq-shannon]] [[universidade-livre-ciencia-da-computacao]]
+[[keygraphhq-shannon]] [[alishahryar1-free-claude-code]] [[prometheus-prometheus]] [[universidade-livre-ciencia-da-computacao]] [[arnasdon-wacrm]]
 
 **所属领域**: [[web]] [[data]]
 

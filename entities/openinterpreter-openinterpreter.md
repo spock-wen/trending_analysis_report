@@ -36,7 +36,7 @@ A coding agent for open models like Kimi K3
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[zeux-meshoptimizer]] [[elementalsouls-claude-bughunter]] [[zed-industries-gpui]] [[agricidaniel-claude-seo]]
+[[openai-plugins]] [[zed-industries-gpui]] [[elementalsouls-claude-bughunter]] [[horizon-rust-horizon]] [[zeux-meshoptimizer]]
 
 **所属领域**: [[ai-agent]] [[erp]]
 

@@ -35,5 +35,5 @@ A native, user-mode, multi-process, graphical debugger.
 
 ## 相关项目
 
-[[mpv-player-mpv]] [[nginx-nginx]] [[genymobile-scrcpy]] [[openssl-openssl]]
+[[genymobile-scrcpy]] [[openssl-openssl]] [[mpv-player-mpv]] [[nginx-nginx]]
 

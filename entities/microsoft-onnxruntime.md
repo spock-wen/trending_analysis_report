@@ -35,7 +35,7 @@ ONNX Runtime: cross-platform, high performance ML inferencing and training accel
 
 ## 相关项目
 
-[[zeux-meshoptimizer]] [[heygen-com-hyperframes]] [[bitcoin-bitcoin]] [[nousresearch-hermes-agent]] [[jesdga95-basalt]]
+[[openai-plugins]] [[qbittorrent-qbittorrent]] [[zeux-meshoptimizer]] [[nousresearch-hermes-agent]] [[jesdga95-basalt]]
 
 **所属领域**: [[ai-agent]]
 

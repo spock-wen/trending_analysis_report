@@ -1,7 +1,7 @@
 ---
 title: "science"
 created: 2026-05-26
-updated: 2026-12-15
+updated: 2026-12-16
 type: concept
 tags: [science]
 confidence: medium

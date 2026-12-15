@@ -36,7 +36,7 @@ Pretty fancy and modern terminal file manager
 
 ## 相关项目
 
-[[alexsjones-llmfit]] [[weave-os-router]] [[mksglu-context-mode]] [[abhinavxd-libredesk]] [[baarai-artex]]
+[[baarai-artex]] [[abhinavxd-libredesk]] [[weave-os-router]] [[rancher-rancher]] [[mksglu-context-mode]]
 
 **所属领域**: [[cli]]
 

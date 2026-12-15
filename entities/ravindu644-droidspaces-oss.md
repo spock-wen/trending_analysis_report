@@ -34,7 +34,7 @@ A lightweight, LXC-like container runtime for Android and Linux. Run full Linux 
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[mahlernim-google-timeline-visualizer]] [[nousresearch-hermes-agent]] [[android-skills]] [[keygraphhq-shannon]]
+[[openai-plugins]] [[bannedbook-fanqiang]] [[nousresearch-hermes-agent]] [[mahlernim-google-timeline-visualizer]] [[android-skills]]
 
 **所属领域**: [[ai-agent]]
 

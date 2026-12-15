@@ -1,7 +1,7 @@
 ---
 title: "education"
 created: 2026-05-22
-updated: 2026-12-15
+updated: 2026-12-16
 type: concept
 tags: [education]
 confidence: medium

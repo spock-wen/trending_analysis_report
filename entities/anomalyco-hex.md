@@ -35,7 +35,7 @@ Local voice dictation for mac, windows and linux
 
 ## 相关项目
 
-[[debpalash-voicestudio]] [[zed-industries-gpui]] [[alexsjones-llmfit]] [[scenario-labs-skills]] [[horizon-rust-horizon]]
+[[zed-industries-gpui]] [[alishahryar1-free-claude-code]] [[horizon-rust-horizon]] [[scenario-labs-skills]] [[microsoft-vibevoice]]
 
 **所属领域**: [[audio]]
 

@@ -35,7 +35,7 @@ No description
 
 ## 相关项目
 
-[[alexsjones-llmfit]] [[xtool-org-xtool]] [[vorssaint-vorssaint-utils]] [[alishahryar1-free-claude-code]] [[mksglu-context-mode]]
+[[manaflow-ai-cmux]] [[abue-ammar-tinycast]] [[xtool-org-xtool]] [[mksglu-context-mode]] [[twobirdsfly-hentai-park]]
 
 **所属领域**: [[cli]]
 

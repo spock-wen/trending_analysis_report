@@ -36,5 +36,5 @@ TypeScript is a superset of JavaScript that compiles to clean JavaScript output.
 
 ## 相关项目
 
-[[baarai-artex]] [[rancher-rancher]] [[weave-os-router]] [[abhinavxd-libredesk]]
+[[baarai-artex]] [[abhinavxd-libredesk]] [[rancher-rancher]] [[weave-os-router]]
 

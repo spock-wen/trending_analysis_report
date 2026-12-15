@@ -34,7 +34,7 @@ Open source transactional distributed database. Linear scalability and proven fa
 
 ## 相关项目
 
-[[koala73-worldmonitor]] [[arnasdon-wacrm]] [[xtool-org-xtool]] [[elastic-elasticsearch]] [[nationalsecurityagency-ghidra]]
+[[floci-io-floci]] [[ruvnet-ruflo]] [[elastic-elasticsearch]] [[thealgorithms-java]] [[prometheus-prometheus]]
 
 **所属领域**: [[data]] [[devops]]
 

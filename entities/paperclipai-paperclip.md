@@ -38,7 +38,7 @@ The open-source app everyone uses to manage agents at work
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[koala73-worldmonitor]] [[mvanhorn-last30days-skill]] [[nousresearch-hermes-agent]] [[alexsjones-llmfit]]
+[[openai-plugins]] [[keygraphhq-shannon]] [[nousresearch-hermes-agent]] [[mvanhorn-last30days-skill]] [[koala73-worldmonitor]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[science]]
 

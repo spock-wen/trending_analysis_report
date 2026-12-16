@@ -34,7 +34,7 @@ Build, deploy, and orchestrate AI agents. Sim is the central intelligence layer 
 
 ## 相关项目
 
-[[openai-plugins]] [[ruvnet-ruflo]] [[keygraphhq-shannon]] [[nousresearch-hermes-agent]] [[prometheus-prometheus]]
+[[koala73-worldmonitor]] [[twobirdsfly-hentai-park]] [[jamwithai-production-agentic-rag-course]] [[keygraphhq-shannon]] [[openai-plugins]]
 
 **所属领域**: [[ai-agent]] [[devops]]
 

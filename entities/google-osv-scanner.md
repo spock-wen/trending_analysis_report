@@ -34,7 +34,7 @@ Vulnerability scanner written in Go which uses the data provided by https://osv.
 
 ## 相关项目
 
-[[keygraphhq-shannon]] [[baarai-artex]] [[abhinavxd-libredesk]] [[alishahryar1-free-claude-code]] [[weave-os-router]]
+[[universidade-livre-ciencia-da-computacao]] [[mksglu-context-mode]] [[arnasdon-wacrm]] [[gofiber-fiber]] [[keygraphhq-shannon]]
 
 **所属领域**: [[web]] [[data]]
 

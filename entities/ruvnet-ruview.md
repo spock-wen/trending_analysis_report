@@ -38,7 +38,7 @@ language: "Rust"
 
 ## 相关项目
 
-[[ruvnet-ruflo]] [[zed-industries-gpui]] [[horizon-rust-horizon]] [[prometheus-prometheus]] [[koala73-worldmonitor]]
+[[koala73-worldmonitor]] [[zed-industries-gpui]] [[danieldaeschle-rusty-teams]] [[horizon-rust-horizon]] [[xtool-org-xtool]]
 
 **所属领域**: [[devops]]
 

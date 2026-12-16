@@ -36,7 +36,7 @@ A coding agent for open models like Kimi K3
 
 ## 相关项目
 
-[[openai-plugins]] [[zed-industries-gpui]] [[elementalsouls-claude-bughunter]] [[horizon-rust-horizon]] [[zeux-meshoptimizer]]
+[[zed-industries-gpui]] [[jamwithai-production-agentic-rag-course]] [[zeux-meshoptimizer]] [[agricidaniel-claude-seo]] [[danieldaeschle-rusty-teams]]
 
 **所属领域**: [[ai-agent]] [[erp]]
 

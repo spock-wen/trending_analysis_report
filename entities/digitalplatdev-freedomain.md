@@ -37,7 +37,7 @@ DigitalPlat FreeDomain: Free Domain For Everyone
 
 ## 相关项目
 
-[[openai-plugins]] [[ripienaar-free-for-dev]] [[keygraphhq-shannon]] [[alishahryar1-free-claude-code]] [[nousresearch-hermes-agent]]
+[[jamwithai-production-agentic-rag-course]] [[gofiber-fiber]] [[keygraphhq-shannon]] [[cathrynlavery-diagram-design]] [[openai-plugins]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

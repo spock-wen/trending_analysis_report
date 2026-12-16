@@ -34,7 +34,7 @@ Fix X/Twitter and Bluesky embeds! Use multiple images, videos, polls, translatio
 
 ## 相关项目
 
-[[keygraphhq-shannon]] [[purpledoubled-locally-uncensored]] [[koala73-worldmonitor]] [[copilotkit-openbot]] [[twobirdsfly-hentai-park]]
+[[koala73-worldmonitor]] [[twobirdsfly-hentai-park]] [[keygraphhq-shannon]] [[purpledoubled-locally-uncensored]] [[copilotkit-openbot]]
 
 **所属领域**: [[image-gen]]
 

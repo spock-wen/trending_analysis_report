@@ -36,7 +36,7 @@ The Prometheus monitoring system and time series database.
 
 ## 相关项目
 
-[[ruvnet-ruflo]] [[baarai-artex]] [[abhinavxd-libredesk]] [[weave-os-router]] [[universidade-livre-ciencia-da-computacao]]
+[[universidade-livre-ciencia-da-computacao]] [[mksglu-context-mode]] [[koala73-worldmonitor]] [[arnasdon-wacrm]] [[gofiber-fiber]]
 
 **所属领域**: [[data]] [[devops]]
 

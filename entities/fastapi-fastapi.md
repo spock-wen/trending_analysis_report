@@ -34,7 +34,7 @@ FastAPI framework, high performance, easy to learn, fast to code, ready for prod
 
 ## 相关项目
 
-[[bittersecurity-decepticon]] [[ruvnet-ruflo]] [[alishahryar1-free-claude-code]] [[nousresearch-hermes-agent]] [[rohitg00-ai-engineering-from-scratch]]
+[[jamwithai-production-agentic-rag-course]] [[shiyu-coder-kronos]] [[vllm-project-vllm-ascend]] [[bittersecurity-decepticon]] [[hindsightai-hindsight]]
 
 **所属领域**: [[education]]
 

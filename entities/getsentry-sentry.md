@@ -36,7 +36,7 @@ Developer-first error tracking and performance monitoring
 
 ## 相关项目
 
-[[bittersecurity-decepticon]] [[ruvnet-ruflo]] [[alishahryar1-free-claude-code]] [[nousresearch-hermes-agent]] [[prometheus-prometheus]]
+[[koala73-worldmonitor]] [[jamwithai-production-agentic-rag-course]] [[shiyu-coder-kronos]] [[vllm-project-vllm-ascend]] [[bittersecurity-decepticon]]
 
 **所属领域**: [[devops]]
 

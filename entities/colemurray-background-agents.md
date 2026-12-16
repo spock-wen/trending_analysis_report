@@ -34,7 +34,7 @@ An open-source background agents coding system
 
 ## 相关项目
 
-[[openai-plugins]] [[keygraphhq-shannon]] [[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[twobirdsfly-hentai-park]]
+[[koala73-worldmonitor]] [[twobirdsfly-hentai-park]] [[jamwithai-production-agentic-rag-course]] [[keygraphhq-shannon]] [[openai-plugins]]
 
 **所属领域**: [[ai-agent]]
 

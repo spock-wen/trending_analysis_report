@@ -38,7 +38,7 @@ Open-Source Frontier Voice AI
 
 ## 相关项目
 
-[[openai-plugins]] [[bittersecurity-decepticon]] [[alishahryar1-free-claude-code]] [[scenario-labs-skills]] [[nousresearch-hermes-agent]]
+[[debpalash-voicestudio]] [[jamwithai-production-agentic-rag-course]] [[shiyu-coder-kronos]] [[vllm-project-vllm-ascend]] [[scenario-labs-skills]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

@@ -38,7 +38,7 @@ Reverse Engineering / Authorized Penetration Testing / Security Research Skill R
 
 ## 相关项目
 
-[[openai-plugins]] [[bittersecurity-decepticon]] [[bwya77-vscode-dark-islands]] [[nousresearch-hermes-agent]] [[mvanhorn-last30days-skill]]
+[[jamwithai-production-agentic-rag-course]] [[mksglu-context-mode]] [[twobirdsfly-hentai-park]] [[tauricresearch-tradingagents]] [[raphire-win11debloat]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[security]] [[science]]
 

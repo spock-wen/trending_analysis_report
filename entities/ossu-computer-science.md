@@ -34,7 +34,7 @@ language: "HTML"
 
 ## 相关项目
 
-[[ripienaar-free-for-dev]] [[keygraphhq-shannon]] [[alishahryar1-free-claude-code]] [[alchaincyf-huashu-design]] [[xiaomingx-ai-money-maker-handbook]]
+[[gofiber-fiber]] [[keygraphhq-shannon]] [[cathrynlavery-diagram-design]] [[averygan-reclip]] [[alchaincyf-huashu-design]]
 
 **所属领域**: [[web]]
 

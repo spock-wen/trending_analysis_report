@@ -34,7 +34,7 @@ language: "Kotlin"
 
 ## 相关项目
 
-[[keygraphhq-shannon]] [[alishahryar1-free-claude-code]] [[bannedbook-fanqiang]] [[mahlernim-google-timeline-visualizer]] [[android-skills]]
+[[gofiber-fiber]] [[ravindu644-droidspaces-oss]] [[keygraphhq-shannon]] [[bannedbook-fanqiang]] [[android-skills]]
 
 **所属领域**: [[web]]
 

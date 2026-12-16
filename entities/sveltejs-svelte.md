@@ -37,7 +37,7 @@ web development for the rest of us
 
 ## 相关项目
 
-[[openai-plugins]] [[keygraphhq-shannon]] [[alishahryar1-free-claude-code]] [[xiaomingx-ai-money-maker-handbook]] [[cloudflare-security-audit-skill]]
+[[mksglu-context-mode]] [[gofiber-fiber]] [[cloudflare-security-audit-skill]] [[dietrichgebert-ponytail]] [[keygraphhq-shannon]]
 
 **所属领域**: [[web]]
 

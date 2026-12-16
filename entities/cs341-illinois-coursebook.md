@@ -35,7 +35,7 @@ Open Source Introductory Systems Programming Textbook for the University of Illi
 
 ## 相关项目
 
-[[ruvnet-ruflo]] [[introduction-to-autonomous-robots-introduction-to-autonomous-robots]] [[rohitg00-ai-engineering-from-scratch]] [[hindsightai-hindsight]] [[xiaomingx-ai-money-maker-handbook]]
+[[jamwithai-production-agentic-rag-course]] [[introduction-to-autonomous-robots-introduction-to-autonomous-robots]] [[hindsightai-hindsight]] [[ruvnet-ruflo]] [[xiaomingx-ai-money-maker-handbook]]
 
 **所属领域**: [[education]]
 

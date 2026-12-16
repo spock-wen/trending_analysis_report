@@ -34,7 +34,7 @@ Open-source Android/Desktop remake of Civ V
 
 ## 相关项目
 
-[[openai-plugins]] [[bannedbook-fanqiang]] [[nousresearch-hermes-agent]] [[mahlernim-google-timeline-visualizer]] [[android-skills]]
+[[jamwithai-production-agentic-rag-course]] [[ravindu644-droidspaces-oss]] [[openai-plugins]] [[bannedbook-fanqiang]] [[mattpocock-skills]]
 
 **所属领域**: [[ai-agent]]
 

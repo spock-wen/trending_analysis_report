@@ -38,7 +38,7 @@ Shannon is an AI pentester for web applications and APIs. It analyzes your sourc
 
 ## 相关项目
 
-[[openai-plugins]] [[alishahryar1-free-claude-code]] [[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[twobirdsfly-hentai-park]]
+[[koala73-worldmonitor]] [[twobirdsfly-hentai-park]] [[jamwithai-production-agentic-rag-course]] [[gofiber-fiber]] [[openai-plugins]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

@@ -35,7 +35,7 @@ An open-source AI coding agent that lives in your terminal.
 
 ## 相关项目
 
-[[openai-plugins]] [[keygraphhq-shannon]] [[nousresearch-hermes-agent]] [[koala73-worldmonitor]] [[mksglu-context-mode]]
+[[koala73-worldmonitor]] [[twobirdsfly-hentai-park]] [[jamwithai-production-agentic-rag-course]] [[mksglu-context-mode]] [[keygraphhq-shannon]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

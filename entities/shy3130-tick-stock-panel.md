@@ -34,7 +34,7 @@ TSP自托管、零运维的 A 股「选股 + 监控 + 回测」量化工作台 |
 
 ## 相关项目
 
-[[openai-plugins]] [[bittersecurity-decepticon]] [[alishahryar1-free-claude-code]] [[nousresearch-hermes-agent]] [[shiyu-coder-kronos]]
+[[jamwithai-production-agentic-rag-course]] [[shiyu-coder-kronos]] [[vllm-project-vllm-ascend]] [[bittersecurity-decepticon]] [[openai-plugins]]
 
 **所属领域**: [[ai-agent]]
 

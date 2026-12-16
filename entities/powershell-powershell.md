@@ -34,7 +34,7 @@ PowerShell for every system!
 
 ## 相关项目
 
-[[jiafeimiao-k-cat-discimagestudio]] [[ntdevlabs-tiny11builder]] [[sonarr-sonarr]] [[mksglu-context-mode]] [[twobirdsfly-hentai-park]]
+[[ntdevlabs-tiny11builder]] [[sonarr-sonarr]] [[jiafeimiao-k-cat-discimagestudio]] [[mksglu-context-mode]] [[danieldaeschle-rusty-teams]]
 
 **所属领域**: [[cli]]
 

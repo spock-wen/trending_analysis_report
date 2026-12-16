@@ -35,7 +35,7 @@ Agent skills for Obsidian. Teach your agent to use Obsidian CLI and open formats
 
 ## 相关项目
 
-[[openai-plugins]] [[ruvnet-ruflo]] [[nousresearch-hermes-agent]] [[rohitg00-ai-engineering-from-scratch]] [[mksglu-context-mode]]
+[[jamwithai-production-agentic-rag-course]] [[mksglu-context-mode]] [[hindsightai-hindsight]] [[danieldaeschle-rusty-teams]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[education]]
 

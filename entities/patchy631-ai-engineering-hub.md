@@ -34,7 +34,7 @@ In-depth tutorials on LLMs, RAGs and real-world AI agent applications.
 
 ## 相关项目
 
-[[openai-plugins]] [[ruvnet-ruflo]] [[lyogavin-airllm]] [[nousresearch-hermes-agent]] [[rohitg00-ai-engineering-from-scratch]]
+[[xiaolai-the-craft-of-selfteaching]] [[jamwithai-production-agentic-rag-course]] [[openai-openai-cookbook]] [[hindsightai-hindsight]] [[lyogavin-airllm]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

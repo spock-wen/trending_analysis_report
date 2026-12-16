@@ -38,7 +38,7 @@ Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics
 
 ## 相关项目
 
-[[openai-plugins]] [[nousresearch-hermes-agent]] [[prometheus-prometheus]] [[universidade-livre-ciencia-da-computacao]] [[arnasdon-wacrm]]
+[[universidade-livre-ciencia-da-computacao]] [[mksglu-context-mode]] [[jamwithai-production-agentic-rag-course]] [[arnasdon-wacrm]] [[cloudflare-security-audit-skill]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

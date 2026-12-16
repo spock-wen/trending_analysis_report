@@ -35,7 +35,7 @@ No description
 
 ## 相关项目
 
-[[manaflow-ai-cmux]] [[abue-ammar-tinycast]] [[xtool-org-xtool]] [[mksglu-context-mode]] [[twobirdsfly-hentai-park]]
+[[mksglu-context-mode]] [[abue-ammar-tinycast]] [[vorssaint-vorssaint-utils]] [[danieldaeschle-rusty-teams]] [[obra-superpowers]]
 
 **所属领域**: [[cli]]
 

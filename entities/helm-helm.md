@@ -34,5 +34,5 @@ The Kubernetes Package Manager
 
 ## 相关项目
 
-[[baarai-artex]] [[abhinavxd-libredesk]] [[rancher-rancher]] [[weave-os-router]]
+[[abhinavxd-libredesk]] [[aquasecurity-trivy]] [[weave-os-router]] [[gofiber-fiber]]
 

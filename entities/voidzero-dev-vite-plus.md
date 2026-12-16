@@ -35,7 +35,7 @@ Vite+ is the unified toolchain and entry point for web development. It manages y
 
 ## 相关项目
 
-[[openai-plugins]] [[zed-industries-gpui]] [[keygraphhq-shannon]] [[horizon-rust-horizon]] [[alishahryar1-free-claude-code]]
+[[zed-industries-gpui]] [[jamwithai-production-agentic-rag-course]] [[gofiber-fiber]] [[keygraphhq-shannon]] [[danieldaeschle-rusty-teams]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

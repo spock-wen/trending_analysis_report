@@ -34,5 +34,5 @@ General purpose TLS and crypto library
 
 ## 相关项目
 
-[[genymobile-scrcpy]] [[mpv-player-mpv]] [[nginx-nginx]]
+[[nginx-nginx]] [[mpv-player-mpv]] [[genymobile-scrcpy]]
 

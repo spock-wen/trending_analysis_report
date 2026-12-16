@@ -38,7 +38,7 @@ The open-source AI voice studio. Clone, dictate, create.
 
 ## 相关项目
 
-[[openai-plugins]] [[keygraphhq-shannon]] [[alishahryar1-free-claude-code]] [[scenario-labs-skills]] [[microsoft-vibevoice]]
+[[debpalash-voicestudio]] [[koala73-worldmonitor]] [[twobirdsfly-hentai-park]] [[jamwithai-production-agentic-rag-course]] [[scenario-labs-skills]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

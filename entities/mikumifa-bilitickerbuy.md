@@ -34,5 +34,5 @@ b站会员购购票辅助工具
 
 ## 相关项目
 
-[[bittersecurity-decepticon]] [[nousresearch-hermes-agent]] [[alishahryar1-free-claude-code]] [[shiyu-coder-kronos]]
+[[bittersecurity-decepticon]] [[jamwithai-production-agentic-rag-course]] [[shiyu-coder-kronos]] [[vllm-project-vllm-ascend]]
 

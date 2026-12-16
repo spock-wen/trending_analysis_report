@@ -35,7 +35,7 @@ A curated collection of 1000+ agent skills from official dev teams and the commu
 
 ## 相关项目
 
-[[openai-plugins]] [[nousresearch-hermes-agent]] [[mksglu-context-mode]] [[twobirdsfly-hentai-park]] [[obra-superpowers]]
+[[jamwithai-production-agentic-rag-course]] [[mksglu-context-mode]] [[danieldaeschle-rusty-teams]] [[obra-superpowers]] [[openai-plugins]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

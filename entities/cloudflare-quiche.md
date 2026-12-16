@@ -35,7 +35,7 @@ language: "Rust"
 
 ## 相关项目
 
-[[zed-industries-gpui]] [[keygraphhq-shannon]] [[horizon-rust-horizon]] [[alishahryar1-free-claude-code]] [[danieldaeschle-rusty-teams]]
+[[zed-industries-gpui]] [[gofiber-fiber]] [[keygraphhq-shannon]] [[danieldaeschle-rusty-teams]] [[horizon-rust-horizon]]
 
 **所属领域**: [[web]]
 

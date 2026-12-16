@@ -36,7 +36,7 @@ DFlash: Block Diffusion for Flash Speculative Decoding
 
 ## 相关项目
 
-[[bittersecurity-decepticon]] [[alishahryar1-free-claude-code]] [[nousresearch-hermes-agent]] [[purpledoubled-locally-uncensored]] [[copilotkit-openbot]]
+[[twobirdsfly-hentai-park]] [[jamwithai-production-agentic-rag-course]] [[shiyu-coder-kronos]] [[vllm-project-vllm-ascend]] [[bittersecurity-decepticon]]
 
 **所属领域**: [[image-gen]]
 

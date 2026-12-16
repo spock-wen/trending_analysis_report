@@ -34,7 +34,7 @@ Cross-vendor 3D Gaussian Splatting trainer - video to splat to mesh, Vulkan or C
 
 ## 相关项目
 
-[[openai-plugins]] [[qbittorrent-qbittorrent]] [[zeux-meshoptimizer]] [[nousresearch-hermes-agent]] [[jesdga95-basalt]]
+[[bitcoin-bitcoin]] [[zeux-meshoptimizer]] [[jamwithai-production-agentic-rag-course]] [[qbittorrent-qbittorrent]] [[openai-plugins]]
 
 **所属领域**: [[ai-agent]]
 

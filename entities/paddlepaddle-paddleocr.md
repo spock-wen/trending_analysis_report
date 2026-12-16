@@ -37,7 +37,7 @@ Turn any PDF or image document into structured data for your AI. A powerful, lig
 
 ## 相关项目
 
-[[openai-plugins]] [[bittersecurity-decepticon]] [[alishahryar1-free-claude-code]] [[unslothai-unsloth]] [[nousresearch-hermes-agent]]
+[[universidade-livre-ciencia-da-computacao]] [[jamwithai-production-agentic-rag-course]] [[shiyu-coder-kronos]] [[vllm-project-vllm-ascend]] [[mksglu-context-mode]]
 
 **所属领域**: [[ai-agent]] [[data]] [[image-gen]]
 

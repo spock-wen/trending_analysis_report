@@ -35,7 +35,7 @@ Open source, privacy-first web analytics. Lightweight, cookie-free Google Analyt
 
 ## 相关项目
 
-[[agentjido-jido]] [[bittersecurity-decepticon]] [[keygraphhq-shannon]] [[alishahryar1-free-claude-code]] [[xiaomingx-ai-money-maker-handbook]]
+[[universidade-livre-ciencia-da-computacao]] [[mksglu-context-mode]] [[twobirdsfly-hentai-park]] [[arnasdon-wacrm]] [[gofiber-fiber]]
 
 **所属领域**: [[web]] [[data]] [[security]]
 

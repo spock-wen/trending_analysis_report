@@ -35,7 +35,7 @@ A fancy self-hosted monitoring tool
 
 ## 相关项目
 
-[[openai-plugins]] [[ruvnet-ruflo]] [[prometheus-prometheus]] [[cloudflare-security-audit-skill]] [[koala73-worldmonitor]]
+[[mksglu-context-mode]] [[koala73-worldmonitor]] [[cloudflare-security-audit-skill]] [[dietrichgebert-ponytail]] [[openai-plugins]]
 
 **所属领域**: [[devops]]
 

@@ -38,7 +38,7 @@ Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture c
 
 ## 相关项目
 
-[[openai-plugins]] [[baarai-artex]] [[abhinavxd-libredesk]] [[nousresearch-hermes-agent]] [[weave-os-router]]
+[[universidade-livre-ciencia-da-computacao]] [[jamwithai-production-agentic-rag-course]] [[mksglu-context-mode]] [[arnasdon-wacrm]] [[gofiber-fiber]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

@@ -35,7 +35,7 @@ language: "Rust"
 
 ## 相关项目
 
-[[openai-plugins]] [[zed-industries-gpui]] [[horizon-rust-horizon]] [[nousresearch-hermes-agent]] [[prometheus-prometheus]]
+[[universidade-livre-ciencia-da-computacao]] [[zed-industries-gpui]] [[jamwithai-production-agentic-rag-course]] [[mksglu-context-mode]] [[arnasdon-wacrm]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]]
 

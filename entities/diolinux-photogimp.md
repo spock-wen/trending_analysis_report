@@ -35,7 +35,7 @@ A Patch for GIMP 3+ for Photoshop Users
 
 ## 相关项目
 
-[[elementalsouls-claude-bughunter]] [[keygraphhq-shannon]] [[alishahryar1-free-claude-code]] [[zeux-meshoptimizer]] [[agricidaniel-claude-seo]]
+[[nutlope-hallmark]] [[zeux-meshoptimizer]] [[gofiber-fiber]] [[agricidaniel-claude-seo]] [[keygraphhq-shannon]]
 
 **所属领域**: [[web]] [[erp]]
 

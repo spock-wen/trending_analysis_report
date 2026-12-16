@@ -34,7 +34,7 @@ A Hardware Hacking Tool with Web-Based CLI That Speaks Every Protocol
 
 ## 相关项目
 
-[[qbittorrent-qbittorrent]] [[keygraphhq-shannon]] [[zeux-meshoptimizer]] [[alishahryar1-free-claude-code]] [[mksglu-context-mode]]
+[[bitcoin-bitcoin]] [[zeux-meshoptimizer]] [[mksglu-context-mode]] [[gofiber-fiber]] [[keygraphhq-shannon]]
 
 **所属领域**: [[web]] [[cli]]
 

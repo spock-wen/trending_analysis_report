@@ -34,7 +34,7 @@ Free and open-source macOS menu bar toolkit.
 
 ## 相关项目
 
-[[openai-plugins]] [[manaflow-ai-cmux]] [[nousresearch-hermes-agent]] [[abue-ammar-tinycast]] [[xtool-org-xtool]]
+[[jamwithai-production-agentic-rag-course]] [[abue-ammar-tinycast]] [[openai-plugins]] [[xtool-org-xtool]] [[mattpocock-skills]]
 
 **所属领域**: [[ai-agent]]
 

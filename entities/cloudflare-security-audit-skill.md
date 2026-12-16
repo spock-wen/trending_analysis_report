@@ -38,7 +38,7 @@ A coding-agent skill for multi-phase security audits with independently verified
 
 ## 相关项目
 
-[[openai-plugins]] [[bittersecurity-decepticon]] [[nousresearch-hermes-agent]] [[mksglu-context-mode]] [[mjmirza-app-store-compliance]]
+[[mksglu-context-mode]] [[jamwithai-production-agentic-rag-course]] [[twobirdsfly-hentai-park]] [[bittersecurity-decepticon]] [[dietrichgebert-ponytail]]
 
 **所属领域**: [[ai-agent]] [[security]]
 

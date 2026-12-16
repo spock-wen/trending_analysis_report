@@ -38,7 +38,7 @@ A skill to stop your coding agent from burying the answer. ADHD-friendly output.
 
 ## 相关项目
 
-[[openai-plugins]] [[bittersecurity-decepticon]] [[alishahryar1-free-claude-code]] [[nousresearch-hermes-agent]] [[shiyu-coder-kronos]]
+[[jamwithai-production-agentic-rag-course]] [[shiyu-coder-kronos]] [[vllm-project-vllm-ascend]] [[bittersecurity-decepticon]] [[openai-plugins]]
 
 **所属领域**: [[ai-agent]]
 

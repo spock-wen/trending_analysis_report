@@ -36,7 +36,7 @@ Mesh optimization library that makes meshes smaller and faster to render
 
 ## 相关项目
 
-[[qbittorrent-qbittorrent]] [[elementalsouls-claude-bughunter]] [[agricidaniel-claude-seo]] [[jesdga95-basalt]] [[obra-superpowers]]
+[[bitcoin-bitcoin]] [[agricidaniel-claude-seo]] [[obra-superpowers]] [[qbittorrent-qbittorrent]] [[jesdga95-basalt]]
 
 **所属领域**: [[erp]]
 

@@ -35,7 +35,7 @@ Why is this running? Trace any process, port, container, or file back to what st
 
 ## 相关项目
 
-[[openai-plugins]] [[baarai-artex]] [[abhinavxd-libredesk]] [[nousresearch-hermes-agent]] [[weave-os-router]]
+[[jamwithai-production-agentic-rag-course]] [[mksglu-context-mode]] [[gofiber-fiber]] [[danieldaeschle-rusty-teams]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

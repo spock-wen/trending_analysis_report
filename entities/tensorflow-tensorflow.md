@@ -35,7 +35,7 @@ An Open Source Machine Learning Framework for Everyone
 
 ## 相关项目
 
-[[ruvnet-ruflo]] [[qbittorrent-qbittorrent]] [[zeux-meshoptimizer]] [[rohitg00-ai-engineering-from-scratch]] [[jesdga95-basalt]]
+[[bitcoin-bitcoin]] [[zeux-meshoptimizer]] [[jamwithai-production-agentic-rag-course]] [[hindsightai-hindsight]] [[qbittorrent-qbittorrent]]
 
 **所属领域**: [[education]]
 

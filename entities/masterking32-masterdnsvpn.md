@@ -36,7 +36,7 @@ Advanced DNS tunneling VPN for censorship bypass, optimized beyond DNSTT and Sli
 
 ## 相关项目
 
-[[bittersecurity-decepticon]] [[baarai-artex]] [[abhinavxd-libredesk]] [[weave-os-router]] [[rancher-rancher]]
+[[twobirdsfly-hentai-park]] [[gofiber-fiber]] [[bittersecurity-decepticon]] [[cloudflare-security-audit-skill]] [[aquasecurity-trivy]]
 
 **所属领域**: [[security]]
 

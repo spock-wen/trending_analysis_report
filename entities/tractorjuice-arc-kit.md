@@ -34,7 +34,7 @@ Enterprise Architecture Governance & Vendor Procurement Toolkit
 
 ## 相关项目
 
-[[elementalsouls-claude-bughunter]] [[ripienaar-free-for-dev]] [[keygraphhq-shannon]] [[alishahryar1-free-claude-code]] [[alchaincyf-huashu-design]]
+[[zeux-meshoptimizer]] [[gofiber-fiber]] [[agricidaniel-claude-seo]] [[keygraphhq-shannon]] [[cathrynlavery-diagram-design]]
 
 **所属领域**: [[web]] [[erp]]
 

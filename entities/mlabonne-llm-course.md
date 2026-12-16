@@ -34,7 +34,7 @@ Course to get into Large Language Models (LLMs) with roadmaps and Colab notebook
 
 ## 相关项目
 
-[[openai-plugins]] [[ruvnet-ruflo]] [[nousresearch-hermes-agent]] [[rohitg00-ai-engineering-from-scratch]] [[hindsightai-hindsight]]
+[[jamwithai-production-agentic-rag-course]] [[hindsightai-hindsight]] [[openai-plugins]] [[mattpocock-skills]] [[aquasecurity-trivy]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

@@ -38,7 +38,7 @@ Avoid common App Store and Google Play rejections. Open playbook and pre-submiss
 
 ## 相关项目
 
-[[openai-plugins]] [[bittersecurity-decepticon]] [[nousresearch-hermes-agent]] [[prometheus-prometheus]] [[universidade-livre-ciencia-da-computacao]]
+[[universidade-livre-ciencia-da-computacao]] [[jamwithai-production-agentic-rag-course]] [[nvm-sh-nvm]] [[mksglu-context-mode]] [[arnasdon-wacrm]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]] [[security]]
 

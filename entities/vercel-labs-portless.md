@@ -34,7 +34,7 @@ Replace port numbers with stable, named local URLs. For humans and agents.
 
 ## 相关项目
 
-[[openai-plugins]] [[keygraphhq-shannon]] [[unslothai-unsloth]] [[nousresearch-hermes-agent]] [[purpledoubled-locally-uncensored]]
+[[koala73-worldmonitor]] [[twobirdsfly-hentai-park]] [[jamwithai-production-agentic-rag-course]] [[keygraphhq-shannon]] [[purpledoubled-locally-uncensored]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
 

@@ -38,7 +38,7 @@ Prompt as Code | GPT Image 2 / 2.5 提示词与案例库，530+ 个案例、20+ 
 
 ## 相关项目
 
-[[openai-plugins]] [[unslothai-unsloth]] [[nousresearch-hermes-agent]] [[cloudflare-security-audit-skill]] [[copilotkit-openbot]]
+[[mksglu-context-mode]] [[jamwithai-production-agentic-rag-course]] [[twobirdsfly-hentai-park]] [[cloudflare-security-audit-skill]] [[dietrichgebert-ponytail]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
 

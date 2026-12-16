@@ -35,7 +35,7 @@ The GEP-Powered Self-Evolution Engine for AI Agents. Genome Evolution Protocol. 
 
 ## 相关项目
 
-[[openai-plugins]] [[nousresearch-hermes-agent]] [[cloudflare-security-audit-skill]] [[mksglu-context-mode]] [[obra-superpowers]]
+[[mksglu-context-mode]] [[jamwithai-production-agentic-rag-course]] [[cloudflare-security-audit-skill]] [[dietrichgebert-ponytail]] [[openai-plugins]]
 
 **所属领域**: [[ai-agent]]
 

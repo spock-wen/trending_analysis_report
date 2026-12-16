@@ -38,5 +38,5 @@ Kronos: A Foundation Model for the Language of Financial Markets
 
 ## 相关项目
 
-[[alishahryar1-free-claude-code]] [[bittersecurity-decepticon]] [[nousresearch-hermes-agent]]
+[[bittersecurity-decepticon]] [[jamwithai-production-agentic-rag-course]] [[vllm-project-vllm-ascend]]
 

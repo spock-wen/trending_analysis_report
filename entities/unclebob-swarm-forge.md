@@ -34,7 +34,7 @@ A simple tool for coordinating several AI agents.
 
 ## 相关项目
 
-[[openai-plugins]] [[nousresearch-hermes-agent]] [[penpot-penpot]] [[obra-superpowers]] [[mattpocock-skills]]
+[[penpot-penpot]] [[jamwithai-production-agentic-rag-course]] [[openai-plugins]] [[mattpocock-skills]] [[aquasecurity-trivy]]
 
 **所属领域**: [[ai-agent]]
 

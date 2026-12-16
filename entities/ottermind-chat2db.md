@@ -35,7 +35,7 @@ language: "Java"
 
 ## 相关项目
 
-[[openai-plugins]] [[floci-io-floci]] [[elastic-elasticsearch]] [[thealgorithms-java]] [[nousresearch-hermes-agent]]
+[[universidade-livre-ciencia-da-computacao]] [[jamwithai-production-agentic-rag-course]] [[mksglu-context-mode]] [[arnasdon-wacrm]] [[elastic-elasticsearch]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]]
 

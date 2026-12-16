@@ -34,7 +34,7 @@ A one stop repository for generative AI research updates, interview resources, n
 
 ## 相关项目
 
-[[openai-plugins]] [[ripienaar-free-for-dev]] [[keygraphhq-shannon]] [[alishahryar1-free-claude-code]] [[nousresearch-hermes-agent]]
+[[jamwithai-production-agentic-rag-course]] [[mvanhorn-last30days-skill]] [[tauricresearch-tradingagents]] [[affaan-m-ecc]] [[gofiber-fiber]]
 
 **所属领域**: [[ai-agent]] [[web]] [[science]]
 

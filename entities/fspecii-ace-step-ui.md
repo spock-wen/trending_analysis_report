@@ -35,7 +35,7 @@ language: "JavaScript"
 
 ## 相关项目
 
-[[openai-plugins]] [[unslothai-unsloth]] [[alishahryar1-free-claude-code]] [[scenario-labs-skills]] [[microsoft-vibevoice]]
+[[debpalash-voicestudio]] [[mksglu-context-mode]] [[jamwithai-production-agentic-rag-course]] [[twobirdsfly-hentai-park]] [[scenario-labs-skills]]
 
 **所属领域**: [[ai-agent]] [[image-gen]] [[audio]]
 

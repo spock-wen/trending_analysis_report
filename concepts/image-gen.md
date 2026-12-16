@@ -1,7 +1,7 @@
 ---
 title: "image-gen"
 created: 2026-05-31
-updated: 2026-12-16
+updated: 2026-12-17
 type: concept
 tags: [image-gen]
 confidence: medium
@@ -9,7 +9,7 @@ confidence: medium
 
 # image-gen
 
-## 领域项目（共 48 个，今日上榜 1 个）
+## 领域项目（共 48 个，今日上榜 0 个）
 
 [[twobirdsfly-hentai-park]] [[copilotkit-openbot]] [[purpledoubled-locally-uncensored]] [[unslothai-unsloth]] [[goharbor-harbor]] [[arnasdon-wacrm]] [[nvidia-skillevaluator]] [[likely7-veyra-nrvideo]] [[nvidia-auto-ontology]] [[conardli-garden-skills]] [[jiafeimiao-k-cat-discimagestudio]] [[scenario-labs-skills]] [[beenuar-aisoc]] [[coollabsio-coolify]] [[openbmb-voxcpm]] [[comfy-org-comfyui]] [[ntdevlabs-tiny11builder]] [[trycua-cua]] [[tester-army-e2e]] [[actions-runner-images]] [[fxembed-fxembed]] [[multimodal-art-projection-yue]] [[freestylefly-awesome-gpt-image-2]] [[vercel-labs-portless]] [[osmantic-ods]] [[tooljet-tooljet]] [[infiniflow-ragflow]] [[lightningpixel-modly]] [[webpack-webpack]] [[prisma-prisma]] [[ahmadibrahiim-website-downloader]] [[karakeep-app-karakeep]] [[safishamsi-graphify]] [[anil-matcha-open-generative-ai]] [[universal-debloater-alliance-universal-android-debloater-next-generation]] [[paddlepaddle-paddleocr]] [[openmoss-moss-tts]] [[galilai-group-stable-worldmodel]] [[hkuds-vimax]] [[nvlabs-sana]] [[light-heart-labs-dreamserver]] [[automatic1111-stable-diffusion-webui]] [[z-lab-dflash]] [[fspecii-ace-step-ui]] [[sharex-sharex]] [[hacksider-deep-live-cam]] [[hkuds-lightrag]] [[langflow-ai-openrag]]
 
@@ -19,5 +19,5 @@ Python 21个, TypeScript 10个, JavaScript 6个, C# 3个, Go 2个, Rust 2个, C+
 
 ## 趋势观察
 
-48 个 image-gen 领域项目被追踪，其中 1 个今日同时上榜，反映该领域持续活跃。
+48 个 image-gen 领域项目被追踪，其中 0 个今日同时上榜，反映该领域持续活跃。
 

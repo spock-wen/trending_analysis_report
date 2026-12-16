@@ -37,7 +37,7 @@ Fast, easy and reliable testing for anything that runs in a browser.
 
 ## 相关项目
 
-[[keygraphhq-shannon]] [[alishahryar1-free-claude-code]] [[koala73-worldmonitor]] [[twobirdsfly-hentai-park]] [[xiaomingx-ai-money-maker-handbook]]
+[[koala73-worldmonitor]] [[twobirdsfly-hentai-park]] [[gofiber-fiber]] [[keygraphhq-shannon]] [[shanraisshan-claude-code-best-practice]]
 
 **所属领域**: [[web]]
 

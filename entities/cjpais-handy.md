@@ -34,7 +34,7 @@ A free, open source, and extensible speech-to-text application that works comple
 
 ## 相关项目
 
-[[openai-plugins]] [[zed-industries-gpui]] [[horizon-rust-horizon]] [[alishahryar1-free-claude-code]] [[scenario-labs-skills]]
+[[debpalash-voicestudio]] [[zed-industries-gpui]] [[jamwithai-production-agentic-rag-course]] [[scenario-labs-skills]] [[danieldaeschle-rusty-teams]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

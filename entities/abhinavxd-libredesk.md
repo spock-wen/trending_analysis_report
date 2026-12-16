@@ -35,5 +35,5 @@ Open-source, self-hosted customer support desk in a single binary. A lightweight
 
 ## 相关项目
 
-[[baarai-artex]] [[rancher-rancher]] [[weave-os-router]]
+[[aquasecurity-trivy]] [[weave-os-router]] [[gofiber-fiber]]
 

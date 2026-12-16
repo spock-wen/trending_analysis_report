@@ -34,7 +34,7 @@ ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, ev
 
 ## 相关项目
 
-[[openai-plugins]] [[abhinavxd-libredesk]] [[nousresearch-hermes-agent]] [[weave-os-router]] [[rancher-rancher]]
+[[jamwithai-production-agentic-rag-course]] [[gofiber-fiber]] [[openai-plugins]] [[aquasecurity-trivy]] [[mattpocock-skills]]
 
 **所属领域**: [[ai-agent]]
 

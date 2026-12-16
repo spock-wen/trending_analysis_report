@@ -37,7 +37,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[openai-plugins]] [[bittersecurity-decepticon]] [[keygraphhq-shannon]] [[unslothai-unsloth]] [[nousresearch-hermes-agent]]
+[[koala73-worldmonitor]] [[jamwithai-production-agentic-rag-course]] [[mksglu-context-mode]] [[bittersecurity-decepticon]] [[cloudflare-security-audit-skill]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[security]] [[image-gen]]
 

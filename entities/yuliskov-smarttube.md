@@ -35,5 +35,5 @@ Browse media content with your own rules on Android TV
 
 ## 相关项目
 
-[[floci-io-floci]] [[elastic-elasticsearch]] [[thealgorithms-java]] [[nationalsecurityagency-ghidra]]
+[[floci-io-floci]] [[thealgorithms-java]] [[nationalsecurityagency-ghidra]] [[elastic-elasticsearch]]
 

@@ -35,7 +35,7 @@ Command-line tool that allows searching and downloading app packages (known as i
 
 ## 相关项目
 
-[[baarai-artex]] [[abhinavxd-libredesk]] [[weave-os-router]] [[rancher-rancher]] [[mksglu-context-mode]]
+[[mksglu-context-mode]] [[gofiber-fiber]] [[danieldaeschle-rusty-teams]] [[obra-superpowers]] [[aquasecurity-trivy]]
 
 **所属领域**: [[cli]]
 

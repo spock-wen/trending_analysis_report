@@ -38,7 +38,7 @@ High-performance code intelligence MCP server. Indexes codebases into a persiste
 
 ## 相关项目
 
-[[openai-plugins]] [[nginx-nginx]] [[genymobile-scrcpy]] [[mpv-player-mpv]] [[nousresearch-hermes-agent]]
+[[universidade-livre-ciencia-da-computacao]] [[jamwithai-production-agentic-rag-course]] [[mksglu-context-mode]] [[arnasdon-wacrm]] [[nginx-nginx]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

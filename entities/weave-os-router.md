@@ -35,7 +35,7 @@ Model router for agentic systems. Routes every prompt to the right model in <50m
 
 ## 相关项目
 
-[[openai-plugins]] [[baarai-artex]] [[abhinavxd-libredesk]] [[nousresearch-hermes-agent]] [[rancher-rancher]]
+[[jamwithai-production-agentic-rag-course]] [[gofiber-fiber]] [[openai-plugins]] [[aquasecurity-trivy]] [[mattpocock-skills]]
 
 **所属领域**: [[ai-agent]]
 

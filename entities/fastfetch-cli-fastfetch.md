@@ -35,7 +35,7 @@ A maintained, feature-rich and performance oriented, neofetch like system inform
 
 ## 相关项目
 
-[[openai-plugins]] [[nginx-nginx]] [[genymobile-scrcpy]] [[mpv-player-mpv]] [[nousresearch-hermes-agent]]
+[[jamwithai-production-agentic-rag-course]] [[mksglu-context-mode]] [[nginx-nginx]] [[genymobile-scrcpy]] [[openssl-openssl]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

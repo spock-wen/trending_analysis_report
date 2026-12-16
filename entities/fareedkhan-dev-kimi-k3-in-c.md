@@ -34,5 +34,5 @@ A 2.78-trillion-parameter Kimi K3 running inference on a single CPU in 8.24 GB o
 
 ## 相关项目
 
-[[genymobile-scrcpy]] [[openssl-openssl]] [[mpv-player-mpv]] [[nginx-nginx]]
+[[nginx-nginx]] [[mpv-player-mpv]] [[genymobile-scrcpy]] [[openssl-openssl]]
 

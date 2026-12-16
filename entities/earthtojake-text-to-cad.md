@@ -38,7 +38,7 @@ Give your agent CAD superpowers.
 
 ## 相关项目
 
-[[openai-plugins]] [[bittersecurity-decepticon]] [[elementalsouls-claude-bughunter]] [[alishahryar1-free-claude-code]] [[zeux-meshoptimizer]]
+[[jamwithai-production-agentic-rag-course]] [[shiyu-coder-kronos]] [[vllm-project-vllm-ascend]] [[zeux-meshoptimizer]] [[bittersecurity-decepticon]]
 
 **所属领域**: [[ai-agent]] [[erp]]
 

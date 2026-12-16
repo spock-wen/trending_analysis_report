@@ -35,7 +35,7 @@ The PHP Interpreter
 
 ## 相关项目
 
-[[nginx-nginx]] [[elementalsouls-claude-bughunter]] [[genymobile-scrcpy]] [[mpv-player-mpv]] [[zeux-meshoptimizer]]
+[[zeux-meshoptimizer]] [[nginx-nginx]] [[agricidaniel-claude-seo]] [[genymobile-scrcpy]] [[obra-superpowers]]
 
 **所属领域**: [[erp]]
 

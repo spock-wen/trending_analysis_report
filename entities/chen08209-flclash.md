@@ -35,7 +35,7 @@ A multi-platform proxy client based on ClashMeta,simple and easy to use, open-so
 
 ## 相关项目
 
-[[flutter-skills]] [[flutter-flutter]] [[localsend-localsend]] [[mksglu-context-mode]] [[twobirdsfly-hentai-park]]
+[[flutter-flutter]] [[mksglu-context-mode]] [[danieldaeschle-rusty-teams]] [[obra-superpowers]] [[mattpocock-skills]]
 
 **所属领域**: [[cli]]
 

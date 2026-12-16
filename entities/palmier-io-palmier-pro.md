@@ -38,7 +38,7 @@ macOS video editor built for AI
 
 ## 相关项目
 
-[[openai-plugins]] [[manaflow-ai-cmux]] [[nousresearch-hermes-agent]] [[abue-ammar-tinycast]] [[xtool-org-xtool]]
+[[jamwithai-production-agentic-rag-course]] [[abue-ammar-tinycast]] [[vorssaint-vorssaint-utils]] [[openai-plugins]] [[xtool-org-xtool]]
 
 **所属领域**: [[ai-agent]]
 

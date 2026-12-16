@@ -34,7 +34,7 @@ One has no future if one couldn't teach themself.
 
 ## 相关项目
 
-[[openai-plugins]] [[ruvnet-ruflo]] [[lyogavin-airllm]] [[nousresearch-hermes-agent]] [[xiaomingx-ai-money-maker-handbook]]
+[[jamwithai-production-agentic-rag-course]] [[openai-openai-cookbook]] [[hindsightai-hindsight]] [[lyogavin-airllm]] [[openai-plugins]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

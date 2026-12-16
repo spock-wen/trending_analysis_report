@@ -37,7 +37,7 @@ Ansible is a radically simple IT automation platform that makes your application
 
 ## 相关项目
 
-[[openai-plugins]] [[bittersecurity-decepticon]] [[ruvnet-ruflo]] [[keygraphhq-shannon]] [[alishahryar1-free-claude-code]]
+[[jamwithai-production-agentic-rag-course]] [[shiyu-coder-kronos]] [[vllm-project-vllm-ascend]] [[koala73-worldmonitor]] [[gofiber-fiber]]
 
 **所属领域**: [[ai-agent]] [[web]] [[devops]]
 

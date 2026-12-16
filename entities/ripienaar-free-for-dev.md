@@ -38,7 +38,7 @@ A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devo
 
 ## 相关项目
 
-[[ruvnet-ruflo]] [[keygraphhq-shannon]] [[alishahryar1-free-claude-code]] [[xiaomingx-ai-money-maker-handbook]] [[prometheus-prometheus]]
+[[koala73-worldmonitor]] [[gofiber-fiber]] [[keygraphhq-shannon]] [[cathrynlavery-diagram-design]] [[averygan-reclip]]
 
 **所属领域**: [[web]] [[devops]]
 

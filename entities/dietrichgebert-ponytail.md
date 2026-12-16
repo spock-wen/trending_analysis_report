@@ -38,7 +38,7 @@ Makes your AI agent think like the laziest senior dev in the room. The best code
 
 ## 相关项目
 
-[[openai-plugins]] [[nousresearch-hermes-agent]] [[cloudflare-security-audit-skill]] [[mksglu-context-mode]] [[obra-superpowers]]
+[[mksglu-context-mode]] [[jamwithai-production-agentic-rag-course]] [[cloudflare-security-audit-skill]] [[openai-plugins]] [[mattpocock-skills]]
 
 **所属领域**: [[ai-agent]]
 

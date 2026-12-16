@@ -36,7 +36,7 @@ A simple, lightweight PowerShell script that allows you to remove pre-installed 
 
 ## 相关项目
 
-[[bwya77-vscode-dark-islands]] [[actions-runner-images]] [[mksglu-context-mode]] [[zhaoxuya520-reverse-skill]] [[twobirdsfly-hentai-park]]
+[[mksglu-context-mode]] [[bwya77-vscode-dark-islands]] [[zhaoxuya520-reverse-skill]] [[danieldaeschle-rusty-teams]] [[obra-superpowers]]
 
 **所属领域**: [[cli]]
 

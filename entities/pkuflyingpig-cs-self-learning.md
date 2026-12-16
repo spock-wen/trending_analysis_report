@@ -34,7 +34,7 @@ language: "HTML"
 
 ## 相关项目
 
-[[ruvnet-ruflo]] [[ripienaar-free-for-dev]] [[keygraphhq-shannon]] [[alishahryar1-free-claude-code]] [[alchaincyf-huashu-design]]
+[[jamwithai-production-agentic-rag-course]] [[gofiber-fiber]] [[keygraphhq-shannon]] [[hindsightai-hindsight]] [[cathrynlavery-diagram-design]]
 
 **所属领域**: [[web]] [[education]]
 

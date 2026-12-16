@@ -34,7 +34,7 @@ A WiFi security auditing software
 
 ## 相关项目
 
-[[openai-plugins]] [[bittersecurity-decepticon]] [[zed-industries-gpui]] [[horizon-rust-horizon]] [[nousresearch-hermes-agent]]
+[[zed-industries-gpui]] [[jamwithai-production-agentic-rag-course]] [[twobirdsfly-hentai-park]] [[bittersecurity-decepticon]] [[cloudflare-security-audit-skill]]
 
 **所属领域**: [[ai-agent]] [[security]]
 

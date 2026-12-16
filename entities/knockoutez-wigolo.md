@@ -37,7 +37,7 @@ The go-to web for your AI coding agent — local-first search, fetch, crawl & re
 
 ## 相关项目
 
-[[openai-plugins]] [[keygraphhq-shannon]] [[alishahryar1-free-claude-code]] [[nousresearch-hermes-agent]] [[mvanhorn-last30days-skill]]
+[[koala73-worldmonitor]] [[twobirdsfly-hentai-park]] [[jamwithai-production-agentic-rag-course]] [[tauricresearch-tradingagents]] [[gofiber-fiber]]
 
 **所属领域**: [[ai-agent]] [[web]] [[science]]
 

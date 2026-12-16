@@ -34,7 +34,7 @@ The fastest and the most accurate file search toolkit for AI agents, Neovim, Rus
 
 ## 相关项目
 
-[[openai-plugins]] [[zed-industries-gpui]] [[horizon-rust-horizon]] [[nousresearch-hermes-agent]] [[danieldaeschle-rusty-teams]]
+[[zed-industries-gpui]] [[jamwithai-production-agentic-rag-course]] [[danieldaeschle-rusty-teams]] [[openai-plugins]] [[horizon-rust-horizon]]
 
 **所属领域**: [[ai-agent]]
 

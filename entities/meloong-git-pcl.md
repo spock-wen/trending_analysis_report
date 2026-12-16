@@ -34,7 +34,7 @@ Minecraft 启动器 Plain Craft Launcher（PCL）。
 
 ## 相关项目
 
-[[openai-plugins]] [[obra-superpowers]] [[nousresearch-hermes-agent]] [[mattpocock-skills]]
+[[openai-plugins]] [[mattpocock-skills]] [[aquasecurity-trivy]] [[jamwithai-production-agentic-rag-course]]
 
 **所属领域**: [[ai-agent]]
 

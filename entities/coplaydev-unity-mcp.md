@@ -35,7 +35,7 @@ Unity MCP acts as a bridge between AI assistants and your Unity Editor. Give you
 
 ## 相关项目
 
-[[openai-plugins]] [[jiafeimiao-k-cat-discimagestudio]] [[ntdevlabs-tiny11builder]] [[nousresearch-hermes-agent]] [[sonarr-sonarr]]
+[[ntdevlabs-tiny11builder]] [[sonarr-sonarr]] [[jiafeimiao-k-cat-discimagestudio]] [[jamwithai-production-agentic-rag-course]] [[openai-plugins]]
 
 **所属领域**: [[ai-agent]]
 

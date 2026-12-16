@@ -37,7 +37,7 @@ OfficeCLI is the first and best Office suite purpose-built for AI agents to read
 
 ## 相关项目
 
-[[openai-plugins]] [[elementalsouls-claude-bughunter]] [[jiafeimiao-k-cat-discimagestudio]] [[zeux-meshoptimizer]] [[ntdevlabs-tiny11builder]]
+[[ntdevlabs-tiny11builder]] [[sonarr-sonarr]] [[jiafeimiao-k-cat-discimagestudio]] [[jamwithai-production-agentic-rag-course]] [[mksglu-context-mode]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[erp]]
 

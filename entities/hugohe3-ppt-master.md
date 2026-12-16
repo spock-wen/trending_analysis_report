@@ -36,7 +36,7 @@ AI turns documents or topics into real, native PowerPoint decks—with native sh
 
 ## 相关项目
 
-[[openai-plugins]] [[bittersecurity-decepticon]] [[elementalsouls-claude-bughunter]] [[alishahryar1-free-claude-code]] [[zeux-meshoptimizer]]
+[[mksglu-context-mode]] [[arnasdon-wacrm]] [[alishahryar1-free-claude-code]] [[elementalsouls-claude-bughunter]] [[prometheus-prometheus]]
 
 **所属领域**: [[ai-agent]] [[data]] [[erp]] [[audio]]
 

@@ -38,7 +38,7 @@ Free, local plugin that keeps tool output out of your coding agent's context win
 
 ## 相关项目
 
-[[openai-plugins]] [[nousresearch-hermes-agent]] [[prometheus-prometheus]] [[universidade-livre-ciencia-da-computacao]] [[arnasdon-wacrm]]
+[[universidade-livre-ciencia-da-computacao]] [[jamwithai-production-agentic-rag-course]] [[arnasdon-wacrm]] [[cloudflare-security-audit-skill]] [[dietrichgebert-ponytail]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]]
 

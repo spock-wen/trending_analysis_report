@@ -38,7 +38,7 @@ The open-source app everyone uses to manage agents at work
 
 ## 相关项目
 
-[[openai-plugins]] [[keygraphhq-shannon]] [[nousresearch-hermes-agent]] [[mvanhorn-last30days-skill]] [[koala73-worldmonitor]]
+[[koala73-worldmonitor]] [[twobirdsfly-hentai-park]] [[jamwithai-production-agentic-rag-course]] [[mksglu-context-mode]] [[tauricresearch-tradingagents]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[science]]
 

@@ -34,7 +34,7 @@ The open and composable observability and data visualization platform. Visualize
 
 ## 相关项目
 
-[[ruvnet-ruflo]] [[keygraphhq-shannon]] [[prometheus-prometheus]] [[universidade-livre-ciencia-da-computacao]] [[arnasdon-wacrm]]
+[[universidade-livre-ciencia-da-computacao]] [[koala73-worldmonitor]] [[twobirdsfly-hentai-park]] [[mksglu-context-mode]] [[arnasdon-wacrm]]
 
 **所属领域**: [[data]] [[devops]]
 

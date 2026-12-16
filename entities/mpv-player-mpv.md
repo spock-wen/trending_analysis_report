@@ -34,7 +34,7 @@ language: "C"
 
 ## 相关项目
 
-[[nginx-nginx]] [[genymobile-scrcpy]] [[mksglu-context-mode]] [[openssl-openssl]] [[twobirdsfly-hentai-park]]
+[[mksglu-context-mode]] [[nginx-nginx]] [[danieldaeschle-rusty-teams]] [[genymobile-scrcpy]] [[openssl-openssl]]
 
 **所属领域**: [[cli]]
 

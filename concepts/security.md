@@ -1,7 +1,7 @@
 ---
 title: "security"
 created: 2026-05-26
-updated: 2026-12-16
+updated: 2026-12-17
 type: concept
 tags: [security]
 confidence: medium
@@ -11,11 +11,11 @@ confidence: medium
 
 ## 领域项目（共 36 个，今日上榜 2 个）
 
-[[bittersecurity-decepticon]] [[twobirdsfly-hentai-park]] [[cloudflare-security-audit-skill]] [[mjmirza-app-store-compliance]] [[toeverything-affine]] [[affaan-m-ecc]] [[martin-olivier-airgorah]] [[openai-codex-security]] [[beenuar-aisoc]] [[nvidia-skillspector]] [[snailsploit-claude-red]] [[xerj-org-xerj]] [[nationalsecurityagency-ghidra]] [[zhaoxuya520-reverse-skill]] [[cilium-cilium]] [[reconurge-flowsint]] [[openwhispr-openwhispr]] [[kaifcodec-user-scanner]] [[tashfeenahmed-freellmapi]] [[mukul975-anthropic-cybersecurity-skills]] [[uber-adr]] [[amnezia-vpn-amnezia-client]] [[automattic-harper]] [[home-assistant-core]] [[zackriya-solutions-meetily]] [[veracrypt-veracrypt]] [[keycloak-keycloak]] [[universal-debloater-alliance-universal-android-debloater-next-generation]] [[itsfatduck-optimizerduck]] [[masterking32-masterdnsvpn]] [[aquasecurity-trivy]] [[cloakhq-cloakbrowser]] [[plausible-analytics]] [[learningcircuit-local-deep-research]] [[affaan-m-everything-claude-code]] [[ed1s0nz-cyberstrikeai]]
+[[aquasecurity-trivy]] [[bittersecurity-decepticon]] [[twobirdsfly-hentai-park]] [[cloudflare-security-audit-skill]] [[mjmirza-app-store-compliance]] [[toeverything-affine]] [[affaan-m-ecc]] [[martin-olivier-airgorah]] [[openai-codex-security]] [[beenuar-aisoc]] [[nvidia-skillspector]] [[snailsploit-claude-red]] [[xerj-org-xerj]] [[nationalsecurityagency-ghidra]] [[zhaoxuya520-reverse-skill]] [[cilium-cilium]] [[reconurge-flowsint]] [[openwhispr-openwhispr]] [[kaifcodec-user-scanner]] [[tashfeenahmed-freellmapi]] [[mukul975-anthropic-cybersecurity-skills]] [[uber-adr]] [[amnezia-vpn-amnezia-client]] [[automattic-harper]] [[home-assistant-core]] [[zackriya-solutions-meetily]] [[veracrypt-veracrypt]] [[keycloak-keycloak]] [[universal-debloater-alliance-universal-android-debloater-next-generation]] [[itsfatduck-optimizerduck]] [[masterking32-masterdnsvpn]] [[cloakhq-cloakbrowser]] [[plausible-analytics]] [[learningcircuit-local-deep-research]] [[affaan-m-everything-claude-code]] [[ed1s0nz-cyberstrikeai]]
 
 ## 语言分布
 
-Python 10个, TypeScript 5个, Rust 5个, JavaScript 4个, Go 4个, Java 2个, Shell 1个, PowerShell 1个, C++ 1个, C 1个, C# 1个, Elixir 1个
+Python 10个, TypeScript 5个, Rust 5个, Go 4个, JavaScript 4个, Java 2个, Shell 1个, PowerShell 1个, C++ 1个, C 1个, C# 1个, Elixir 1个
 
 ## 趋势观察
 

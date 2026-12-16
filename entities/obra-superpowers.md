@@ -38,7 +38,7 @@ An agentic skills framework & software development methodology that works.
 
 ## 相关项目
 
-[[openai-plugins]] [[elementalsouls-claude-bughunter]] [[zeux-meshoptimizer]] [[nousresearch-hermes-agent]] [[agricidaniel-claude-seo]]
+[[jamwithai-production-agentic-rag-course]] [[nvm-sh-nvm]] [[mksglu-context-mode]] [[zeux-meshoptimizer]] [[agricidaniel-claude-seo]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[erp]]
 

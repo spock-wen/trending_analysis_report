@@ -34,7 +34,7 @@ Examples and guides for using the OpenAI API
 
 ## 相关项目
 
-[[openai-plugins]] [[lyogavin-airllm]] [[nousresearch-hermes-agent]] [[xiaolai-the-craft-of-selfteaching]] [[obra-superpowers]]
+[[xiaolai-the-craft-of-selfteaching]] [[jamwithai-production-agentic-rag-course]] [[lyogavin-airllm]] [[openai-plugins]] [[mattpocock-skills]]
 
 **所属领域**: [[ai-agent]]
 

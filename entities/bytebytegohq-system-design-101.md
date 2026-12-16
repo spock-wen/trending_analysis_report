@@ -35,7 +35,7 @@ Explain complex systems using visuals and simple terms. Help you prepare for sys
 
 ## 相关项目
 
-[[openai-plugins]] [[obra-superpowers]] [[nousresearch-hermes-agent]] [[mattpocock-skills]]
+[[openai-plugins]] [[mattpocock-skills]] [[aquasecurity-trivy]] [[jamwithai-production-agentic-rag-course]]
 
 **所属领域**: [[ai-agent]]
 

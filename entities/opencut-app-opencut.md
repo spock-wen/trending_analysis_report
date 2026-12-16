@@ -38,5 +38,5 @@ The open-source CapCut alternative
 
 ## 相关项目
 
-[[keygraphhq-shannon]] [[twobirdsfly-hentai-park]] [[koala73-worldmonitor]] [[heygen-com-hyperframes]]
+[[koala73-worldmonitor]] [[keygraphhq-shannon]] [[twobirdsfly-hentai-park]] [[heygen-com-hyperframes]]
 

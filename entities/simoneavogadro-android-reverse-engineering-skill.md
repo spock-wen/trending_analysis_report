@@ -35,7 +35,7 @@ Claude Code skill to support Android app's reverse engineering
 
 ## 相关项目
 
-[[openai-plugins]] [[nousresearch-hermes-agent]] [[mksglu-context-mode]] [[mjmirza-app-store-compliance]] [[twobirdsfly-hentai-park]]
+[[jamwithai-production-agentic-rag-course]] [[nvm-sh-nvm]] [[mksglu-context-mode]] [[obra-superpowers]] [[danieldaeschle-rusty-teams]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

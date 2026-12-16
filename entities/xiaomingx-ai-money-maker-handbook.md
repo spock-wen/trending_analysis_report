@@ -36,7 +36,7 @@ ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更�
 
 ## 相关项目
 
-[[openai-plugins]] [[ruvnet-ruflo]] [[keygraphhq-shannon]] [[alishahryar1-free-claude-code]] [[nousresearch-hermes-agent]]
+[[nutlope-hallmark]] [[jamwithai-production-agentic-rag-course]] [[diolinux-photogimp]] [[gofiber-fiber]] [[keygraphhq-shannon]]
 
 **所属领域**: [[ai-agent]] [[web]] [[education]]
 

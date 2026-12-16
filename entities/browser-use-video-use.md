@@ -38,7 +38,7 @@ Edit videos with coding agents
 
 ## 相关项目
 
-[[openai-plugins]] [[bittersecurity-decepticon]] [[keygraphhq-shannon]] [[alishahryar1-free-claude-code]] [[nousresearch-hermes-agent]]
+[[jamwithai-production-agentic-rag-course]] [[shiyu-coder-kronos]] [[vllm-project-vllm-ascend]] [[gofiber-fiber]] [[bittersecurity-decepticon]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

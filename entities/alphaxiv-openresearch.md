@@ -38,7 +38,7 @@ Turn your coding agents into research agents
 
 ## 相关项目
 
-[[openai-plugins]] [[zed-industries-gpui]] [[horizon-rust-horizon]] [[nousresearch-hermes-agent]] [[mvanhorn-last30days-skill]]
+[[zed-industries-gpui]] [[jamwithai-production-agentic-rag-course]] [[tauricresearch-tradingagents]] [[affaan-m-ecc]] [[danieldaeschle-rusty-teams]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

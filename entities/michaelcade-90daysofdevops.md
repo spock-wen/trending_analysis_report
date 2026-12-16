@@ -34,7 +34,7 @@ This repository started out as a learning in public project for myself and has n
 
 ## 相关项目
 
-[[ruvnet-ruflo]] [[prometheus-prometheus]] [[rohitg00-ai-engineering-from-scratch]] [[koala73-worldmonitor]] [[mksglu-context-mode]]
+[[mksglu-context-mode]] [[nvm-sh-nvm]] [[koala73-worldmonitor]] [[jamwithai-production-agentic-rag-course]] [[hindsightai-hindsight]]
 
 **所属领域**: [[cli]] [[devops]] [[education]]
 

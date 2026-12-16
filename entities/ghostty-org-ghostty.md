@@ -34,7 +34,7 @@ language: "Zig"
 
 ## 相关项目
 
-[[ashhart-tensorfold]] [[lightpanda-io-browser]] [[mksglu-context-mode]] [[twobirdsfly-hentai-park]] [[obra-superpowers]]
+[[mksglu-context-mode]] [[obra-superpowers]] [[danieldaeschle-rusty-teams]] [[mattpocock-skills]] [[ashhart-tensorfold]]
 
 **所属领域**: [[cli]]
 

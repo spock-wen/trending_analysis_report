@@ -38,7 +38,7 @@ PM Skills Marketplace: 100+ agentic skills, commands, and plugins — from disco
 
 ## 相关项目
 
-[[openai-plugins]] [[nousresearch-hermes-agent]] [[mksglu-context-mode]] [[twobirdsfly-hentai-park]] [[obra-superpowers]]
+[[jamwithai-production-agentic-rag-course]] [[mksglu-context-mode]] [[danieldaeschle-rusty-teams]] [[obra-superpowers]] [[openai-plugins]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

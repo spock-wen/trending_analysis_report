@@ -35,7 +35,7 @@ No description
 
 ## 相关项目
 
-[[openai-plugins]] [[lyogavin-airllm]] [[nousresearch-hermes-agent]] [[xiaolai-the-craft-of-selfteaching]] [[openai-openai-cookbook]]
+[[xiaolai-the-craft-of-selfteaching]] [[jamwithai-production-agentic-rag-course]] [[openai-openai-cookbook]] [[lyogavin-airllm]] [[openai-plugins]]
 
 **所属领域**: [[ai-agent]]
 

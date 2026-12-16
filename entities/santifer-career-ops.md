@@ -38,7 +38,7 @@ Open-source AI job search: scan job portals, evaluate listings with a structured
 
 ## 相关项目
 
-[[openai-plugins]] [[nousresearch-hermes-agent]] [[cloudflare-security-audit-skill]] [[mksglu-context-mode]] [[twobirdsfly-hentai-park]]
+[[mksglu-context-mode]] [[jamwithai-production-agentic-rag-course]] [[cloudflare-security-audit-skill]] [[dietrichgebert-ponytail]] [[danieldaeschle-rusty-teams]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

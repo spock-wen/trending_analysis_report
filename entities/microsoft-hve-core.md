@@ -36,7 +36,7 @@ A refined collection of Hypervelocity Engineering components (instructions, prom
 
 ## 相关项目
 
-[[openai-plugins]] [[mattpocock-skills]] [[bwya77-vscode-dark-islands]] [[nousresearch-hermes-agent]] [[raphire-win11debloat]]
+[[jamwithai-production-agentic-rag-course]] [[mksglu-context-mode]] [[raphire-win11debloat]] [[bwya77-vscode-dark-islands]] [[zhaoxuya520-reverse-skill]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

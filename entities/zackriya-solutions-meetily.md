@@ -37,7 +37,7 @@ Privacy first, AI meeting assistant with 4x faster Parakeet/Whisper live transcr
 
 ## 相关项目
 
-[[openai-plugins]] [[nousresearch-hermes-agent]] [[universidade-livre-ciencia-da-computacao]] [[danieldaeschle-rusty-teams]] [[alexsjones-llmfit]]
+[[mksglu-context-mode]] [[arnasdon-wacrm]] [[keygraphhq-shannon]] [[danieldaeschle-rusty-teams]] [[prometheus-prometheus]]
 
 **所属领域**: [[ai-agent]] [[web]] [[data]] [[security]]
 

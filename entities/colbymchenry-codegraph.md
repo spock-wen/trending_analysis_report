@@ -38,7 +38,7 @@ Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, C
 
 ## 相关项目
 
-[[openai-plugins]] [[nginx-nginx]] [[genymobile-scrcpy]] [[mpv-player-mpv]] [[nousresearch-hermes-agent]]
+[[jamwithai-production-agentic-rag-course]] [[nginx-nginx]] [[genymobile-scrcpy]] [[openssl-openssl]] [[mpv-player-mpv]]
 
 **所属领域**: [[ai-agent]]
 

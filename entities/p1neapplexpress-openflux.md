@@ -35,7 +35,7 @@ Network stack research tool. TCP tunnel with pluggable transports.
 
 ## 相关项目
 
-[[baarai-artex]] [[abhinavxd-libredesk]] [[nousresearch-hermes-agent]] [[weave-os-router]] [[mvanhorn-last30days-skill]]
+[[mvanhorn-last30days-skill]] [[affaan-m-ecc]] [[tauricresearch-tradingagents]] [[gofiber-fiber]] [[aquasecurity-trivy]]
 
 **所属领域**: [[science]]
 

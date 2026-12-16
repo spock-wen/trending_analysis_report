@@ -37,7 +37,7 @@ Protocol Buffers - Google's data interchange format
 
 ## 相关项目
 
-[[qbittorrent-qbittorrent]] [[zeux-meshoptimizer]] [[prometheus-prometheus]] [[universidade-livre-ciencia-da-computacao]] [[arnasdon-wacrm]]
+[[bitcoin-bitcoin]] [[universidade-livre-ciencia-da-computacao]] [[zeux-meshoptimizer]] [[mksglu-context-mode]] [[arnasdon-wacrm]]
 
 **所属领域**: [[data]]
 

@@ -34,7 +34,7 @@ dbt enables data analysts and engineers to transform their data using the same p
 
 ## 相关项目
 
-[[zed-industries-gpui]] [[horizon-rust-horizon]] [[prometheus-prometheus]] [[universidade-livre-ciencia-da-computacao]] [[arnasdon-wacrm]]
+[[universidade-livre-ciencia-da-computacao]] [[mksglu-context-mode]] [[zed-industries-gpui]] [[arnasdon-wacrm]] [[danieldaeschle-rusty-teams]]
 
 **所属领域**: [[data]]
 

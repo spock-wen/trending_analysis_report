@@ -38,7 +38,7 @@ Lightpanda: the headless browser designed for AI and automation
 
 ## 相关项目
 
-[[openai-plugins]] [[ashhart-tensorfold]] [[keygraphhq-shannon]] [[alishahryar1-free-claude-code]] [[nousresearch-hermes-agent]]
+[[jamwithai-production-agentic-rag-course]] [[gofiber-fiber]] [[keygraphhq-shannon]] [[openai-plugins]] [[aquasecurity-trivy]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

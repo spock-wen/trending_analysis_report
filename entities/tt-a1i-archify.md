@@ -38,7 +38,7 @@ Turn any idea, plan, or codebase into an interactive diagram or one-page answer:
 
 ## 相关项目
 
-[[openai-plugins]] [[nousresearch-hermes-agent]] [[cloudflare-security-audit-skill]] [[mksglu-context-mode]] [[obra-superpowers]]
+[[mksglu-context-mode]] [[jamwithai-production-agentic-rag-course]] [[cloudflare-security-audit-skill]] [[dietrichgebert-ponytail]] [[openai-plugins]]
 
 **所属领域**: [[ai-agent]]
 

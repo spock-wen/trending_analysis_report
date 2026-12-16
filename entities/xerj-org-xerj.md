@@ -36,7 +36,7 @@ XERJ is the new way for AI to search data. Its autoindex capability activates ag
 
 ## 相关项目
 
-[[openai-plugins]] [[bittersecurity-decepticon]] [[zed-industries-gpui]] [[horizon-rust-horizon]] [[nousresearch-hermes-agent]]
+[[universidade-livre-ciencia-da-computacao]] [[zed-industries-gpui]] [[jamwithai-production-agentic-rag-course]] [[mksglu-context-mode]] [[arnasdon-wacrm]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]] [[security]]
 

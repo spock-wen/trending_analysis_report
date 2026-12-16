@@ -38,7 +38,7 @@ Anti-AI-slop design skill for Claude Code, Cursor, and Codex.
 
 ## 相关项目
 
-[[openai-plugins]] [[keygraphhq-shannon]] [[alishahryar1-free-claude-code]] [[nousresearch-hermes-agent]] [[xiaomingx-ai-money-maker-handbook]]
+[[jamwithai-production-agentic-rag-course]] [[diolinux-photogimp]] [[gofiber-fiber]] [[keygraphhq-shannon]] [[openai-plugins]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

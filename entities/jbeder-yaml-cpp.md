@@ -34,5 +34,5 @@ A YAML parser and emitter in C++
 
 ## 相关项目
 
-[[bitcoin-bitcoin]] [[zeux-meshoptimizer]] [[qbittorrent-qbittorrent]] [[jesdga95-basalt]]
+[[qbittorrent-qbittorrent]] [[bitcoin-bitcoin]] [[zeux-meshoptimizer]] [[jesdga95-basalt]]
 

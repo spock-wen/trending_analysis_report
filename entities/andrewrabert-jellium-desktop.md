@@ -34,7 +34,7 @@ An unofficial desktop client for Jellyfin
 
 ## 相关项目
 
-[[zed-industries-gpui]] [[horizon-rust-horizon]] [[danieldaeschle-rusty-teams]] [[mksglu-context-mode]] [[alexsjones-llmfit]]
+[[zed-industries-gpui]] [[mksglu-context-mode]] [[danieldaeschle-rusty-teams]] [[obra-superpowers]] [[horizon-rust-horizon]]
 
 **所属领域**: [[cli]]
 

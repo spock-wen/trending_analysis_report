@@ -34,7 +34,7 @@ Ruby on Rails
 
 ## 相关项目
 
-[[chatwoot-chatwoot]] [[openai-plugins]] [[nousresearch-hermes-agent]] [[docusealco-docuseal]] [[we-promise-sure]]
+[[jamwithai-production-agentic-rag-course]] [[we-promise-sure]] [[docusealco-docuseal]] [[openai-plugins]] [[mattpocock-skills]]
 
 **所属领域**: [[ai-agent]]
 

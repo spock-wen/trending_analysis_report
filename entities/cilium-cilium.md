@@ -34,7 +34,7 @@ eBPF-based Networking, Security, and Observability
 
 ## 相关项目
 
-[[bittersecurity-decepticon]] [[ruvnet-ruflo]] [[baarai-artex]] [[abhinavxd-libredesk]] [[weave-os-router]]
+[[koala73-worldmonitor]] [[twobirdsfly-hentai-park]] [[gofiber-fiber]] [[bittersecurity-decepticon]] [[cloudflare-security-audit-skill]]
 
 **所属领域**: [[devops]] [[security]]
 

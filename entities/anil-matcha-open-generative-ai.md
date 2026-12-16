@@ -37,7 +37,7 @@ Unrestricted Open-source alternative to AI video platforms — Free AI image & v
 
 ## 相关项目
 
-[[openai-plugins]] [[unslothai-unsloth]] [[nousresearch-hermes-agent]] [[cloudflare-security-audit-skill]] [[copilotkit-openbot]]
+[[mksglu-context-mode]] [[jamwithai-production-agentic-rag-course]] [[twobirdsfly-hentai-park]] [[cloudflare-security-audit-skill]] [[dietrichgebert-ponytail]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
 

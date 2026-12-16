@@ -38,5 +38,5 @@ Incredibly fast JavaScript runtime, bundler, test runner, and package manager �
 
 ## 相关项目
 
-[[horizon-rust-horizon]] [[zed-industries-gpui]] [[danieldaeschle-rusty-teams]] [[alexsjones-llmfit]]
+[[horizon-rust-horizon]] [[alexsjones-llmfit]] [[danieldaeschle-rusty-teams]] [[zed-industries-gpui]]
 

@@ -36,7 +36,7 @@ Download videos from almost any website. Lightweight, self-hosted media download
 
 ## 相关项目
 
-[[ripienaar-free-for-dev]] [[keygraphhq-shannon]] [[alishahryar1-free-claude-code]] [[alchaincyf-huashu-design]] [[cathrynlavery-diagram-design]]
+[[mksglu-context-mode]] [[gofiber-fiber]] [[keygraphhq-shannon]] [[cathrynlavery-diagram-design]] [[danieldaeschle-rusty-teams]]
 
 **所属领域**: [[web]] [[cli]]
 

@@ -38,7 +38,7 @@ language: "HTML"
 
 ## 相关项目
 
-[[openai-plugins]] [[ripienaar-free-for-dev]] [[keygraphhq-shannon]] [[alishahryar1-free-claude-code]] [[nousresearch-hermes-agent]]
+[[universidade-livre-ciencia-da-computacao]] [[jamwithai-production-agentic-rag-course]] [[mksglu-context-mode]] [[arnasdon-wacrm]] [[gofiber-fiber]]
 
 **所属领域**: [[ai-agent]] [[web]] [[data]]
 

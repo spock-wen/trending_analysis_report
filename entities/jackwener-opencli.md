@@ -35,7 +35,7 @@ Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude
 
 ## 相关项目
 
-[[openai-plugins]] [[keygraphhq-shannon]] [[alishahryar1-free-claude-code]] [[nousresearch-hermes-agent]] [[xiaomingx-ai-money-maker-handbook]]
+[[mksglu-context-mode]] [[jamwithai-production-agentic-rag-course]] [[gofiber-fiber]] [[cloudflare-security-audit-skill]] [[dietrichgebert-ponytail]]
 
 **所属领域**: [[ai-agent]] [[web]] [[cli]]
 

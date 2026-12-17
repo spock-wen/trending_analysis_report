@@ -38,7 +38,7 @@ A spy satellite simulator in your browser, except the data is real. Live open so
 
 ## 相关项目
 
-[[universidade-livre-ciencia-da-computacao]] [[mksglu-context-mode]] [[arnasdon-wacrm]] [[gofiber-fiber]] [[cloudflare-security-audit-skill]]
+[[arnasdon-wacrm]] [[gofiber-fiber]] [[openai-plugins]] [[dietrichgebert-ponytail]] [[mksglu-context-mode]]
 
 **所属领域**: [[web]] [[data]]
 

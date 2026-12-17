@@ -38,7 +38,7 @@ Turn your coding agents into research agents
 
 ## 相关项目
 
-[[zed-industries-gpui]] [[jamwithai-production-agentic-rag-course]] [[tauricresearch-tradingagents]] [[affaan-m-ecc]] [[danieldaeschle-rusty-teams]]
+[[mattpocock-skills]] [[danieldaeschle-rusty-teams]] [[obra-superpowers]] [[openai-plugins]] [[affaan-m-ecc]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

@@ -36,7 +36,7 @@ Pretty fancy and modern terminal file manager
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[gofiber-fiber]] [[danieldaeschle-rusty-teams]] [[obra-superpowers]] [[aquasecurity-trivy]]
+[[mattpocock-skills]] [[danieldaeschle-rusty-teams]] [[obra-superpowers]] [[abhinavxd-libredesk]] [[gofiber-fiber]]
 
 **所属领域**: [[cli]]
 

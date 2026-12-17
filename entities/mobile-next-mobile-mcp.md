@@ -34,7 +34,7 @@ Model Context Protocol Server for Mobile Automation and Scraping (iOS, Android, 
 
 ## 相关项目
 
-[[koala73-worldmonitor]] [[twobirdsfly-hentai-park]] [[jamwithai-production-agentic-rag-course]] [[keygraphhq-shannon]] [[openai-plugins]]
+[[mattpocock-skills]] [[obra-superpowers]] [[twobirdsfly-hentai-park]] [[openai-plugins]] [[koala73-worldmonitor]]
 
 **所属领域**: [[ai-agent]]
 

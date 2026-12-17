@@ -36,7 +36,7 @@ Learn how to design large-scale systems. Prep for the system design interview. I
 
 ## 相关项目
 
-[[jamwithai-production-agentic-rag-course]] [[shiyu-coder-kronos]] [[vllm-project-vllm-ascend]] [[bittersecurity-decepticon]] [[hindsightai-hindsight]]
+[[ruvnet-ruflo]] [[jamwithai-production-agentic-rag-course]] [[google-gemini-gemini-skills]] [[commaai-openpilot]] [[xiaomingx-ai-money-maker-handbook]]
 
 **所属领域**: [[education]]
 

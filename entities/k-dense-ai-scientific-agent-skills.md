@@ -38,7 +38,7 @@ Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science,
 
 ## 相关项目
 
-[[universidade-livre-ciencia-da-computacao]] [[jamwithai-production-agentic-rag-course]] [[shiyu-coder-kronos]] [[vllm-project-vllm-ascend]] [[mksglu-context-mode]]
+[[mattpocock-skills]] [[arnasdon-wacrm]] [[obra-superpowers]] [[jamwithai-production-agentic-rag-course]] [[google-gemini-gemini-skills]]
 
 **所属领域**: [[ai-agent]] [[data]] [[science]]
 

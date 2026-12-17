@@ -35,7 +35,7 @@ Free, open-source web app for learning about ontologies and Microsoft Fabric IQ.
 
 ## 相关项目
 
-[[koala73-worldmonitor]] [[twobirdsfly-hentai-park]] [[jamwithai-production-agentic-rag-course]] [[gofiber-fiber]] [[keygraphhq-shannon]]
+[[ruvnet-ruflo]] [[twobirdsfly-hentai-park]] [[gofiber-fiber]] [[jamwithai-production-agentic-rag-course]] [[koala73-worldmonitor]]
 
 **所属领域**: [[web]] [[education]]
 

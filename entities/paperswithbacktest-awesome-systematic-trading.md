@@ -38,7 +38,7 @@ A curated list of awesome libraries, packages, strategies, books, blogs, tutoria
 
 ## 相关项目
 
-[[jamwithai-production-agentic-rag-course]] [[shiyu-coder-kronos]] [[vllm-project-vllm-ascend]] [[tauricresearch-tradingagents]] [[affaan-m-ecc]]
+[[ruvnet-ruflo]] [[jamwithai-production-agentic-rag-course]] [[google-gemini-gemini-skills]] [[affaan-m-ecc]] [[commaai-openpilot]]
 
 **所属领域**: [[education]] [[science]]
 

@@ -37,7 +37,7 @@ A framework for building realtime voice AI agents 🤖🎙️📹
 
 ## 相关项目
 
-[[debpalash-voicestudio]] [[jamwithai-production-agentic-rag-course]] [[shiyu-coder-kronos]] [[vllm-project-vllm-ascend]] [[scenario-labs-skills]]
+[[mattpocock-skills]] [[obra-superpowers]] [[jamwithai-production-agentic-rag-course]] [[google-gemini-gemini-skills]] [[openai-plugins]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

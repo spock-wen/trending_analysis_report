@@ -38,7 +38,7 @@ Use Codex from Claude Code to review code or delegate tasks.
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[jamwithai-production-agentic-rag-course]] [[cloudflare-security-audit-skill]] [[dietrichgebert-ponytail]] [[openai-plugins]]
+[[mattpocock-skills]] [[obra-superpowers]] [[openai-plugins]] [[dietrichgebert-ponytail]] [[mksglu-context-mode]]
 
 **所属领域**: [[ai-agent]]
 

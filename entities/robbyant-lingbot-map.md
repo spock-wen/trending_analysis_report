@@ -38,7 +38,7 @@ language: "Python"
 
 ## 相关项目
 
-[[universidade-livre-ciencia-da-computacao]] [[jamwithai-production-agentic-rag-course]] [[shiyu-coder-kronos]] [[vllm-project-vllm-ascend]] [[mksglu-context-mode]]
+[[arnasdon-wacrm]] [[jamwithai-production-agentic-rag-course]] [[google-gemini-gemini-skills]] [[affaan-m-ecc]] [[mksglu-context-mode]]
 
 **所属领域**: [[data]] [[science]]
 

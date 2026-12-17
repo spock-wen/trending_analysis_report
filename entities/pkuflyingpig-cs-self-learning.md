@@ -34,7 +34,7 @@ language: "HTML"
 
 ## 相关项目
 
-[[jamwithai-production-agentic-rag-course]] [[gofiber-fiber]] [[keygraphhq-shannon]] [[hindsightai-hindsight]] [[cathrynlavery-diagram-design]]
+[[ruvnet-ruflo]] [[gofiber-fiber]] [[jamwithai-production-agentic-rag-course]] [[heygen-com-hyperframes]] [[xiaomingx-ai-money-maker-handbook]]
 
 **所属领域**: [[web]] [[education]]
 

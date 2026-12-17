@@ -37,7 +37,7 @@ Privacy first, AI meeting assistant with 4x faster Parakeet/Whisper live transcr
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[arnasdon-wacrm]] [[keygraphhq-shannon]] [[danieldaeschle-rusty-teams]] [[prometheus-prometheus]]
+[[mattpocock-skills]] [[obra-superpowers]] [[gofiber-fiber]] [[heygen-com-hyperframes]] [[shanraisshan-claude-code-best-practice]]
 
 **所属领域**: [[ai-agent]] [[web]] [[data]] [[security]]
 

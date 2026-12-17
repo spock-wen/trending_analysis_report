@@ -38,7 +38,7 @@ A Claude Code skill bundle for bug hunting and external red-team work - 85 skill
 
 ## 相关项目
 
-[[jamwithai-production-agentic-rag-course]] [[shiyu-coder-kronos]] [[vllm-project-vllm-ascend]] [[mksglu-context-mode]] [[koala73-worldmonitor]]
+[[mattpocock-skills]] [[danieldaeschle-rusty-teams]] [[ruvnet-ruflo]] [[agricidaniel-claude-seo]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[devops]] [[erp]]
 

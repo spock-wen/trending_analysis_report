@@ -34,7 +34,7 @@ language: "HTML"
 
 ## 相关项目
 
-[[twobirdsfly-hentai-park]] [[gofiber-fiber]] [[keygraphhq-shannon]] [[purpledoubled-locally-uncensored]] [[cathrynlavery-diagram-design]]
+[[twobirdsfly-hentai-park]] [[gofiber-fiber]] [[purpledoubled-locally-uncensored]] [[heygen-com-hyperframes]] [[shanraisshan-claude-code-best-practice]]
 
 **所属领域**: [[web]] [[image-gen]]
 

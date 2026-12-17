@@ -35,7 +35,7 @@ A batteries-included framework for building web apps
 
 ## 相关项目
 
-[[zed-industries-gpui]] [[gofiber-fiber]] [[keygraphhq-shannon]] [[danieldaeschle-rusty-teams]] [[horizon-rust-horizon]]
+[[danieldaeschle-rusty-teams]] [[gofiber-fiber]] [[alexsjones-llmfit]] [[heygen-com-hyperframes]] [[shanraisshan-claude-code-best-practice]]
 
 **所属领域**: [[web]]
 

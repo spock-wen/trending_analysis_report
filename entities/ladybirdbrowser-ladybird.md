@@ -36,7 +36,7 @@ Truly independent web browser
 
 ## 相关项目
 
-[[bitcoin-bitcoin]] [[zeux-meshoptimizer]] [[gofiber-fiber]] [[keygraphhq-shannon]] [[qbittorrent-qbittorrent]]
+[[qbittorrent-qbittorrent]] [[gofiber-fiber]] [[bitcoin-bitcoin]] [[heygen-com-hyperframes]] [[shanraisshan-claude-code-best-practice]]
 
 **所属领域**: [[web]]
 

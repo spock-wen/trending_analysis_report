@@ -35,7 +35,7 @@ Open-source All in One AI agent workspace. Run any agent — Claude Code, Codex 
 
 ## 相关项目
 
-[[koala73-worldmonitor]] [[twobirdsfly-hentai-park]] [[jamwithai-production-agentic-rag-course]] [[gofiber-fiber]] [[keygraphhq-shannon]]
+[[mattpocock-skills]] [[obra-superpowers]] [[twobirdsfly-hentai-park]] [[openai-plugins]] [[gofiber-fiber]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

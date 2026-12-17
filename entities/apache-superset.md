@@ -35,7 +35,7 @@ Apache Superset is a Data Visualization and Data Exploration Platform
 
 ## 相关项目
 
-[[universidade-livre-ciencia-da-computacao]] [[koala73-worldmonitor]] [[twobirdsfly-hentai-park]] [[mksglu-context-mode]] [[arnasdon-wacrm]]
+[[arnasdon-wacrm]] [[twobirdsfly-hentai-park]] [[koala73-worldmonitor]] [[mksglu-context-mode]] [[heygen-com-hyperframes]]
 
 **所属领域**: [[data]]
 

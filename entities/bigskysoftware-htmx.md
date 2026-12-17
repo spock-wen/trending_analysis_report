@@ -34,7 +34,7 @@ language: "JavaScript"
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[gofiber-fiber]] [[cloudflare-security-audit-skill]] [[dietrichgebert-ponytail]] [[keygraphhq-shannon]]
+[[gofiber-fiber]] [[openai-plugins]] [[dietrichgebert-ponytail]] [[mksglu-context-mode]] [[heygen-com-hyperframes]]
 
 **所属领域**: [[web]]
 

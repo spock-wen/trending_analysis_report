@@ -35,7 +35,7 @@ Multi-account API gateway for Grok Build, Grok Web, and Grok Console
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[gofiber-fiber]] [[keygraphhq-shannon]] [[danieldaeschle-rusty-teams]] [[heygen-com-hyperframes]]
+[[mattpocock-skills]] [[danieldaeschle-rusty-teams]] [[abhinavxd-libredesk]] [[gofiber-fiber]] [[obra-superpowers]]
 
 **所属领域**: [[web]] [[cli]]
 

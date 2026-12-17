@@ -38,7 +38,7 @@ An autonomous agent for deep financial research
 
 ## 相关项目
 
-[[koala73-worldmonitor]] [[twobirdsfly-hentai-park]] [[jamwithai-production-agentic-rag-course]] [[tauricresearch-tradingagents]] [[mvanhorn-last30days-skill]]
+[[mattpocock-skills]] [[obra-superpowers]] [[twobirdsfly-hentai-park]] [[openai-plugins]] [[affaan-m-ecc]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

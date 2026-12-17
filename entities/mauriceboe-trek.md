@@ -35,5 +35,5 @@ A self-hosted travel/trip planner with real-time collaboration, interactive maps
 
 ## 相关项目
 
-[[koala73-worldmonitor]] [[keygraphhq-shannon]] [[twobirdsfly-hentai-park]] [[heygen-com-hyperframes]]
+[[koala73-worldmonitor]] [[twobirdsfly-hentai-park]] [[keygraphhq-shannon]] [[heygen-com-hyperframes]]
 

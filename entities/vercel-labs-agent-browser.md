@@ -38,7 +38,7 @@ Browser automation CLI for AI agents
 
 ## 相关项目
 
-[[zed-industries-gpui]] [[jamwithai-production-agentic-rag-course]] [[mksglu-context-mode]] [[gofiber-fiber]] [[keygraphhq-shannon]]
+[[mattpocock-skills]] [[danieldaeschle-rusty-teams]] [[obra-superpowers]] [[gofiber-fiber]] [[openai-plugins]]
 
 **所属领域**: [[ai-agent]] [[web]] [[cli]]
 

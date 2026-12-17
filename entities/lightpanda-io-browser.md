@@ -38,7 +38,7 @@ Lightpanda: the headless browser designed for AI and automation
 
 ## 相关项目
 
-[[jamwithai-production-agentic-rag-course]] [[gofiber-fiber]] [[keygraphhq-shannon]] [[openai-plugins]] [[aquasecurity-trivy]]
+[[mattpocock-skills]] [[obra-superpowers]] [[gofiber-fiber]] [[openai-plugins]] [[ashhart-tensorfold]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

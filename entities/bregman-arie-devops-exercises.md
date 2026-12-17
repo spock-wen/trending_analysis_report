@@ -34,7 +34,7 @@ Linux, Jenkins, AWS, SRE, Prometheus, Docker, Python, Ansible, Git, Kubernetes, 
 
 ## 相关项目
 
-[[universidade-livre-ciencia-da-computacao]] [[jamwithai-production-agentic-rag-course]] [[shiyu-coder-kronos]] [[vllm-project-vllm-ascend]] [[mksglu-context-mode]]
+[[arnasdon-wacrm]] [[ruvnet-ruflo]] [[jamwithai-production-agentic-rag-course]] [[google-gemini-gemini-skills]] [[koala73-worldmonitor]]
 
 **所属领域**: [[data]] [[devops]]
 

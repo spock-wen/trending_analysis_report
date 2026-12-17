@@ -36,7 +36,7 @@ language: "Python"
 
 ## 相关项目
 
-[[jamwithai-production-agentic-rag-course]] [[shiyu-coder-kronos]] [[vllm-project-vllm-ascend]] [[twobirdsfly-hentai-park]] [[bittersecurity-decepticon]]
+[[twobirdsfly-hentai-park]] [[jamwithai-production-agentic-rag-course]] [[google-gemini-gemini-skills]] [[commaai-openpilot]] [[cloudflare-security-audit-skill]]
 
 **所属领域**: [[security]]
 

@@ -35,7 +35,7 @@ Bring PS5 GTA6 to 120FPS with DLSS 5. An advanced Windows video player and captu
 
 ## 相关项目
 
-[[bitcoin-bitcoin]] [[zeux-meshoptimizer]] [[jamwithai-production-agentic-rag-course]] [[twobirdsfly-hentai-park]] [[purpledoubled-locally-uncensored]]
+[[mattpocock-skills]] [[obra-superpowers]] [[qbittorrent-qbittorrent]] [[openai-plugins]] [[twobirdsfly-hentai-park]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
 

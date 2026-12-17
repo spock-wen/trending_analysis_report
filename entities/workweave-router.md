@@ -34,7 +34,7 @@ Model router for agentic systems. Routes every prompt to the right model in <50m
 
 ## 相关项目
 
-[[jamwithai-production-agentic-rag-course]] [[gofiber-fiber]] [[openai-plugins]] [[aquasecurity-trivy]] [[mattpocock-skills]]
+[[mattpocock-skills]] [[obra-superpowers]] [[abhinavxd-libredesk]] [[gofiber-fiber]] [[openai-plugins]]
 
 **所属领域**: [[ai-agent]]
 

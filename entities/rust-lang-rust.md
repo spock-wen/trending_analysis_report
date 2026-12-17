@@ -35,5 +35,5 @@ Empowering everyone to build reliable and efficient software.
 
 ## 相关项目
 
-[[horizon-rust-horizon]] [[alexsjones-llmfit]] [[danieldaeschle-rusty-teams]] [[zed-industries-gpui]]
+[[zed-industries-gpui]] [[danieldaeschle-rusty-teams]] [[horizon-rust-horizon]] [[alexsjones-llmfit]]
 

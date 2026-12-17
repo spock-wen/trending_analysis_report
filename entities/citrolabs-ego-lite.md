@@ -38,7 +38,7 @@ The fastest browser for AI agents to run browser automation, built for sharing y
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[jamwithai-production-agentic-rag-course]] [[gofiber-fiber]] [[cloudflare-security-audit-skill]] [[dietrichgebert-ponytail]]
+[[mattpocock-skills]] [[obra-superpowers]] [[gofiber-fiber]] [[openai-plugins]] [[dietrichgebert-ponytail]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

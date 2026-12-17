@@ -38,7 +38,7 @@ Learn AI Engineering! Learn it. Build it. Ship it for others.
 
 ## 相关项目
 
-[[jamwithai-production-agentic-rag-course]] [[shiyu-coder-kronos]] [[vllm-project-vllm-ascend]] [[bittersecurity-decepticon]] [[hindsightai-hindsight]]
+[[mattpocock-skills]] [[ruvnet-ruflo]] [[obra-superpowers]] [[jamwithai-production-agentic-rag-course]] [[google-gemini-gemini-skills]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

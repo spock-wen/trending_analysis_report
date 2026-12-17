@@ -34,7 +34,7 @@ AI that sees your screen, listens to your conversations and tells you what to do
 
 ## 相关项目
 
-[[flutter-flutter]] [[jamwithai-production-agentic-rag-course]] [[chen08209-flclash]] [[openai-plugins]] [[mattpocock-skills]]
+[[mattpocock-skills]] [[chen08209-flclash]] [[obra-superpowers]] [[localsend-localsend]] [[flutter-skills]]
 
 **所属领域**: [[ai-agent]]
 

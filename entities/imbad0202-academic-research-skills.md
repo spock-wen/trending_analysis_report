@@ -38,7 +38,7 @@ Academic Research Skills for Claude Code: research → write → review → revi
 
 ## 相关项目
 
-[[jamwithai-production-agentic-rag-course]] [[shiyu-coder-kronos]] [[vllm-project-vllm-ascend]] [[tauricresearch-tradingagents]] [[affaan-m-ecc]]
+[[mattpocock-skills]] [[obra-superpowers]] [[jamwithai-production-agentic-rag-course]] [[google-gemini-gemini-skills]] [[openai-plugins]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

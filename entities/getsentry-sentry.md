@@ -36,7 +36,7 @@ Developer-first error tracking and performance monitoring
 
 ## 相关项目
 
-[[koala73-worldmonitor]] [[jamwithai-production-agentic-rag-course]] [[shiyu-coder-kronos]] [[vllm-project-vllm-ascend]] [[bittersecurity-decepticon]]
+[[ruvnet-ruflo]] [[jamwithai-production-agentic-rag-course]] [[google-gemini-gemini-skills]] [[koala73-worldmonitor]] [[commaai-openpilot]]
 
 **所属领域**: [[devops]]
 

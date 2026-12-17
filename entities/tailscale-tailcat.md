@@ -36,7 +36,7 @@ like netcat, but over Tailscale's data plane, without Tailscale's control plane
 
 ## 相关项目
 
-[[universidade-livre-ciencia-da-computacao]] [[jamwithai-production-agentic-rag-course]] [[mksglu-context-mode]] [[arnasdon-wacrm]] [[gofiber-fiber]]
+[[mattpocock-skills]] [[arnasdon-wacrm]] [[obra-superpowers]] [[abhinavxd-libredesk]] [[gofiber-fiber]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

@@ -34,7 +34,7 @@ Open Source Identity and Access Management For Modern Applications and Services
 
 ## 相关项目
 
-[[twobirdsfly-hentai-park]] [[elastic-elasticsearch]] [[floci-io-floci]] [[bittersecurity-decepticon]] [[cloudflare-security-audit-skill]]
+[[twobirdsfly-hentai-park]] [[nationalsecurityagency-ghidra]] [[elastic-elasticsearch]] [[cloudflare-security-audit-skill]] [[aquasecurity-trivy]]
 
 **所属领域**: [[security]]
 

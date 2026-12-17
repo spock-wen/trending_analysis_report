@@ -34,7 +34,7 @@ A bundler for javascript and friends. Packs many modules into a few bundled asse
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[twobirdsfly-hentai-park]] [[gofiber-fiber]] [[cloudflare-security-audit-skill]] [[dietrichgebert-ponytail]]
+[[twobirdsfly-hentai-park]] [[gofiber-fiber]] [[openai-plugins]] [[purpledoubled-locally-uncensored]] [[dietrichgebert-ponytail]]
 
 **所属领域**: [[web]] [[image-gen]]
 

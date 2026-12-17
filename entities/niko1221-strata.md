@@ -36,7 +36,7 @@ Big AI models on any consumer hardware: one-click install for Windows / Linux / 
 
 ## 相关项目
 
-[[bitcoin-bitcoin]] [[zeux-meshoptimizer]] [[jamwithai-production-agentic-rag-course]] [[mksglu-context-mode]] [[danieldaeschle-rusty-teams]]
+[[mattpocock-skills]] [[danieldaeschle-rusty-teams]] [[obra-superpowers]] [[qbittorrent-qbittorrent]] [[openai-plugins]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

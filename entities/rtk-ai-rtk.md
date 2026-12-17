@@ -34,7 +34,7 @@ CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. S
 
 ## 相关项目
 
-[[zed-industries-gpui]] [[jamwithai-production-agentic-rag-course]] [[mksglu-context-mode]] [[danieldaeschle-rusty-teams]] [[obra-superpowers]]
+[[mattpocock-skills]] [[danieldaeschle-rusty-teams]] [[obra-superpowers]] [[openai-plugins]] [[mksglu-context-mode]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

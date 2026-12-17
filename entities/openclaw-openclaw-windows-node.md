@@ -35,7 +35,7 @@ Windows companion suite for OpenClaw - System Tray app, Shared library, Node, an
 
 ## 相关项目
 
-[[ntdevlabs-tiny11builder]] [[sonarr-sonarr]] [[jiafeimiao-k-cat-discimagestudio]] [[mksglu-context-mode]] [[danieldaeschle-rusty-teams]]
+[[mattpocock-skills]] [[danieldaeschle-rusty-teams]] [[obra-superpowers]] [[jiafeimiao-k-cat-discimagestudio]] [[ntdevlabs-tiny11builder]]
 
 **所属领域**: [[cli]]
 

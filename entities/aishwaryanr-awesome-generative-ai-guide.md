@@ -34,7 +34,7 @@ A one stop repository for generative AI research updates, interview resources, n
 
 ## 相关项目
 
-[[jamwithai-production-agentic-rag-course]] [[mvanhorn-last30days-skill]] [[tauricresearch-tradingagents]] [[affaan-m-ecc]] [[gofiber-fiber]]
+[[mattpocock-skills]] [[obra-superpowers]] [[gofiber-fiber]] [[openai-plugins]] [[affaan-m-ecc]]
 
 **所属领域**: [[ai-agent]] [[web]] [[science]]
 

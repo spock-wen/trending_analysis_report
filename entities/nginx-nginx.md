@@ -38,5 +38,5 @@ The official NGINX Open Source repository.
 
 ## 相关项目
 
-[[mpv-player-mpv]] [[genymobile-scrcpy]] [[openssl-openssl]]
+[[openssl-openssl]] [[genymobile-scrcpy]] [[mpv-player-mpv]]
 

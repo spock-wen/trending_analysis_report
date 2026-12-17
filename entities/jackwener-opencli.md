@@ -35,7 +35,7 @@ Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[jamwithai-production-agentic-rag-course]] [[gofiber-fiber]] [[cloudflare-security-audit-skill]] [[dietrichgebert-ponytail]]
+[[mattpocock-skills]] [[danieldaeschle-rusty-teams]] [[obra-superpowers]] [[gofiber-fiber]] [[openai-plugins]]
 
 **所属领域**: [[ai-agent]] [[web]] [[cli]]
 

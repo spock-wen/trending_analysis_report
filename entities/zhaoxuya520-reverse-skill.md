@@ -38,7 +38,7 @@ Reverse Engineering / Authorized Penetration Testing / Security Research Skill R
 
 ## 相关项目
 
-[[jamwithai-production-agentic-rag-course]] [[mksglu-context-mode]] [[twobirdsfly-hentai-park]] [[tauricresearch-tradingagents]] [[raphire-win11debloat]]
+[[mattpocock-skills]] [[bwya77-vscode-dark-islands]] [[raphire-win11debloat]] [[danieldaeschle-rusty-teams]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[security]] [[science]]
 

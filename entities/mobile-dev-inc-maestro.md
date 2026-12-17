@@ -34,7 +34,7 @@ Painless E2E Automation for Mobile and Web
 
 ## 相关项目
 
-[[jamwithai-production-agentic-rag-course]] [[gofiber-fiber]] [[ravindu644-droidspaces-oss]] [[keygraphhq-shannon]] [[heygen-com-hyperframes]]
+[[mattpocock-skills]] [[obra-superpowers]] [[gofiber-fiber]] [[openai-plugins]] [[mahlernim-google-timeline-visualizer]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

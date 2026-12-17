@@ -35,5 +35,5 @@ Code at the speed of thought – Zed is a high-performance, multiplayer code edi
 
 ## 相关项目
 
-[[horizon-rust-horizon]] [[alexsjones-llmfit]] [[danieldaeschle-rusty-teams]] [[zed-industries-gpui]]
+[[zed-industries-gpui]] [[danieldaeschle-rusty-teams]] [[horizon-rust-horizon]] [[alexsjones-llmfit]]
 

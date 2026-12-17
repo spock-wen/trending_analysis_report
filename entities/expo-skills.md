@@ -35,7 +35,7 @@ A collection of AI agent skills for working with Expo projects and Expo Applicat
 
 ## 相关项目
 
-[[jamwithai-production-agentic-rag-course]] [[nvm-sh-nvm]] [[mksglu-context-mode]] [[obra-superpowers]] [[danieldaeschle-rusty-teams]]
+[[mattpocock-skills]] [[danieldaeschle-rusty-teams]] [[obra-superpowers]] [[openai-plugins]] [[mksglu-context-mode]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

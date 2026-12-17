@@ -38,7 +38,7 @@ Solution for long term memory for agent coding CLIs and to facilitate handoff be
 
 ## 相关项目
 
-[[zed-industries-gpui]] [[jamwithai-production-agentic-rag-course]] [[mksglu-context-mode]] [[danieldaeschle-rusty-teams]] [[obra-superpowers]]
+[[mattpocock-skills]] [[danieldaeschle-rusty-teams]] [[obra-superpowers]] [[openai-plugins]] [[mksglu-context-mode]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

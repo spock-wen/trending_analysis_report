@@ -35,7 +35,7 @@ Open source, privacy-first web analytics. Lightweight, cookie-free Google Analyt
 
 ## 相关项目
 
-[[universidade-livre-ciencia-da-computacao]] [[mksglu-context-mode]] [[twobirdsfly-hentai-park]] [[arnasdon-wacrm]] [[gofiber-fiber]]
+[[arnasdon-wacrm]] [[twobirdsfly-hentai-park]] [[gofiber-fiber]] [[agentjido-jido]] [[mksglu-context-mode]]
 
 **所属领域**: [[web]] [[data]] [[security]]
 

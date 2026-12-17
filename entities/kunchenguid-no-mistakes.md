@@ -35,5 +35,5 @@ git push no-mistakes
 
 ## 相关项目
 
-[[abhinavxd-libredesk]] [[aquasecurity-trivy]] [[weave-os-router]] [[gofiber-fiber]]
+[[weave-os-router]] [[aquasecurity-trivy]] [[abhinavxd-libredesk]] [[gofiber-fiber]]
 

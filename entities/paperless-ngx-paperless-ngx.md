@@ -35,7 +35,7 @@ A community-supported supercharged document management system: scan, index and a
 
 ## 相关项目
 
-[[jamwithai-production-agentic-rag-course]] [[shiyu-coder-kronos]] [[vllm-project-vllm-ascend]] [[tauricresearch-tradingagents]] [[affaan-m-ecc]]
+[[jamwithai-production-agentic-rag-course]] [[google-gemini-gemini-skills]] [[affaan-m-ecc]] [[commaai-openpilot]] [[tauricresearch-tradingagents]]
 
 **所属领域**: [[science]]
 

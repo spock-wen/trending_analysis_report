@@ -34,7 +34,7 @@ WinUI app for building smaller, customized Windows 11 images.
 
 ## 相关项目
 
-[[twobirdsfly-hentai-park]] [[sonarr-sonarr]] [[jiafeimiao-k-cat-discimagestudio]] [[purpledoubled-locally-uncensored]] [[copilotkit-openbot]]
+[[twobirdsfly-hentai-park]] [[jiafeimiao-k-cat-discimagestudio]] [[zaneris-passenger]] [[purpledoubled-locally-uncensored]] [[sonarr-sonarr]]
 
 **所属领域**: [[image-gen]]
 

@@ -36,7 +36,7 @@ an open source, extensible AI agent that goes beyond code suggestions - install,
 
 ## 相关项目
 
-[[zed-industries-gpui]] [[jamwithai-production-agentic-rag-course]] [[danieldaeschle-rusty-teams]] [[openai-plugins]] [[horizon-rust-horizon]]
+[[mattpocock-skills]] [[danieldaeschle-rusty-teams]] [[obra-superpowers]] [[openai-plugins]] [[alexsjones-llmfit]]
 
 **所属领域**: [[ai-agent]]
 

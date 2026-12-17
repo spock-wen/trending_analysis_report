@@ -36,7 +36,7 @@ Download videos from almost any website. Lightweight, self-hosted media download
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[gofiber-fiber]] [[keygraphhq-shannon]] [[cathrynlavery-diagram-design]] [[danieldaeschle-rusty-teams]]
+[[mattpocock-skills]] [[danieldaeschle-rusty-teams]] [[obra-superpowers]] [[gofiber-fiber]] [[mksglu-context-mode]]
 
 **所属领域**: [[web]] [[cli]]
 

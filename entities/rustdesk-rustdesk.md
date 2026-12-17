@@ -35,5 +35,5 @@ An open-source remote desktop application designed for self-hosting, as an alter
 
 ## 相关项目
 
-[[horizon-rust-horizon]] [[alexsjones-llmfit]] [[danieldaeschle-rusty-teams]] [[zed-industries-gpui]]
+[[zed-industries-gpui]] [[danieldaeschle-rusty-teams]] [[horizon-rust-horizon]] [[alexsjones-llmfit]]
 

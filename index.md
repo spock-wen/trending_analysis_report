@@ -1,7 +1,7 @@
 # GitHub Trending Wiki Index
 
 > 内容目录。所有 wiki 页面按类型分组，每条一行：wikilink + 摘要。
-> 最后更新：2026-12-17 | 总页面：966
+> 最后更新：2026-12-18 | 总页面：967
 
 ## Entities
 
@@ -97,7 +97,7 @@
 - [[apple-container|container]] — A tool for creating and running Linux containers using light... 🆕
 - [[appwrite-appwrite|appwrite]] — The open-source cloud for agents & devs. Including Auth, Dat...
 - [[aprilnea-openlogi|OpenLogi]] — ⚡️A native, local-first alternative to Logitech Options+, wr...
-- [[aquasecurity-trivy|trivy]] — Find vulnerabilities, misconfigurations, secrets, SBOM in co...
+- [[aquasecurity-trivy|trivy]] — Find vulnerabilities, misconfigurations, secrets, SBOM in co... 🆕
 - [[argoproj-argo-cd|argo-cd]] — Declarative Continuous Deployment for Kubernetes
 - [[arindam200-awesome-ai-apps|awesome-ai-apps]] — A collection of projects showcasing RAG, agents, workflows, ...
 - [[armory3d-armorpaint|armorpaint]] — Graphics Creation Tools 🔥
@@ -130,7 +130,7 @@
 - [[bilawalsidhu-gods-eye-view|gods-eye-view]] — A spy satellite simulator in your browser, except the data i... 🔥
 - [[biohub-esm|esm]] — No description
 - [[bitcoin-bitcoin|bitcoin]] — Bitcoin Core integration/staging tree 🔥
-- [[bittersecurity-decepticon|Decepticon]] — Autonomous Hacking Agent for Red Team 🆕
+- [[bittersecurity-decepticon|Decepticon]] — Autonomous Hacking Agent for Red Team 🔥
 - [[blader-humanizer|humanizer]] — Agent skill that removes signs of AI-generated writing from ... 🔥
 - [[blaizzy-mlx-vlm|mlx-vlm]] — MLX-VLM is a package for inference and fine-tuning of Vision...
 - [[blakeblackshear-frigate|frigate]] — NVR with realtime local object detection for IP cameras 🆕
@@ -193,7 +193,7 @@
 - [[colemurray-background-agents|background-agents]] — An open-source background agents coding system
 - [[colinhacks-zod|zod]] — TypeScript-first schema validation with static type inferenc...
 - [[comfy-org-comfyui|ComfyUI]] — The most powerful and modular diffusion model GUI, api and b... 🔥
-- [[commaai-openpilot|openpilot]] — openpilot is an operating system for robotics. Currently, it... 🔥
+- [[commaai-openpilot|openpilot]] — openpilot is an operating system for robotics. Currently, it...
 - [[composiohq-awesome-claude-skills|awesome-claude-skills]] — A curated list of awesome Claude Skills, resources, and tool...
 - [[composiohq-awesome-codex-skills|awesome-codex-skills]] — A curated list of practical Codex skills for automating work... 🔥
 - [[conardli-garden-skills|garden-skills]] — ConardLi's open-source Skills collection, featuring web desi...
@@ -215,7 +215,7 @@
 - [[czlonkowski-n8n-mcp|n8n-mcp]] — A MCP for Claude Desktop / Claude Code / Windsurf / Cursor t...
 - [[d4vinci-scrapling|Scrapling]] — 🕷️ The BEST Web Scraping framework that handles everything f... 🔥
 - [[dani-garcia-vaultwarden|vaultwarden]] — Unofficial Bitwarden compatible server written in Rust, form...
-- [[danieldaeschle-rusty-teams|rusty-teams]] — A fast, native Microsoft Teams chat client. 🆕
+- [[danieldaeschle-rusty-teams|rusty-teams]] — A fast, native Microsoft Teams chat client. 🔥
 - [[danielmiessler-lifeos|LifeOS]] — ⛰️A General Hill-climbing AI harness that helps you move fro...
 - [[danielmiessler-personal_ai_infrastructure|Personal_AI_Infrastructure]] — Agentic AI Infrastructure for magnifying HUMAN capabilities.
 - [[danny-avila-librechat|LibreChat]] — Enhanced ChatGPT Clone: Features Agents, MCP, Skills, DeepSe...
@@ -344,6 +344,7 @@
 - [[google-deepmind-mujoco|mujoco]] — Multi-Joint dynamics with Contact. A general purpose physics... 🔥
 - [[google-deepmind-weathernext|weathernext]] — No description 🆕
 - [[google-gemini-gemini-cli|gemini-cli]] — An open-source AI agent that brings the power of Gemini dire...
+- [[google-gemini-gemini-skills|gemini-skills]] — Skills for the Gemini API, SDK and model/agent interactions 🆕
 - [[google-googletest|googletest]] — GoogleTest - Google Testing and Mocking Framework 🔥
 - [[google-guava|guava]] — Google core libraries for Java 🔥
 - [[google-labs-code-stitch-skills|stitch-skills]] — A library of Agent Skills designed to work with the Stitch M... 🔥
@@ -533,7 +534,7 @@
 - [[martin-olivier-airgorah|airgorah]] — A WiFi security auditing software
 - [[masterking32-masterdnsvpn|MasterDnsVPN]] — Advanced DNS tunneling VPN for censorship bypass, optimized ... 🔥
 - [[mattermost-mattermost|mattermost]] — Mattermost is an open source platform for secure collaborati... 🆕
-- [[mattpocock-skills|skills]] — Skills for Real Engineers. Straight from my .agents director... 🆕
+- [[mattpocock-skills|skills]] — Skills for Real Engineers. Straight from my .agents director... 🔥
 - [[mauriceboe-trek|TREK]] — A self-hosted travel/trip planner with real-time collaborati... 🆕
 - [[max-sixty-worktrunk|worktrunk]] — Worktrunk is a CLI for Git worktree management, designed for... 🔥
 - [[maziyarpanahi-openmed|openmed]] — open-source healthcare ai 🔥
@@ -646,7 +647,7 @@
 - [[openai-codex|codex]] — Lightweight coding agent that runs in your terminal 🆕
 - [[openai-openai-agents-python|openai-agents-python]] — A lightweight, powerful framework for multi-agent workflows 🆕
 - [[openai-openai-cookbook|openai-cookbook]] — Examples and guides for using the OpenAI API
-- [[openai-plugins|plugins]] — OpenAI Plugins 🆕
+- [[openai-plugins|plugins]] — OpenAI Plugins 🔥
 - [[openai-skills|skills]] — Skills Catalog for Codex
 - [[openbao-openbao|openbao]] — OpenBao is a software solution to manage, store, and distrib... 🆕
 - [[openbmb-chatdev|ChatDev]] — ChatDev 2.0: Dev All through LLM-powered Multi-Agent Collabo...
@@ -770,7 +771,7 @@
 - [[shadcn-improve|improve]] — Use your most capable model to audit your codebase and write...
 - [[shadcn-ui-ui|ui]] — A set of beautifully-designed, accessible components and a c...
 - [[shadps4-emu-shadps4|shadPS4]] — PlayStation 4 emulator for Windows, Linux and macOS written ...
-- [[shanraisshan-claude-code-best-practice|claude-code-best-practice]] — from vibe coding to agentic engineering - practice makes cla...
+- [[shanraisshan-claude-code-best-practice|claude-code-best-practice]] — from vibe coding to agentic engineering - practice makes cla... 🆕
 - [[shareai-lab-learn-claude-code|learn-claude-code]] — Bash is all you need - A nano claude code–like 「agent harnes...
 - [[sharex-sharex|ShareX]] — ShareX is a free and open-source application that enables us...
 - [[sherlock-project-sherlock|sherlock]] — Hunt down social media accounts by username across social ne... 🔥
@@ -899,7 +900,7 @@
 - [[virattt-dexter|dexter]] — An autonomous agent for deep financial research 🔥
 - [[virgiliojr94-book-to-skill|book-to-skill]] — Turn any technical book PDF into a Claude Code skill — ready... 🆕
 - [[vitali87-code-graph-rag|code-graph-rag]] — The ultimate RAG for your monorepo. Query, understand, and e... 🔥
-- [[vllm-project-vllm-ascend|vllm-ascend]] — Community maintained hardware plugin for vLLM on Huawei Asce... 🆕
+- [[vllm-project-vllm-ascend|vllm-ascend]] — Community maintained hardware plugin for vLLM on Huawei Asce...
 - [[vllm-project-vllm|vllm]] — A high-throughput and memory-efficient inference and serving... 🆕
 - [[voidzero-dev-vite-plus|vite-plus]] — Vite+ is the unified toolchain and entry point for web devel... 🆕
 - [[volcengine-openviking|OpenViking]] — Self-evolving Context Database for AI Agents. Unify Agent Me... 🔥
@@ -941,7 +942,7 @@
 - [[z4nzu-hackingtool|hackingtool]] — ALL IN ONE Hacking Tool For Hackers 🔥
 - [[zackriya-solutions-meetily|meetily]] — Privacy first, AI meeting assistant with 4x faster Parakeet/... 🔥
 - [[zai-org-glm-5|GLM-5]] — GLM-5: From Vibe Coding to Agentic Engineering 🆕
-- [[zaneris-passenger|passenger]] — An open-source IDE for C# and .NET, built with Avalonia, for... 🆕
+- [[zaneris-passenger|passenger]] — A free, open-source IDE for C# and .NET on Windows, macOS an... 🆕
 - [[zed-industries-gpui|gpui]] — A GPU-accelerated, open-source UI framework for Rust that co... 🔥
 - [[zed-industries-zed|zed]] — Code at the speed of thought – Zed is a high-performance, mu... 🆕
 - [[zedeus-nitter|nitter]] — Alternative Twitter front-end

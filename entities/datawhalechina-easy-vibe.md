@@ -36,7 +36,7 @@ language: "JavaScript"
 
 ## 相关项目
 
-[[universidade-livre-ciencia-da-computacao]] [[mksglu-context-mode]] [[jamwithai-production-agentic-rag-course]] [[arnasdon-wacrm]] [[cloudflare-security-audit-skill]]
+[[arnasdon-wacrm]] [[ruvnet-ruflo]] [[jamwithai-production-agentic-rag-course]] [[openai-plugins]] [[dietrichgebert-ponytail]]
 
 **所属领域**: [[data]] [[education]]
 

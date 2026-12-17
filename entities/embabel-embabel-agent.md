@@ -34,7 +34,7 @@ Agent framework for the JVM. Pronounced Em-BAY-bel /ɛmˈbeɪbəl/
 
 ## 相关项目
 
-[[jamwithai-production-agentic-rag-course]] [[ravindu644-droidspaces-oss]] [[openai-plugins]] [[bannedbook-fanqiang]] [[mattpocock-skills]]
+[[mattpocock-skills]] [[obra-superpowers]] [[openai-plugins]] [[mahlernim-google-timeline-visualizer]] [[ravindu644-droidspaces-oss]]
 
 **所属领域**: [[ai-agent]]
 

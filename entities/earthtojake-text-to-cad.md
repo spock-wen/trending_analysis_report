@@ -38,7 +38,7 @@ Give your agent CAD superpowers.
 
 ## 相关项目
 
-[[jamwithai-production-agentic-rag-course]] [[shiyu-coder-kronos]] [[vllm-project-vllm-ascend]] [[zeux-meshoptimizer]] [[bittersecurity-decepticon]]
+[[mattpocock-skills]] [[agricidaniel-claude-seo]] [[obra-superpowers]] [[jamwithai-production-agentic-rag-course]] [[google-gemini-gemini-skills]]
 
 **所属领域**: [[ai-agent]] [[erp]]
 

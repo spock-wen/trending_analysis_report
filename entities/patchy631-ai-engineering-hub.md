@@ -34,7 +34,7 @@ In-depth tutorials on LLMs, RAGs and real-world AI agent applications.
 
 ## 相关项目
 
-[[xiaolai-the-craft-of-selfteaching]] [[jamwithai-production-agentic-rag-course]] [[openai-openai-cookbook]] [[hindsightai-hindsight]] [[lyogavin-airllm]]
+[[mattpocock-skills]] [[ruvnet-ruflo]] [[openai-openai-cookbook]] [[obra-superpowers]] [[jamwithai-production-agentic-rag-course]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

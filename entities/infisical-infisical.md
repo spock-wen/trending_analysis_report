@@ -37,7 +37,7 @@ Infisical is the open-source platform for securing secrets, certificates, access
 
 ## 相关项目
 
-[[koala73-worldmonitor]] [[twobirdsfly-hentai-park]] [[jamwithai-production-agentic-rag-course]] [[keygraphhq-shannon]] [[openai-plugins]]
+[[mattpocock-skills]] [[obra-superpowers]] [[twobirdsfly-hentai-park]] [[openai-plugins]] [[koala73-worldmonitor]]
 
 **所属领域**: [[ai-agent]]
 

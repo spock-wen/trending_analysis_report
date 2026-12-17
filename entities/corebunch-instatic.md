@@ -37,7 +37,7 @@ The open-source alternative to Webflow, Framer and WordPress. Agentic self-hoste
 
 ## 相关项目
 
-[[universidade-livre-ciencia-da-computacao]] [[koala73-worldmonitor]] [[twobirdsfly-hentai-park]] [[jamwithai-production-agentic-rag-course]] [[mksglu-context-mode]]
+[[mattpocock-skills]] [[arnasdon-wacrm]] [[obra-superpowers]] [[twobirdsfly-hentai-park]] [[openai-plugins]]
 
 **所属领域**: [[ai-agent]] [[web]] [[data]]
 

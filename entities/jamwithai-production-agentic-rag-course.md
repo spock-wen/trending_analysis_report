@@ -37,7 +37,7 @@ No description
 
 ## 相关项目
 
-[[shiyu-coder-kronos]] [[vllm-project-vllm-ascend]] [[bittersecurity-decepticon]] [[hindsightai-hindsight]] [[openai-plugins]]
+[[mattpocock-skills]] [[ruvnet-ruflo]] [[obra-superpowers]] [[google-gemini-gemini-skills]] [[openai-plugins]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

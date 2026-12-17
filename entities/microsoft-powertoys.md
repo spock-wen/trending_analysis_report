@@ -38,5 +38,5 @@ Microsoft PowerToys is a collection of utilities that supercharge productivity a
 
 ## 相关项目
 
-[[nginx-nginx]] [[mpv-player-mpv]] [[genymobile-scrcpy]] [[openssl-openssl]]
+[[openssl-openssl]] [[genymobile-scrcpy]] [[mpv-player-mpv]] [[nginx-nginx]]
 

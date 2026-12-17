@@ -37,7 +37,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[koala73-worldmonitor]] [[jamwithai-production-agentic-rag-course]] [[mksglu-context-mode]] [[bittersecurity-decepticon]] [[cloudflare-security-audit-skill]]
+[[mattpocock-skills]] [[danieldaeschle-rusty-teams]] [[obra-superpowers]] [[openai-plugins]] [[koala73-worldmonitor]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[security]] [[image-gen]]
 

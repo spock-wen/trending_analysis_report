@@ -34,7 +34,7 @@ Distributed reliable key-value store for the most critical data of a distributed
 
 ## 相关项目
 
-[[universidade-livre-ciencia-da-computacao]] [[mksglu-context-mode]] [[arnasdon-wacrm]] [[gofiber-fiber]] [[aquasecurity-trivy]]
+[[arnasdon-wacrm]] [[abhinavxd-libredesk]] [[gofiber-fiber]] [[mksglu-context-mode]] [[prometheus-prometheus]]
 
 **所属领域**: [[data]]
 

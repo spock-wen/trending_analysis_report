@@ -34,7 +34,7 @@ An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that 
 
 ## 相关项目
 
-[[universidade-livre-ciencia-da-computacao]] [[mksglu-context-mode]] [[koala73-worldmonitor]] [[arnasdon-wacrm]] [[twobirdsfly-hentai-park]]
+[[mattpocock-skills]] [[danieldaeschle-rusty-teams]] [[arnasdon-wacrm]] [[ruvnet-ruflo]] [[obra-superpowers]]
 
 **所属领域**: [[cli]] [[data]] [[devops]] [[image-gen]]
 

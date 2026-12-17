@@ -38,7 +38,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[debpalash-voicestudio]] [[koala73-worldmonitor]] [[twobirdsfly-hentai-park]] [[jamwithai-production-agentic-rag-course]] [[scenario-labs-skills]]
+[[mattpocock-skills]] [[obra-superpowers]] [[twobirdsfly-hentai-park]] [[openai-plugins]] [[gofiber-fiber]]
 
 **所属领域**: [[ai-agent]] [[web]] [[audio]]
 

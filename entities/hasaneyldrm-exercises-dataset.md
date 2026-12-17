@@ -38,7 +38,7 @@ language: "HTML"
 
 ## 相关项目
 
-[[universidade-livre-ciencia-da-computacao]] [[jamwithai-production-agentic-rag-course]] [[mksglu-context-mode]] [[arnasdon-wacrm]] [[gofiber-fiber]]
+[[mattpocock-skills]] [[arnasdon-wacrm]] [[obra-superpowers]] [[gofiber-fiber]] [[openai-plugins]]
 
 **所属领域**: [[ai-agent]] [[web]] [[data]]
 

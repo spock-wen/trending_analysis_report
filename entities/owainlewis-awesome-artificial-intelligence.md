@@ -35,7 +35,7 @@ A curated list of Artificial Intelligence (AI) courses, books, video lectures an
 
 ## 相关项目
 
-[[jamwithai-production-agentic-rag-course]] [[affaan-m-ecc]] [[tauricresearch-tradingagents]] [[hindsightai-hindsight]] [[openai-plugins]]
+[[mattpocock-skills]] [[ruvnet-ruflo]] [[obra-superpowers]] [[jamwithai-production-agentic-rag-course]] [[openai-plugins]]
 
 **所属领域**: [[ai-agent]] [[education]] [[science]]
 

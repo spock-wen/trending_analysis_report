@@ -35,5 +35,5 @@ Display and control your Android device
 
 ## 相关项目
 
-[[nginx-nginx]] [[mpv-player-mpv]] [[openssl-openssl]]
+[[openssl-openssl]] [[mpv-player-mpv]] [[nginx-nginx]]
 

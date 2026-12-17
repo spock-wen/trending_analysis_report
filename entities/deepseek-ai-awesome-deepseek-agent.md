@@ -34,7 +34,7 @@ No description
 
 ## 相关项目
 
-[[openai-plugins]] [[mattpocock-skills]] [[aquasecurity-trivy]] [[jamwithai-production-agentic-rag-course]]
+[[mattpocock-skills]] [[aquasecurity-trivy]] [[obra-superpowers]] [[openai-plugins]]
 
 **所属领域**: [[ai-agent]]
 

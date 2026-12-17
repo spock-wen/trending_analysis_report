@@ -35,7 +35,7 @@ No description
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[abue-ammar-tinycast]] [[vorssaint-vorssaint-utils]] [[danieldaeschle-rusty-teams]] [[obra-superpowers]]
+[[mattpocock-skills]] [[danieldaeschle-rusty-teams]] [[obra-superpowers]] [[abue-ammar-tinycast]] [[mksglu-context-mode]]
 
 **所属领域**: [[cli]]
 

@@ -34,7 +34,7 @@ language: "C"
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[nginx-nginx]] [[danieldaeschle-rusty-teams]] [[genymobile-scrcpy]] [[openssl-openssl]]
+[[mattpocock-skills]] [[danieldaeschle-rusty-teams]] [[obra-superpowers]] [[mksglu-context-mode]] [[openssl-openssl]]
 
 **所属领域**: [[cli]]
 

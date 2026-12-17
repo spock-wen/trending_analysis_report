@@ -37,7 +37,7 @@ language: "Python"
 
 ## 相关项目
 
-[[jamwithai-production-agentic-rag-course]] [[shiyu-coder-kronos]] [[vllm-project-vllm-ascend]] [[mksglu-context-mode]] [[zeux-meshoptimizer]]
+[[mattpocock-skills]] [[danieldaeschle-rusty-teams]] [[agricidaniel-claude-seo]] [[obra-superpowers]] [[jamwithai-production-agentic-rag-course]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[erp]] [[science]]
 

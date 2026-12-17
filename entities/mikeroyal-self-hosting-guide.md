@@ -34,7 +34,7 @@ Self-Hosting Guide. Learn all about locally hosting (on premises & private web s
 
 ## 相关项目
 
-[[jamwithai-production-agentic-rag-course]] [[gofiber-fiber]] [[keygraphhq-shannon]] [[hindsightai-hindsight]] [[openai-plugins]]
+[[mattpocock-skills]] [[ruvnet-ruflo]] [[obra-superpowers]] [[gofiber-fiber]] [[openai-plugins]]
 
 **所属领域**: [[ai-agent]] [[web]] [[education]]
 

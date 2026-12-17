@@ -35,7 +35,7 @@ Download Udemy and Hotmart courses, YouTube videos, music and books — 1,800+ s
 
 ## 相关项目
 
-[[debpalash-voicestudio]] [[zed-industries-gpui]] [[mksglu-context-mode]] [[jamwithai-production-agentic-rag-course]] [[scenario-labs-skills]]
+[[mattpocock-skills]] [[danieldaeschle-rusty-teams]] [[ruvnet-ruflo]] [[obra-superpowers]] [[jamwithai-production-agentic-rag-course]]
 
 **所属领域**: [[cli]] [[education]] [[audio]]
 

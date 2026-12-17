@@ -36,7 +36,7 @@ A lightweight, cloud-native GIS platform for visualizing, exploring, and analyzi
 
 ## 相关项目
 
-[[universidade-livre-ciencia-da-computacao]] [[koala73-worldmonitor]] [[twobirdsfly-hentai-park]] [[mksglu-context-mode]] [[arnasdon-wacrm]]
+[[arnasdon-wacrm]] [[twobirdsfly-hentai-park]] [[gofiber-fiber]] [[koala73-worldmonitor]] [[mksglu-context-mode]]
 
 **所属领域**: [[web]] [[data]]
 

@@ -34,7 +34,7 @@ language: "HTML"
 
 ## 相关项目
 
-[[gofiber-fiber]] [[keygraphhq-shannon]] [[cathrynlavery-diagram-design]] [[averygan-reclip]] [[alchaincyf-huashu-design]]
+[[gofiber-fiber]] [[heygen-com-hyperframes]] [[shanraisshan-claude-code-best-practice]] [[alchaincyf-huashu-design]] [[keygraphhq-shannon]]
 
 **所属领域**: [[web]]
 

@@ -35,7 +35,7 @@ Terraform enables you to safely and predictably create, change, and improve infr
 
 ## 相关项目
 
-[[jamwithai-production-agentic-rag-course]] [[koala73-worldmonitor]] [[gofiber-fiber]] [[openai-plugins]] [[xtool-org-xtool]]
+[[mattpocock-skills]] [[ruvnet-ruflo]] [[obra-superpowers]] [[abhinavxd-libredesk]] [[gofiber-fiber]]
 
 **所属领域**: [[ai-agent]] [[devops]]
 

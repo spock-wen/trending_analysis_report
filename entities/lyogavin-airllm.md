@@ -38,7 +38,7 @@ AirLLM 2.8T LLM inference with single 4GB GPU
 
 ## 相关项目
 
-[[xiaolai-the-craft-of-selfteaching]] [[jamwithai-production-agentic-rag-course]] [[openai-openai-cookbook]] [[openai-plugins]] [[mattpocock-skills]]
+[[mattpocock-skills]] [[openai-openai-cookbook]] [[patchy631-ai-engineering-hub]] [[obra-superpowers]] [[openai-plugins]]
 
 **所属领域**: [[ai-agent]]
 

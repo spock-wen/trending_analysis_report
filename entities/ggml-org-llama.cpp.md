@@ -36,7 +36,7 @@ LLM inference in C/C++
 
 ## 相关项目
 
-[[bitcoin-bitcoin]] [[zeux-meshoptimizer]] [[jamwithai-production-agentic-rag-course]] [[qbittorrent-qbittorrent]] [[openai-plugins]]
+[[mattpocock-skills]] [[obra-superpowers]] [[qbittorrent-qbittorrent]] [[openai-plugins]] [[bitcoin-bitcoin]]
 
 **所属领域**: [[ai-agent]]
 

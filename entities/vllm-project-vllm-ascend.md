@@ -34,7 +34,7 @@ Community maintained hardware plugin for vLLM on Huawei Ascend
 
 ## 相关项目
 
-[[jamwithai-production-agentic-rag-course]] [[shiyu-coder-kronos]] [[bittersecurity-decepticon]] [[openai-plugins]] [[aquasecurity-trivy]]
+[[mattpocock-skills]] [[obra-superpowers]] [[jamwithai-production-agentic-rag-course]] [[google-gemini-gemini-skills]] [[openai-plugins]]
 
 **所属领域**: [[ai-agent]]
 

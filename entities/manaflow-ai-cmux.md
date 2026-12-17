@@ -37,7 +37,7 @@ Open source Ghostty-based macOS terminal with vertical tabs and notifications fo
 
 ## 相关项目
 
-[[jamwithai-production-agentic-rag-course]] [[mksglu-context-mode]] [[abue-ammar-tinycast]] [[vorssaint-vorssaint-utils]] [[danieldaeschle-rusty-teams]]
+[[mattpocock-skills]] [[danieldaeschle-rusty-teams]] [[obra-superpowers]] [[openai-plugins]] [[abue-ammar-tinycast]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

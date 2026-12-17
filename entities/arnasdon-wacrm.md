@@ -35,7 +35,7 @@ Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipeli
 
 ## 相关项目
 
-[[universidade-livre-ciencia-da-computacao]] [[koala73-worldmonitor]] [[twobirdsfly-hentai-park]] [[mksglu-context-mode]] [[keygraphhq-shannon]]
+[[twobirdsfly-hentai-park]] [[copilotkit-openbot]] [[koala73-worldmonitor]] [[purpledoubled-locally-uncensored]] [[mksglu-context-mode]]
 
 **所属领域**: [[data]] [[image-gen]]
 

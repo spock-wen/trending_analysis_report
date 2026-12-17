@@ -35,7 +35,7 @@ An Open Source Machine Learning Framework for Everyone
 
 ## 相关项目
 
-[[bitcoin-bitcoin]] [[zeux-meshoptimizer]] [[jamwithai-production-agentic-rag-course]] [[hindsightai-hindsight]] [[qbittorrent-qbittorrent]]
+[[ruvnet-ruflo]] [[jamwithai-production-agentic-rag-course]] [[qbittorrent-qbittorrent]] [[bitcoin-bitcoin]] [[xiaomingx-ai-money-maker-handbook]]
 
 **所属领域**: [[education]]
 

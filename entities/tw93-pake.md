@@ -35,7 +35,7 @@ language: "Rust"
 
 ## 相关项目
 
-[[zed-industries-gpui]] [[mksglu-context-mode]] [[gofiber-fiber]] [[keygraphhq-shannon]] [[danieldaeschle-rusty-teams]]
+[[mattpocock-skills]] [[danieldaeschle-rusty-teams]] [[obra-superpowers]] [[gofiber-fiber]] [[mksglu-context-mode]]
 
 **所属领域**: [[web]] [[cli]]
 

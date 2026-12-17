@@ -34,5 +34,5 @@ Godot Engine – Multi-platform 2D and 3D game engine
 
 ## 相关项目
 
-[[qbittorrent-qbittorrent]] [[bitcoin-bitcoin]] [[zeux-meshoptimizer]] [[jesdga95-basalt]]
+[[bitcoin-bitcoin]] [[zeux-meshoptimizer]] [[jesdga95-basalt]] [[qbittorrent-qbittorrent]]
 

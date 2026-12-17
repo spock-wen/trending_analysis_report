@@ -38,7 +38,7 @@ Multi-platform SDK for integrating GitHub Copilot Agent into apps and services
 
 ## 相关项目
 
-[[jamwithai-production-agentic-rag-course]] [[elastic-elasticsearch]] [[floci-io-floci]] [[thealgorithms-java]] [[openai-plugins]]
+[[mattpocock-skills]] [[obra-superpowers]] [[nationalsecurityagency-ghidra]] [[openai-plugins]] [[elastic-elasticsearch]]
 
 **所属领域**: [[ai-agent]]
 

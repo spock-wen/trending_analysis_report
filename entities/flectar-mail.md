@@ -34,7 +34,7 @@ Built from the ground up for speed. Flectar Mail delivers native performance, in
 
 ## 相关项目
 
-[[zed-industries-gpui]] [[jamwithai-production-agentic-rag-course]] [[danieldaeschle-rusty-teams]] [[openai-plugins]] [[horizon-rust-horizon]]
+[[mattpocock-skills]] [[danieldaeschle-rusty-teams]] [[obra-superpowers]] [[openai-plugins]] [[alexsjones-llmfit]]
 
 **所属领域**: [[ai-agent]]
 

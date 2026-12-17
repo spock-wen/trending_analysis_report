@@ -34,5 +34,5 @@ TypeScript-first schema validation with static type inference
 
 ## 相关项目
 
-[[koala73-worldmonitor]] [[keygraphhq-shannon]] [[twobirdsfly-hentai-park]] [[heygen-com-hyperframes]]
+[[koala73-worldmonitor]] [[twobirdsfly-hentai-park]] [[keygraphhq-shannon]] [[heygen-com-hyperframes]]
 

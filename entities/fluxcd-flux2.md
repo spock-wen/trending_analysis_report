@@ -34,5 +34,5 @@ Open and extensible continuous delivery solution for Kubernetes. Powered by GitO
 
 ## 相关项目
 
-[[abhinavxd-libredesk]] [[aquasecurity-trivy]] [[weave-os-router]] [[gofiber-fiber]]
+[[weave-os-router]] [[aquasecurity-trivy]] [[abhinavxd-libredesk]] [[gofiber-fiber]]
 

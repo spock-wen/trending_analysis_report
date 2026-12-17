@@ -36,7 +36,7 @@ A GPU-accelerated, open-source UI framework for Rust that combines immediate and
 
 ## 相关项目
 
-[[jamwithai-production-agentic-rag-course]] [[danieldaeschle-rusty-teams]] [[openai-plugins]] [[horizon-rust-horizon]] [[mattpocock-skills]]
+[[mattpocock-skills]] [[danieldaeschle-rusty-teams]] [[obra-superpowers]] [[openai-plugins]] [[alexsjones-llmfit]]
 
 **所属领域**: [[ai-agent]]
 

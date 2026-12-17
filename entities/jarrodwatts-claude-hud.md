@@ -37,7 +37,7 @@ A Claude Code plugin that shows what's happening - context usage, active tools, 
 
 ## 相关项目
 
-[[debpalash-voicestudio]] [[mksglu-context-mode]] [[jamwithai-production-agentic-rag-course]] [[scenario-labs-skills]] [[cloudflare-security-audit-skill]]
+[[mattpocock-skills]] [[obra-superpowers]] [[alishahryar1-free-claude-code]] [[openai-plugins]] [[debpalash-voicestudio]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

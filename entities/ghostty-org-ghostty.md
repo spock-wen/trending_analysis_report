@@ -34,7 +34,7 @@ language: "Zig"
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[obra-superpowers]] [[danieldaeschle-rusty-teams]] [[mattpocock-skills]] [[ashhart-tensorfold]]
+[[mattpocock-skills]] [[danieldaeschle-rusty-teams]] [[obra-superpowers]] [[ashhart-tensorfold]] [[mksglu-context-mode]]
 
 **所属领域**: [[cli]]
 

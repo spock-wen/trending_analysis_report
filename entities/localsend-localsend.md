@@ -35,7 +35,7 @@ An open-source cross-platform alternative to AirDrop
 
 ## 相关项目
 
-[[flutter-flutter]] [[jamwithai-production-agentic-rag-course]] [[chen08209-flclash]] [[openai-plugins]] [[mattpocock-skills]]
+[[mattpocock-skills]] [[chen08209-flclash]] [[obra-superpowers]] [[flutter-skills]] [[openai-plugins]]
 
 **所属领域**: [[ai-agent]]
 

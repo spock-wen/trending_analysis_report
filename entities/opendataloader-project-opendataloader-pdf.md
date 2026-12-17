@@ -38,7 +38,7 @@ PDF Parser for AI-ready data. Automate PDF accessibility. Open-source.
 
 ## 相关项目
 
-[[universidade-livre-ciencia-da-computacao]] [[jamwithai-production-agentic-rag-course]] [[mksglu-context-mode]] [[arnasdon-wacrm]] [[elastic-elasticsearch]]
+[[mattpocock-skills]] [[arnasdon-wacrm]] [[obra-superpowers]] [[nationalsecurityagency-ghidra]] [[openai-plugins]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

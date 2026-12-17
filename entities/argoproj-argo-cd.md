@@ -34,7 +34,7 @@ Declarative Continuous Deployment for Kubernetes
 
 ## 相关项目
 
-[[koala73-worldmonitor]] [[gofiber-fiber]] [[xtool-org-xtool]] [[aquasecurity-trivy]] [[ruvnet-ruflo]]
+[[ruvnet-ruflo]] [[abhinavxd-libredesk]] [[gofiber-fiber]] [[koala73-worldmonitor]] [[prometheus-prometheus]]
 
 **所属领域**: [[devops]]
 

@@ -34,7 +34,7 @@ A simple tool for coordinating several AI agents.
 
 ## 相关项目
 
-[[penpot-penpot]] [[jamwithai-production-agentic-rag-course]] [[openai-plugins]] [[mattpocock-skills]] [[aquasecurity-trivy]]
+[[mattpocock-skills]] [[obra-superpowers]] [[openai-plugins]] [[aquasecurity-trivy]] [[penpot-penpot]]
 
 **所属领域**: [[ai-agent]]
 

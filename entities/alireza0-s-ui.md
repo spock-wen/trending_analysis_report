@@ -34,7 +34,7 @@ An advanced Web Panel • Built for SagerNet/Sing-Box
 
 ## 相关项目
 
-[[gofiber-fiber]] [[keygraphhq-shannon]] [[heygen-com-hyperframes]] [[aquasecurity-trivy]] [[shanraisshan-claude-code-best-practice]]
+[[abhinavxd-libredesk]] [[gofiber-fiber]] [[heygen-com-hyperframes]] [[shanraisshan-claude-code-best-practice]] [[aquasecurity-trivy]]
 
 **所属领域**: [[web]]
 

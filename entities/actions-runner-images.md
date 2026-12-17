@@ -34,7 +34,7 @@ GitHub Actions runner images
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[twobirdsfly-hentai-park]] [[raphire-win11debloat]] [[bwya77-vscode-dark-islands]] [[zhaoxuya520-reverse-skill]]
+[[mattpocock-skills]] [[raphire-win11debloat]] [[bwya77-vscode-dark-islands]] [[danieldaeschle-rusty-teams]] [[obra-superpowers]]
 
 **所属领域**: [[cli]] [[image-gen]]
 

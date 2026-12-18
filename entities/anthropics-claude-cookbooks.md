@@ -38,7 +38,7 @@ A collection of notebooks/recipes showcasing some fun and effective ways of usin
 
 ## 相关项目
 
-[[mattpocock-skills]] [[openai-openai-cookbook]] [[patchy631-ai-engineering-hub]] [[obra-superpowers]] [[openai-plugins]]
+[[patchy631-ai-engineering-hub]] [[aquasecurity-trivy]] [[mattpocock-skills]] [[openai-plugins]] [[xiaolai-the-craft-of-selfteaching]]
 
 **所属领域**: [[ai-agent]]
 

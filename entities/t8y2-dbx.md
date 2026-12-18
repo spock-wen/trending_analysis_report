@@ -35,7 +35,7 @@ language: "Rust"
 
 ## 相关项目
 
-[[mattpocock-skills]] [[danieldaeschle-rusty-teams]] [[arnasdon-wacrm]] [[obra-superpowers]] [[openai-plugins]]
+[[mksglu-context-mode]] [[unitycatalog-unitycatalog]] [[horizon-rust-horizon]] [[fastrepl-anarlog]] [[mattpocock-skills]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]]
 

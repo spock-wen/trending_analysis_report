@@ -38,7 +38,7 @@ A meta-skill that designs domain-specific agent teams, defines specialized agent
 
 ## 相关项目
 
-[[mattpocock-skills]] [[obra-superpowers]] [[gofiber-fiber]] [[openai-plugins]] [[heygen-com-hyperframes]]
+[[heygen-com-hyperframes]] [[keygraphhq-shannon]] [[alchaincyf-huashu-design]] [[gofiber-fiber]] [[aquasecurity-trivy]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

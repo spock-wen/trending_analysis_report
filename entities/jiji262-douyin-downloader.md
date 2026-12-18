@@ -34,7 +34,7 @@ A practical Douyin downloader for both single-item and profile batch downloads, 
 
 ## 相关项目
 
-[[arnasdon-wacrm]] [[jamwithai-production-agentic-rag-course]] [[google-gemini-gemini-skills]] [[gofiber-fiber]] [[mksglu-context-mode]]
+[[nvidia-physicsnemo]] [[heygen-com-hyperframes]] [[keygraphhq-shannon]] [[mksglu-context-mode]] [[unitycatalog-unitycatalog]]
 
 **所属领域**: [[web]] [[data]]
 

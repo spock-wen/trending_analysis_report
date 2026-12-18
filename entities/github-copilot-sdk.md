@@ -38,7 +38,7 @@ Multi-platform SDK for integrating GitHub Copilot Agent into apps and services
 
 ## 相关项目
 
-[[mattpocock-skills]] [[obra-superpowers]] [[nationalsecurityagency-ghidra]] [[openai-plugins]] [[elastic-elasticsearch]]
+[[elastic-elasticsearch]] [[unitycatalog-unitycatalog]] [[floci-io-floci]] [[aquasecurity-trivy]] [[mattpocock-skills]]
 
 **所属领域**: [[ai-agent]]
 

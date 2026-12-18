@@ -38,7 +38,7 @@ Autonomous Hacking Agent for Red Team
 
 ## 相关项目
 
-[[mattpocock-skills]] [[obra-superpowers]] [[jamwithai-production-agentic-rag-course]] [[google-gemini-gemini-skills]] [[openai-plugins]]
+[[nvidia-physicsnemo]] [[google-gemini-gemini-skills]] [[twobirdsfly-hentai-park]] [[vllm-project-vllm-ascend]] [[mattpocock-skills]]
 
 **所属领域**: [[ai-agent]] [[security]]
 

@@ -38,5 +38,5 @@ A hierarchical inference engine for frontier MoE models: hot experts on the GPU 
 
 ## 相关项目
 
-[[openssl-openssl]] [[genymobile-scrcpy]] [[mpv-player-mpv]] [[nginx-nginx]]
+[[mpv-player-mpv]] [[php-php-src]] [[nginx-nginx]] [[genymobile-scrcpy]]
 

@@ -34,7 +34,7 @@ A new type of shell
 
 ## 相关项目
 
-[[mattpocock-skills]] [[danieldaeschle-rusty-teams]] [[obra-superpowers]] [[mksglu-context-mode]] [[alexsjones-llmfit]]
+[[mksglu-context-mode]] [[horizon-rust-horizon]] [[fastrepl-anarlog]] [[mattpocock-skills]] [[alexsjones-llmfit]]
 
 **所属领域**: [[cli]]
 

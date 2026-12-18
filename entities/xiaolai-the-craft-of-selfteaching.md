@@ -34,7 +34,7 @@ One has no future if one couldn't teach themself.
 
 ## 相关项目
 
-[[mattpocock-skills]] [[ruvnet-ruflo]] [[openai-openai-cookbook]] [[patchy631-ai-engineering-hub]] [[obra-superpowers]]
+[[xiaomingx-ai-money-maker-handbook]] [[jamwithai-production-agentic-rag-course]] [[hindsightai-hindsight]] [[ruvnet-ruflo]] [[patchy631-ai-engineering-hub]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

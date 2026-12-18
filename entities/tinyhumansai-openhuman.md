@@ -38,7 +38,7 @@ Your Personal AI super intelligence. A brain that builds a local-first memory of
 
 ## 相关项目
 
-[[mattpocock-skills]] [[danieldaeschle-rusty-teams]] [[obra-superpowers]] [[openai-plugins]] [[affaan-m-ecc]]
+[[nvidia-physicsnemo]] [[tauricresearch-tradingagents]] [[horizon-rust-horizon]] [[nousresearch-hermes-agent]] [[fastrepl-anarlog]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

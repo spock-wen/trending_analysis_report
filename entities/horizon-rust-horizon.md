@@ -36,5 +36,5 @@ Minecraft 26.3 rewritten in Rust.
 
 ## 相关项目
 
-[[zed-industries-gpui]] [[danieldaeschle-rusty-teams]] [[alexsjones-llmfit]]
+[[fastrepl-anarlog]] [[alexsjones-llmfit]] [[danieldaeschle-rusty-teams]]
 

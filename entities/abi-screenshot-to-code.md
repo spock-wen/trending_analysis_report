@@ -35,7 +35,7 @@ Drop in a screenshot and convert it to clean code (HTML/Tailwind/React/Vue)
 
 ## 相关项目
 
-[[mattpocock-skills]] [[obra-superpowers]] [[jamwithai-production-agentic-rag-course]] [[google-gemini-gemini-skills]] [[openai-plugins]]
+[[nvidia-physicsnemo]] [[heygen-com-hyperframes]] [[keygraphhq-shannon]] [[google-gemini-gemini-skills]] [[gofiber-fiber]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

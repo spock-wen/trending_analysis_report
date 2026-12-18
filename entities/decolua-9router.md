@@ -38,7 +38,7 @@ Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor, Cline, Copilot, An
 
 ## 相关项目
 
-[[mattpocock-skills]] [[danieldaeschle-rusty-teams]] [[obra-superpowers]] [[openai-plugins]] [[dietrichgebert-ponytail]]
+[[mksglu-context-mode]] [[openai-plugins]] [[dietrichgebert-ponytail]] [[mattpocock-skills]] [[aquasecurity-trivy]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

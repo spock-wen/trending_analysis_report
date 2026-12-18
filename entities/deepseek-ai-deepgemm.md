@@ -35,7 +35,7 @@ DeepGEMM: clean and efficient BLAS kernel library on GPU
 
 ## 相关项目
 
-[[mattpocock-skills]] [[obra-superpowers]] [[openai-plugins]] [[deepseek-ai-deepep]] [[moonshotai-flashkda]]
+[[deepseek-ai-deepep]] [[aquasecurity-trivy]] [[mattpocock-skills]] [[openai-plugins]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]]
 

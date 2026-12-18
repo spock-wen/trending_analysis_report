@@ -34,7 +34,7 @@ An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that 
 
 ## 相关项目
 
-[[mattpocock-skills]] [[danieldaeschle-rusty-teams]] [[arnasdon-wacrm]] [[ruvnet-ruflo]] [[obra-superpowers]]
+[[nvidia-physicsnemo]] [[mksglu-context-mode]] [[xtool-org-xtool]] [[grokability-snipe-it]] [[unitycatalog-unitycatalog]]
 
 **所属领域**: [[cli]] [[data]] [[devops]] [[image-gen]]
 

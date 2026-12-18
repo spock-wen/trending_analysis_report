@@ -35,7 +35,7 @@ A maintained, feature-rich and performance oriented, neofetch like system inform
 
 ## 相关项目
 
-[[mattpocock-skills]] [[danieldaeschle-rusty-teams]] [[obra-superpowers]] [[mpv-player-mpv]] [[openai-plugins]]
+[[mksglu-context-mode]] [[mpv-player-mpv]] [[genymobile-scrcpy]] [[php-php-src]] [[aquasecurity-trivy]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

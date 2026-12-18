@@ -34,7 +34,7 @@ AI that sees your screen, listens to your conversations and tells you what to do
 
 ## 相关项目
 
-[[mattpocock-skills]] [[chen08209-flclash]] [[obra-superpowers]] [[localsend-localsend]] [[flutter-skills]]
+[[flutter-skills]] [[chen08209-flclash]] [[flutter-flutter]] [[localsend-localsend]] [[aquasecurity-trivy]]
 
 **所属领域**: [[ai-agent]]
 

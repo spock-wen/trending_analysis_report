@@ -35,7 +35,7 @@ A platform for reproducible world model research and evaluation
 
 ## 相关项目
 
-[[mattpocock-skills]] [[obra-superpowers]] [[jamwithai-production-agentic-rag-course]] [[google-gemini-gemini-skills]] [[openai-plugins]]
+[[nvidia-physicsnemo]] [[tauricresearch-tradingagents]] [[copilotkit-openbot]] [[google-gemini-gemini-skills]] [[twobirdsfly-hentai-park]]
 
 **所属领域**: [[ai-agent]] [[image-gen]] [[science]]
 

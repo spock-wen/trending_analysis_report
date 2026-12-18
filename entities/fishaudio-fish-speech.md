@@ -37,7 +37,7 @@ SOTA Open Source TTS
 
 ## 相关项目
 
-[[alishahryar1-free-claude-code]] [[jamwithai-production-agentic-rag-course]] [[google-gemini-gemini-skills]] [[debpalash-voicestudio]] [[microsoft-vibevoice]]
+[[nvidia-physicsnemo]] [[debpalash-voicestudio]] [[google-gemini-gemini-skills]] [[microsoft-vibevoice]] [[alishahryar1-free-claude-code]]
 
 **所属领域**: [[audio]]
 

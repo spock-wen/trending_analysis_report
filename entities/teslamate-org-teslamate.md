@@ -35,7 +35,7 @@ A self-hosted data logger for your Tesla 🚘 [main maintainer=@JakobLichterfeld
 
 ## 相关项目
 
-[[mattpocock-skills]] [[arnasdon-wacrm]] [[obra-superpowers]] [[openai-plugins]] [[agentjido-jido]]
+[[agentjido-jido]] [[mksglu-context-mode]] [[plausible-analytics]] [[unitycatalog-unitycatalog]] [[aquasecurity-trivy]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

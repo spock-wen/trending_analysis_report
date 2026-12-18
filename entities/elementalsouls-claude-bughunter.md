@@ -38,7 +38,7 @@ A Claude Code skill bundle for bug hunting and external red-team work - 85 skill
 
 ## 相关项目
 
-[[mattpocock-skills]] [[danieldaeschle-rusty-teams]] [[ruvnet-ruflo]] [[agricidaniel-claude-seo]] [[obra-superpowers]]
+[[nvidia-physicsnemo]] [[mksglu-context-mode]] [[xtool-org-xtool]] [[zeux-meshoptimizer]] [[google-gemini-gemini-skills]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[devops]] [[erp]]
 

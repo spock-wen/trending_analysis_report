@@ -38,7 +38,7 @@ Open-source 3D architectural editor with a local CLI, MCP tools, and practical w
 
 ## 相关项目
 
-[[mattpocock-skills]] [[danieldaeschle-rusty-teams]] [[obra-superpowers]] [[twobirdsfly-hentai-park]] [[openai-plugins]]
+[[heygen-com-hyperframes]] [[keygraphhq-shannon]] [[mksglu-context-mode]] [[twobirdsfly-hentai-park]] [[leonxlnx-cinetic]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

@@ -35,7 +35,7 @@ language: "JavaScript"
 
 ## 相关项目
 
-[[mattpocock-skills]] [[obra-superpowers]] [[twobirdsfly-hentai-park]] [[openai-plugins]] [[alishahryar1-free-claude-code]]
+[[mksglu-context-mode]] [[debpalash-voicestudio]] [[copilotkit-openbot]] [[twobirdsfly-hentai-park]] [[microsoft-vibevoice]]
 
 **所属领域**: [[ai-agent]] [[image-gen]] [[audio]]
 

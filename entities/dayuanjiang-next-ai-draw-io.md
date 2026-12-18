@@ -34,7 +34,7 @@ A next.js web application that integrates AI capabilities with draw.io diagrams.
 
 ## 相关项目
 
-[[mattpocock-skills]] [[danieldaeschle-rusty-teams]] [[obra-superpowers]] [[twobirdsfly-hentai-park]] [[openai-plugins]]
+[[heygen-com-hyperframes]] [[keygraphhq-shannon]] [[mksglu-context-mode]] [[twobirdsfly-hentai-park]] [[leonxlnx-cinetic]]
 
 **所属领域**: [[ai-agent]] [[web]] [[cli]]
 

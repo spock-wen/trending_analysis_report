@@ -36,7 +36,7 @@ Developer-first error tracking and performance monitoring
 
 ## 相关项目
 
-[[ruvnet-ruflo]] [[jamwithai-production-agentic-rag-course]] [[google-gemini-gemini-skills]] [[koala73-worldmonitor]] [[commaai-openpilot]]
+[[nvidia-physicsnemo]] [[xtool-org-xtool]] [[google-gemini-gemini-skills]] [[ruvnet-ruflo]] [[vllm-project-vllm-ascend]]
 
 **所属领域**: [[devops]]
 

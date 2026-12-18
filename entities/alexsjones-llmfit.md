@@ -38,7 +38,7 @@ Hundreds of models & providers. One command to find what runs on your hardware.
 
 ## 相关项目
 
-[[mattpocock-skills]] [[danieldaeschle-rusty-teams]] [[obra-superpowers]] [[openai-plugins]] [[mksglu-context-mode]]
+[[mksglu-context-mode]] [[horizon-rust-horizon]] [[fastrepl-anarlog]] [[mattpocock-skills]] [[aquasecurity-trivy]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

@@ -35,7 +35,7 @@ language: "Python"
 
 ## 相关项目
 
-[[mattpocock-skills]] [[arnasdon-wacrm]] [[obra-superpowers]] [[jamwithai-production-agentic-rag-course]] [[google-gemini-gemini-skills]]
+[[nvidia-physicsnemo]] [[mksglu-context-mode]] [[tauricresearch-tradingagents]] [[unitycatalog-unitycatalog]] [[google-gemini-gemini-skills]]
 
 **所属领域**: [[ai-agent]] [[data]] [[security]] [[science]]
 

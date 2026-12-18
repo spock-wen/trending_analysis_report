@@ -38,7 +38,7 @@ Avoid common App Store and Google Play rejections. Open playbook and pre-submiss
 
 ## 相关项目
 
-[[mattpocock-skills]] [[danieldaeschle-rusty-teams]] [[arnasdon-wacrm]] [[obra-superpowers]] [[twobirdsfly-hentai-park]]
+[[mksglu-context-mode]] [[unitycatalog-unitycatalog]] [[twobirdsfly-hentai-park]] [[bittersecurity-decepticon]] [[aquasecurity-trivy]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]] [[security]]
 

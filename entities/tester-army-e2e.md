@@ -37,7 +37,7 @@ Next generation e2e testing framework for web and mobile apps.
 
 ## 相关项目
 
-[[twobirdsfly-hentai-park]] [[gofiber-fiber]] [[koala73-worldmonitor]] [[purpledoubled-locally-uncensored]] [[heygen-com-hyperframes]]
+[[heygen-com-hyperframes]] [[keygraphhq-shannon]] [[copilotkit-openbot]] [[twobirdsfly-hentai-park]] [[leonxlnx-cinetic]]
 
 **所属领域**: [[web]] [[image-gen]]
 

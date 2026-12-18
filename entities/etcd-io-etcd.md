@@ -34,7 +34,7 @@ Distributed reliable key-value store for the most critical data of a distributed
 
 ## 相关项目
 
-[[arnasdon-wacrm]] [[abhinavxd-libredesk]] [[gofiber-fiber]] [[mksglu-context-mode]] [[prometheus-prometheus]]
+[[mksglu-context-mode]] [[unitycatalog-unitycatalog]] [[weave-os-router]] [[abhinavxd-libredesk]] [[gofiber-fiber]]
 
 **所属领域**: [[data]]
 

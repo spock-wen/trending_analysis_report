@@ -35,7 +35,7 @@ A Patch for GIMP 3+ for Photoshop Users
 
 ## 相关项目
 
-[[agricidaniel-claude-seo]] [[nutlope-hallmark]] [[obra-superpowers]] [[gofiber-fiber]] [[heygen-com-hyperframes]]
+[[xiaomingx-ai-money-maker-handbook]] [[heygen-com-hyperframes]] [[keygraphhq-shannon]] [[zeux-meshoptimizer]] [[php-php-src]]
 
 **所属领域**: [[web]] [[erp]]
 

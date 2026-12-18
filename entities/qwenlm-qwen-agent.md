@@ -35,7 +35,7 @@ Agent framework and applications built upon Qwen>=3.0, featuring Function Callin
 
 ## 相关项目
 
-[[mattpocock-skills]] [[agricidaniel-claude-seo]] [[obra-superpowers]] [[jamwithai-production-agentic-rag-course]] [[google-gemini-gemini-skills]]
+[[nvidia-physicsnemo]] [[heygen-com-hyperframes]] [[keygraphhq-shannon]] [[zeux-meshoptimizer]] [[google-gemini-gemini-skills]]
 
 **所属领域**: [[ai-agent]] [[web]] [[erp]]
 

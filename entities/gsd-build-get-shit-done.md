@@ -35,7 +35,7 @@ A light-weight and powerful meta-prompting, context engineering and spec-driven 
 
 ## 相关项目
 
-[[mattpocock-skills]] [[obra-superpowers]] [[openai-plugins]] [[dietrichgebert-ponytail]] [[mksglu-context-mode]]
+[[mksglu-context-mode]] [[openai-plugins]] [[dietrichgebert-ponytail]] [[mattpocock-skills]] [[aquasecurity-trivy]]
 
 **所属领域**: [[ai-agent]]
 

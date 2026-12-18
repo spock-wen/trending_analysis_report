@@ -38,7 +38,7 @@ Free, local plugin that keeps tool output out of your coding agent's context win
 
 ## 相关项目
 
-[[mattpocock-skills]] [[danieldaeschle-rusty-teams]] [[arnasdon-wacrm]] [[obra-superpowers]] [[openai-plugins]]
+[[unitycatalog-unitycatalog]] [[openai-plugins]] [[dietrichgebert-ponytail]] [[mattpocock-skills]] [[aquasecurity-trivy]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]]
 

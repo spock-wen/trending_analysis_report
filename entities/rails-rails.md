@@ -34,7 +34,7 @@ Ruby on Rails
 
 ## 相关项目
 
-[[mattpocock-skills]] [[obra-superpowers]] [[docusealco-docuseal]] [[openai-plugins]] [[chatwoot-chatwoot]]
+[[we-promise-sure]] [[aquasecurity-trivy]] [[mattpocock-skills]] [[chatwoot-chatwoot]] [[openai-plugins]]
 
 **所属领域**: [[ai-agent]]
 

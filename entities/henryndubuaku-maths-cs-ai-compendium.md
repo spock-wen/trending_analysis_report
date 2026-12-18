@@ -36,7 +36,7 @@ Become a cracked AI/ML Research Engineer
 
 ## 相关项目
 
-[[mattpocock-skills]] [[obra-superpowers]] [[twobirdsfly-hentai-park]] [[openai-plugins]] [[affaan-m-ecc]]
+[[nvidia-physicsnemo]] [[heygen-com-hyperframes]] [[keygraphhq-shannon]] [[tauricresearch-tradingagents]] [[twobirdsfly-hentai-park]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

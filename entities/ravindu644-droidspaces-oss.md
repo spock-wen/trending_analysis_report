@@ -34,7 +34,7 @@ A lightweight, LXC-like container runtime for Android and Linux. Run full Linux 
 
 ## 相关项目
 
-[[mattpocock-skills]] [[obra-superpowers]] [[openai-plugins]] [[mahlernim-google-timeline-visualizer]] [[aquasecurity-trivy]]
+[[aquasecurity-trivy]] [[mattpocock-skills]] [[openai-plugins]] [[bannedbook-fanqiang]] [[mahlernim-google-timeline-visualizer]]
 
 **所属领域**: [[ai-agent]]
 

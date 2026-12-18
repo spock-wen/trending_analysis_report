@@ -38,5 +38,5 @@ Tool for automatic PS5 executables porting to Linux and Windows
 
 ## 相关项目
 
-[[bitcoin-bitcoin]] [[zeux-meshoptimizer]] [[jesdga95-basalt]] [[qbittorrent-qbittorrent]]
+[[bitcoin-bitcoin]] [[jesdga95-basalt]] [[qbittorrent-qbittorrent]] [[zeux-meshoptimizer]]
 

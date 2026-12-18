@@ -38,7 +38,7 @@ language: "Rust"
 
 ## 相关项目
 
-[[ruvnet-ruflo]] [[danieldaeschle-rusty-teams]] [[koala73-worldmonitor]] [[alexsjones-llmfit]] [[prometheus-prometheus]]
+[[nvidia-physicsnemo]] [[xtool-org-xtool]] [[horizon-rust-horizon]] [[ruvnet-ruflo]] [[fastrepl-anarlog]]
 
 **所属领域**: [[devops]]
 

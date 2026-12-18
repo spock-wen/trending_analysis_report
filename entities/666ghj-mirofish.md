@@ -38,5 +38,5 @@ A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通
 
 ## 相关项目
 
-[[jamwithai-production-agentic-rag-course]] [[google-gemini-gemini-skills]] [[commaai-openpilot]] [[bittersecurity-decepticon]]
+[[vllm-project-vllm-ascend]] [[google-gemini-gemini-skills]] [[nvidia-physicsnemo]] [[commaai-openpilot]]
 

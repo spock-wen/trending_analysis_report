@@ -36,7 +36,7 @@ AI turns documents or topics into real, native PowerPoint decks—with native sh
 
 ## 相关项目
 
-[[mattpocock-skills]] [[obra-superpowers]] [[microsoft-vibevoice]] [[arnasdon-wacrm]] [[jamwithai-production-agentic-rag-course]]
+[[debpalash-voicestudio]] [[microsoft-vibevoice]] [[alishahryar1-free-claude-code]] [[vllm-project-vllm-ascend]] [[aquasecurity-trivy]]
 
 **所属领域**: [[ai-agent]] [[data]] [[erp]] [[audio]]
 

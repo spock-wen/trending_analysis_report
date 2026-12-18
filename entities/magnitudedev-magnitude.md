@@ -38,5 +38,5 @@ Open source inference engine that spreads models across your GPU, RAM, and SSD s
 
 ## 相关项目
 
-[[zed-industries-gpui]] [[danieldaeschle-rusty-teams]] [[horizon-rust-horizon]] [[alexsjones-llmfit]]
+[[fastrepl-anarlog]] [[alexsjones-llmfit]] [[horizon-rust-horizon]] [[danieldaeschle-rusty-teams]]
 

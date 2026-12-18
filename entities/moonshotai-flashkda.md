@@ -34,7 +34,7 @@ FlashKDA: high-performance Kimi Delta Attention kernels
 
 ## 相关项目
 
-[[mattpocock-skills]] [[obra-superpowers]] [[openai-plugins]] [[deepseek-ai-deepep]] [[deepseek-ai-deepgemm]]
+[[deepseek-ai-deepep]] [[aquasecurity-trivy]] [[mattpocock-skills]] [[openai-plugins]] [[deepseek-ai-deepgemm]]
 
 **所属领域**: [[ai-agent]]
 

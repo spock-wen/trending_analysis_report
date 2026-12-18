@@ -38,7 +38,7 @@ Scale computer-use 2.0 with open-source drivers, cross-OS fleets, and benchmarks
 
 ## 相关项目
 
-[[mattpocock-skills]] [[danieldaeschle-rusty-teams]] [[arnasdon-wacrm]] [[obra-superpowers]] [[twobirdsfly-hentai-park]]
+[[mksglu-context-mode]] [[unitycatalog-unitycatalog]] [[copilotkit-openbot]] [[horizon-rust-horizon]] [[twobirdsfly-hentai-park]]
 
 **所属领域**: [[ai-agent]] [[data]] [[image-gen]]
 

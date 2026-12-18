@@ -36,7 +36,7 @@ ConardLi's open-source Skills collection, featuring web design, knowledge retrie
 
 ## 相关项目
 
-[[mattpocock-skills]] [[obra-superpowers]] [[gofiber-fiber]] [[openai-plugins]] [[twobirdsfly-hentai-park]]
+[[heygen-com-hyperframes]] [[mksglu-context-mode]] [[keygraphhq-shannon]] [[copilotkit-openbot]] [[twobirdsfly-hentai-park]]
 
 **所属领域**: [[ai-agent]] [[web]] [[image-gen]]
 

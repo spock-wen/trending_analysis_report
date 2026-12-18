@@ -38,7 +38,7 @@ language: "Python"
 
 ## 相关项目
 
-[[mattpocock-skills]] [[obra-superpowers]] [[gofiber-fiber]] [[heygen-com-hyperframes]] [[shanraisshan-claude-code-best-practice]]
+[[heygen-com-hyperframes]] [[keygraphhq-shannon]] [[vllm-project-vllm-ascend]] [[aquasecurity-trivy]] [[openai-plugins]]
 
 **所属领域**: [[ai-agent]] [[web]] [[data]] [[devops]]
 

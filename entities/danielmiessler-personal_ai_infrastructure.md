@@ -35,7 +35,7 @@ Agentic AI Infrastructure for magnifying HUMAN capabilities.
 
 ## 相关项目
 
-[[mattpocock-skills]] [[ruvnet-ruflo]] [[obra-superpowers]] [[twobirdsfly-hentai-park]] [[openai-plugins]]
+[[nvidia-physicsnemo]] [[heygen-com-hyperframes]] [[keygraphhq-shannon]] [[xtool-org-xtool]] [[twobirdsfly-hentai-park]]
 
 **所属领域**: [[ai-agent]] [[devops]]
 

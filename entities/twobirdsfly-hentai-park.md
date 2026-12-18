@@ -37,7 +37,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[mattpocock-skills]] [[danieldaeschle-rusty-teams]] [[obra-superpowers]] [[openai-plugins]] [[koala73-worldmonitor]]
+[[heygen-com-hyperframes]] [[keygraphhq-shannon]] [[mksglu-context-mode]] [[copilotkit-openbot]] [[leonxlnx-cinetic]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[security]] [[image-gen]]
 

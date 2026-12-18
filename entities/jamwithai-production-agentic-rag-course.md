@@ -37,7 +37,7 @@ No description
 
 ## 相关项目
 
-[[mattpocock-skills]] [[ruvnet-ruflo]] [[obra-superpowers]] [[google-gemini-gemini-skills]] [[openai-plugins]]
+[[nvidia-physicsnemo]] [[xiaomingx-ai-money-maker-handbook]] [[hindsightai-hindsight]] [[google-gemini-gemini-skills]] [[ruvnet-ruflo]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

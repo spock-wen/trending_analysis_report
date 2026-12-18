@@ -38,7 +38,7 @@ Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryab
 
 ## 相关项目
 
-[[mattpocock-skills]] [[danieldaeschle-rusty-teams]] [[arnasdon-wacrm]] [[obra-superpowers]] [[jamwithai-production-agentic-rag-course]]
+[[nvidia-physicsnemo]] [[mksglu-context-mode]] [[unitycatalog-unitycatalog]] [[google-gemini-gemini-skills]] [[vllm-project-vllm-ascend]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]]
 

@@ -35,7 +35,7 @@ language: "Rust"
 
 ## 相关项目
 
-[[mattpocock-skills]] [[danieldaeschle-rusty-teams]] [[obra-superpowers]] [[gofiber-fiber]] [[mksglu-context-mode]]
+[[heygen-com-hyperframes]] [[keygraphhq-shannon]] [[mksglu-context-mode]] [[horizon-rust-horizon]] [[gofiber-fiber]]
 
 **所属领域**: [[web]] [[cli]]
 

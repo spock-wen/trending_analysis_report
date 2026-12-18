@@ -37,5 +37,5 @@ Bitcoin Core integration/staging tree
 
 ## 相关项目
 
-[[zeux-meshoptimizer]] [[jesdga95-basalt]] [[qbittorrent-qbittorrent]]
+[[jesdga95-basalt]] [[qbittorrent-qbittorrent]] [[zeux-meshoptimizer]]
 

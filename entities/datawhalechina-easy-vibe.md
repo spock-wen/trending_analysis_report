@@ -36,7 +36,7 @@ language: "JavaScript"
 
 ## 相关项目
 
-[[arnasdon-wacrm]] [[ruvnet-ruflo]] [[jamwithai-production-agentic-rag-course]] [[openai-plugins]] [[dietrichgebert-ponytail]]
+[[xiaomingx-ai-money-maker-handbook]] [[mksglu-context-mode]] [[jamwithai-production-agentic-rag-course]] [[unitycatalog-unitycatalog]] [[hindsightai-hindsight]]
 
 **所属领域**: [[data]] [[education]]
 

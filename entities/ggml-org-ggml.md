@@ -34,7 +34,7 @@ Tensor library for machine learning
 
 ## 相关项目
 
-[[ruvnet-ruflo]] [[jamwithai-production-agentic-rag-course]] [[qbittorrent-qbittorrent]] [[bitcoin-bitcoin]] [[xiaomingx-ai-money-maker-handbook]]
+[[xiaomingx-ai-money-maker-handbook]] [[jamwithai-production-agentic-rag-course]] [[qbittorrent-qbittorrent]] [[zeux-meshoptimizer]] [[hindsightai-hindsight]]
 
 **所属领域**: [[education]]
 

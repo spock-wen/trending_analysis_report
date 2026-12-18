@@ -34,7 +34,7 @@ Free, open-source Sidecar/Duet alternative — use your iPhone or iPad as a true
 
 ## 相关项目
 
-[[ruvnet-ruflo]] [[abue-ammar-tinycast]] [[koala73-worldmonitor]] [[manaflow-ai-cmux]] [[prometheus-prometheus]]
+[[nvidia-physicsnemo]] [[xtool-org-xtool]] [[vorssaint-vorssaint-utils]] [[ruvnet-ruflo]] [[abue-ammar-tinycast]]
 
 **所属领域**: [[devops]]
 

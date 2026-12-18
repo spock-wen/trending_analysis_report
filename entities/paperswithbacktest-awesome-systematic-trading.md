@@ -38,7 +38,7 @@ A curated list of awesome libraries, packages, strategies, books, blogs, tutoria
 
 ## 相关项目
 
-[[ruvnet-ruflo]] [[jamwithai-production-agentic-rag-course]] [[google-gemini-gemini-skills]] [[affaan-m-ecc]] [[commaai-openpilot]]
+[[nvidia-physicsnemo]] [[xiaomingx-ai-money-maker-handbook]] [[jamwithai-production-agentic-rag-course]] [[hindsightai-hindsight]] [[tauricresearch-tradingagents]]
 
 **所属领域**: [[education]] [[science]]
 

@@ -34,7 +34,7 @@ A good looking terminal emulator which mimics the old cathode display...
 
 ## 相关项目
 
-[[mattpocock-skills]] [[danieldaeschle-rusty-teams]] [[obra-superpowers]] [[mksglu-context-mode]]
+[[mattpocock-skills]] [[mksglu-context-mode]] [[obra-superpowers]] [[danieldaeschle-rusty-teams]]
 
 **所属领域**: [[cli]]
 

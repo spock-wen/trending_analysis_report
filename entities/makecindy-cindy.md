@@ -38,7 +38,7 @@ Consider it done. The open-source AI agent that works out of the box · 想到�
 
 ## 相关项目
 
-[[mattpocock-skills]] [[obra-superpowers]] [[twobirdsfly-hentai-park]] [[openai-plugins]] [[koala73-worldmonitor]]
+[[heygen-com-hyperframes]] [[keygraphhq-shannon]] [[twobirdsfly-hentai-park]] [[leonxlnx-cinetic]] [[aquasecurity-trivy]]
 
 **所属领域**: [[ai-agent]]
 

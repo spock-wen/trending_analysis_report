@@ -34,7 +34,7 @@ language: "Elixir"
 
 ## 相关项目
 
-[[mattpocock-skills]] [[obra-superpowers]] [[openai-plugins]] [[teslamate-org-teslamate]] [[plausible-analytics]]
+[[plausible-analytics]] [[teslamate-org-teslamate]] [[aquasecurity-trivy]] [[mattpocock-skills]] [[openai-plugins]]
 
 **所属领域**: [[ai-agent]]
 

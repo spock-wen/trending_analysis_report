@@ -38,7 +38,7 @@ PDF Parser for AI-ready data. Automate PDF accessibility. Open-source.
 
 ## 相关项目
 
-[[mattpocock-skills]] [[arnasdon-wacrm]] [[obra-superpowers]] [[nationalsecurityagency-ghidra]] [[openai-plugins]]
+[[mksglu-context-mode]] [[elastic-elasticsearch]] [[unitycatalog-unitycatalog]] [[floci-io-floci]] [[aquasecurity-trivy]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

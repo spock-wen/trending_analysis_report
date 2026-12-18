@@ -34,7 +34,7 @@ This repository started out as a learning in public project for myself and has n
 
 ## 相关项目
 
-[[mattpocock-skills]] [[danieldaeschle-rusty-teams]] [[ruvnet-ruflo]] [[obra-superpowers]] [[jamwithai-production-agentic-rag-course]]
+[[nvidia-physicsnemo]] [[xiaomingx-ai-money-maker-handbook]] [[mksglu-context-mode]] [[xtool-org-xtool]] [[jamwithai-production-agentic-rag-course]]
 
 **所属领域**: [[cli]] [[devops]] [[education]]
 

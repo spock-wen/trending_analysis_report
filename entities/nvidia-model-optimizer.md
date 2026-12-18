@@ -36,7 +36,7 @@ A unified library of SOTA model optimization techniques like quantization, disti
 
 ## 相关项目
 
-[[mattpocock-skills]] [[ruvnet-ruflo]] [[obra-superpowers]] [[jamwithai-production-agentic-rag-course]] [[google-gemini-gemini-skills]]
+[[nvidia-physicsnemo]] [[xiaomingx-ai-money-maker-handbook]] [[xtool-org-xtool]] [[jamwithai-production-agentic-rag-course]] [[hindsightai-hindsight]]
 
 **所属领域**: [[ai-agent]] [[devops]] [[education]]
 

@@ -34,7 +34,7 @@ language: "Kotlin"
 
 ## 相关项目
 
-[[gofiber-fiber]] [[mahlernim-google-timeline-visualizer]] [[heygen-com-hyperframes]] [[shanraisshan-claude-code-best-practice]] [[ravindu644-droidspaces-oss]]
+[[heygen-com-hyperframes]] [[keygraphhq-shannon]] [[gofiber-fiber]] [[bannedbook-fanqiang]] [[android-skills]]
 
 **所属领域**: [[web]]
 

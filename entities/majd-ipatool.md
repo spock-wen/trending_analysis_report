@@ -35,7 +35,7 @@ Command-line tool that allows searching and downloading app packages (known as i
 
 ## 相关项目
 
-[[mattpocock-skills]] [[danieldaeschle-rusty-teams]] [[obra-superpowers]] [[abhinavxd-libredesk]] [[gofiber-fiber]]
+[[mksglu-context-mode]] [[weave-os-router]] [[abhinavxd-libredesk]] [[gofiber-fiber]] [[aquasecurity-trivy]]
 
 **所属领域**: [[cli]]
 

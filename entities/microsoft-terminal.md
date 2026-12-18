@@ -34,7 +34,7 @@ The new Windows Terminal and the original Windows console host, all in the same 
 
 ## 相关项目
 
-[[mattpocock-skills]] [[danieldaeschle-rusty-teams]] [[obra-superpowers]] [[qbittorrent-qbittorrent]] [[bitcoin-bitcoin]]
+[[mksglu-context-mode]] [[qbittorrent-qbittorrent]] [[zeux-meshoptimizer]] [[jesdga95-basalt]] [[bitcoin-bitcoin]]
 
 **所属领域**: [[cli]]
 

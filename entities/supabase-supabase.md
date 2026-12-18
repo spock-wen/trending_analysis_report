@@ -38,7 +38,7 @@ The Postgres development platform. Supabase gives you a dedicated Postgres datab
 
 ## 相关项目
 
-[[mattpocock-skills]] [[arnasdon-wacrm]] [[obra-superpowers]] [[twobirdsfly-hentai-park]] [[openai-plugins]]
+[[heygen-com-hyperframes]] [[keygraphhq-shannon]] [[mksglu-context-mode]] [[unitycatalog-unitycatalog]] [[twobirdsfly-hentai-park]]
 
 **所属领域**: [[ai-agent]] [[web]] [[data]]
 

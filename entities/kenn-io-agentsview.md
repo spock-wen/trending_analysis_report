@@ -35,7 +35,7 @@ Local-first session intelligence and analytics for coding agents, supporting Cla
 
 ## 相关项目
 
-[[mattpocock-skills]] [[arnasdon-wacrm]] [[obra-superpowers]] [[abhinavxd-libredesk]] [[gofiber-fiber]]
+[[mksglu-context-mode]] [[unitycatalog-unitycatalog]] [[weave-os-router]] [[abhinavxd-libredesk]] [[gofiber-fiber]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

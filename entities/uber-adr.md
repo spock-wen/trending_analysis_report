@@ -35,7 +35,7 @@ ADR secures enterprise AI agents through observability, security benchmarking, a
 
 ## 相关项目
 
-[[mattpocock-skills]] [[ruvnet-ruflo]] [[agricidaniel-claude-seo]] [[obra-superpowers]] [[jamwithai-production-agentic-rag-course]]
+[[nvidia-physicsnemo]] [[xtool-org-xtool]] [[zeux-meshoptimizer]] [[google-gemini-gemini-skills]] [[ruvnet-ruflo]]
 
 **所属领域**: [[ai-agent]] [[devops]] [[security]] [[erp]]
 

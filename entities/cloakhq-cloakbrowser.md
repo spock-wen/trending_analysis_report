@@ -38,7 +38,7 @@ Stealth Chromium that passes every bot detection test. Drop-in Playwright replac
 
 ## 相关项目
 
-[[agricidaniel-claude-seo]] [[twobirdsfly-hentai-park]] [[jamwithai-production-agentic-rag-course]] [[google-gemini-gemini-skills]] [[gofiber-fiber]]
+[[nvidia-physicsnemo]] [[heygen-com-hyperframes]] [[keygraphhq-shannon]] [[zeux-meshoptimizer]] [[google-gemini-gemini-skills]]
 
 **所属领域**: [[web]] [[security]] [[erp]]
 

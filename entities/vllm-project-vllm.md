@@ -35,7 +35,7 @@ A high-throughput and memory-efficient inference and serving engine for LLMs
 
 ## 相关项目
 
-[[mattpocock-skills]] [[obra-superpowers]] [[jamwithai-production-agentic-rag-course]] [[google-gemini-gemini-skills]] [[openai-plugins]]
+[[nvidia-physicsnemo]] [[google-gemini-gemini-skills]] [[vllm-project-vllm-ascend]] [[mattpocock-skills]] [[aquasecurity-trivy]]
 
 **所属领域**: [[ai-agent]]
 

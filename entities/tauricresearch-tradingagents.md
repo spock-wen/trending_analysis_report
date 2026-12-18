@@ -38,7 +38,7 @@ TradingAgents: Towards Agentic Finance Research
 
 ## 相关项目
 
-[[mattpocock-skills]] [[obra-superpowers]] [[twobirdsfly-hentai-park]] [[openai-plugins]] [[affaan-m-ecc]]
+[[nvidia-physicsnemo]] [[heygen-com-hyperframes]] [[keygraphhq-shannon]] [[twobirdsfly-hentai-park]] [[leonxlnx-cinetic]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

@@ -34,7 +34,7 @@ No description
 
 ## 相关项目
 
-[[mattpocock-skills]] [[chen08209-flclash]] [[obra-superpowers]] [[localsend-localsend]] [[openai-plugins]]
+[[chen08209-flclash]] [[flutter-flutter]] [[localsend-localsend]] [[aquasecurity-trivy]] [[mattpocock-skills]]
 
 **所属领域**: [[ai-agent]]
 

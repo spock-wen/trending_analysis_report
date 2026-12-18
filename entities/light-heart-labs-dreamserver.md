@@ -34,7 +34,7 @@ Local AI anywhere, for everyone — LLM inference, chat UI, voice, agents, workf
 
 ## 相关项目
 
-[[mattpocock-skills]] [[obra-superpowers]] [[jamwithai-production-agentic-rag-course]] [[google-gemini-gemini-skills]] [[openai-plugins]]
+[[nvidia-physicsnemo]] [[debpalash-voicestudio]] [[copilotkit-openbot]] [[google-gemini-gemini-skills]] [[twobirdsfly-hentai-park]]
 
 **所属领域**: [[ai-agent]] [[image-gen]] [[audio]]
 

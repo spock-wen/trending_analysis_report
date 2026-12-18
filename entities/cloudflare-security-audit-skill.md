@@ -38,7 +38,7 @@ A coding-agent skill for multi-phase security audits with independently verified
 
 ## 相关项目
 
-[[mattpocock-skills]] [[obra-superpowers]] [[twobirdsfly-hentai-park]] [[openai-plugins]] [[dietrichgebert-ponytail]]
+[[mksglu-context-mode]] [[twobirdsfly-hentai-park]] [[bittersecurity-decepticon]] [[openai-plugins]] [[dietrichgebert-ponytail]]
 
 **所属领域**: [[ai-agent]] [[security]]
 

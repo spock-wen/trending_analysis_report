@@ -38,7 +38,7 @@ A tool for creating and running Linux containers using lightweight virtual machi
 
 ## 相关项目
 
-[[mattpocock-skills]] [[obra-superpowers]] [[openai-plugins]] [[abue-ammar-tinycast]] [[manaflow-ai-cmux]]
+[[xtool-org-xtool]] [[vorssaint-vorssaint-utils]] [[aquasecurity-trivy]] [[mattpocock-skills]] [[openai-plugins]]
 
 **所属领域**: [[ai-agent]]
 

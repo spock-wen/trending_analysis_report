@@ -34,7 +34,7 @@ GitHub Actions runner images
 
 ## 相关项目
 
-[[mattpocock-skills]] [[raphire-win11debloat]] [[bwya77-vscode-dark-islands]] [[danieldaeschle-rusty-teams]] [[obra-superpowers]]
+[[raphire-win11debloat]] [[mksglu-context-mode]] [[copilotkit-openbot]] [[twobirdsfly-hentai-park]] [[zhaoxuya520-reverse-skill]]
 
 **所属领域**: [[cli]] [[image-gen]]
 

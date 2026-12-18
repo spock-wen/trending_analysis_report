@@ -35,7 +35,7 @@ Fullstack app framework for web, desktop, and mobile.
 
 ## 相关项目
 
-[[danieldaeschle-rusty-teams]] [[gofiber-fiber]] [[alexsjones-llmfit]] [[heygen-com-hyperframes]] [[shanraisshan-claude-code-best-practice]]
+[[heygen-com-hyperframes]] [[keygraphhq-shannon]] [[horizon-rust-horizon]] [[gofiber-fiber]] [[fastrepl-anarlog]]
 
 **所属领域**: [[web]]
 

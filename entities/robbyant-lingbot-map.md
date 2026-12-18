@@ -38,7 +38,7 @@ language: "Python"
 
 ## 相关项目
 
-[[arnasdon-wacrm]] [[jamwithai-production-agentic-rag-course]] [[google-gemini-gemini-skills]] [[affaan-m-ecc]] [[mksglu-context-mode]]
+[[nvidia-physicsnemo]] [[mksglu-context-mode]] [[tauricresearch-tradingagents]] [[unitycatalog-unitycatalog]] [[google-gemini-gemini-skills]]
 
 **所属领域**: [[data]] [[science]]
 

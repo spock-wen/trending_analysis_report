@@ -38,7 +38,7 @@ Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns
 
 ## 相关项目
 
-[[mattpocock-skills]] [[arnasdon-wacrm]] [[obra-superpowers]] [[jamwithai-production-agentic-rag-course]] [[google-gemini-gemini-skills]]
+[[nvidia-physicsnemo]] [[mksglu-context-mode]] [[unitycatalog-unitycatalog]] [[google-gemini-gemini-skills]] [[twobirdsfly-hentai-park]]
 
 **所属领域**: [[ai-agent]] [[data]] [[security]]
 

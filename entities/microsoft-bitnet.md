@@ -36,7 +36,7 @@ Official inference framework for 1-bit LLMs
 
 ## 相关项目
 
-[[mattpocock-skills]] [[obra-superpowers]] [[qbittorrent-qbittorrent]] [[openai-plugins]] [[bitcoin-bitcoin]]
+[[qbittorrent-qbittorrent]] [[zeux-meshoptimizer]] [[jesdga95-basalt]] [[aquasecurity-trivy]] [[bitcoin-bitcoin]]
 
 **所属领域**: [[ai-agent]]
 

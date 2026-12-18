@@ -35,7 +35,7 @@ Why is this running? Trace any process, port, container, or file back to what st
 
 ## 相关项目
 
-[[mattpocock-skills]] [[danieldaeschle-rusty-teams]] [[obra-superpowers]] [[abhinavxd-libredesk]] [[gofiber-fiber]]
+[[mksglu-context-mode]] [[weave-os-router]] [[abhinavxd-libredesk]] [[gofiber-fiber]] [[aquasecurity-trivy]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

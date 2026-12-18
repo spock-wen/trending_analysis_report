@@ -35,7 +35,7 @@ The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic T
 
 ## 相关项目
 
-[[mattpocock-skills]] [[agricidaniel-claude-seo]] [[obra-superpowers]] [[jamwithai-production-agentic-rag-course]] [[google-gemini-gemini-skills]]
+[[nvidia-physicsnemo]] [[tauricresearch-tradingagents]] [[zeux-meshoptimizer]] [[google-gemini-gemini-skills]] [[php-php-src]]
 
 **所属领域**: [[ai-agent]] [[erp]] [[science]]
 

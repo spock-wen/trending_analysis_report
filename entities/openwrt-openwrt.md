@@ -34,7 +34,7 @@ This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is
 
 ## 相关项目
 
-[[mpv-player-mpv]] [[gofiber-fiber]] [[heygen-com-hyperframes]] [[shanraisshan-claude-code-best-practice]] [[openssl-openssl]]
+[[heygen-com-hyperframes]] [[keygraphhq-shannon]] [[mpv-player-mpv]] [[genymobile-scrcpy]] [[php-php-src]]
 
 **所属领域**: [[web]]
 

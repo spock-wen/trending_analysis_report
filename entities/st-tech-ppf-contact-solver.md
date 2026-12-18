@@ -34,7 +34,7 @@ A contact solver for physics-based simulations involving 👚 shells, 🪵 solid
 
 ## 相关项目
 
-[[mattpocock-skills]] [[danieldaeschle-rusty-teams]] [[obra-superpowers]] [[jamwithai-production-agentic-rag-course]] [[google-gemini-gemini-skills]]
+[[nvidia-physicsnemo]] [[mksglu-context-mode]] [[google-gemini-gemini-skills]] [[vllm-project-vllm-ascend]] [[mattpocock-skills]]
 
 **所属领域**: [[cli]]
 

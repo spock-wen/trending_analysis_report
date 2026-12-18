@@ -34,7 +34,7 @@ FastAPI framework, high performance, easy to learn, fast to code, ready for prod
 
 ## 相关项目
 
-[[ruvnet-ruflo]] [[jamwithai-production-agentic-rag-course]] [[google-gemini-gemini-skills]] [[commaai-openpilot]] [[xiaomingx-ai-money-maker-handbook]]
+[[nvidia-physicsnemo]] [[xiaomingx-ai-money-maker-handbook]] [[jamwithai-production-agentic-rag-course]] [[hindsightai-hindsight]] [[google-gemini-gemini-skills]]
 
 **所属领域**: [[education]]
 

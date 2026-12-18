@@ -34,7 +34,7 @@ Stable Diffusion web UI
 
 ## 相关项目
 
-[[twobirdsfly-hentai-park]] [[jamwithai-production-agentic-rag-course]] [[google-gemini-gemini-skills]] [[gofiber-fiber]] [[purpledoubled-locally-uncensored]]
+[[nvidia-physicsnemo]] [[heygen-com-hyperframes]] [[keygraphhq-shannon]] [[copilotkit-openbot]] [[google-gemini-gemini-skills]]
 
 **所属领域**: [[web]] [[image-gen]]
 

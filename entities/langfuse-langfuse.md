@@ -34,7 +34,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[mattpocock-skills]] [[arnasdon-wacrm]] [[ruvnet-ruflo]] [[obra-superpowers]] [[twobirdsfly-hentai-park]]
+[[nvidia-physicsnemo]] [[heygen-com-hyperframes]] [[keygraphhq-shannon]] [[mksglu-context-mode]] [[xtool-org-xtool]]
 
 **所属领域**: [[ai-agent]] [[data]] [[devops]]
 

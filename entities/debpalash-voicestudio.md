@@ -38,7 +38,7 @@ VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice clo
 
 ## 相关项目
 
-[[alishahryar1-free-claude-code]] [[jamwithai-production-agentic-rag-course]] [[google-gemini-gemini-skills]] [[microsoft-vibevoice]] [[scenario-labs-skills]]
+[[nvidia-physicsnemo]] [[google-gemini-gemini-skills]] [[microsoft-vibevoice]] [[alishahryar1-free-claude-code]] [[vllm-project-vllm-ascend]]
 
 **所属领域**: [[audio]]
 

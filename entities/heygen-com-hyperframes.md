@@ -38,7 +38,7 @@ Open-source AI video editor: edit your own footage, or create and remake any vid
 
 ## 相关项目
 
-[[mattpocock-skills]] [[obra-superpowers]] [[twobirdsfly-hentai-park]] [[openai-plugins]] [[gofiber-fiber]]
+[[keygraphhq-shannon]] [[twobirdsfly-hentai-park]] [[leonxlnx-cinetic]] [[gofiber-fiber]] [[aquasecurity-trivy]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

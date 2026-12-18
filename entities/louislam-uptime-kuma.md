@@ -35,7 +35,7 @@ A fancy self-hosted monitoring tool
 
 ## 相关项目
 
-[[ruvnet-ruflo]] [[openai-plugins]] [[koala73-worldmonitor]] [[dietrichgebert-ponytail]] [[mksglu-context-mode]]
+[[nvidia-physicsnemo]] [[mksglu-context-mode]] [[xtool-org-xtool]] [[ruvnet-ruflo]] [[openai-plugins]]
 
 **所属领域**: [[devops]]
 

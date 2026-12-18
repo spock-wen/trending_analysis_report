@@ -34,7 +34,7 @@ The open and composable observability and data visualization platform. Visualize
 
 ## 相关项目
 
-[[arnasdon-wacrm]] [[ruvnet-ruflo]] [[twobirdsfly-hentai-park]] [[koala73-worldmonitor]] [[mksglu-context-mode]]
+[[nvidia-physicsnemo]] [[heygen-com-hyperframes]] [[keygraphhq-shannon]] [[mksglu-context-mode]] [[xtool-org-xtool]]
 
 **所属领域**: [[data]] [[devops]]
 

@@ -38,7 +38,7 @@ LIST OF ALL MY JAILBREAKS
 
 ## 相关项目
 
-[[mattpocock-skills]] [[aquasecurity-trivy]] [[obra-superpowers]] [[openai-plugins]]
+[[aquasecurity-trivy]] [[mattpocock-skills]] [[obra-superpowers]] [[openai-plugins]]
 
 **所属领域**: [[ai-agent]]
 

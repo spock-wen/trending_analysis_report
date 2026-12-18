@@ -38,7 +38,7 @@ Give your agent CAD superpowers.
 
 ## 相关项目
 
-[[mattpocock-skills]] [[agricidaniel-claude-seo]] [[obra-superpowers]] [[jamwithai-production-agentic-rag-course]] [[google-gemini-gemini-skills]]
+[[nvidia-physicsnemo]] [[zeux-meshoptimizer]] [[google-gemini-gemini-skills]] [[php-php-src]] [[vllm-project-vllm-ascend]]
 
 **所属领域**: [[ai-agent]] [[erp]]
 

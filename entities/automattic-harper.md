@@ -36,7 +36,7 @@ Offline, privacy-first grammar checker. Fast, open-source, Rust-powered
 
 ## 相关项目
 
-[[danieldaeschle-rusty-teams]] [[twobirdsfly-hentai-park]] [[alexsjones-llmfit]] [[cloudflare-security-audit-skill]] [[aquasecurity-trivy]]
+[[horizon-rust-horizon]] [[twobirdsfly-hentai-park]] [[bittersecurity-decepticon]] [[fastrepl-anarlog]] [[aquasecurity-trivy]]
 
 **所属领域**: [[security]]
 

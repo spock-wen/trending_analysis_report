@@ -36,7 +36,7 @@ An open-source, GPU-accelerated physics simulation engine built upon NVIDIA Warp
 
 ## 相关项目
 
-[[jamwithai-production-agentic-rag-course]] [[google-gemini-gemini-skills]] [[affaan-m-ecc]] [[commaai-openpilot]] [[tauricresearch-tradingagents]]
+[[nvidia-physicsnemo]] [[tauricresearch-tradingagents]] [[google-gemini-gemini-skills]] [[nousresearch-hermes-agent]] [[vllm-project-vllm-ascend]]
 
 **所属领域**: [[science]]
 

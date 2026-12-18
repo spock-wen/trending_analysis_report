@@ -34,7 +34,7 @@ A WiFi security auditing software
 
 ## 相关项目
 
-[[mattpocock-skills]] [[danieldaeschle-rusty-teams]] [[obra-superpowers]] [[twobirdsfly-hentai-park]] [[openai-plugins]]
+[[horizon-rust-horizon]] [[twobirdsfly-hentai-park]] [[bittersecurity-decepticon]] [[fastrepl-anarlog]] [[mattpocock-skills]]
 
 **所属领域**: [[ai-agent]] [[security]]
 

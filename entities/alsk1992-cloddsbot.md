@@ -36,7 +36,7 @@ Open Source AI trading agent that operates autonomously across 1000+ markets - P
 
 ## 相关项目
 
-[[mattpocock-skills]] [[agricidaniel-claude-seo]] [[obra-superpowers]] [[twobirdsfly-hentai-park]] [[openai-plugins]]
+[[heygen-com-hyperframes]] [[keygraphhq-shannon]] [[zeux-meshoptimizer]] [[twobirdsfly-hentai-park]] [[php-php-src]]
 
 **所属领域**: [[ai-agent]] [[erp]]
 

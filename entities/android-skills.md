@@ -36,7 +36,7 @@ No description
 
 ## 相关项目
 
-[[mattpocock-skills]] [[obra-superpowers]] [[openai-plugins]] [[mahlernim-google-timeline-visualizer]] [[ravindu644-droidspaces-oss]]
+[[ravindu644-droidspaces-oss]] [[aquasecurity-trivy]] [[mattpocock-skills]] [[openai-plugins]] [[bannedbook-fanqiang]]
 
 **所属领域**: [[ai-agent]]
 

@@ -38,7 +38,7 @@ Beautiful, Modern & Opinionated Linux
 
 ## 相关项目
 
-[[mattpocock-skills]] [[danieldaeschle-rusty-teams]] [[obra-superpowers]] [[mksglu-context-mode]] [[nvm-sh-nvm]]
+[[mksglu-context-mode]] [[mjmirza-app-store-compliance]] [[mattpocock-skills]] [[danieldaeschle-rusty-teams]] [[nvm-sh-nvm]]
 
 **所属领域**: [[cli]]
 

@@ -38,7 +38,7 @@ DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.
 
 ## 相关项目
 
-[[jamwithai-production-agentic-rag-course]] [[google-gemini-gemini-skills]] [[gofiber-fiber]] [[commaai-openpilot]] [[heygen-com-hyperframes]]
+[[nvidia-physicsnemo]] [[heygen-com-hyperframes]] [[keygraphhq-shannon]] [[google-gemini-gemini-skills]] [[gofiber-fiber]]
 
 **所属领域**: [[web]]
 

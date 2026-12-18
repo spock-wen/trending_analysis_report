@@ -36,7 +36,7 @@ A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back d
 
 ## 相关项目
 
-[[mattpocock-skills]] [[arnasdon-wacrm]] [[obra-superpowers]] [[jiafeimiao-k-cat-discimagestudio]] [[openai-plugins]]
+[[mksglu-context-mode]] [[unitycatalog-unitycatalog]] [[ntdevlabs-tiny11builder]] [[aquasecurity-trivy]] [[mattpocock-skills]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

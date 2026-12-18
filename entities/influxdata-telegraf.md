@@ -37,7 +37,7 @@ Agent for collecting, processing, aggregating, and writing metrics, logs, and ot
 
 ## 相关项目
 
-[[mattpocock-skills]] [[arnasdon-wacrm]] [[obra-superpowers]] [[abhinavxd-libredesk]] [[gofiber-fiber]]
+[[mksglu-context-mode]] [[unitycatalog-unitycatalog]] [[weave-os-router]] [[abhinavxd-libredesk]] [[gofiber-fiber]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

@@ -34,7 +34,7 @@ OpenReel Video - Professional browser-based video editor. Open source CapCut alt
 
 ## 相关项目
 
-[[twobirdsfly-hentai-park]] [[gofiber-fiber]] [[koala73-worldmonitor]] [[heygen-com-hyperframes]] [[shanraisshan-claude-code-best-practice]]
+[[heygen-com-hyperframes]] [[keygraphhq-shannon]] [[twobirdsfly-hentai-park]] [[leonxlnx-cinetic]] [[gofiber-fiber]]
 
 **所属领域**: [[web]]
 

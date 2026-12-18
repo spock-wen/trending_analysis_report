@@ -37,7 +37,7 @@ A lightweight, lightning-fast, in-process vector database
 
 ## 相关项目
 
-[[arnasdon-wacrm]] [[qbittorrent-qbittorrent]] [[bitcoin-bitcoin]] [[mksglu-context-mode]] [[prometheus-prometheus]]
+[[mksglu-context-mode]] [[qbittorrent-qbittorrent]] [[unitycatalog-unitycatalog]] [[zeux-meshoptimizer]] [[jesdga95-basalt]]
 
 **所属领域**: [[data]]
 

@@ -38,7 +38,7 @@ Turn Claude Code into a full game dev studio — 49 AI agents, 72 workflow skill
 
 ## 相关项目
 
-[[mattpocock-skills]] [[danieldaeschle-rusty-teams]] [[obra-superpowers]] [[openai-plugins]] [[mksglu-context-mode]]
+[[mksglu-context-mode]] [[mjmirza-app-store-compliance]] [[aquasecurity-trivy]] [[mattpocock-skills]] [[openai-plugins]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

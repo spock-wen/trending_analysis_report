@@ -38,7 +38,7 @@ VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice D
 
 ## 相关项目
 
-[[twobirdsfly-hentai-park]] [[jamwithai-production-agentic-rag-course]] [[google-gemini-gemini-skills]] [[alishahryar1-free-claude-code]] [[debpalash-voicestudio]]
+[[nvidia-physicsnemo]] [[debpalash-voicestudio]] [[copilotkit-openbot]] [[google-gemini-gemini-skills]] [[twobirdsfly-hentai-park]]
 
 **所属领域**: [[image-gen]] [[audio]]
 

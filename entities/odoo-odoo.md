@@ -35,7 +35,7 @@ Odoo. Open Source Apps To Grow Your Business.
 
 ## 相关项目
 
-[[agricidaniel-claude-seo]] [[obra-superpowers]] [[jamwithai-production-agentic-rag-course]] [[google-gemini-gemini-skills]] [[commaai-openpilot]]
+[[nvidia-physicsnemo]] [[zeux-meshoptimizer]] [[google-gemini-gemini-skills]] [[php-php-src]] [[vllm-project-vllm-ascend]]
 
 **所属领域**: [[erp]]
 

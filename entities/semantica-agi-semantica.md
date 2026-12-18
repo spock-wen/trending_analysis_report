@@ -38,7 +38,7 @@ Graph-Native Infrastructure for Context and Accountable AI Systems
 
 ## 相关项目
 
-[[mattpocock-skills]] [[ruvnet-ruflo]] [[obra-superpowers]] [[jamwithai-production-agentic-rag-course]] [[google-gemini-gemini-skills]]
+[[nvidia-physicsnemo]] [[xtool-org-xtool]] [[google-gemini-gemini-skills]] [[ruvnet-ruflo]] [[vllm-project-vllm-ascend]]
 
 **所属领域**: [[ai-agent]] [[devops]]
 

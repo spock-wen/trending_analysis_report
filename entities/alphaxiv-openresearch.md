@@ -38,7 +38,7 @@ Turn your coding agents into research agents
 
 ## 相关项目
 
-[[mattpocock-skills]] [[danieldaeschle-rusty-teams]] [[obra-superpowers]] [[openai-plugins]] [[affaan-m-ecc]]
+[[nvidia-physicsnemo]] [[tauricresearch-tradingagents]] [[horizon-rust-horizon]] [[nousresearch-hermes-agent]] [[fastrepl-anarlog]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

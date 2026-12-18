@@ -34,7 +34,7 @@ The agent harness performance optimization system. Skills, instincts, memory, se
 
 ## 相关项目
 
-[[mattpocock-skills]] [[obra-superpowers]] [[twobirdsfly-hentai-park]] [[openai-plugins]] [[affaan-m-ecc]]
+[[nvidia-physicsnemo]] [[mksglu-context-mode]] [[tauricresearch-tradingagents]] [[twobirdsfly-hentai-park]] [[bittersecurity-decepticon]]
 
 **所属领域**: [[ai-agent]] [[security]] [[science]]
 

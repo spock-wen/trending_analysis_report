@@ -34,7 +34,7 @@ Free, open-source Windows optimization tool for performance, privacy, and simpli
 
 ## 相关项目
 
-[[twobirdsfly-hentai-park]] [[jiafeimiao-k-cat-discimagestudio]] [[ntdevlabs-tiny11builder]] [[sonarr-sonarr]] [[cloudflare-security-audit-skill]]
+[[twobirdsfly-hentai-park]] [[bittersecurity-decepticon]] [[ntdevlabs-tiny11builder]] [[aquasecurity-trivy]] [[zaneris-passenger]]
 
 **所属领域**: [[security]]
 

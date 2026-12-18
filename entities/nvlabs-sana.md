@@ -34,7 +34,7 @@ SANA: Efficient High-Resolution Image Synthesis with Linear Diffusion Transforme
 
 ## 相关项目
 
-[[twobirdsfly-hentai-park]] [[jamwithai-production-agentic-rag-course]] [[google-gemini-gemini-skills]] [[purpledoubled-locally-uncensored]] [[commaai-openpilot]]
+[[nvidia-physicsnemo]] [[copilotkit-openbot]] [[google-gemini-gemini-skills]] [[twobirdsfly-hentai-park]] [[vllm-project-vllm-ascend]]
 
 **所属领域**: [[image-gen]]
 

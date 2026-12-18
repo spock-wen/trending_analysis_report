@@ -38,7 +38,7 @@ Reverse Engineering / Authorized Penetration Testing / Security Research Skill R
 
 ## 相关项目
 
-[[mattpocock-skills]] [[bwya77-vscode-dark-islands]] [[raphire-win11debloat]] [[danieldaeschle-rusty-teams]] [[obra-superpowers]]
+[[raphire-win11debloat]] [[nvidia-physicsnemo]] [[mksglu-context-mode]] [[tauricresearch-tradingagents]] [[actions-runner-images]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[security]] [[science]]
 

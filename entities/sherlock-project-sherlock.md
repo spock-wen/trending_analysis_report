@@ -38,5 +38,5 @@ Hunt down social media accounts by username across social networks
 
 ## 相关项目
 
-[[jamwithai-production-agentic-rag-course]] [[google-gemini-gemini-skills]] [[commaai-openpilot]] [[bittersecurity-decepticon]]
+[[vllm-project-vllm-ascend]] [[google-gemini-gemini-skills]] [[nvidia-physicsnemo]] [[commaai-openpilot]]
 

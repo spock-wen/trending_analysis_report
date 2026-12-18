@@ -38,7 +38,7 @@ OpenVINO™ is an open source toolkit for optimizing and deploying AI inference
 
 ## 相关项目
 
-[[mattpocock-skills]] [[ruvnet-ruflo]] [[obra-superpowers]] [[qbittorrent-qbittorrent]] [[openai-plugins]]
+[[nvidia-physicsnemo]] [[xtool-org-xtool]] [[qbittorrent-qbittorrent]] [[zeux-meshoptimizer]] [[ruvnet-ruflo]]
 
 **所属领域**: [[ai-agent]] [[devops]]
 

@@ -36,7 +36,7 @@ ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更�
 
 ## 相关项目
 
-[[mattpocock-skills]] [[nutlope-hallmark]] [[ruvnet-ruflo]] [[obra-superpowers]] [[diolinux-photogimp]]
+[[heygen-com-hyperframes]] [[keygraphhq-shannon]] [[jamwithai-production-agentic-rag-course]] [[hindsightai-hindsight]] [[ruvnet-ruflo]]
 
 **所属领域**: [[ai-agent]] [[web]] [[education]]
 

@@ -38,7 +38,7 @@ High-performance code intelligence MCP server. Indexes codebases into a persiste
 
 ## 相关项目
 
-[[mattpocock-skills]] [[arnasdon-wacrm]] [[obra-superpowers]] [[mpv-player-mpv]] [[openai-plugins]]
+[[mksglu-context-mode]] [[mpv-player-mpv]] [[genymobile-scrcpy]] [[unitycatalog-unitycatalog]] [[php-php-src]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

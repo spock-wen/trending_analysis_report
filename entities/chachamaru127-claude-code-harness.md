@@ -34,7 +34,7 @@ Claude Code Dedicated Development Harness - Achieving High-Quality Development T
 
 ## 相关项目
 
-[[mattpocock-skills]] [[danieldaeschle-rusty-teams]] [[obra-superpowers]] [[openai-plugins]] [[mksglu-context-mode]]
+[[mksglu-context-mode]] [[mjmirza-app-store-compliance]] [[aquasecurity-trivy]] [[mattpocock-skills]] [[openai-plugins]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

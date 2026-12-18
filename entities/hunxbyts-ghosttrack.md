@@ -38,5 +38,5 @@ Useful tool to track location or mobile number
 
 ## 相关项目
 
-[[jamwithai-production-agentic-rag-course]] [[google-gemini-gemini-skills]] [[commaai-openpilot]] [[bittersecurity-decepticon]]
+[[vllm-project-vllm-ascend]] [[google-gemini-gemini-skills]] [[nvidia-physicsnemo]] [[commaai-openpilot]]
 

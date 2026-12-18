@@ -34,7 +34,7 @@ In-depth tutorials on LLMs, RAGs and real-world AI agent applications.
 
 ## 相关项目
 
-[[mattpocock-skills]] [[ruvnet-ruflo]] [[openai-openai-cookbook]] [[obra-superpowers]] [[jamwithai-production-agentic-rag-course]]
+[[xiaomingx-ai-money-maker-handbook]] [[jamwithai-production-agentic-rag-course]] [[hindsightai-hindsight]] [[ruvnet-ruflo]] [[aquasecurity-trivy]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

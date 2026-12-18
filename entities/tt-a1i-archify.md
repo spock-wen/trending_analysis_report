@@ -38,7 +38,7 @@ Turn any idea, plan, or codebase into an interactive diagram or one-page answer:
 
 ## 相关项目
 
-[[mattpocock-skills]] [[obra-superpowers]] [[openai-plugins]] [[dietrichgebert-ponytail]] [[mksglu-context-mode]]
+[[mksglu-context-mode]] [[openai-plugins]] [[dietrichgebert-ponytail]] [[mattpocock-skills]] [[aquasecurity-trivy]]
 
 **所属领域**: [[ai-agent]]
 

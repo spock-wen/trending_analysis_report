@@ -35,7 +35,7 @@ Introduction to Autonomous Robots
 
 ## 相关项目
 
-[[mattpocock-skills]] [[obra-superpowers]] [[openai-plugins]] [[cs341-illinois-coursebook]] [[aquasecurity-trivy]]
+[[cs341-illinois-coursebook]] [[aquasecurity-trivy]] [[mattpocock-skills]] [[openai-plugins]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]]
 

@@ -34,7 +34,7 @@ A free, open source, and extensible speech-to-text application that works comple
 
 ## 相关项目
 
-[[mattpocock-skills]] [[danieldaeschle-rusty-teams]] [[obra-superpowers]] [[alishahryar1-free-claude-code]] [[openai-plugins]]
+[[debpalash-voicestudio]] [[horizon-rust-horizon]] [[microsoft-vibevoice]] [[alishahryar1-free-claude-code]] [[fastrepl-anarlog]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

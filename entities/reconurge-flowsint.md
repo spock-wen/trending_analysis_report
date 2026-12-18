@@ -37,7 +37,7 @@ A modern platform for visual, flexible, and extensible graph-based investigation
 
 ## 相关项目
 
-[[twobirdsfly-hentai-park]] [[koala73-worldmonitor]] [[heygen-com-hyperframes]] [[cloudflare-security-audit-skill]] [[aquasecurity-trivy]]
+[[heygen-com-hyperframes]] [[keygraphhq-shannon]] [[twobirdsfly-hentai-park]] [[leonxlnx-cinetic]] [[bittersecurity-decepticon]]
 
 **所属领域**: [[security]]
 

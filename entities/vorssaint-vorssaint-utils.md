@@ -34,7 +34,7 @@ Free and open-source macOS menu bar toolkit.
 
 ## 相关项目
 
-[[mattpocock-skills]] [[obra-superpowers]] [[openai-plugins]] [[abue-ammar-tinycast]] [[manaflow-ai-cmux]]
+[[xtool-org-xtool]] [[aquasecurity-trivy]] [[mattpocock-skills]] [[openai-plugins]] [[abue-ammar-tinycast]]
 
 **所属领域**: [[ai-agent]]
 

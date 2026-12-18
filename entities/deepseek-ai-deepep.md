@@ -35,7 +35,7 @@ DeepEP: an efficient expert-parallel communication library
 
 ## 相关项目
 
-[[mattpocock-skills]] [[obra-superpowers]] [[openai-plugins]] [[moonshotai-flashkda]] [[deepseek-ai-deepgemm]]
+[[aquasecurity-trivy]] [[mattpocock-skills]] [[openai-plugins]] [[deepseek-ai-deepgemm]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]]
 

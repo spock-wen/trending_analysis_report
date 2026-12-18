@@ -34,7 +34,7 @@ Disk encryption with strong security based on TrueCrypt
 
 ## 相关项目
 
-[[mpv-player-mpv]] [[twobirdsfly-hentai-park]] [[openssl-openssl]] [[cloudflare-security-audit-skill]] [[aquasecurity-trivy]]
+[[mpv-player-mpv]] [[genymobile-scrcpy]] [[twobirdsfly-hentai-park]] [[php-php-src]] [[bittersecurity-decepticon]]
 
 **所属领域**: [[security]]
 

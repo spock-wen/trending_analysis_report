@@ -34,7 +34,7 @@ End-to-end, code-first tutorials for building production-grade GenAI agents. Fro
 
 ## 相关项目
 
-[[mattpocock-skills]] [[ruvnet-ruflo]] [[openai-openai-cookbook]] [[patchy631-ai-engineering-hub]] [[obra-superpowers]]
+[[nvidia-physicsnemo]] [[xiaomingx-ai-money-maker-handbook]] [[xtool-org-xtool]] [[jamwithai-production-agentic-rag-course]] [[hindsightai-hindsight]]
 
 **所属领域**: [[ai-agent]] [[devops]] [[education]] [[erp]]
 

@@ -38,7 +38,7 @@ Open-source live-chat, email support, omni-channel desk. An alternative to Inter
 
 ## 相关项目
 
-[[mattpocock-skills]] [[obra-superpowers]] [[docusealco-docuseal]] [[openai-plugins]] [[rails-rails]]
+[[we-promise-sure]] [[aquasecurity-trivy]] [[mattpocock-skills]] [[openai-plugins]] [[docusealco-docuseal]]
 
 **所属领域**: [[ai-agent]]
 

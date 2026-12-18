@@ -34,7 +34,7 @@ eBPF-based Networking, Security, and Observability
 
 ## 相关项目
 
-[[ruvnet-ruflo]] [[abhinavxd-libredesk]] [[gofiber-fiber]] [[twobirdsfly-hentai-park]] [[koala73-worldmonitor]]
+[[nvidia-physicsnemo]] [[xtool-org-xtool]] [[weave-os-router]] [[ruvnet-ruflo]] [[abhinavxd-libredesk]]
 
 **所属领域**: [[devops]] [[security]]
 

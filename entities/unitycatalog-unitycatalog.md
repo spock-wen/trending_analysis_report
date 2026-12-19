@@ -34,7 +34,7 @@ Open, Multi-modal Catalog for Data & AI
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[elastic-elasticsearch]] [[floci-io-floci]] [[aquasecurity-trivy]] [[mattpocock-skills]]
+[[fastrepl-anarlog]] [[commaai-openpilot]] [[mattpocock-skills]] [[hkuds-vibe-trading]] [[google-gemini-gemini-skills]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

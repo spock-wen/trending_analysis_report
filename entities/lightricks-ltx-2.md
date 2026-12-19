@@ -37,7 +37,7 @@ Official Python inference and LoRA trainer package for the LTX-2 audio–video g
 
 ## 相关项目
 
-[[nvidia-physicsnemo]] [[debpalash-voicestudio]] [[google-gemini-gemini-skills]] [[microsoft-vibevoice]] [[alishahryar1-free-claude-code]]
+[[commaai-openpilot]] [[mattpocock-skills]] [[nvidia-physicsnemo]] [[alishahryar1-free-claude-code]] [[hkuds-vibe-trading]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

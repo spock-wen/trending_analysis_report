@@ -35,7 +35,7 @@ A curated list of Artificial Intelligence (AI) courses, books, video lectures an
 
 ## 相关项目
 
-[[xiaomingx-ai-money-maker-handbook]] [[nvidia-physicsnemo]] [[jamwithai-production-agentic-rag-course]] [[hindsightai-hindsight]] [[tauricresearch-tradingagents]]
+[[commaai-openpilot]] [[mattpocock-skills]] [[nvidia-physicsnemo]] [[hkuds-vibe-trading]] [[google-gemini-gemini-skills]]
 
 **所属领域**: [[ai-agent]] [[education]] [[science]]
 

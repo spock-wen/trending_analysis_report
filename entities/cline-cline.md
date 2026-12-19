@@ -36,7 +36,7 @@ Autonomous coding agent as an SDK, IDE extension, or CLI assistant.
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[keygraphhq-shannon]] [[mksglu-context-mode]] [[twobirdsfly-hentai-park]] [[leonxlnx-cinetic]]
+[[heygen-com-hyperframes]] [[commaai-openpilot]] [[mattpocock-skills]] [[hkuds-vibe-trading]] [[immich-app-immich]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

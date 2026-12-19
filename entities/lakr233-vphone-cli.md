@@ -35,7 +35,7 @@ No description
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[xtool-org-xtool]] [[vorssaint-vorssaint-utils]] [[mattpocock-skills]] [[danieldaeschle-rusty-teams]]
+[[mattpocock-skills]] [[sickn33-agentic-awesome-skills]] [[seemoo-lab-openhaystack]] [[obra-superpowers]] [[xtool-org-xtool]]
 
 **所属领域**: [[cli]]
 

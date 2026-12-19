@@ -37,7 +37,7 @@ A modern platform for visual, flexible, and extensible graph-based investigation
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[keygraphhq-shannon]] [[twobirdsfly-hentai-park]] [[leonxlnx-cinetic]] [[bittersecurity-decepticon]]
+[[heygen-com-hyperframes]] [[immich-app-immich]] [[leonxlnx-cinetic]] [[bittersecurity-decepticon]] [[0x4m4-hexstrike-ai]]
 
 **所属领域**: [[security]]
 

@@ -38,7 +38,7 @@ Browser automation CLI for AI agents
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[keygraphhq-shannon]] [[mksglu-context-mode]] [[horizon-rust-horizon]] [[gofiber-fiber]]
+[[heygen-com-hyperframes]] [[fastrepl-anarlog]] [[alexsjones-llmfit]] [[mattpocock-skills]] [[commaai-openpilot]]
 
 **所属领域**: [[ai-agent]] [[web]] [[cli]]
 

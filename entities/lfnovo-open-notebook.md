@@ -37,5 +37,5 @@ An Open Source implementation of Notebook LM with more flexibility and features
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[twobirdsfly-hentai-park]] [[leonxlnx-cinetic]] [[keygraphhq-shannon]]
+[[immich-app-immich]] [[twobirdsfly-hentai-park]] [[heygen-com-hyperframes]] [[leonxlnx-cinetic]]
 

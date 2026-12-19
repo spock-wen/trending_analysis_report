@@ -38,7 +38,7 @@ The open-source AI voice studio. Clone, dictate, create.
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[keygraphhq-shannon]] [[debpalash-voicestudio]] [[twobirdsfly-hentai-park]] [[leonxlnx-cinetic]]
+[[heygen-com-hyperframes]] [[commaai-openpilot]] [[mattpocock-skills]] [[alishahryar1-free-claude-code]] [[hkuds-vibe-trading]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

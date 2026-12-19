@@ -1,7 +1,7 @@
 ---
 title: "devops"
 created: 2026-06-27
-updated: 2026-12-19
+updated: 2026-12-20
 type: concept
 tags: [devops]
 confidence: medium

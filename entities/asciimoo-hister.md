@@ -36,5 +36,5 @@ Your own search engine
 
 ## 相关项目
 
-[[aquasecurity-trivy]] [[abhinavxd-libredesk]] [[gofiber-fiber]] [[weave-os-router]]
+[[abhinavxd-libredesk]] [[weave-os-router]] [[aquasecurity-trivy]] [[gofiber-fiber]]
 

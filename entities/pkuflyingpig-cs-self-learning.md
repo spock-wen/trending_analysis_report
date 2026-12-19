@@ -34,7 +34,7 @@ language: "HTML"
 
 ## 相关项目
 
-[[xiaomingx-ai-money-maker-handbook]] [[heygen-com-hyperframes]] [[keygraphhq-shannon]] [[jamwithai-production-agentic-rag-course]] [[hindsightai-hindsight]]
+[[heygen-com-hyperframes]] [[gofiber-fiber]] [[cathrynlavery-diagram-design]] [[alchaincyf-huashu-design]] [[shanraisshan-claude-code-best-practice]]
 
 **所属领域**: [[web]] [[education]]
 

@@ -35,7 +35,7 @@ qBittorrent BitTorrent client
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[zeux-meshoptimizer]] [[jesdga95-basalt]] [[bitcoin-bitcoin]] [[mattpocock-skills]]
+[[mattpocock-skills]] [[bitcoin-bitcoin]] [[jesdga95-basalt]] [[sickn33-agentic-awesome-skills]] [[obra-superpowers]]
 
 **所属领域**: [[cli]]
 

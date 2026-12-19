@@ -38,7 +38,7 @@ LIST OF ALL MY JAILBREAKS
 
 ## 相关项目
 
-[[aquasecurity-trivy]] [[mattpocock-skills]] [[obra-superpowers]] [[openai-plugins]]
+[[google-gemini-gemini-skills]] [[commaai-openpilot]] [[mattpocock-skills]] [[hkuds-vibe-trading]]
 
 **所属领域**: [[ai-agent]]
 

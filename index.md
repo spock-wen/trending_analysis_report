@@ -1,10 +1,11 @@
 # GitHub Trending Wiki Index
 
 > 内容目录。所有 wiki 页面按类型分组，每条一行：wikilink + 摘要。
-> 最后更新：2026-12-19 | 总页面：971
+> 最后更新：2026-12-20 | 总页面：976
 
 ## Entities
 
+- [[0x4m4-hexstrike-ai|hexstrike-ai]] — HexStrike AI MCP Agents is an advanced MCP server that lets ... 🆕
 - [[0xnyk-council-of-high-intelligence|council-of-high-intelligence]] — 18 AI personas deliberate your hardest decisions across mult...
 - [[1jehuang-jcode|jcode]] — The most RAM efficient harness
 - [[3b1b-manim|manim]] — Animation engine for explanatory math videos
@@ -193,7 +194,7 @@
 - [[colemurray-background-agents|background-agents]] — An open-source background agents coding system
 - [[colinhacks-zod|zod]] — TypeScript-first schema validation with static type inferenc...
 - [[comfy-org-comfyui|ComfyUI]] — The most powerful and modular diffusion model GUI, api and b... 🔥
-- [[commaai-openpilot|openpilot]] — openpilot is an operating system for robotics. Currently, it... 🆕
+- [[commaai-openpilot|openpilot]] — openpilot is an operating system for robotics. Currently, it... 🔥
 - [[composiohq-awesome-claude-skills|awesome-claude-skills]] — A curated list of awesome Claude Skills, resources, and tool...
 - [[composiohq-awesome-codex-skills|awesome-codex-skills]] — A curated list of practical Codex skills for automating work... 🔥
 - [[conardli-garden-skills|garden-skills]] — ConardLi's open-source Skills collection, featuring web desi...
@@ -345,7 +346,8 @@
 - [[google-deepmind-mujoco|mujoco]] — Multi-Joint dynamics with Contact. A general purpose physics... 🔥
 - [[google-deepmind-weathernext|weathernext]] — No description 🆕
 - [[google-gemini-gemini-cli|gemini-cli]] — An open-source AI agent that brings the power of Gemini dire...
-- [[google-gemini-gemini-skills|gemini-skills]] — Skills for the Gemini API, SDK and model/agent interactions 🆕
+- [[google-gemini-gemini-skills|gemini-skills]] — Skills for the Gemini API, SDK and model/agent interactions 🔥
+- [[google-gnm|GNM]] — An open ecosystem of parametric human models and perception ... 🆕
 - [[google-googletest|googletest]] — GoogleTest - Google Testing and Mocking Framework 🔥
 - [[google-guava|guava]] — Google core libraries for Java 🔥
 - [[google-labs-code-stitch-skills|stitch-skills]] — A library of Agent Skills designed to work with the Stitch M... 🔥
@@ -382,12 +384,13 @@
 - [[heygen-com-hyperframes|hyperframes]] — Open-source AI video editor: edit your own footage, or creat... 🔥
 - [[higgsfield-ai-higgsfield|higgsfield]] — Fault-tolerant, highly scalable GPU orchestration, and a mac... 🆕
 - [[hindsightai-hindsight|hindsight]] — Hindsight: Agent Memory That Learns 🔥
+- [[hiveforensics-ai-knolo-core|knolo-core]] — The open framework AI agents use to share knowledge with one... 🆕
 - [[hkuds-ai-trader|AI-Trader]] — "AI-Trader: 100% Fully-Automated Agent-Native Trading"
 - [[hkuds-cli-anything|CLI-Anything]] — "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub:... 🔥
 - [[hkuds-deeptutor|DeepTutor]] — DeepTutor: Lifelong Personalized Tutoring. https://deeptutor... 🔥
 - [[hkuds-lightrag|LightRAG]] — [EMNLP2025] "LightRAG: Simple and Fast Retrieval-Augmented G...
 - [[hkuds-rag-anything|RAG-Anything]] — "RAG-Anything: All-in-One RAG Framework" 🆕
-- [[hkuds-vibe-trading|Vibe-Trading]] — "Vibe-Trading: Your Personal Trading Agent" 🔥
+- [[hkuds-vibe-trading|Vibe-Trading]] — "Vibe-Trading: Your Personal Trading Agent"
 - [[hkuds-vimax|ViMax]] — "ViMax: Agentic Video Generation (Director, Screenwriter, Pr... 🆕
 - [[hmbown-deepseek-tui|DeepSeek-TUI]] — Coding agent for DeepSeek models that runs in your terminal 🔥
 - [[hmjz100-linkswift|LinkSwift]] — 一个基于 JavaScript 的网盘文件下载地址获取工具。基于【网盘直链下载助手】修改 ，支持 百度网盘 / 阿里云盘...
@@ -769,6 +772,7 @@
 - [[santifer-career-ops|career-ops]] — Open-source AI job search: scan job portals, evaluate listin... 🔥
 - [[scenario-labs-skills|skills]] — Get production-ready images, video, audio, and 3D from any A... 🆕
 - [[schollz-croc|croc]] — Easily and securely send things from one computer to another... 🆕
+- [[seemoo-lab-openhaystack|openhaystack]] — Build your own 'AirTags' 🏷 today! Framework for tracking per... 🆕
 - [[semantica-agi-semantica|semantica]] — Graph-Native Infrastructure for Context and Accountable AI S... 🔥
 - [[sepinf-inc-iped|IPED]] — IPED Digital Forensic Tool. It is an open source software th...
 - [[shadcn-improve|improve]] — Use your most capable model to audit your codebase and write...
@@ -781,6 +785,7 @@
 - [[shiyu-coder-kronos|Kronos]] — Kronos: A Foundation Model for the Language of Financial Mar...
 - [[shubhamsaboo-awesome-llm-apps|awesome-llm-apps]] — 100+ AI Agents, Agent Skills and RAG Apps - Free and Open So...
 - [[shy3130-tick-stock-panel|tick-stock-panel]] — TSP自托管、零运维的 A 股「选股 + 监控 + 回测」量化工作台 | LLM能力驱使策略定制+个股分析+复盘 | 自...
+- [[sickn33-agentic-awesome-skills|agentic-awesome-skills]] — 3,823+ reusable AI agent skills for Claude Code, Codex, Curs... 🆕
 - [[siddharthvaddem-openscreen|openscreen]] — Create stunning demos for free. Open-source, no subscription... 🔥
 - [[significant-gravitas-autogpt|AutoGPT]] — AutoGPT is the vision of accessible AI for everyone, to use ... 🆕
 - [[simoneavogadro-android-reverse-engineering-skill|android-reverse-engineering-skill]] — Claude Code skill to support Android app's reverse engineeri... 🆕
@@ -880,7 +885,7 @@
 - [[unclebob-swarm-forge|swarm-forge]] — A simple tool for coordinating several AI agents.
 - [[unclecheng-li-vulnclaw|VulnClaw]] — 基于 AI Agent + MCP 工具链 + 渗透 Skill 编排， 配合大语言模型， 自然语言输入 → 自动完成「...
 - [[unclecode-crawl4ai|crawl4ai]] — 🚀🤖 Crawl4AI: Open-source LLM Friendly Web Crawler & Scraper....
-- [[unitycatalog-unitycatalog|unitycatalog]] — Open, Multi-modal Catalog for Data & AI 🆕
+- [[unitycatalog-unitycatalog|unitycatalog]] — Open, Multi-modal Catalog for Data & AI
 - [[universal-debloater-alliance-universal-android-debloater-next-generation|universal-android-debloater-next-generation]] — Cross-platform GUI written in Rust using ADB to debloat non-... 🔥
 - [[universidade-livre-ciencia-da-computacao|ciencia-da-computacao]] — 🎓 Um caminho para a educação autodidata em Ciência da Comput...
 - [[unslothai-unsloth|unsloth]] — Local UI to run and train LLMs and diffusion models. Support... 🔥

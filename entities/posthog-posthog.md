@@ -38,7 +38,7 @@ language: "Python"
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[keygraphhq-shannon]] [[vllm-project-vllm-ascend]] [[aquasecurity-trivy]] [[openai-plugins]]
+[[heygen-com-hyperframes]] [[fastrepl-anarlog]] [[commaai-openpilot]] [[mattpocock-skills]] [[nvidia-physicsnemo]]
 
 **所属领域**: [[ai-agent]] [[web]] [[data]] [[devops]]
 

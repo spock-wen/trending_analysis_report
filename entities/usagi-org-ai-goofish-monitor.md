@@ -35,7 +35,7 @@ language: "Python"
 
 ## 相关项目
 
-[[nvidia-physicsnemo]] [[xtool-org-xtool]] [[google-gemini-gemini-skills]] [[ruvnet-ruflo]] [[vllm-project-vllm-ascend]]
+[[commaai-openpilot]] [[mattpocock-skills]] [[nvidia-physicsnemo]] [[hkuds-vibe-trading]] [[google-gemini-gemini-skills]]
 
 **所属领域**: [[ai-agent]] [[devops]]
 

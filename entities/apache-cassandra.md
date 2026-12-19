@@ -34,7 +34,7 @@ Open source transactional distributed database. Linear scalability and proven fa
 
 ## 相关项目
 
-[[nvidia-physicsnemo]] [[mksglu-context-mode]] [[xtool-org-xtool]] [[elastic-elasticsearch]] [[unitycatalog-unitycatalog]]
+[[fastrepl-anarlog]] [[nvidia-physicsnemo]] [[elastic-elasticsearch]] [[koala73-worldmonitor]] [[floci-io-floci]]
 
 **所属领域**: [[data]] [[devops]]
 

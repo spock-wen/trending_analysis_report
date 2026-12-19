@@ -35,7 +35,7 @@ language: "JavaScript"
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[debpalash-voicestudio]] [[copilotkit-openbot]] [[twobirdsfly-hentai-park]] [[microsoft-vibevoice]]
+[[commaai-openpilot]] [[mattpocock-skills]] [[mksglu-context-mode]] [[hiveforensics-ai-knolo-core]] [[openai-plugins]]
 
 **所属领域**: [[ai-agent]] [[image-gen]] [[audio]]
 

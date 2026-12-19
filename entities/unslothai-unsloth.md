@@ -38,7 +38,7 @@ Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, 
 
 ## 相关项目
 
-[[nvidia-physicsnemo]] [[copilotkit-openbot]] [[google-gemini-gemini-skills]] [[twobirdsfly-hentai-park]] [[vllm-project-vllm-ascend]]
+[[commaai-openpilot]] [[mattpocock-skills]] [[nvidia-physicsnemo]] [[hiveforensics-ai-knolo-core]] [[hkuds-vibe-trading]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
 

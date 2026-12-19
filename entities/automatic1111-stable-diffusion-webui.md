@@ -34,7 +34,7 @@ Stable Diffusion web UI
 
 ## 相关项目
 
-[[nvidia-physicsnemo]] [[heygen-com-hyperframes]] [[keygraphhq-shannon]] [[copilotkit-openbot]] [[google-gemini-gemini-skills]]
+[[heygen-com-hyperframes]] [[commaai-openpilot]] [[hiveforensics-ai-knolo-core]] [[nvidia-physicsnemo]] [[shanraisshan-claude-code-best-practice]]
 
 **所属领域**: [[web]] [[image-gen]]
 

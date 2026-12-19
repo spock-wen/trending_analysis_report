@@ -34,7 +34,7 @@ Painless E2E Automation for Mobile and Web
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[keygraphhq-shannon]] [[ravindu644-droidspaces-oss]] [[gofiber-fiber]] [[aquasecurity-trivy]]
+[[heygen-com-hyperframes]] [[bannedbook-fanqiang]] [[commaai-openpilot]] [[mattpocock-skills]] [[hkuds-vibe-trading]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

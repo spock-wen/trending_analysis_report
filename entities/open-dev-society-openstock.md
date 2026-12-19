@@ -38,7 +38,7 @@ OpenStock is an open-source alternative to expensive market platforms. Track rea
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[keygraphhq-shannon]] [[twobirdsfly-hentai-park]] [[leonxlnx-cinetic]] [[aquasecurity-trivy]]
+[[heygen-com-hyperframes]] [[commaai-openpilot]] [[mattpocock-skills]] [[hkuds-vibe-trading]] [[immich-app-immich]]
 
 **所属领域**: [[ai-agent]]
 

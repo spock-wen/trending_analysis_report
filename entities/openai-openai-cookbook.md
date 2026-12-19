@@ -34,7 +34,7 @@ Examples and guides for using the OpenAI API
 
 ## 相关项目
 
-[[patchy631-ai-engineering-hub]] [[aquasecurity-trivy]] [[mattpocock-skills]] [[openai-plugins]] [[xiaolai-the-craft-of-selfteaching]]
+[[lyogavin-airllm]] [[patchy631-ai-engineering-hub]] [[mattpocock-skills]] [[commaai-openpilot]] [[hkuds-vibe-trading]]
 
 **所属领域**: [[ai-agent]]
 

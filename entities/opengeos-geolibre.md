@@ -36,7 +36,7 @@ A lightweight, cloud-native GIS platform for visualizing, exploring, and analyzi
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[keygraphhq-shannon]] [[mksglu-context-mode]] [[unitycatalog-unitycatalog]] [[twobirdsfly-hentai-park]]
+[[heygen-com-hyperframes]] [[fastrepl-anarlog]] [[shanraisshan-claude-code-best-practice]] [[immich-app-immich]] [[gofiber-fiber]]
 
 **所属领域**: [[web]] [[data]]
 

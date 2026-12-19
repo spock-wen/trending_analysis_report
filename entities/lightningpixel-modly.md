@@ -35,7 +35,7 @@ Desktop app to generate 3D models from images or prompt using local AI — runs 
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[keygraphhq-shannon]] [[copilotkit-openbot]] [[twobirdsfly-hentai-park]] [[leonxlnx-cinetic]]
+[[heygen-com-hyperframes]] [[commaai-openpilot]] [[mattpocock-skills]] [[hiveforensics-ai-knolo-core]] [[hkuds-vibe-trading]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
 

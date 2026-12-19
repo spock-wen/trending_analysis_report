@@ -35,7 +35,7 @@ MOSS‑TTS Family is an open‑source speech and sound generation model family f
 
 ## 相关项目
 
-[[nvidia-physicsnemo]] [[debpalash-voicestudio]] [[copilotkit-openbot]] [[google-gemini-gemini-skills]] [[twobirdsfly-hentai-park]]
+[[commaai-openpilot]] [[mattpocock-skills]] [[nvidia-physicsnemo]] [[hiveforensics-ai-knolo-core]] [[hkuds-vibe-trading]]
 
 **所属领域**: [[ai-agent]] [[image-gen]] [[audio]]
 

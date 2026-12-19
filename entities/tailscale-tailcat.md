@@ -36,7 +36,7 @@ like netcat, but over Tailscale's data plane, without Tailscale's control plane
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[unitycatalog-unitycatalog]] [[weave-os-router]] [[abhinavxd-libredesk]] [[gofiber-fiber]]
+[[fastrepl-anarlog]] [[commaai-openpilot]] [[mattpocock-skills]] [[weave-os-router]] [[gofiber-fiber]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

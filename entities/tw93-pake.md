@@ -35,7 +35,7 @@ language: "Rust"
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[keygraphhq-shannon]] [[mksglu-context-mode]] [[horizon-rust-horizon]] [[gofiber-fiber]]
+[[heygen-com-hyperframes]] [[fastrepl-anarlog]] [[alexsjones-llmfit]] [[mattpocock-skills]] [[shanraisshan-claude-code-best-practice]]
 
 **所属领域**: [[web]] [[cli]]
 

@@ -38,7 +38,7 @@ CLI tool for configuring and monitoring Claude Code
 
 ## 相关项目
 
-[[nvidia-physicsnemo]] [[mksglu-context-mode]] [[xtool-org-xtool]] [[google-gemini-gemini-skills]] [[ruvnet-ruflo]]
+[[commaai-openpilot]] [[mattpocock-skills]] [[nvidia-physicsnemo]] [[hkuds-vibe-trading]] [[google-gemini-gemini-skills]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[devops]]
 

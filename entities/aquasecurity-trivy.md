@@ -38,7 +38,7 @@ Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes
 
 ## 相关项目
 
-[[weave-os-router]] [[twobirdsfly-hentai-park]] [[abhinavxd-libredesk]] [[gofiber-fiber]] [[bittersecurity-decepticon]]
+[[commaai-openpilot]] [[mattpocock-skills]] [[weave-os-router]] [[hkuds-vibe-trading]] [[gofiber-fiber]]
 
 **所属领域**: [[ai-agent]] [[security]]
 

@@ -38,7 +38,7 @@ Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns
 
 ## 相关项目
 
-[[nvidia-physicsnemo]] [[mksglu-context-mode]] [[unitycatalog-unitycatalog]] [[google-gemini-gemini-skills]] [[twobirdsfly-hentai-park]]
+[[fastrepl-anarlog]] [[commaai-openpilot]] [[mattpocock-skills]] [[nvidia-physicsnemo]] [[hkuds-vibe-trading]]
 
 **所属领域**: [[ai-agent]] [[data]] [[security]]
 

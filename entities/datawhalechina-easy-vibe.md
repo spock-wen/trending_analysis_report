@@ -36,7 +36,7 @@ language: "JavaScript"
 
 ## 相关项目
 
-[[xiaomingx-ai-money-maker-handbook]] [[mksglu-context-mode]] [[jamwithai-production-agentic-rag-course]] [[unitycatalog-unitycatalog]] [[hindsightai-hindsight]]
+[[fastrepl-anarlog]] [[mksglu-context-mode]] [[hiveforensics-ai-knolo-core]] [[hindsightai-hindsight]] [[openai-plugins]]
 
 **所属领域**: [[data]] [[education]]
 

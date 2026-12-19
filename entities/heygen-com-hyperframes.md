@@ -38,7 +38,7 @@ Open-source AI video editor: edit your own footage, or create and remake any vid
 
 ## 相关项目
 
-[[keygraphhq-shannon]] [[twobirdsfly-hentai-park]] [[leonxlnx-cinetic]] [[gofiber-fiber]] [[aquasecurity-trivy]]
+[[commaai-openpilot]] [[mattpocock-skills]] [[hkuds-vibe-trading]] [[immich-app-immich]] [[google-gemini-gemini-skills]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

@@ -34,7 +34,7 @@ Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE
 
 ## 相关项目
 
-[[nvidia-physicsnemo]] [[copilotkit-openbot]] [[google-gemini-gemini-skills]] [[twobirdsfly-hentai-park]] [[bittersecurity-decepticon]]
+[[commaai-openpilot]] [[mattpocock-skills]] [[nvidia-physicsnemo]] [[hiveforensics-ai-knolo-core]] [[hkuds-vibe-trading]]
 
 **所属领域**: [[ai-agent]] [[security]] [[image-gen]]
 

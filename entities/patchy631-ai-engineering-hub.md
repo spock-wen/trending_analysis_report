@@ -34,7 +34,7 @@ In-depth tutorials on LLMs, RAGs and real-world AI agent applications.
 
 ## 相关项目
 
-[[xiaomingx-ai-money-maker-handbook]] [[jamwithai-production-agentic-rag-course]] [[hindsightai-hindsight]] [[ruvnet-ruflo]] [[aquasecurity-trivy]]
+[[lyogavin-airllm]] [[openai-openai-cookbook]] [[mattpocock-skills]] [[commaai-openpilot]] [[hkuds-vibe-trading]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

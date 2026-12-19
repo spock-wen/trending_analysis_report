@@ -38,7 +38,7 @@ Coding agent for DeepSeek models that runs in your terminal
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[horizon-rust-horizon]] [[fastrepl-anarlog]] [[mattpocock-skills]] [[alexsjones-llmfit]]
+[[fastrepl-anarlog]] [[alexsjones-llmfit]] [[mattpocock-skills]] [[commaai-openpilot]] [[hkuds-vibe-trading]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

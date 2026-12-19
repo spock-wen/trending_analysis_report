@@ -38,7 +38,7 @@ Turn your coding agents into research agents
 
 ## 相关项目
 
-[[nvidia-physicsnemo]] [[tauricresearch-tradingagents]] [[horizon-rust-horizon]] [[nousresearch-hermes-agent]] [[fastrepl-anarlog]]
+[[fastrepl-anarlog]] [[alexsjones-llmfit]] [[mattpocock-skills]] [[commaai-openpilot]] [[nvidia-physicsnemo]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

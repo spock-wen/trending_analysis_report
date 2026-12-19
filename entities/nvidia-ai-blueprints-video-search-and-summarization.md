@@ -36,7 +36,7 @@ Suite of reference architectures for building GPU-accelerated vision agents and 
 
 ## 相关项目
 
-[[nvidia-physicsnemo]] [[mksglu-context-mode]] [[unitycatalog-unitycatalog]] [[google-gemini-gemini-skills]] [[vllm-project-vllm-ascend]]
+[[fastrepl-anarlog]] [[commaai-openpilot]] [[mattpocock-skills]] [[nvidia-physicsnemo]] [[hkuds-vibe-trading]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

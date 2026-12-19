@@ -34,7 +34,7 @@ Fine-tune LLMs from one YAML. Layer streaming trains an 8B model on a 4 GB lapto
 
 ## 相关项目
 
-[[nvidia-physicsnemo]] [[google-gemini-gemini-skills]] [[vllm-project-vllm-ascend]] [[mattpocock-skills]] [[aquasecurity-trivy]]
+[[commaai-openpilot]] [[mattpocock-skills]] [[nvidia-physicsnemo]] [[hkuds-vibe-trading]] [[google-gemini-gemini-skills]]
 
 **所属领域**: [[ai-agent]]
 

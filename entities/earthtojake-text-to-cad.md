@@ -38,7 +38,7 @@ Give your agent CAD superpowers.
 
 ## 相关项目
 
-[[nvidia-physicsnemo]] [[zeux-meshoptimizer]] [[google-gemini-gemini-skills]] [[php-php-src]] [[vllm-project-vllm-ascend]]
+[[commaai-openpilot]] [[mattpocock-skills]] [[nvidia-physicsnemo]] [[php-php-src]] [[hkuds-vibe-trading]]
 
 **所属领域**: [[ai-agent]] [[erp]]
 

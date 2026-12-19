@@ -34,7 +34,7 @@ End-to-end, code-first tutorials for building production-grade GenAI agents. Fro
 
 ## 相关项目
 
-[[nvidia-physicsnemo]] [[xiaomingx-ai-money-maker-handbook]] [[xtool-org-xtool]] [[jamwithai-production-agentic-rag-course]] [[hindsightai-hindsight]]
+[[php-php-src]] [[nvidia-physicsnemo]] [[hkuds-vibe-trading]] [[google-gemini-gemini-skills]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]] [[devops]] [[education]] [[erp]]
 

@@ -35,5 +35,5 @@ Display and control your Android device
 
 ## 相关项目
 
-[[php-php-src]] [[nginx-nginx]] [[mpv-player-mpv]]
+[[antirez-ds4]] [[php-php-src]] [[nginx-nginx]]
 

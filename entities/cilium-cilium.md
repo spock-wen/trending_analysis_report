@@ -34,7 +34,7 @@ eBPF-based Networking, Security, and Observability
 
 ## 相关项目
 
-[[nvidia-physicsnemo]] [[xtool-org-xtool]] [[weave-os-router]] [[ruvnet-ruflo]] [[abhinavxd-libredesk]]
+[[nvidia-physicsnemo]] [[weave-os-router]] [[gofiber-fiber]] [[abhinavxd-libredesk]] [[koala73-worldmonitor]]
 
 **所属领域**: [[devops]] [[security]]
 

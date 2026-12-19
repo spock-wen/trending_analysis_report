@@ -34,7 +34,7 @@ Free and Open Source Enterprise Resource Planning (ERP)
 
 ## 相关项目
 
-[[nvidia-physicsnemo]] [[zeux-meshoptimizer]] [[google-gemini-gemini-skills]] [[php-php-src]] [[vllm-project-vllm-ascend]]
+[[commaai-openpilot]] [[php-php-src]] [[nvidia-physicsnemo]] [[hkuds-vibe-trading]] [[google-gemini-gemini-skills]]
 
 **所属领域**: [[erp]]
 

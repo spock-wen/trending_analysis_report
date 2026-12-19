@@ -35,7 +35,7 @@ A maintained, feature-rich and performance oriented, neofetch like system inform
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[mpv-player-mpv]] [[genymobile-scrcpy]] [[php-php-src]] [[aquasecurity-trivy]]
+[[php-php-src]] [[mattpocock-skills]] [[nginx-nginx]] [[commaai-openpilot]] [[hkuds-vibe-trading]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

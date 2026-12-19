@@ -34,7 +34,7 @@ Transform unstructured text into structured knowledge with LLMs. Graphs, hypergr
 
 ## 相关项目
 
-[[nvidia-physicsnemo]] [[mksglu-context-mode]] [[google-gemini-gemini-skills]] [[vllm-project-vllm-ascend]] [[mattpocock-skills]]
+[[commaai-openpilot]] [[mattpocock-skills]] [[nvidia-physicsnemo]] [[hkuds-vibe-trading]] [[google-gemini-gemini-skills]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

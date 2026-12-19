@@ -34,5 +34,5 @@ A free open source IT asset/license management system
 
 ## 相关项目
 
-[[swoole-typephp]] [[coollabsio-coolify]] [[symfony-symfony]]
+[[symfony-symfony]] [[swoole-typephp]] [[coollabsio-coolify]]
 

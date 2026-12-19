@@ -38,7 +38,7 @@ Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[unitycatalog-unitycatalog]] [[openai-plugins]] [[dietrichgebert-ponytail]] [[mattpocock-skills]]
+[[fastrepl-anarlog]] [[commaai-openpilot]] [[mattpocock-skills]] [[mksglu-context-mode]] [[hiveforensics-ai-knolo-core]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

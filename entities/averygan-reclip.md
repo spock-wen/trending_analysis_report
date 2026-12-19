@@ -36,7 +36,7 @@ Download videos from almost any website. Lightweight, self-hosted media download
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[keygraphhq-shannon]] [[mksglu-context-mode]] [[alchaincyf-huashu-design]] [[gofiber-fiber]]
+[[heygen-com-hyperframes]] [[mattpocock-skills]] [[gofiber-fiber]] [[cathrynlavery-diagram-design]] [[alchaincyf-huashu-design]]
 
 **所属领域**: [[web]] [[cli]]
 

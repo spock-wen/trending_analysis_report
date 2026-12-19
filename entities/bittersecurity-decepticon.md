@@ -38,7 +38,7 @@ Autonomous Hacking Agent for Red Team
 
 ## 相关项目
 
-[[nvidia-physicsnemo]] [[google-gemini-gemini-skills]] [[twobirdsfly-hentai-park]] [[vllm-project-vllm-ascend]] [[mattpocock-skills]]
+[[commaai-openpilot]] [[mattpocock-skills]] [[nvidia-physicsnemo]] [[hkuds-vibe-trading]] [[google-gemini-gemini-skills]]
 
 **所属领域**: [[ai-agent]] [[security]]
 

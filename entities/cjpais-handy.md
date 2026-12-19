@@ -34,7 +34,7 @@ A free, open source, and extensible speech-to-text application that works comple
 
 ## 相关项目
 
-[[debpalash-voicestudio]] [[horizon-rust-horizon]] [[microsoft-vibevoice]] [[alishahryar1-free-claude-code]] [[fastrepl-anarlog]]
+[[fastrepl-anarlog]] [[alexsjones-llmfit]] [[mattpocock-skills]] [[commaai-openpilot]] [[alishahryar1-free-claude-code]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

@@ -36,7 +36,7 @@ A GPU-accelerated, open-source UI framework for Rust that combines immediate and
 
 ## 相关项目
 
-[[horizon-rust-horizon]] [[fastrepl-anarlog]] [[mattpocock-skills]] [[alexsjones-llmfit]] [[aquasecurity-trivy]]
+[[fastrepl-anarlog]] [[alexsjones-llmfit]] [[mattpocock-skills]] [[commaai-openpilot]] [[hkuds-vibe-trading]]
 
 **所属领域**: [[ai-agent]]
 

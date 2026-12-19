@@ -38,7 +38,7 @@ OpenAI Plugins
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[aquasecurity-trivy]] [[mattpocock-skills]] [[dietrichgebert-ponytail]] [[cloudflare-security-audit-skill]]
+[[commaai-openpilot]] [[mattpocock-skills]] [[hiveforensics-ai-knolo-core]] [[mksglu-context-mode]] [[hkuds-vibe-trading]]
 
 **所属领域**: [[ai-agent]]
 

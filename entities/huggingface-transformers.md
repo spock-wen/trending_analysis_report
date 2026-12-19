@@ -37,7 +37,7 @@ language: "Python"
 
 ## 相关项目
 
-[[nvidia-physicsnemo]] [[xiaomingx-ai-money-maker-handbook]] [[jamwithai-production-agentic-rag-course]] [[hindsightai-hindsight]] [[debpalash-voicestudio]]
+[[commaai-openpilot]] [[mattpocock-skills]] [[nvidia-physicsnemo]] [[alishahryar1-free-claude-code]] [[hkuds-vibe-trading]]
 
 **所属领域**: [[ai-agent]] [[education]] [[audio]]
 

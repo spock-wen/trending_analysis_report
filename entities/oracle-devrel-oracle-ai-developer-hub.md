@@ -34,7 +34,7 @@ Technical resources for AI developers to build applications, agents, and systems
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[unitycatalog-unitycatalog]] [[patchy631-ai-engineering-hub]] [[aquasecurity-trivy]] [[mattpocock-skills]]
+[[lyogavin-airllm]] [[openai-openai-cookbook]] [[mattpocock-skills]] [[patchy631-ai-engineering-hub]] [[commaai-openpilot]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

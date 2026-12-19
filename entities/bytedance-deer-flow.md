@@ -38,7 +38,7 @@ An open-source long-horizon SuperAgent harness that researches, codes, and creat
 
 ## 相关项目
 
-[[nvidia-physicsnemo]] [[tauricresearch-tradingagents]] [[google-gemini-gemini-skills]] [[nousresearch-hermes-agent]] [[vllm-project-vllm-ascend]]
+[[commaai-openpilot]] [[mattpocock-skills]] [[nvidia-physicsnemo]] [[hkuds-vibe-trading]] [[google-gemini-gemini-skills]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

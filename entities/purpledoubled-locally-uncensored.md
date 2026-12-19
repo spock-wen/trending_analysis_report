@@ -35,7 +35,7 @@ The all-in-one local AI studio for your desktop: chat, image and video generatio
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[keygraphhq-shannon]] [[mksglu-context-mode]] [[copilotkit-openbot]] [[twobirdsfly-hentai-park]]
+[[heygen-com-hyperframes]] [[commaai-openpilot]] [[mattpocock-skills]] [[hiveforensics-ai-knolo-core]] [[hkuds-vibe-trading]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[image-gen]]
 

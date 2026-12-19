@@ -36,7 +36,7 @@ Cross-platform GUI written in Rust using ADB to debloat non-rooted Android devic
 
 ## 相关项目
 
-[[copilotkit-openbot]] [[horizon-rust-horizon]] [[twobirdsfly-hentai-park]] [[bittersecurity-decepticon]] [[fastrepl-anarlog]]
+[[fastrepl-anarlog]] [[alexsjones-llmfit]] [[hiveforensics-ai-knolo-core]] [[bittersecurity-decepticon]] [[purpledoubled-locally-uncensored]]
 
 **所属领域**: [[security]] [[image-gen]]
 

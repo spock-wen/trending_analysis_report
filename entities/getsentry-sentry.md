@@ -36,7 +36,7 @@ Developer-first error tracking and performance monitoring
 
 ## 相关项目
 
-[[nvidia-physicsnemo]] [[xtool-org-xtool]] [[google-gemini-gemini-skills]] [[ruvnet-ruflo]] [[vllm-project-vllm-ascend]]
+[[commaai-openpilot]] [[nvidia-physicsnemo]] [[hkuds-vibe-trading]] [[google-gemini-gemini-skills]] [[koala73-worldmonitor]]
 
 **所属领域**: [[devops]]
 

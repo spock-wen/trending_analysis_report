@@ -34,7 +34,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[nvidia-physicsnemo]] [[heygen-com-hyperframes]] [[keygraphhq-shannon]] [[mksglu-context-mode]] [[xtool-org-xtool]]
+[[heygen-com-hyperframes]] [[fastrepl-anarlog]] [[commaai-openpilot]] [[mattpocock-skills]] [[nvidia-physicsnemo]]
 
 **所属领域**: [[ai-agent]] [[data]] [[devops]]
 

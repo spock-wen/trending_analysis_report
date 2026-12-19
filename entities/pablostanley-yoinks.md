@@ -35,7 +35,7 @@ yoink any video from your terminal. no shady ads.
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[keygraphhq-shannon]] [[mksglu-context-mode]] [[twobirdsfly-hentai-park]] [[leonxlnx-cinetic]]
+[[heygen-com-hyperframes]] [[mattpocock-skills]] [[immich-app-immich]] [[sickn33-agentic-awesome-skills]] [[leonxlnx-cinetic]]
 
 **所属领域**: [[cli]]
 

@@ -36,7 +36,7 @@ RAGFlow is a leading open-source Retrieval-Augmented Generation (RAG) engine tha
 
 ## 相关项目
 
-[[weave-os-router]] [[copilotkit-openbot]] [[twobirdsfly-hentai-park]] [[abhinavxd-libredesk]] [[gofiber-fiber]]
+[[commaai-openpilot]] [[mattpocock-skills]] [[weave-os-router]] [[hiveforensics-ai-knolo-core]] [[gofiber-fiber]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
 

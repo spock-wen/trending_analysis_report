@@ -38,7 +38,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[nvidia-physicsnemo]] [[heygen-com-hyperframes]] [[keygraphhq-shannon]] [[xtool-org-xtool]] [[xiaomingx-ai-money-maker-handbook]]
+[[heygen-com-hyperframes]] [[commaai-openpilot]] [[mattpocock-skills]] [[nvidia-physicsnemo]] [[hkuds-vibe-trading]]
 
 **所属领域**: [[ai-agent]] [[devops]] [[education]]
 

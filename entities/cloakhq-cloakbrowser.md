@@ -38,7 +38,7 @@ Stealth Chromium that passes every bot detection test. Drop-in Playwright replac
 
 ## 相关项目
 
-[[nvidia-physicsnemo]] [[heygen-com-hyperframes]] [[keygraphhq-shannon]] [[zeux-meshoptimizer]] [[google-gemini-gemini-skills]]
+[[heygen-com-hyperframes]] [[commaai-openpilot]] [[php-php-src]] [[nvidia-physicsnemo]] [[shanraisshan-claude-code-best-practice]]
 
 **所属领域**: [[web]] [[security]] [[erp]]
 

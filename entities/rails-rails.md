@@ -34,7 +34,7 @@ Ruby on Rails
 
 ## 相关项目
 
-[[we-promise-sure]] [[aquasecurity-trivy]] [[mattpocock-skills]] [[chatwoot-chatwoot]] [[openai-plugins]]
+[[commaai-openpilot]] [[mattpocock-skills]] [[we-promise-sure]] [[hkuds-vibe-trading]] [[chatwoot-chatwoot]]
 
 **所属领域**: [[ai-agent]]
 

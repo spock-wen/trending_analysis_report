@@ -35,7 +35,7 @@ Download Udemy and Hotmart courses, YouTube videos, music and books — 1,800+ s
 
 ## 相关项目
 
-[[xiaomingx-ai-money-maker-handbook]] [[mksglu-context-mode]] [[jamwithai-production-agentic-rag-course]] [[hindsightai-hindsight]] [[debpalash-voicestudio]]
+[[fastrepl-anarlog]] [[alexsjones-llmfit]] [[mattpocock-skills]] [[alishahryar1-free-claude-code]] [[microsoft-vibevoice]]
 
 **所属领域**: [[cli]] [[education]] [[audio]]
 

@@ -38,5 +38,5 @@ Useful tool to track location or mobile number
 
 ## 相关项目
 
-[[vllm-project-vllm-ascend]] [[google-gemini-gemini-skills]] [[nvidia-physicsnemo]] [[commaai-openpilot]]
+[[google-gemini-gemini-skills]] [[commaai-openpilot]] [[nvidia-physicsnemo]] [[hkuds-vibe-trading]]
 

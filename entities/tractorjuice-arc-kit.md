@@ -34,7 +34,7 @@ Enterprise Architecture Governance & Vendor Procurement Toolkit
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[keygraphhq-shannon]] [[zeux-meshoptimizer]] [[alchaincyf-huashu-design]] [[php-php-src]]
+[[heygen-com-hyperframes]] [[php-php-src]] [[gofiber-fiber]] [[cathrynlavery-diagram-design]] [[alchaincyf-huashu-design]]
 
 **所属领域**: [[web]] [[erp]]
 

@@ -34,7 +34,7 @@ GitHub Actions runner images
 
 ## 相关项目
 
-[[raphire-win11debloat]] [[mksglu-context-mode]] [[copilotkit-openbot]] [[twobirdsfly-hentai-park]] [[zhaoxuya520-reverse-skill]]
+[[twobirdsfly-hentai-park]] [[mattpocock-skills]] [[hiveforensics-ai-knolo-core]] [[sickn33-agentic-awesome-skills]] [[raphire-win11debloat]]
 
 **所属领域**: [[cli]] [[image-gen]]
 

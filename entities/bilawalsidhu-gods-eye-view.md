@@ -38,7 +38,7 @@ A spy satellite simulator in your browser, except the data is real. Live open so
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[mksglu-context-mode]] [[keygraphhq-shannon]] [[unitycatalog-unitycatalog]] [[gofiber-fiber]]
+[[heygen-com-hyperframes]] [[fastrepl-anarlog]] [[mksglu-context-mode]] [[hiveforensics-ai-knolo-core]] [[shanraisshan-claude-code-best-practice]]
 
 **所属领域**: [[web]] [[data]]
 

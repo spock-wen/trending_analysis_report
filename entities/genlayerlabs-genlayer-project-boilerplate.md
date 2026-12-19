@@ -35,7 +35,7 @@ No description
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[keygraphhq-shannon]] [[zeux-meshoptimizer]] [[twobirdsfly-hentai-park]] [[php-php-src]]
+[[heygen-com-hyperframes]] [[php-php-src]] [[immich-app-immich]] [[leonxlnx-cinetic]] [[obra-superpowers]]
 
 **所属领域**: [[erp]]
 

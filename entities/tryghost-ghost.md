@@ -35,5 +35,5 @@ Independent technology for modern publishing, memberships, subscriptions and new
 
 ## 相关项目
 
-[[openai-plugins]] [[dietrichgebert-ponytail]] [[mksglu-context-mode]] [[cloudflare-security-audit-skill]]
+[[mksglu-context-mode]] [[dietrichgebert-ponytail]] [[hiveforensics-ai-knolo-core]] [[openai-plugins]]
 

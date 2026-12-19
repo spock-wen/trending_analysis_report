@@ -36,7 +36,7 @@ The Prometheus monitoring system and time series database.
 
 ## 相关项目
 
-[[nvidia-physicsnemo]] [[mksglu-context-mode]] [[xtool-org-xtool]] [[unitycatalog-unitycatalog]] [[weave-os-router]]
+[[fastrepl-anarlog]] [[weave-os-router]] [[nvidia-physicsnemo]] [[gofiber-fiber]] [[abhinavxd-libredesk]]
 
 **所属领域**: [[data]] [[devops]]
 

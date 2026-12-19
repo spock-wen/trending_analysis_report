@@ -34,7 +34,7 @@ TSP自托管、零运维的 A 股「选股 + 监控 + 回测」量化工作台 |
 
 ## 相关项目
 
-[[nvidia-physicsnemo]] [[google-gemini-gemini-skills]] [[vllm-project-vllm-ascend]] [[mattpocock-skills]] [[aquasecurity-trivy]]
+[[commaai-openpilot]] [[mattpocock-skills]] [[nvidia-physicsnemo]] [[hkuds-vibe-trading]] [[google-gemini-gemini-skills]]
 
 **所属领域**: [[ai-agent]]
 

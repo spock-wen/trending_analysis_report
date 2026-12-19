@@ -34,7 +34,7 @@ This repository started out as a learning in public project for myself and has n
 
 ## 相关项目
 
-[[nvidia-physicsnemo]] [[xiaomingx-ai-money-maker-handbook]] [[mksglu-context-mode]] [[xtool-org-xtool]] [[jamwithai-production-agentic-rag-course]]
+[[mattpocock-skills]] [[nvidia-physicsnemo]] [[sickn33-agentic-awesome-skills]] [[koala73-worldmonitor]] [[mjmirza-app-store-compliance]]
 
 **所属领域**: [[cli]] [[devops]] [[education]]
 

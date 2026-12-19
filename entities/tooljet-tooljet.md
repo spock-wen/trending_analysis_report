@@ -36,7 +36,7 @@ ToolJet is the open-source foundation of ToolJet AI - the enterprise app generat
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[zeux-meshoptimizer]] [[copilotkit-openbot]] [[twobirdsfly-hentai-park]] [[php-php-src]]
+[[commaai-openpilot]] [[mattpocock-skills]] [[mksglu-context-mode]] [[hiveforensics-ai-knolo-core]] [[openai-plugins]]
 
 **所属领域**: [[ai-agent]] [[erp]] [[image-gen]]
 

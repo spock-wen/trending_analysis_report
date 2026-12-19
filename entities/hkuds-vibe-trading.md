@@ -1,20 +1,20 @@
 ---
 title: "HKUDS/Vibe-Trading"
 created: 2026-06-04
-updated: 2026-07-16
-last_active: 2026-07-16
+updated: 2026-12-20
+last_active: 2026-12-20
 type: tool
-tags: [python, ai-agent, rising]
-sources: [raw/trending/2026-07-16.json]
+tags: [python, ai-agent]
+sources: [raw/trending/2026-12-20.json]
 confidence: high
-trending_count_daily: 11
+trending_count_daily: 12
 trending_count_weekly: 1
 trending_count_monthly: 0
-consecutive_days: 4
+consecutive_days: 1
 first_trending: 2026-06-04
-last_trending: 2026-07-16
+last_trending: 2026-12-20
 peak_rank: 2
-total_stars: 23644
+total_stars: 40663
 language: "Python"
 ---
 
@@ -23,22 +23,22 @@ language: "Python"
 "Vibe-Trading: Your Personal Trading Agent"
 
 - 语言: Python
-- 上榜次数: 11 次
-- 连续上榜: 4 天
+- 上榜次数: 12 次
+- 连续上榜: 1 天
 - 最高排名: #2
 - 链接: [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)
 
 ## 上榜历史
 
+  - 2026-12-20: #14, +241⭐
   - 2026-07-16: #6, +924⭐
   - 2026-07-15: #7, +1265⭐
   - 2026-07-14: #2, +1148⭐
   - 2026-07-13: #3, +776⭐
-  - 2026-07-03: #11, +918⭐
 
 ## 相关项目
 
-[[nvidia-physicsnemo]] [[google-gemini-gemini-skills]] [[vllm-project-vllm-ascend]] [[mattpocock-skills]] [[aquasecurity-trivy]]
+[[google-gemini-gemini-skills]] [[commaai-openpilot]] [[mattpocock-skills]] [[nvidia-physicsnemo]]
 
 **所属领域**: [[ai-agent]]
 

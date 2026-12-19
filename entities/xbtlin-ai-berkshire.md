@@ -38,7 +38,7 @@ AI 时代的伯克希尔：基于 Claude Code / Codex 的价值投资研究框�
 
 ## 相关项目
 
-[[nvidia-physicsnemo]] [[tauricresearch-tradingagents]] [[google-gemini-gemini-skills]] [[nousresearch-hermes-agent]] [[vllm-project-vllm-ascend]]
+[[commaai-openpilot]] [[mattpocock-skills]] [[nvidia-physicsnemo]] [[hkuds-vibe-trading]] [[google-gemini-gemini-skills]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

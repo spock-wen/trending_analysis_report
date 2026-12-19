@@ -36,7 +36,7 @@ Next-generation ORM for Node.js & TypeScript | PostgreSQL, MySQL, MariaDB, SQL S
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[keygraphhq-shannon]] [[mksglu-context-mode]] [[unitycatalog-unitycatalog]] [[copilotkit-openbot]]
+[[heygen-com-hyperframes]] [[fastrepl-anarlog]] [[hiveforensics-ai-knolo-core]] [[immich-app-immich]] [[leonxlnx-cinetic]]
 
 **所属领域**: [[data]] [[image-gen]]
 

@@ -34,7 +34,7 @@ A simple tool for coordinating several AI agents.
 
 ## 相关项目
 
-[[aquasecurity-trivy]] [[mattpocock-skills]] [[openai-plugins]] [[penpot-penpot]] [[obra-superpowers]]
+[[commaai-openpilot]] [[mattpocock-skills]] [[hkuds-vibe-trading]] [[google-gemini-gemini-skills]] [[penpot-penpot]]
 
 **所属领域**: [[ai-agent]]
 

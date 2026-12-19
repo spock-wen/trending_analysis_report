@@ -37,7 +37,7 @@ language: "Python"
 
 ## 相关项目
 
-[[nvidia-physicsnemo]] [[mksglu-context-mode]] [[tauricresearch-tradingagents]] [[zeux-meshoptimizer]] [[google-gemini-gemini-skills]]
+[[commaai-openpilot]] [[mattpocock-skills]] [[nvidia-physicsnemo]] [[php-php-src]] [[hkuds-vibe-trading]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[erp]] [[science]]
 

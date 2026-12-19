@@ -37,7 +37,7 @@ No description
 
 ## 相关项目
 
-[[qbittorrent-qbittorrent]] [[zeux-meshoptimizer]] [[jesdga95-basalt]] [[aquasecurity-trivy]] [[bitcoin-bitcoin]]
+[[commaai-openpilot]] [[mattpocock-skills]] [[qbittorrent-qbittorrent]] [[hkuds-vibe-trading]] [[bitcoin-bitcoin]]
 
 **所属领域**: [[ai-agent]]
 

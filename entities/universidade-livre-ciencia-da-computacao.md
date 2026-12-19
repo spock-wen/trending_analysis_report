@@ -34,7 +34,7 @@ language: ""
 
 ## 相关项目
 
-[[fastrepl-anarlog]] [[mksglu-context-mode]] [[zaneris-passenger]] [[unitycatalog-unitycatalog]]
+[[google-gnm]] [[fastrepl-anarlog]] [[unitycatalog-unitycatalog]] [[zaneris-passenger]]
 
 **所属领域**: [[data]]
 

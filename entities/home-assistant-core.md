@@ -36,7 +36,7 @@ language: "Python"
 
 ## 相关项目
 
-[[nvidia-physicsnemo]] [[google-gemini-gemini-skills]] [[twobirdsfly-hentai-park]] [[bittersecurity-decepticon]] [[vllm-project-vllm-ascend]]
+[[commaai-openpilot]] [[nvidia-physicsnemo]] [[hkuds-vibe-trading]] [[google-gemini-gemini-skills]] [[bittersecurity-decepticon]]
 
 **所属领域**: [[security]]
 

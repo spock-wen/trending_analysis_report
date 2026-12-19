@@ -35,7 +35,7 @@ Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[keygraphhq-shannon]] [[weave-os-router]] [[abhinavxd-libredesk]] [[gofiber-fiber]]
+[[heygen-com-hyperframes]] [[weave-os-router]] [[shanraisshan-claude-code-best-practice]] [[gofiber-fiber]] [[abhinavxd-libredesk]]
 
 **所属领域**: [[web]]
 

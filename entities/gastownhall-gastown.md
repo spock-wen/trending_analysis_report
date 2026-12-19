@@ -35,7 +35,7 @@ Gas Town - multi-agent workspace manager
 
 ## 相关项目
 
-[[weave-os-router]] [[abhinavxd-libredesk]] [[gofiber-fiber]] [[aquasecurity-trivy]] [[mattpocock-skills]]
+[[commaai-openpilot]] [[mattpocock-skills]] [[weave-os-router]] [[gofiber-fiber]] [[hkuds-vibe-trading]]
 
 **所属领域**: [[ai-agent]]
 

@@ -34,7 +34,7 @@ Open-source Android/Desktop remake of Civ V
 
 ## 相关项目
 
-[[ravindu644-droidspaces-oss]] [[aquasecurity-trivy]] [[mattpocock-skills]] [[openai-plugins]] [[bannedbook-fanqiang]]
+[[bannedbook-fanqiang]] [[commaai-openpilot]] [[mattpocock-skills]] [[hkuds-vibe-trading]] [[google-gemini-gemini-skills]]
 
 **所属领域**: [[ai-agent]]
 

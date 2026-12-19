@@ -34,7 +34,7 @@ language: "HTML"
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[keygraphhq-shannon]] [[copilotkit-openbot]] [[alchaincyf-huashu-design]] [[twobirdsfly-hentai-park]]
+[[heygen-com-hyperframes]] [[hiveforensics-ai-knolo-core]] [[gofiber-fiber]] [[cathrynlavery-diagram-design]] [[alchaincyf-huashu-design]]
 
 **所属领域**: [[web]] [[image-gen]]
 

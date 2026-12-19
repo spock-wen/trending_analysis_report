@@ -35,7 +35,7 @@ Open source, privacy-first web analytics. Lightweight, cookie-free Google Analyt
 
 ## 相关项目
 
-[[agentjido-jido]] [[heygen-com-hyperframes]] [[keygraphhq-shannon]] [[mksglu-context-mode]] [[unitycatalog-unitycatalog]]
+[[heygen-com-hyperframes]] [[fastrepl-anarlog]] [[twobirdsfly-hentai-park]] [[gofiber-fiber]] [[shanraisshan-claude-code-best-practice]]
 
 **所属领域**: [[web]] [[data]] [[security]]
 

@@ -34,7 +34,7 @@ No description
 
 ## 相关项目
 
-[[chen08209-flclash]] [[flutter-flutter]] [[localsend-localsend]] [[aquasecurity-trivy]] [[mattpocock-skills]]
+[[commaai-openpilot]] [[mattpocock-skills]] [[chen08209-flclash]] [[hkuds-vibe-trading]] [[google-gemini-gemini-skills]]
 
 **所属领域**: [[ai-agent]]
 

@@ -37,7 +37,7 @@ Self-hosted deployment platform
 
 ## 相关项目
 
-[[nvidia-physicsnemo]] [[heygen-com-hyperframes]] [[keygraphhq-shannon]] [[xtool-org-xtool]] [[twobirdsfly-hentai-park]]
+[[heygen-com-hyperframes]] [[nvidia-physicsnemo]] [[immich-app-immich]] [[leonxlnx-cinetic]] [[koala73-worldmonitor]]
 
 **所属领域**: [[devops]]
 

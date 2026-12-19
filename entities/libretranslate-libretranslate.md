@@ -34,5 +34,5 @@ Free and Open Source Machine Translation API. Self-hosted, offline capable and e
 
 ## 相关项目
 
-[[vllm-project-vllm-ascend]] [[google-gemini-gemini-skills]] [[nvidia-physicsnemo]] [[commaai-openpilot]]
+[[google-gemini-gemini-skills]] [[commaai-openpilot]] [[nvidia-physicsnemo]] [[hkuds-vibe-trading]]
 

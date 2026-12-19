@@ -34,7 +34,7 @@ A bundler for javascript and friends. Packs many modules into a few bundled asse
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[mksglu-context-mode]] [[keygraphhq-shannon]] [[copilotkit-openbot]] [[twobirdsfly-hentai-park]]
+[[heygen-com-hyperframes]] [[mksglu-context-mode]] [[hiveforensics-ai-knolo-core]] [[shanraisshan-claude-code-best-practice]] [[openai-plugins]]
 
 **所属领域**: [[web]] [[image-gen]]
 

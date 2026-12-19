@@ -34,7 +34,7 @@ language: "Elixir"
 
 ## 相关项目
 
-[[plausible-analytics]] [[teslamate-org-teslamate]] [[aquasecurity-trivy]] [[mattpocock-skills]] [[openai-plugins]]
+[[commaai-openpilot]] [[mattpocock-skills]] [[hkuds-vibe-trading]] [[google-gemini-gemini-skills]] [[plausible-analytics]]
 
 **所属领域**: [[ai-agent]]
 

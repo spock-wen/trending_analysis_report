@@ -34,7 +34,7 @@ language: "C"
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[genymobile-scrcpy]] [[php-php-src]] [[mattpocock-skills]] [[nginx-nginx]]
+[[php-php-src]] [[mattpocock-skills]] [[nginx-nginx]] [[sickn33-agentic-awesome-skills]] [[obra-superpowers]]
 
 **所属领域**: [[cli]]
 

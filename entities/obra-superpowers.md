@@ -38,7 +38,7 @@ An agentic skills framework & software development methodology that works.
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[zeux-meshoptimizer]] [[php-php-src]] [[mjmirza-app-store-compliance]] [[aquasecurity-trivy]]
+[[commaai-openpilot]] [[mattpocock-skills]] [[php-php-src]] [[hkuds-vibe-trading]] [[google-gemini-gemini-skills]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[erp]]
 

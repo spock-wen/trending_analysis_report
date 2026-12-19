@@ -35,7 +35,7 @@ Free, open-source web app for learning about ontologies and Microsoft Fabric IQ.
 
 ## 相关项目
 
-[[xiaomingx-ai-money-maker-handbook]] [[heygen-com-hyperframes]] [[keygraphhq-shannon]] [[jamwithai-production-agentic-rag-course]] [[hindsightai-hindsight]]
+[[heygen-com-hyperframes]] [[shanraisshan-claude-code-best-practice]] [[immich-app-immich]] [[gofiber-fiber]] [[leonxlnx-cinetic]]
 
 **所属领域**: [[web]] [[education]]
 

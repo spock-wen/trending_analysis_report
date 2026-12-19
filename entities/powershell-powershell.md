@@ -34,7 +34,7 @@ PowerShell for every system!
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[ntdevlabs-tiny11builder]] [[mattpocock-skills]] [[danieldaeschle-rusty-teams]] [[zaneris-passenger]]
+[[jiafeimiao-k-cat-discimagestudio]] [[mattpocock-skills]] [[sickn33-agentic-awesome-skills]] [[sonarr-sonarr]] [[obra-superpowers]]
 
 **所属领域**: [[cli]]
 

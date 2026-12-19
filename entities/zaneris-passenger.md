@@ -36,7 +36,7 @@ A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back d
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[unitycatalog-unitycatalog]] [[ntdevlabs-tiny11builder]] [[aquasecurity-trivy]] [[mattpocock-skills]]
+[[jiafeimiao-k-cat-discimagestudio]] [[fastrepl-anarlog]] [[commaai-openpilot]] [[mattpocock-skills]] [[hkuds-vibe-trading]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

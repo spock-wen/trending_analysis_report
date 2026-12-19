@@ -35,7 +35,7 @@ language: "Go"
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[keygraphhq-shannon]] [[weave-os-router]] [[abhinavxd-libredesk]] [[aquasecurity-trivy]]
+[[heygen-com-hyperframes]] [[weave-os-router]] [[shanraisshan-claude-code-best-practice]] [[abhinavxd-libredesk]] [[keygraphhq-shannon]]
 
 **所属领域**: [[web]]
 

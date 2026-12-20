@@ -38,7 +38,7 @@ A tool for creating and running Linux containers using lightweight virtual machi
 
 ## 相关项目
 
-[[commaai-openpilot]] [[mattpocock-skills]] [[hkuds-vibe-trading]] [[google-gemini-gemini-skills]] [[seemoo-lab-openhaystack]]
+[[vorssaint-vorssaint-utils]] [[snailsploit-claude-red]] [[xtool-org-xtool]] [[seemoo-lab-openhaystack]] [[1jehuang-jcode]]
 
 **所属领域**: [[ai-agent]]
 

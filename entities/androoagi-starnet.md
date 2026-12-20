@@ -34,7 +34,7 @@ A living pixel-art station where real AI agents do real work. Local-first deskto
 
 ## 相关项目
 
-[[commaai-openpilot]] [[mattpocock-skills]] [[mksglu-context-mode]] [[hiveforensics-ai-knolo-core]] [[openai-plugins]]
+[[dietrichgebert-ponytail]] [[snailsploit-claude-red]] [[1jehuang-jcode]] [[hiveforensics-ai-knolo-core]] [[leonxlnx-cinetic]]
 
 **所属领域**: [[ai-agent]]
 

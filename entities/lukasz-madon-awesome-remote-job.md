@@ -34,7 +34,7 @@ A curated list of awesome remote jobs and resources. Inspired by https://github.
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[keygraphhq-shannon]] [[gofiber-fiber]] [[shanraisshan-claude-code-best-practice]]
+[[gofiber-fiber]] [[shanraisshan-claude-code-best-practice]] [[ag-ui-protocol-ag-ui]] [[heygen-com-hyperframes]]
 
 **所属领域**: [[web]]
 

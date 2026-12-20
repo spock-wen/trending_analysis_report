@@ -35,7 +35,7 @@ Create Reddit Videos with just✨ one command ✨
 
 ## 相关项目
 
-[[commaai-openpilot]] [[mattpocock-skills]] [[nvidia-physicsnemo]] [[hkuds-vibe-trading]] [[google-gemini-gemini-skills]]
+[[sickn33-agentic-awesome-skills]] [[snailsploit-claude-red]] [[google-gnm]] [[mattpocock-skills]] [[debpalash-voicestudio]]
 
 **所属领域**: [[cli]]
 

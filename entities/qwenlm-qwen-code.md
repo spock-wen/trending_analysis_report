@@ -35,7 +35,7 @@ An open-source AI coding agent that lives in your terminal.
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[commaai-openpilot]] [[mattpocock-skills]] [[hkuds-vibe-trading]] [[immich-app-immich]]
+[[sickn33-agentic-awesome-skills]] [[immich-app-immich]] [[snailsploit-claude-red]] [[mattpocock-skills]] [[1jehuang-jcode]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

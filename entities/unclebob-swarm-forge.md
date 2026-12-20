@@ -34,7 +34,7 @@ A simple tool for coordinating several AI agents.
 
 ## 相关项目
 
-[[commaai-openpilot]] [[mattpocock-skills]] [[hkuds-vibe-trading]] [[google-gemini-gemini-skills]] [[penpot-penpot]]
+[[snailsploit-claude-red]] [[penpot-penpot]] [[1jehuang-jcode]] [[leonxlnx-cinetic]] [[ag-ui-protocol-ag-ui]]
 
 **所属领域**: [[ai-agent]]
 

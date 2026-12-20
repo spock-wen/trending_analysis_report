@@ -34,7 +34,7 @@ No description
 
 ## 相关项目
 
-[[commaai-openpilot]] [[mattpocock-skills]] [[chen08209-flclash]] [[hkuds-vibe-trading]] [[google-gemini-gemini-skills]]
+[[snailsploit-claude-red]] [[chen08209-flclash]] [[1jehuang-jcode]] [[localsend-localsend]] [[ag-ui-protocol-ag-ui]]
 
 **所属领域**: [[ai-agent]]
 

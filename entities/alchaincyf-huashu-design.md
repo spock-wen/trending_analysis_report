@@ -34,7 +34,7 @@ Huashu Design 3.0 · 在 agent 里打一句话，拿回能交付的设计：网�
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[commaai-openpilot]] [[mattpocock-skills]] [[hkuds-vibe-trading]] [[cathrynlavery-diagram-design]]
+[[snailsploit-claude-red]] [[cathrynlavery-diagram-design]] [[shanraisshan-claude-code-best-practice]] [[1jehuang-jcode]] [[gofiber-fiber]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

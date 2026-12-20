@@ -35,7 +35,7 @@ language: "JavaScript"
 
 ## 相关项目
 
-[[commaai-openpilot]] [[mattpocock-skills]] [[mksglu-context-mode]] [[hiveforensics-ai-knolo-core]] [[openai-plugins]]
+[[dietrichgebert-ponytail]] [[microsoft-vibevoice]] [[snailsploit-claude-red]] [[copilotkit-openbot]] [[1jehuang-jcode]]
 
 **所属领域**: [[ai-agent]] [[image-gen]] [[audio]]
 

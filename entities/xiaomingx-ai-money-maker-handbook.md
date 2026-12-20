@@ -36,7 +36,7 @@ ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更�
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[commaai-openpilot]] [[mattpocock-skills]] [[hkuds-vibe-trading]] [[google-gemini-gemini-skills]]
+[[snailsploit-claude-red]] [[shanraisshan-claude-code-best-practice]] [[1jehuang-jcode]] [[gofiber-fiber]] [[heygen-com-hyperframes]]
 
 **所属领域**: [[ai-agent]] [[web]] [[education]]
 

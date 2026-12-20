@@ -34,7 +34,7 @@ Open, Multi-modal Catalog for Data & AI
 
 ## 相关项目
 
-[[fastrepl-anarlog]] [[commaai-openpilot]] [[mattpocock-skills]] [[hkuds-vibe-trading]] [[google-gemini-gemini-skills]]
+[[snailsploit-claude-red]] [[google-gnm]] [[thealgorithms-java]] [[1jehuang-jcode]] [[leonxlnx-cinetic]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

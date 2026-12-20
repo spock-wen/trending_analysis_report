@@ -37,7 +37,7 @@ Turn any PDF or image document into structured data for your AI. A powerful, lig
 
 ## 相关项目
 
-[[fastrepl-anarlog]] [[commaai-openpilot]] [[mattpocock-skills]] [[nvidia-physicsnemo]] [[hiveforensics-ai-knolo-core]]
+[[sickn33-agentic-awesome-skills]] [[unitycatalog-unitycatalog]] [[snailsploit-claude-red]] [[copilotkit-openbot]] [[google-gnm]]
 
 **所属领域**: [[ai-agent]] [[data]] [[image-gen]]
 

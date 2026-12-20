@@ -35,5 +35,5 @@ An open-source remote desktop application designed for self-hosting, as an alter
 
 ## 相关项目
 
-[[horizon-rust-horizon]] [[fastrepl-anarlog]] [[danieldaeschle-rusty-teams]] [[alexsjones-llmfit]]
+[[fastrepl-anarlog]] [[1jehuang-jcode]] [[horizon-rust-horizon]] [[danieldaeschle-rusty-teams]]
 

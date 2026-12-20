@@ -34,7 +34,7 @@ eBPF-based Networking, Security, and Observability
 
 ## 相关项目
 
-[[nvidia-physicsnemo]] [[weave-os-router]] [[gofiber-fiber]] [[abhinavxd-libredesk]] [[koala73-worldmonitor]]
+[[snailsploit-claude-red]] [[abhinavxd-libredesk]] [[weave-os-router]] [[koala73-worldmonitor]] [[xtool-org-xtool]]
 
 **所属领域**: [[devops]] [[security]]
 

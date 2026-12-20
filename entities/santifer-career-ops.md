@@ -38,7 +38,7 @@ Open-source AI job search: scan job portals, evaluate listings with a structured
 
 ## 相关项目
 
-[[commaai-openpilot]] [[mattpocock-skills]] [[mksglu-context-mode]] [[hiveforensics-ai-knolo-core]] [[openai-plugins]]
+[[dietrichgebert-ponytail]] [[sickn33-agentic-awesome-skills]] [[snailsploit-claude-red]] [[mattpocock-skills]] [[1jehuang-jcode]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

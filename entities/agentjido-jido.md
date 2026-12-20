@@ -34,7 +34,7 @@ language: "Elixir"
 
 ## 相关项目
 
-[[commaai-openpilot]] [[mattpocock-skills]] [[hkuds-vibe-trading]] [[google-gemini-gemini-skills]] [[plausible-analytics]]
+[[snailsploit-claude-red]] [[plausible-analytics]] [[1jehuang-jcode]] [[teslamate-org-teslamate]] [[leonxlnx-cinetic]]
 
 **所属领域**: [[ai-agent]]
 

@@ -37,7 +37,7 @@ Hermes WebUI: The best way to use Hermes Agent from the web or from your phone!
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[commaai-openpilot]] [[mattpocock-skills]] [[nvidia-physicsnemo]] [[hkuds-vibe-trading]]
+[[sickn33-agentic-awesome-skills]] [[snailsploit-claude-red]] [[google-gnm]] [[shanraisshan-claude-code-best-practice]] [[1jehuang-jcode]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

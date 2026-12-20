@@ -34,5 +34,5 @@ The JavaScript / Wasm runtime that powers Cloudflare Workers
 
 ## 相关项目
 
-[[bitcoin-bitcoin]] [[jesdga95-basalt]] [[qbittorrent-qbittorrent]] [[zeux-meshoptimizer]]
+[[qbittorrent-qbittorrent]] [[jesdga95-basalt]] [[zeux-meshoptimizer]] [[bitcoin-bitcoin]]
 

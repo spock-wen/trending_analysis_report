@@ -34,5 +34,5 @@ A curated list of awesome Go frameworks, libraries and software
 
 ## 相关项目
 
-[[abhinavxd-libredesk]] [[weave-os-router]] [[aquasecurity-trivy]] [[gofiber-fiber]]
+[[aquasecurity-trivy]] [[abhinavxd-libredesk]] [[weave-os-router]] [[gofiber-fiber]]
 

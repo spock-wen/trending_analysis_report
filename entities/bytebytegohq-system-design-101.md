@@ -35,7 +35,7 @@ Explain complex systems using visuals and simple terms. Help you prepare for sys
 
 ## 相关项目
 
-[[google-gemini-gemini-skills]] [[commaai-openpilot]] [[mattpocock-skills]] [[hkuds-vibe-trading]]
+[[leonxlnx-cinetic]] [[snailsploit-claude-red]] [[1jehuang-jcode]] [[ag-ui-protocol-ag-ui]]
 
 **所属领域**: [[ai-agent]]
 

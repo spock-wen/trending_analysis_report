@@ -38,7 +38,7 @@ Turn your coding agents into research agents
 
 ## 相关项目
 
-[[fastrepl-anarlog]] [[alexsjones-llmfit]] [[mattpocock-skills]] [[commaai-openpilot]] [[nvidia-physicsnemo]]
+[[snailsploit-claude-red]] [[horizon-rust-horizon]] [[danieldaeschle-rusty-teams]] [[google-research-harness2]] [[1jehuang-jcode]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

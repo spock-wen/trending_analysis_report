@@ -38,7 +38,7 @@ Avoid common App Store and Google Play rejections. Open playbook and pre-submiss
 
 ## 相关项目
 
-[[fastrepl-anarlog]] [[commaai-openpilot]] [[mattpocock-skills]] [[hkuds-vibe-trading]] [[google-gemini-gemini-skills]]
+[[sickn33-agentic-awesome-skills]] [[unitycatalog-unitycatalog]] [[snailsploit-claude-red]] [[nvm-sh-nvm]] [[google-gnm]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]] [[security]]
 

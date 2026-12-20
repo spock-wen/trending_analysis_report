@@ -36,5 +36,5 @@ A context-compression plugin for month-long single sessions (billions of tokens)
 
 ## 相关项目
 
-[[immich-app-immich]] [[twobirdsfly-hentai-park]] [[heygen-com-hyperframes]] [[leonxlnx-cinetic]]
+[[leonxlnx-cinetic]] [[immich-app-immich]] [[openhackai-openhack]] [[ag-ui-protocol-ag-ui]]
 

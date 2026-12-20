@@ -38,5 +38,5 @@ A collective list of free APIs
 
 ## 相关项目
 
-[[google-gemini-gemini-skills]] [[commaai-openpilot]] [[nvidia-physicsnemo]] [[hkuds-vibe-trading]]
+[[sickn33-agentic-awesome-skills]] [[google-gnm]] [[snailsploit-claude-red]] [[debpalash-voicestudio]]
 

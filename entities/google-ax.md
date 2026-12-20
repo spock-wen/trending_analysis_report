@@ -37,7 +37,7 @@ Google's open agentic orchestration runtime
 
 ## 相关项目
 
-[[commaai-openpilot]] [[mattpocock-skills]] [[weave-os-router]] [[gofiber-fiber]] [[hkuds-vibe-trading]]
+[[snailsploit-claude-red]] [[abhinavxd-libredesk]] [[weave-os-router]] [[1jehuang-jcode]] [[gofiber-fiber]]
 
 **所属领域**: [[ai-agent]]
 

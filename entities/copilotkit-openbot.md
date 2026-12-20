@@ -38,7 +38,7 @@ The open, self-hostable alternative to closed AI bots. Production-ready, fully c
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[commaai-openpilot]] [[mattpocock-skills]] [[hiveforensics-ai-knolo-core]] [[hkuds-vibe-trading]]
+[[immich-app-immich]] [[snailsploit-claude-red]] [[1jehuang-jcode]] [[openhackai-openhack]] [[hiveforensics-ai-knolo-core]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
 

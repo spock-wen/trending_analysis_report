@@ -35,7 +35,7 @@ Local voice dictation for mac, windows and linux
 
 ## 相关项目
 
-[[fastrepl-anarlog]] [[alexsjones-llmfit]] [[alishahryar1-free-claude-code]] [[microsoft-vibevoice]] [[scenario-labs-skills]]
+[[microsoft-vibevoice]] [[horizon-rust-horizon]] [[danieldaeschle-rusty-teams]] [[1jehuang-jcode]] [[debpalash-voicestudio]]
 
 **所属领域**: [[audio]]
 

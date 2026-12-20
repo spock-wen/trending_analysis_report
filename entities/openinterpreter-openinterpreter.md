@@ -36,7 +36,7 @@ A coding agent for open models like Kimi K3
 
 ## 相关项目
 
-[[fastrepl-anarlog]] [[alexsjones-llmfit]] [[mattpocock-skills]] [[commaai-openpilot]] [[php-php-src]]
+[[snailsploit-claude-red]] [[horizon-rust-horizon]] [[php-php-src]] [[danieldaeschle-rusty-teams]] [[zeux-meshoptimizer]]
 
 **所属领域**: [[ai-agent]] [[erp]]
 

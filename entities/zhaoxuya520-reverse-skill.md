@@ -38,7 +38,7 @@ Reverse Engineering / Authorized Penetration Testing / Security Research Skill R
 
 ## 相关项目
 
-[[actions-runner-images]] [[commaai-openpilot]] [[mattpocock-skills]] [[nvidia-physicsnemo]] [[hkuds-vibe-trading]]
+[[sickn33-agentic-awesome-skills]] [[snailsploit-claude-red]] [[raphire-win11debloat]] [[bwya77-vscode-dark-islands]] [[mattpocock-skills]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[security]] [[science]]
 

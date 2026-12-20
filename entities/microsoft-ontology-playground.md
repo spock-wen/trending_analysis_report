@@ -35,7 +35,7 @@ Free, open-source web app for learning about ontologies and Microsoft Fabric IQ.
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[shanraisshan-claude-code-best-practice]] [[immich-app-immich]] [[gofiber-fiber]] [[leonxlnx-cinetic]]
+[[immich-app-immich]] [[shanraisshan-claude-code-best-practice]] [[ruvnet-ruflo]] [[gofiber-fiber]] [[heygen-com-hyperframes]]
 
 **所属领域**: [[web]] [[education]]
 

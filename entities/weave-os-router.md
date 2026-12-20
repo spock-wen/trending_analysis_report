@@ -35,7 +35,7 @@ Model router for agentic systems. Routes every prompt to the right model in <50m
 
 ## 相关项目
 
-[[commaai-openpilot]] [[mattpocock-skills]] [[hkuds-vibe-trading]] [[gofiber-fiber]] [[abhinavxd-libredesk]]
+[[snailsploit-claude-red]] [[abhinavxd-libredesk]] [[1jehuang-jcode]] [[gofiber-fiber]] [[leonxlnx-cinetic]]
 
 **所属领域**: [[ai-agent]]
 

@@ -34,7 +34,7 @@ Stable Diffusion web UI
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[commaai-openpilot]] [[hiveforensics-ai-knolo-core]] [[nvidia-physicsnemo]] [[shanraisshan-claude-code-best-practice]]
+[[sickn33-agentic-awesome-skills]] [[snailsploit-claude-red]] [[copilotkit-openbot]] [[google-gnm]] [[shanraisshan-claude-code-best-practice]]
 
 **所属领域**: [[web]] [[image-gen]]
 

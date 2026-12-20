@@ -35,7 +35,7 @@ A maintained, feature-rich and performance oriented, neofetch like system inform
 
 ## 相关项目
 
-[[php-php-src]] [[mattpocock-skills]] [[nginx-nginx]] [[commaai-openpilot]] [[hkuds-vibe-trading]]
+[[genymobile-scrcpy]] [[sickn33-agentic-awesome-skills]] [[snailsploit-claude-red]] [[php-php-src]] [[antirez-ds4]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

@@ -35,5 +35,5 @@ self-hosted, distributed Durable Objects
 
 ## 相关项目
 
-[[horizon-rust-horizon]] [[fastrepl-anarlog]] [[danieldaeschle-rusty-teams]] [[alexsjones-llmfit]]
+[[fastrepl-anarlog]] [[1jehuang-jcode]] [[horizon-rust-horizon]] [[danieldaeschle-rusty-teams]]
 

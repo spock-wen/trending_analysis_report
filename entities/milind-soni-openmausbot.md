@@ -38,5 +38,5 @@ Open-source Grok Bot alternative with a virtual machine that bots can use
 
 ## 相关项目
 
-[[immich-app-immich]] [[twobirdsfly-hentai-park]] [[heygen-com-hyperframes]] [[leonxlnx-cinetic]]
+[[leonxlnx-cinetic]] [[immich-app-immich]] [[openhackai-openhack]] [[ag-ui-protocol-ag-ui]]
 

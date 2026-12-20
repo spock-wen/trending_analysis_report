@@ -34,7 +34,7 @@ Get your documents ready for gen AI
 
 ## 相关项目
 
-[[commaai-openpilot]] [[mattpocock-skills]] [[nvidia-physicsnemo]] [[hkuds-vibe-trading]] [[google-gemini-gemini-skills]]
+[[sickn33-agentic-awesome-skills]] [[snailsploit-claude-red]] [[google-gnm]] [[mattpocock-skills]] [[1jehuang-jcode]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

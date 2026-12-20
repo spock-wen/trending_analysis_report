@@ -36,7 +36,7 @@ Self-hosted gym & body-weight tracker — plan routines, log workouts (supersets
 
 ## 相关项目
 
-[[fastrepl-anarlog]] [[commaai-openpilot]] [[mattpocock-skills]] [[mksglu-context-mode]] [[hiveforensics-ai-knolo-core]]
+[[dietrichgebert-ponytail]] [[unitycatalog-unitycatalog]] [[snailsploit-claude-red]] [[google-gnm]] [[1jehuang-jcode]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

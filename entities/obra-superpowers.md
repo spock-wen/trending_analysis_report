@@ -38,7 +38,7 @@ An agentic skills framework & software development methodology that works.
 
 ## 相关项目
 
-[[commaai-openpilot]] [[mattpocock-skills]] [[php-php-src]] [[hkuds-vibe-trading]] [[google-gemini-gemini-skills]]
+[[sickn33-agentic-awesome-skills]] [[snailsploit-claude-red]] [[nvm-sh-nvm]] [[php-php-src]] [[zeux-meshoptimizer]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[erp]]
 

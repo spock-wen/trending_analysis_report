@@ -34,7 +34,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[fastrepl-anarlog]] [[commaai-openpilot]] [[mattpocock-skills]] [[nvidia-physicsnemo]]
+[[immich-app-immich]] [[snailsploit-claude-red]] [[unitycatalog-unitycatalog]] [[koala73-worldmonitor]] [[xtool-org-xtool]]
 
 **所属领域**: [[ai-agent]] [[data]] [[devops]]
 

@@ -37,7 +37,7 @@ DigitalPlat FreeDomain: Free Domain For Everyone
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[commaai-openpilot]] [[mattpocock-skills]] [[shanraisshan-claude-code-best-practice]] [[cathrynlavery-diagram-design]]
+[[cathrynlavery-diagram-design]] [[snailsploit-claude-red]] [[shanraisshan-claude-code-best-practice]] [[1jehuang-jcode]] [[gofiber-fiber]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

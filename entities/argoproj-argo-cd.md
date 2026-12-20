@@ -34,7 +34,7 @@ Declarative Continuous Deployment for Kubernetes
 
 ## 相关项目
 
-[[nvidia-physicsnemo]] [[weave-os-router]] [[gofiber-fiber]] [[abhinavxd-libredesk]] [[koala73-worldmonitor]]
+[[abhinavxd-libredesk]] [[weave-os-router]] [[koala73-worldmonitor]] [[xtool-org-xtool]] [[ruvnet-ruflo]]
 
 **所属领域**: [[devops]]
 

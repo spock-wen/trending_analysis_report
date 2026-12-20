@@ -38,5 +38,5 @@ Hunt down social media accounts by username across social networks
 
 ## 相关项目
 
-[[google-gemini-gemini-skills]] [[commaai-openpilot]] [[nvidia-physicsnemo]] [[hkuds-vibe-trading]]
+[[sickn33-agentic-awesome-skills]] [[google-gnm]] [[snailsploit-claude-red]] [[debpalash-voicestudio]]
 

@@ -35,7 +35,7 @@ Introduction to Autonomous Robots
 
 ## 相关项目
 
-[[commaai-openpilot]] [[mattpocock-skills]] [[hkuds-vibe-trading]] [[cs341-illinois-coursebook]] [[google-gemini-gemini-skills]]
+[[snailsploit-claude-red]] [[cs341-illinois-coursebook]] [[1jehuang-jcode]] [[leonxlnx-cinetic]] [[ag-ui-protocol-ag-ui]]
 
 **所属领域**: [[ai-agent]]
 

@@ -35,7 +35,7 @@ A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners,
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[mattpocock-skills]] [[gofiber-fiber]] [[shanraisshan-claude-code-best-practice]] [[sickn33-agentic-awesome-skills]]
+[[sickn33-agentic-awesome-skills]] [[snailsploit-claude-red]] [[mattpocock-skills]] [[shanraisshan-claude-code-best-practice]] [[gofiber-fiber]]
 
 **所属领域**: [[web]] [[cli]]
 

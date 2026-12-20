@@ -34,7 +34,7 @@ language: ""
 
 ## 相关项目
 
-[[google-gnm]] [[fastrepl-anarlog]] [[unitycatalog-unitycatalog]] [[zaneris-passenger]]
+[[fastrepl-anarlog]] [[snailsploit-claude-red]] [[google-gnm]] [[unitycatalog-unitycatalog]]
 
 **所属领域**: [[data]]
 

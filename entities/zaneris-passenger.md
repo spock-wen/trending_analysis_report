@@ -16,7 +16,6 @@ last_trending: 2026-12-18
 peak_rank: 7
 total_stars: 2148
 language: "C#"
-contested: true
 ---
 
 # Zaneris/passenger
@@ -36,17 +35,7 @@ A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back d
 
 ## 相关项目
 
-[[jiafeimiao-k-cat-discimagestudio]] [[fastrepl-anarlog]] [[commaai-openpilot]] [[mattpocock-skills]] [[hkuds-vibe-trading]]
+[[unitycatalog-unitycatalog]] [[snailsploit-claude-red]] [[jiafeimiao-k-cat-discimagestudio]] [[sonarr-sonarr]] [[google-gnm]]
 
 **所属领域**: [[ai-agent]] [[data]]
-
-
-## ⚠️ 描述变更（2026-12-18）
-
-该项目描述近期发生过重大变化，可能存在定位调整：
-
-- **旧描述**: An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.
-- **新描述**: A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.
-
-> 此标记由 P1 Contradiction Detection 自动生成，需人工审核。
 

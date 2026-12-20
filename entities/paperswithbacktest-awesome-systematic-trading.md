@@ -38,7 +38,7 @@ A curated list of awesome libraries, packages, strategies, books, blogs, tutoria
 
 ## 相关项目
 
-[[commaai-openpilot]] [[nvidia-physicsnemo]] [[hkuds-vibe-trading]] [[google-gemini-gemini-skills]] [[xiaomingx-ai-money-maker-handbook]]
+[[sickn33-agentic-awesome-skills]] [[snailsploit-claude-red]] [[google-gnm]] [[ruvnet-ruflo]] [[debpalash-voicestudio]]
 
 **所属领域**: [[education]] [[science]]
 

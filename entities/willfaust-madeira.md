@@ -35,7 +35,7 @@ Run x86-64 Windows PC games on jailed iOS via FEX-Emu + Wine + DXMT
 
 ## 相关项目
 
-[[php-php-src]] [[mattpocock-skills]] [[nginx-nginx]] [[commaai-openpilot]] [[hkuds-vibe-trading]]
+[[genymobile-scrcpy]] [[snailsploit-claude-red]] [[php-php-src]] [[antirez-ds4]] [[1jehuang-jcode]]
 
 **所属领域**: [[ai-agent]]
 

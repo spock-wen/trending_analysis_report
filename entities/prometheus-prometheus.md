@@ -36,7 +36,7 @@ The Prometheus monitoring system and time series database.
 
 ## 相关项目
 
-[[fastrepl-anarlog]] [[weave-os-router]] [[nvidia-physicsnemo]] [[gofiber-fiber]] [[abhinavxd-libredesk]]
+[[unitycatalog-unitycatalog]] [[snailsploit-claude-red]] [[abhinavxd-libredesk]] [[weave-os-router]] [[koala73-worldmonitor]]
 
 **所属领域**: [[data]] [[devops]]
 

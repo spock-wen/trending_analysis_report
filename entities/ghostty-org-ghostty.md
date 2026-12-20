@@ -34,7 +34,7 @@ language: "Zig"
 
 ## 相关项目
 
-[[mattpocock-skills]] [[sickn33-agentic-awesome-skills]] [[lightpanda-io-browser]] [[danieldaeschle-rusty-teams]] [[obra-superpowers]]
+[[ashhart-tensorfold]] [[sickn33-agentic-awesome-skills]] [[snailsploit-claude-red]] [[mattpocock-skills]] [[obra-superpowers]]
 
 **所属领域**: [[cli]]
 

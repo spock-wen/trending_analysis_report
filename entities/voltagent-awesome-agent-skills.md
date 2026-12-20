@@ -35,7 +35,7 @@ A curated collection of 1000+ agent skills from official dev teams and the commu
 
 ## 相关项目
 
-[[commaai-openpilot]] [[mattpocock-skills]] [[hkuds-vibe-trading]] [[google-gemini-gemini-skills]] [[sickn33-agentic-awesome-skills]]
+[[sickn33-agentic-awesome-skills]] [[snailsploit-claude-red]] [[mattpocock-skills]] [[1jehuang-jcode]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

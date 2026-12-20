@@ -38,7 +38,7 @@ Turn Claude Code into a full game dev studio — 49 AI agents, 72 workflow skill
 
 ## 相关项目
 
-[[commaai-openpilot]] [[mattpocock-skills]] [[hkuds-vibe-trading]] [[google-gemini-gemini-skills]] [[sickn33-agentic-awesome-skills]]
+[[sickn33-agentic-awesome-skills]] [[nvm-sh-nvm]] [[snailsploit-claude-red]] [[mattpocock-skills]] [[1jehuang-jcode]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

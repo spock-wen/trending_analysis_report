@@ -38,7 +38,7 @@ Makes your AI agent think like the laziest senior dev in the room. The best code
 
 ## 相关项目
 
-[[commaai-openpilot]] [[mattpocock-skills]] [[mksglu-context-mode]] [[hiveforensics-ai-knolo-core]] [[hkuds-vibe-trading]]
+[[snailsploit-claude-red]] [[1jehuang-jcode]] [[hiveforensics-ai-knolo-core]] [[leonxlnx-cinetic]] [[mksglu-context-mode]]
 
 **所属领域**: [[ai-agent]]
 

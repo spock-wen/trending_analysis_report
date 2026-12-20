@@ -35,7 +35,7 @@ Code for Machine Learning for Algorithmic Trading, 2nd edition.
 
 ## 相关项目
 
-[[lyogavin-airllm]] [[openai-openai-cookbook]] [[patchy631-ai-engineering-hub]] [[xiaomingx-ai-money-maker-handbook]] [[xiaolai-the-craft-of-selfteaching]]
+[[openai-openai-cookbook]] [[ruvnet-ruflo]] [[patchy631-ai-engineering-hub]] [[hindsightai-hindsight]] [[xiaolai-the-craft-of-selfteaching]]
 
 **所属领域**: [[education]]
 

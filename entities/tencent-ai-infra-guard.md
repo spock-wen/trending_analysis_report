@@ -35,7 +35,7 @@ A full-stack AI Red Teaming platform securing AI ecosystems via Agent Scan, Skil
 
 ## 相关项目
 
-[[commaai-openpilot]] [[mattpocock-skills]] [[nvidia-physicsnemo]] [[hkuds-vibe-trading]] [[google-gemini-gemini-skills]]
+[[sickn33-agentic-awesome-skills]] [[snailsploit-claude-red]] [[koala73-worldmonitor]] [[xtool-org-xtool]] [[google-gnm]]
 
 **所属领域**: [[ai-agent]] [[devops]]
 

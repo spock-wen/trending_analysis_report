@@ -38,7 +38,7 @@ Original Apollo 11 Guidance Computer (AGC) source code for the command and lunar
 
 ## 相关项目
 
-[[obra-superpowers]] [[sickn33-agentic-awesome-skills]] [[danieldaeschle-rusty-teams]] [[mattpocock-skills]]
+[[sickn33-agentic-awesome-skills]] [[snailsploit-claude-red]] [[mattpocock-skills]] [[obra-superpowers]] [[zigzagboi1-v14.00-v14.23-research]]
 
 **所属领域**: [[cli]]
 

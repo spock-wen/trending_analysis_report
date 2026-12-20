@@ -34,7 +34,7 @@ AI that sees your screen, listens to your conversations and tells you what to do
 
 ## 相关项目
 
-[[commaai-openpilot]] [[mattpocock-skills]] [[chen08209-flclash]] [[hkuds-vibe-trading]] [[google-gemini-gemini-skills]]
+[[snailsploit-claude-red]] [[flutter-skills]] [[chen08209-flclash]] [[1jehuang-jcode]] [[localsend-localsend]]
 
 **所属领域**: [[ai-agent]]
 

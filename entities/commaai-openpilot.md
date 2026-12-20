@@ -38,7 +38,7 @@ openpilot is an operating system for robotics. Currently, it upgrades the driver
 
 ## 相关项目
 
-[[google-gemini-gemini-skills]] [[mattpocock-skills]] [[nvidia-physicsnemo]] [[hkuds-vibe-trading]]
+[[sickn33-agentic-awesome-skills]] [[snailsploit-claude-red]] [[google-gnm]] [[1jehuang-jcode]] [[debpalash-voicestudio]]
 
 **所属领域**: [[ai-agent]]
 

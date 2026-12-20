@@ -35,7 +35,7 @@ No description
 
 ## 相关项目
 
-[[mattpocock-skills]] [[sickn33-agentic-awesome-skills]] [[seemoo-lab-openhaystack]] [[obra-superpowers]] [[xtool-org-xtool]]
+[[vorssaint-vorssaint-utils]] [[sickn33-agentic-awesome-skills]] [[snailsploit-claude-red]] [[xtool-org-xtool]] [[seemoo-lab-openhaystack]]
 
 **所属领域**: [[cli]]
 

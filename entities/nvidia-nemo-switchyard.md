@@ -35,7 +35,7 @@ Switchyard lets LLM applications route traffic across models and providers while
 
 ## 相关项目
 
-[[fastrepl-anarlog]] [[alexsjones-llmfit]] [[mattpocock-skills]] [[commaai-openpilot]] [[hkuds-vibe-trading]]
+[[snailsploit-claude-red]] [[horizon-rust-horizon]] [[danieldaeschle-rusty-teams]] [[1jehuang-jcode]] [[leonxlnx-cinetic]]
 
 **所属领域**: [[ai-agent]]
 

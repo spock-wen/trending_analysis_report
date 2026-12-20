@@ -38,7 +38,7 @@ High-performance code intelligence MCP server. Indexes codebases into a persiste
 
 ## 相关项目
 
-[[fastrepl-anarlog]] [[php-php-src]] [[mattpocock-skills]] [[nginx-nginx]] [[commaai-openpilot]]
+[[genymobile-scrcpy]] [[unitycatalog-unitycatalog]] [[snailsploit-claude-red]] [[php-php-src]] [[google-gnm]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

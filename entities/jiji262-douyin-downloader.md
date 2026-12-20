@@ -34,7 +34,7 @@ A practical Douyin downloader for both single-item and profile batch downloads, 
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[fastrepl-anarlog]] [[commaai-openpilot]] [[nvidia-physicsnemo]] [[shanraisshan-claude-code-best-practice]]
+[[sickn33-agentic-awesome-skills]] [[unitycatalog-unitycatalog]] [[snailsploit-claude-red]] [[google-gnm]] [[shanraisshan-claude-code-best-practice]]
 
 **所属领域**: [[web]] [[data]]
 

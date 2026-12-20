@@ -35,7 +35,7 @@ ONNX Runtime: cross-platform, high performance ML inferencing and training accel
 
 ## 相关项目
 
-[[commaai-openpilot]] [[mattpocock-skills]] [[qbittorrent-qbittorrent]] [[hkuds-vibe-trading]] [[bitcoin-bitcoin]]
+[[snailsploit-claude-red]] [[zeux-meshoptimizer]] [[1jehuang-jcode]] [[bitcoin-bitcoin]] [[leonxlnx-cinetic]]
 
 **所属领域**: [[ai-agent]]
 

@@ -35,7 +35,7 @@ An open-source cross-platform alternative to AirDrop
 
 ## 相关项目
 
-[[commaai-openpilot]] [[chen08209-flclash]] [[mattpocock-skills]] [[hkuds-vibe-trading]] [[google-gemini-gemini-skills]]
+[[snailsploit-claude-red]] [[flutter-skills]] [[chen08209-flclash]] [[1jehuang-jcode]] [[ag-ui-protocol-ag-ui]]
 
 **所属领域**: [[ai-agent]]
 

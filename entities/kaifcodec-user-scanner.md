@@ -35,7 +35,7 @@ language: "Python"
 
 ## 相关项目
 
-[[fastrepl-anarlog]] [[commaai-openpilot]] [[mattpocock-skills]] [[nvidia-physicsnemo]] [[hkuds-vibe-trading]]
+[[sickn33-agentic-awesome-skills]] [[unitycatalog-unitycatalog]] [[snailsploit-claude-red]] [[google-gnm]] [[google-research-harness2]]
 
 **所属领域**: [[ai-agent]] [[data]] [[security]] [[science]]
 

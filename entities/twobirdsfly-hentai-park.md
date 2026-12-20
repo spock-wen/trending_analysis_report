@@ -37,7 +37,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[commaai-openpilot]] [[mattpocock-skills]] [[hiveforensics-ai-knolo-core]] [[hkuds-vibe-trading]]
+[[sickn33-agentic-awesome-skills]] [[immich-app-immich]] [[snailsploit-claude-red]] [[copilotkit-openbot]] [[mattpocock-skills]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[security]] [[image-gen]]
 

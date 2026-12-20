@@ -34,7 +34,7 @@ A new type of shell
 
 ## 相关项目
 
-[[fastrepl-anarlog]] [[alexsjones-llmfit]] [[mattpocock-skills]] [[sickn33-agentic-awesome-skills]] [[obra-superpowers]]
+[[sickn33-agentic-awesome-skills]] [[snailsploit-claude-red]] [[horizon-rust-horizon]] [[danieldaeschle-rusty-teams]] [[mattpocock-skills]]
 
 **所属领域**: [[cli]]
 

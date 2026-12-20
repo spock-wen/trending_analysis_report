@@ -34,7 +34,7 @@ real time face swap and one-click video deepfake with only a single image
 
 ## 相关项目
 
-[[commaai-openpilot]] [[mattpocock-skills]] [[nvidia-physicsnemo]] [[hiveforensics-ai-knolo-core]] [[hkuds-vibe-trading]]
+[[sickn33-agentic-awesome-skills]] [[snailsploit-claude-red]] [[copilotkit-openbot]] [[google-gnm]] [[mattpocock-skills]]
 
 **所属领域**: [[cli]] [[image-gen]]
 

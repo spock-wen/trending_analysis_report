@@ -34,7 +34,7 @@ Self-Hosting Guide. Learn all about locally hosting (on premises & private web s
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[commaai-openpilot]] [[mattpocock-skills]] [[shanraisshan-claude-code-best-practice]] [[google-gemini-gemini-skills]]
+[[snailsploit-claude-red]] [[shanraisshan-claude-code-best-practice]] [[1jehuang-jcode]] [[gofiber-fiber]] [[heygen-com-hyperframes]]
 
 **所属领域**: [[ai-agent]] [[web]] [[education]]
 

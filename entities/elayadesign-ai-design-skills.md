@@ -36,7 +36,7 @@ No description
 
 ## 相关项目
 
-[[google-gemini-gemini-skills]] [[commaai-openpilot]] [[mattpocock-skills]] [[hkuds-vibe-trading]]
+[[leonxlnx-cinetic]] [[snailsploit-claude-red]] [[1jehuang-jcode]] [[ag-ui-protocol-ag-ui]]
 
 **所属领域**: [[ai-agent]]
 

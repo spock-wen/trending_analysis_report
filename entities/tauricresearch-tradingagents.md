@@ -38,7 +38,7 @@ TradingAgents: Towards Agentic Finance Research
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[commaai-openpilot]] [[mattpocock-skills]] [[nvidia-physicsnemo]] [[hkuds-vibe-trading]]
+[[immich-app-immich]] [[snailsploit-claude-red]] [[google-research-harness2]] [[1jehuang-jcode]] [[openhackai-openhack]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

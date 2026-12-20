@@ -34,7 +34,7 @@ Gradio WebUI for creators and developers, featuring key TTS (Edge-TTS, kokoro) a
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[commaai-openpilot]] [[mattpocock-skills]] [[nvidia-physicsnemo]] [[alishahryar1-free-claude-code]]
+[[sickn33-agentic-awesome-skills]] [[microsoft-vibevoice]] [[snailsploit-claude-red]] [[google-gnm]] [[shanraisshan-claude-code-best-practice]]
 
 **所属领域**: [[ai-agent]] [[web]] [[audio]]
 

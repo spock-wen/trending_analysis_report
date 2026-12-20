@@ -34,7 +34,7 @@ Training neural networks on Apple Neural Engine via reverse-engineered private A
 
 ## 相关项目
 
-[[commaai-openpilot]] [[mattpocock-skills]] [[hkuds-vibe-trading]] [[google-gemini-gemini-skills]] [[pookjw-hermesenabler]]
+[[snailsploit-claude-red]] [[pookjw-hermesenabler]] [[1jehuang-jcode]] [[leonxlnx-cinetic]] [[ag-ui-protocol-ag-ui]]
 
 **所属领域**: [[ai-agent]]
 

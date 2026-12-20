@@ -34,7 +34,7 @@ FlashKDA: high-performance Kimi Delta Attention kernels
 
 ## 相关项目
 
-[[commaai-openpilot]] [[mattpocock-skills]] [[deepseek-ai-deepep]] [[hkuds-vibe-trading]] [[google-gemini-gemini-skills]]
+[[snailsploit-claude-red]] [[1jehuang-jcode]] [[deepseek-ai-deepgemm]] [[deepseek-ai-deepep]] [[leonxlnx-cinetic]]
 
 **所属领域**: [[ai-agent]]
 

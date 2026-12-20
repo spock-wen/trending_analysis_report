@@ -1,13 +1,13 @@
 # GitHub Trending Wiki Index
 
 > 内容目录。所有 wiki 页面按类型分组，每条一行：wikilink + 摘要。
-> 最后更新：2026-12-20 | 总页面：976
+> 最后更新：2026-12-21 | 总页面：979
 
 ## Entities
 
-- [[0x4m4-hexstrike-ai|hexstrike-ai]] — HexStrike AI MCP Agents is an advanced MCP server that lets ... 🆕
+- [[0x4m4-hexstrike-ai|hexstrike-ai]] — HexStrike AI MCP Agents is an advanced MCP server that lets ...
 - [[0xnyk-council-of-high-intelligence|council-of-high-intelligence]] — 18 AI personas deliberate your hardest decisions across mult...
-- [[1jehuang-jcode|jcode]] — The most RAM efficient harness
+- [[1jehuang-jcode|jcode]] — High performance coding agent harness written in Rust, built...
 - [[3b1b-manim|manim]] — Animation engine for explanatory math videos
 - [[666ghj-bettafish|BettaFish]] — 微舆：人人可用的多Agent舆情分析助手，打破信息茧房，还原舆情原貌，预测未来走向，辅助决策！从0实现，不依赖任何框架。
 - [[666ghj-mirofish|MiroFish]] — A Simple and Universal Swarm Intelligence Engine, Predicting...
@@ -25,7 +25,7 @@
 - [[addyosmani-agent-skills|agent-skills]] — Production-grade engineering skills for AI coding agents. 🔥
 - [[affaan-m-ecc|ECC]] — The agent harness performance optimization system. Skills, i... 🆕
 - [[affaan-m-everything-claude-code|everything-claude-code]] — The agent harness performance optimization system. Skills, i...
-- [[ag-ui-protocol-ag-ui|ag-ui]] — AG-UI: the Agent-User Interaction Protocol. Bring Agents int... 🔥
+- [[ag-ui-protocol-ag-ui|ag-ui]] — AG-UI: the Agent-User Interaction Protocol. Bring Agents int...
 - [[agalwood-motrix|Motrix]] — A full-featured download manager. 🆕
 - [[agavra-tuicr|tuicr]] — a code review TUI with vim keybindings 🆕
 - [[agegr-pi-web|pi-web]] — Web UI for the pi coding agent 🔥
@@ -86,7 +86,7 @@
 - [[anthropics-financial-services|financial-services]] — No description 🔥
 - [[anthropics-knowledge-work-plugins|knowledge-work-plugins]] — Open source repository of plugins primarily intended for kno... 🆕
 - [[anthropics-skills|skills]] — Public repository for Agent Skills 🔥
-- [[antirez-ds4|ds4]] — DeepSeek 4 Flash and PRO local inference engine for Metal, C...
+- [[antirez-ds4|ds4]] — DeepSeek 4 Flash and PRO local inference engine for Metal, C... 🆕
 - [[antoinezambelli-forge|forge]] — A Python framework for self-hosted LLM tool-calling and mult...
 - [[antoniaci-blackbird|blackbird]] — An OSINT tool to search for accounts by username and email i...
 - [[apache-cassandra|cassandra]] — Open source transactional distributed database. Linear scala...
@@ -285,7 +285,7 @@
 - [[fareedkhan-dev-train-llm-from-scratch|train-llm-from-scratch]] — A straightforward method for training your LLM, from downloa...
 - [[fastapi-fastapi|fastapi]] — FastAPI framework, high performance, easy to learn, fast to ...
 - [[fastfetch-cli-fastfetch|fastfetch]] — A maintained, feature-rich and performance oriented, neofetc... 🆕
-- [[fastrepl-anarlog|anarlog]] — Open-source, local-first AI notepad for private meetings. Bo... 🆕
+- [[fastrepl-anarlog|anarlog]] — Open-source, local-first AI notepad for private meetings. Bo... 🔥
 - [[figma-mcp-server-guide|mcp-server-guide]] — A guide on how to use the Figma MCP server
 - [[fincept-corporation-finceptterminal|FinceptTerminal]] — FinceptTerminal is a modern finance application offering adv...
 - [[firebase-firebase-ios-sdk|firebase-ios-sdk]] — Firebase SDK for Apple App Development 🆕
@@ -353,6 +353,7 @@
 - [[google-labs-code-stitch-skills|stitch-skills]] — A library of Agent Skills designed to work with the Stitch M... 🔥
 - [[google-magika|magika]] — Fast and accurate AI powered file content types detection 🔥
 - [[google-osv-scanner|osv-scanner]] — Vulnerability scanner written in Go which uses the data prov...
+- [[google-research-harness2|harness2]] — No description 🆕
 - [[google-research-paper-orchestra|paper-orchestra]] — PaperOrchestra is a multi-agent framework for automated AI r... 🔥
 - [[google-research-timesfm|timesfm]] — TimesFM (Time Series Foundation Model) is a pretrained time-... 🔥
 - [[google-skills|skills]] — Agent Skills for Google products and technologies 🔥
@@ -415,7 +416,7 @@
 - [[ifixai-ai-ifixai|iFixAi]] — Independent Auditing of AI Agents. Run by human or the agent...
 - [[iii-hq-iii|iii]] — Effortlessly compose, extend, and observe every service in r...
 - [[imbad0202-academic-research-skills|academic-research-skills]] — Academic Research Skills for Claude Code: research → write →... 🔥
-- [[immich-app-immich|immich]] — High performance self-hosted photo and video management solu...
+- [[immich-app-immich|immich]] — High performance self-hosted photo and video management solu... 🆕
 - [[imthenachoman-how-to-secure-a-linux-server|How-To-Secure-A-Linux-Server]] — An evolving how-to guide for securing a Linux server.
 - [[inclusionai-areal|AReaL]] — Lightning-Fast RL for LLM Reasoning and Agents. Made Simple ... 🆕
 - [[infiniflow-ragflow|ragflow]] — RAGFlow is a leading open-source Retrieval-Augmented Generat... 🔥
@@ -491,7 +492,7 @@
 - [[langflow-ai-openrag|openrag]] — OpenRAG is a comprehensive, single package Retrieval-Augment... 🔥
 - [[langfuse-langfuse|langfuse]] — 🪢 Open source LLM engineering platform: LLM Observability, m...
 - [[learningcircuit-local-deep-research|local-deep-research]] — ~95% on SimpleQA (e.g. Qwen3.6-27B on a 3090). Supports all ...
-- [[leonxlnx-cinetic|cinetic]] — Cinematic launch films and motion design from code, directed... 🆕
+- [[leonxlnx-cinetic|cinetic]] — Cinematic launch films and motion design from code, directed... 🔥
 - [[leonxlnx-taste-skill|taste-skill]] — Taste-Skill - gives your AI good taste. stops the AI from ge... 🆕
 - [[letta-ai-claude-subconscious|claude-subconscious]] — Give Claude Code a subconscious
 - [[lfnovo-open-notebook|open-notebook]] — An Open Source implementation of Notebook LM with more flexi... 🔥
@@ -665,6 +666,7 @@
 - [[opendatalab-mineru|MinerU]] — Transforms complex documents like PDFs and Office docs into ...
 - [[opendataloader-project-opendataloader-pdf|opendataloader-pdf]] — PDF Parser for AI-ready data. Automate PDF accessibility. Op...
 - [[opengeos-geolibre|GeoLibre]] — A lightweight, cloud-native GIS platform for visualizing, ex... 🔥
+- [[openhackai-openhack|OpenHack]] — The #1 Open Source Pentest Harness 🆕
 - [[openinterpreter-openinterpreter|openinterpreter]] — A coding agent for open models like Kimi K3 🔥
 - [[openmoss-moss-tts|MOSS-TTS]] — MOSS‑TTS Family is an open‑source speech and sound generatio...
 - [[openssl-openssl|openssl]] — General purpose TLS and crypto library
@@ -772,7 +774,7 @@
 - [[santifer-career-ops|career-ops]] — Open-source AI job search: scan job portals, evaluate listin... 🔥
 - [[scenario-labs-skills|skills]] — Get production-ready images, video, audio, and 3D from any A... 🆕
 - [[schollz-croc|croc]] — Easily and securely send things from one computer to another... 🆕
-- [[seemoo-lab-openhaystack|openhaystack]] — Build your own 'AirTags' 🏷 today! Framework for tracking per... 🆕
+- [[seemoo-lab-openhaystack|openhaystack]] — Build your own 'AirTags' 🏷 today! Framework for tracking per...
 - [[semantica-agi-semantica|semantica]] — Graph-Native Infrastructure for Context and Accountable AI S... 🔥
 - [[sepinf-inc-iped|IPED]] — IPED Digital Forensic Tool. It is an open source software th...
 - [[shadcn-improve|improve]] — Use your most capable model to audit your codebase and write...
@@ -959,6 +961,7 @@
 - [[zhaoxuya520-reverse-skill|reverse-skill]] — Reverse Engineering / Authorized Penetration Testing / Secur...
 - [[zhouxiaoka-autoclip|autoclip]] — AutoClip｜The open-source OpusClip alternative — local-first ... 🔥
 - [[zhulinsen-daily_stock_analysis|daily_stock_analysis]] — LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powere...
+- [[zigzagboi1-v14.00-v14.23-research|V14.00-v14.23-Research]] — Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak rese... 🆕
 - [[zilliztech-claude-context|claude-context]] — Code search MCP for Claude Code. Make entire codebase the co... 🔥
 - [[zuodaotech-everyone-can-use-english|everyone-can-use-english]] — 人人都能用英语
 - [[zyronon-typewords|TypeWords]] — Practice English, one strike, one step forward; 练习英语，一次敲击，一点...

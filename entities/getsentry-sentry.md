@@ -36,7 +36,7 @@ Developer-first error tracking and performance monitoring
 
 ## 相关项目
 
-[[commaai-openpilot]] [[nvidia-physicsnemo]] [[hkuds-vibe-trading]] [[google-gemini-gemini-skills]] [[koala73-worldmonitor]]
+[[sickn33-agentic-awesome-skills]] [[snailsploit-claude-red]] [[koala73-worldmonitor]] [[xtool-org-xtool]] [[google-gnm]]
 
 **所属领域**: [[devops]]
 

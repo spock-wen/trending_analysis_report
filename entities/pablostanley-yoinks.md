@@ -35,7 +35,7 @@ yoink any video from your terminal. no shady ads.
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[mattpocock-skills]] [[immich-app-immich]] [[sickn33-agentic-awesome-skills]] [[leonxlnx-cinetic]]
+[[sickn33-agentic-awesome-skills]] [[immich-app-immich]] [[snailsploit-claude-red]] [[mattpocock-skills]] [[openhackai-openhack]]
 
 **所属领域**: [[cli]]
 

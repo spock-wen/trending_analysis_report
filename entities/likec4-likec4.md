@@ -36,5 +36,5 @@ Visualize, collaborate, and evolve the software architecture with always actual 
 
 ## 相关项目
 
-[[immich-app-immich]] [[twobirdsfly-hentai-park]] [[heygen-com-hyperframes]] [[leonxlnx-cinetic]]
+[[leonxlnx-cinetic]] [[immich-app-immich]] [[openhackai-openhack]] [[ag-ui-protocol-ag-ui]]
 

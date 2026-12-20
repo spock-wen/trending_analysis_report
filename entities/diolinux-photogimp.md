@@ -35,7 +35,7 @@ A Patch for GIMP 3+ for Photoshop Users
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[php-php-src]] [[gofiber-fiber]] [[shanraisshan-claude-code-best-practice]] [[nutlope-hallmark]]
+[[php-php-src]] [[zeux-meshoptimizer]] [[shanraisshan-claude-code-best-practice]] [[gofiber-fiber]] [[heygen-com-hyperframes]]
 
 **所属领域**: [[web]] [[erp]]
 

@@ -35,7 +35,7 @@ A fancy self-hosted monitoring tool
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[hiveforensics-ai-knolo-core]] [[nvidia-physicsnemo]] [[openai-plugins]] [[dietrichgebert-ponytail]]
+[[dietrichgebert-ponytail]] [[koala73-worldmonitor]] [[xtool-org-xtool]] [[ruvnet-ruflo]] [[hiveforensics-ai-knolo-core]]
 
 **所属领域**: [[devops]]
 

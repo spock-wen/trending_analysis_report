@@ -34,7 +34,7 @@ Examples and guides for using the OpenAI API
 
 ## 相关项目
 
-[[lyogavin-airllm]] [[patchy631-ai-engineering-hub]] [[mattpocock-skills]] [[commaai-openpilot]] [[hkuds-vibe-trading]]
+[[snailsploit-claude-red]] [[1jehuang-jcode]] [[patchy631-ai-engineering-hub]] [[xiaolai-the-craft-of-selfteaching]] [[ag-ui-protocol-ag-ui]]
 
 **所属领域**: [[ai-agent]]
 

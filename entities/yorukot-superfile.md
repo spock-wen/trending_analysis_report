@@ -36,7 +36,7 @@ Pretty fancy and modern terminal file manager
 
 ## 相关项目
 
-[[mattpocock-skills]] [[weave-os-router]] [[gofiber-fiber]] [[abhinavxd-libredesk]] [[sickn33-agentic-awesome-skills]]
+[[sickn33-agentic-awesome-skills]] [[snailsploit-claude-red]] [[abhinavxd-libredesk]] [[weave-os-router]] [[mattpocock-skills]]
 
 **所属领域**: [[cli]]
 

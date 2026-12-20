@@ -38,7 +38,7 @@ from vibe coding to agentic engineering - practice makes claude perfect
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[commaai-openpilot]] [[mattpocock-skills]] [[hkuds-vibe-trading]] [[cathrynlavery-diagram-design]]
+[[snailsploit-claude-red]] [[cathrynlavery-diagram-design]] [[1jehuang-jcode]] [[gofiber-fiber]] [[alchaincyf-huashu-design]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

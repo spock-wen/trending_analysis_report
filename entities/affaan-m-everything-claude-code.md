@@ -34,7 +34,7 @@ The agent harness performance optimization system. Skills, instincts, memory, se
 
 ## 相关项目
 
-[[commaai-openpilot]] [[mattpocock-skills]] [[mksglu-context-mode]] [[hiveforensics-ai-knolo-core]] [[openai-plugins]]
+[[dietrichgebert-ponytail]] [[snailsploit-claude-red]] [[zigzagboi1-v14.00-v14.23-research]] [[google-research-harness2]] [[1jehuang-jcode]]
 
 **所属领域**: [[ai-agent]] [[security]] [[science]]
 

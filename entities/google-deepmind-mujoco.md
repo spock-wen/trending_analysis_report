@@ -36,5 +36,5 @@ Multi-Joint dynamics with Contact. A general purpose physics simulator.
 
 ## 相关项目
 
-[[bitcoin-bitcoin]] [[jesdga95-basalt]] [[qbittorrent-qbittorrent]] [[zeux-meshoptimizer]]
+[[qbittorrent-qbittorrent]] [[jesdga95-basalt]] [[zeux-meshoptimizer]] [[bitcoin-bitcoin]]
 

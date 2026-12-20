@@ -38,7 +38,7 @@ Scale computer-use 2.0 with open-source drivers, cross-OS fleets, and benchmarks
 
 ## 相关项目
 
-[[fastrepl-anarlog]] [[alexsjones-llmfit]] [[mattpocock-skills]] [[commaai-openpilot]] [[hiveforensics-ai-knolo-core]]
+[[unitycatalog-unitycatalog]] [[snailsploit-claude-red]] [[copilotkit-openbot]] [[horizon-rust-horizon]] [[danieldaeschle-rusty-teams]]
 
 **所属领域**: [[ai-agent]] [[data]] [[image-gen]]
 

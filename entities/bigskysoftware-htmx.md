@@ -34,7 +34,7 @@ language: "JavaScript"
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[mksglu-context-mode]] [[hiveforensics-ai-knolo-core]] [[shanraisshan-claude-code-best-practice]] [[openai-plugins]]
+[[dietrichgebert-ponytail]] [[shanraisshan-claude-code-best-practice]] [[gofiber-fiber]] [[heygen-com-hyperframes]] [[hiveforensics-ai-knolo-core]]
 
 **所属领域**: [[web]]
 

@@ -38,7 +38,7 @@ Open-source AI video editor: edit your own footage, or create and remake any vid
 
 ## 相关项目
 
-[[commaai-openpilot]] [[mattpocock-skills]] [[hkuds-vibe-trading]] [[immich-app-immich]] [[google-gemini-gemini-skills]]
+[[immich-app-immich]] [[snailsploit-claude-red]] [[shanraisshan-claude-code-best-practice]] [[1jehuang-jcode]] [[gofiber-fiber]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

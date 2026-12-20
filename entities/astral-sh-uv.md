@@ -34,5 +34,5 @@ An extremely fast Python package and project manager, written in Rust.
 
 ## 相关项目
 
-[[horizon-rust-horizon]] [[fastrepl-anarlog]] [[danieldaeschle-rusty-teams]] [[alexsjones-llmfit]]
+[[fastrepl-anarlog]] [[1jehuang-jcode]] [[horizon-rust-horizon]] [[danieldaeschle-rusty-teams]]
 

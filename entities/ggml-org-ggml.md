@@ -34,7 +34,7 @@ Tensor library for machine learning
 
 ## 相关项目
 
-[[qbittorrent-qbittorrent]] [[bitcoin-bitcoin]] [[jesdga95-basalt]] [[xiaomingx-ai-money-maker-handbook]] [[zeux-meshoptimizer]]
+[[zeux-meshoptimizer]] [[ruvnet-ruflo]] [[bitcoin-bitcoin]] [[hindsightai-hindsight]] [[qbittorrent-qbittorrent]]
 
 **所属领域**: [[education]]
 

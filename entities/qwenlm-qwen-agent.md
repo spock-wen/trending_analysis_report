@@ -35,7 +35,7 @@ Agent framework and applications built upon Qwen>=3.0, featuring Function Callin
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[commaai-openpilot]] [[mattpocock-skills]] [[nvidia-physicsnemo]] [[php-php-src]]
+[[sickn33-agentic-awesome-skills]] [[snailsploit-claude-red]] [[php-php-src]] [[google-gnm]] [[zeux-meshoptimizer]]
 
 **所属领域**: [[ai-agent]] [[web]] [[erp]]
 

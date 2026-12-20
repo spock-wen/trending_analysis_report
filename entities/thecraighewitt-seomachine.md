@@ -38,7 +38,7 @@ A specialized Claude Code workspace for creating long-form, SEO-optimized blog c
 
 ## 相关项目
 
-[[commaai-openpilot]] [[mattpocock-skills]] [[nvidia-physicsnemo]] [[php-php-src]] [[hkuds-vibe-trading]]
+[[sickn33-agentic-awesome-skills]] [[snailsploit-claude-red]] [[php-php-src]] [[google-gnm]] [[zeux-meshoptimizer]]
 
 **所属领域**: [[ai-agent]] [[erp]] [[science]]
 

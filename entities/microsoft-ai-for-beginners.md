@@ -38,7 +38,7 @@ language: "Jupyter Notebook"
 
 ## 相关项目
 
-[[lyogavin-airllm]] [[openai-openai-cookbook]] [[mattpocock-skills]] [[patchy631-ai-engineering-hub]] [[commaai-openpilot]]
+[[snailsploit-claude-red]] [[openai-openai-cookbook]] [[1jehuang-jcode]] [[ruvnet-ruflo]] [[patchy631-ai-engineering-hub]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

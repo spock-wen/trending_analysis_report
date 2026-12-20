@@ -34,7 +34,7 @@ Painless E2E Automation for Mobile and Web
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[bannedbook-fanqiang]] [[commaai-openpilot]] [[mattpocock-skills]] [[hkuds-vibe-trading]]
+[[ravindu644-droidspaces-oss]] [[snailsploit-claude-red]] [[bannedbook-fanqiang]] [[shanraisshan-claude-code-best-practice]] [[1jehuang-jcode]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

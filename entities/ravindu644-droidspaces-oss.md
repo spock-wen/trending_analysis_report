@@ -34,7 +34,7 @@ A lightweight, LXC-like container runtime for Android and Linux. Run full Linux 
 
 ## 相关项目
 
-[[bannedbook-fanqiang]] [[commaai-openpilot]] [[mattpocock-skills]] [[hkuds-vibe-trading]] [[google-gemini-gemini-skills]]
+[[snailsploit-claude-red]] [[bannedbook-fanqiang]] [[1jehuang-jcode]] [[leonxlnx-cinetic]] [[android-skills]]
 
 **所属领域**: [[ai-agent]]
 

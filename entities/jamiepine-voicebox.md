@@ -38,7 +38,7 @@ The open-source AI voice studio. Clone, dictate, create.
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[commaai-openpilot]] [[mattpocock-skills]] [[alishahryar1-free-claude-code]] [[hkuds-vibe-trading]]
+[[immich-app-immich]] [[snailsploit-claude-red]] [[microsoft-vibevoice]] [[1jehuang-jcode]] [[debpalash-voicestudio]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

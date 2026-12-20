@@ -38,7 +38,7 @@ Skills for Real Engineers. Straight from my .agents directory.
 
 ## 相关项目
 
-[[commaai-openpilot]] [[hkuds-vibe-trading]] [[google-gemini-gemini-skills]] [[sickn33-agentic-awesome-skills]] [[mjmirza-app-store-compliance]]
+[[sickn33-agentic-awesome-skills]] [[snailsploit-claude-red]] [[nvm-sh-nvm]] [[1jehuang-jcode]] [[mjmirza-app-store-compliance]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

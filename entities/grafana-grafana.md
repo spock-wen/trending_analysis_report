@@ -34,7 +34,7 @@ The open and composable observability and data visualization platform. Visualize
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[fastrepl-anarlog]] [[nvidia-physicsnemo]] [[immich-app-immich]] [[leonxlnx-cinetic]]
+[[immich-app-immich]] [[snailsploit-claude-red]] [[unitycatalog-unitycatalog]] [[koala73-worldmonitor]] [[xtool-org-xtool]]
 
 **所属领域**: [[data]] [[devops]]
 

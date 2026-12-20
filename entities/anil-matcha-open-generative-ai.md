@@ -37,7 +37,7 @@ Unrestricted Open-source alternative to AI video platforms — Free AI image & v
 
 ## 相关项目
 
-[[commaai-openpilot]] [[mattpocock-skills]] [[mksglu-context-mode]] [[hiveforensics-ai-knolo-core]] [[openai-plugins]]
+[[dietrichgebert-ponytail]] [[snailsploit-claude-red]] [[copilotkit-openbot]] [[1jehuang-jcode]] [[hiveforensics-ai-knolo-core]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
 

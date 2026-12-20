@@ -38,7 +38,7 @@ DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[commaai-openpilot]] [[nvidia-physicsnemo]] [[shanraisshan-claude-code-best-practice]] [[google-gemini-gemini-skills]]
+[[sickn33-agentic-awesome-skills]] [[snailsploit-claude-red]] [[google-gnm]] [[shanraisshan-claude-code-best-practice]] [[gofiber-fiber]]
 
 **所属领域**: [[web]]
 

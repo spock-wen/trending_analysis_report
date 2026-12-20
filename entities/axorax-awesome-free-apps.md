@@ -36,5 +36,5 @@ Curated list of the best free apps for PC and mobile
 
 ## 相关项目
 
-[[mksglu-context-mode]] [[dietrichgebert-ponytail]] [[hiveforensics-ai-knolo-core]] [[openai-plugins]]
+[[mksglu-context-mode]] [[openai-plugins]] [[dietrichgebert-ponytail]] [[hiveforensics-ai-knolo-core]]
 

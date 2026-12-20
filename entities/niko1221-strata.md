@@ -36,7 +36,7 @@ Big AI models on any consumer hardware: one-click install for Windows / Linux / 
 
 ## 相关项目
 
-[[commaai-openpilot]] [[mattpocock-skills]] [[qbittorrent-qbittorrent]] [[hkuds-vibe-trading]] [[bitcoin-bitcoin]]
+[[sickn33-agentic-awesome-skills]] [[snailsploit-claude-red]] [[zeux-meshoptimizer]] [[mattpocock-skills]] [[1jehuang-jcode]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

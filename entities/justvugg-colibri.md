@@ -38,5 +38,5 @@ A hierarchical inference engine for frontier MoE models: hot experts on the GPU 
 
 ## 相关项目
 
-[[antirez-ds4]] [[php-php-src]] [[genymobile-scrcpy]] [[nginx-nginx]]
+[[genymobile-scrcpy]] [[antirez-ds4]] [[php-php-src]] [[nginx-nginx]]
 

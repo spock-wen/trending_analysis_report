@@ -36,7 +36,7 @@ language: "JavaScript"
 
 ## 相关项目
 
-[[fastrepl-anarlog]] [[mksglu-context-mode]] [[hiveforensics-ai-knolo-core]] [[hindsightai-hindsight]] [[openai-plugins]]
+[[dietrichgebert-ponytail]] [[unitycatalog-unitycatalog]] [[snailsploit-claude-red]] [[google-gnm]] [[ruvnet-ruflo]]
 
 **所属领域**: [[data]] [[education]]
 

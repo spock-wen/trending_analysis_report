@@ -38,7 +38,7 @@ Open-source live-chat, email support, omni-channel desk. An alternative to Inter
 
 ## 相关项目
 
-[[commaai-openpilot]] [[mattpocock-skills]] [[we-promise-sure]] [[hkuds-vibe-trading]] [[google-gemini-gemini-skills]]
+[[snailsploit-claude-red]] [[we-promise-sure]] [[rails-rails]] [[1jehuang-jcode]] [[leonxlnx-cinetic]]
 
 **所属领域**: [[ai-agent]]
 

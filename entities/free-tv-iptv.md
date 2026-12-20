@@ -36,5 +36,5 @@ M3U Playlist for free TV channels
 
 ## 相关项目
 
-[[google-gemini-gemini-skills]] [[commaai-openpilot]] [[nvidia-physicsnemo]] [[hkuds-vibe-trading]]
+[[sickn33-agentic-awesome-skills]] [[google-gnm]] [[snailsploit-claude-red]] [[debpalash-voicestudio]]
 

@@ -1,7 +1,7 @@
 ---
 title: "security"
 created: 2026-05-26
-updated: 2026-12-20
+updated: 2026-12-21
 type: concept
 tags: [security]
 confidence: medium
@@ -11,7 +11,7 @@ confidence: medium
 
 ## 领域项目（共 37 个，今日上榜 1 个）
 
-[[0x4m4-hexstrike-ai]] [[aquasecurity-trivy]] [[bittersecurity-decepticon]] [[twobirdsfly-hentai-park]] [[cloudflare-security-audit-skill]] [[mjmirza-app-store-compliance]] [[toeverything-affine]] [[affaan-m-ecc]] [[martin-olivier-airgorah]] [[openai-codex-security]] [[beenuar-aisoc]] [[nvidia-skillspector]] [[snailsploit-claude-red]] [[xerj-org-xerj]] [[nationalsecurityagency-ghidra]] [[zhaoxuya520-reverse-skill]] [[cilium-cilium]] [[reconurge-flowsint]] [[openwhispr-openwhispr]] [[kaifcodec-user-scanner]] [[tashfeenahmed-freellmapi]] [[mukul975-anthropic-cybersecurity-skills]] [[uber-adr]] [[amnezia-vpn-amnezia-client]] [[automattic-harper]] [[home-assistant-core]] [[zackriya-solutions-meetily]] [[veracrypt-veracrypt]] [[keycloak-keycloak]] [[universal-debloater-alliance-universal-android-debloater-next-generation]] [[itsfatduck-optimizerduck]] [[masterking32-masterdnsvpn]] [[cloakhq-cloakbrowser]] [[plausible-analytics]] [[learningcircuit-local-deep-research]] [[affaan-m-everything-claude-code]] [[ed1s0nz-cyberstrikeai]]
+[[snailsploit-claude-red]] [[0x4m4-hexstrike-ai]] [[aquasecurity-trivy]] [[bittersecurity-decepticon]] [[twobirdsfly-hentai-park]] [[cloudflare-security-audit-skill]] [[mjmirza-app-store-compliance]] [[toeverything-affine]] [[affaan-m-ecc]] [[martin-olivier-airgorah]] [[openai-codex-security]] [[beenuar-aisoc]] [[nvidia-skillspector]] [[xerj-org-xerj]] [[nationalsecurityagency-ghidra]] [[zhaoxuya520-reverse-skill]] [[cilium-cilium]] [[reconurge-flowsint]] [[openwhispr-openwhispr]] [[kaifcodec-user-scanner]] [[tashfeenahmed-freellmapi]] [[mukul975-anthropic-cybersecurity-skills]] [[uber-adr]] [[amnezia-vpn-amnezia-client]] [[automattic-harper]] [[home-assistant-core]] [[zackriya-solutions-meetily]] [[veracrypt-veracrypt]] [[keycloak-keycloak]] [[universal-debloater-alliance-universal-android-debloater-next-generation]] [[itsfatduck-optimizerduck]] [[masterking32-masterdnsvpn]] [[cloakhq-cloakbrowser]] [[plausible-analytics]] [[learningcircuit-local-deep-research]] [[affaan-m-everything-claude-code]] [[ed1s0nz-cyberstrikeai]]
 
 ## 语言分布
 

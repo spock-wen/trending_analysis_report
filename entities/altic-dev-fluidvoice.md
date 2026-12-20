@@ -38,7 +38,7 @@ Fastest and only macOS Dictation app with on-device STT and custom trained AI en
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[commaai-openpilot]] [[mattpocock-skills]] [[alishahryar1-free-claude-code]] [[hkuds-vibe-trading]]
+[[vorssaint-vorssaint-utils]] [[microsoft-vibevoice]] [[snailsploit-claude-red]] [[xtool-org-xtool]] [[seemoo-lab-openhaystack]]
 
 **所属领域**: [[ai-agent]] [[web]] [[audio]]
 

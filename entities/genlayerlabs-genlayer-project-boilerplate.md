@@ -35,7 +35,7 @@ No description
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[php-php-src]] [[immich-app-immich]] [[leonxlnx-cinetic]] [[obra-superpowers]]
+[[immich-app-immich]] [[php-php-src]] [[zeux-meshoptimizer]] [[openhackai-openhack]] [[obra-superpowers]]
 
 **所属领域**: [[erp]]
 

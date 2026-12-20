@@ -38,7 +38,7 @@ Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, C
 
 ## 相关项目
 
-[[php-php-src]] [[mattpocock-skills]] [[nginx-nginx]] [[commaai-openpilot]] [[hkuds-vibe-trading]]
+[[genymobile-scrcpy]] [[snailsploit-claude-red]] [[php-php-src]] [[antirez-ds4]] [[1jehuang-jcode]]
 
 **所属领域**: [[ai-agent]]
 

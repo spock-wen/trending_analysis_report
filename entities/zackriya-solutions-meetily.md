@@ -37,7 +37,7 @@ Privacy first, AI meeting assistant with 4x faster Parakeet/Whisper live transcr
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[fastrepl-anarlog]] [[aquasecurity-trivy]] [[hkuds-vibe-trading]] [[google-gemini-gemini-skills]]
+[[unitycatalog-unitycatalog]] [[snailsploit-claude-red]] [[horizon-rust-horizon]] [[danieldaeschle-rusty-teams]] [[google-gnm]]
 
 **所属领域**: [[ai-agent]] [[web]] [[data]] [[security]]
 

@@ -36,7 +36,7 @@ A lightweight, cloud-native GIS platform for visualizing, exploring, and analyzi
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[fastrepl-anarlog]] [[shanraisshan-claude-code-best-practice]] [[immich-app-immich]] [[gofiber-fiber]]
+[[immich-app-immich]] [[snailsploit-claude-red]] [[unitycatalog-unitycatalog]] [[google-gnm]] [[shanraisshan-claude-code-best-practice]]
 
 **所属领域**: [[web]] [[data]]
 

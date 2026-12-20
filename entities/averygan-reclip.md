@@ -36,7 +36,7 @@ Download videos from almost any website. Lightweight, self-hosted media download
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[mattpocock-skills]] [[gofiber-fiber]] [[cathrynlavery-diagram-design]] [[alchaincyf-huashu-design]]
+[[sickn33-agentic-awesome-skills]] [[cathrynlavery-diagram-design]] [[snailsploit-claude-red]] [[mattpocock-skills]] [[shanraisshan-claude-code-best-practice]]
 
 **所属领域**: [[web]] [[cli]]
 

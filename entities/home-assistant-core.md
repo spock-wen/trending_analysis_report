@@ -36,7 +36,7 @@ language: "Python"
 
 ## 相关项目
 
-[[commaai-openpilot]] [[nvidia-physicsnemo]] [[hkuds-vibe-trading]] [[google-gemini-gemini-skills]] [[bittersecurity-decepticon]]
+[[sickn33-agentic-awesome-skills]] [[snailsploit-claude-red]] [[google-gnm]] [[debpalash-voicestudio]] [[bittersecurity-decepticon]]
 
 **所属领域**: [[security]]
 

@@ -34,7 +34,7 @@ language: "HTML"
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[hiveforensics-ai-knolo-core]] [[gofiber-fiber]] [[cathrynlavery-diagram-design]] [[alchaincyf-huashu-design]]
+[[cathrynlavery-diagram-design]] [[copilotkit-openbot]] [[shanraisshan-claude-code-best-practice]] [[gofiber-fiber]] [[alchaincyf-huashu-design]]
 
 **所属领域**: [[web]] [[image-gen]]
 

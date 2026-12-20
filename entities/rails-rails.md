@@ -34,7 +34,7 @@ Ruby on Rails
 
 ## 相关项目
 
-[[commaai-openpilot]] [[mattpocock-skills]] [[we-promise-sure]] [[hkuds-vibe-trading]] [[chatwoot-chatwoot]]
+[[snailsploit-claude-red]] [[we-promise-sure]] [[1jehuang-jcode]] [[leonxlnx-cinetic]] [[docusealco-docuseal]]
 
 **所属领域**: [[ai-agent]]
 

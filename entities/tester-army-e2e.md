@@ -37,7 +37,7 @@ Next generation e2e testing framework for web and mobile apps.
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[hiveforensics-ai-knolo-core]] [[shanraisshan-claude-code-best-practice]] [[immich-app-immich]] [[gofiber-fiber]]
+[[immich-app-immich]] [[copilotkit-openbot]] [[shanraisshan-claude-code-best-practice]] [[gofiber-fiber]] [[heygen-com-hyperframes]]
 
 **所属领域**: [[web]] [[image-gen]]
 

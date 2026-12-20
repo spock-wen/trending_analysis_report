@@ -34,7 +34,7 @@ GitHub Actions runner images
 
 ## 相关项目
 
-[[twobirdsfly-hentai-park]] [[mattpocock-skills]] [[hiveforensics-ai-knolo-core]] [[sickn33-agentic-awesome-skills]] [[raphire-win11debloat]]
+[[sickn33-agentic-awesome-skills]] [[snailsploit-claude-red]] [[copilotkit-openbot]] [[raphire-win11debloat]] [[bwya77-vscode-dark-islands]]
 
 **所属领域**: [[cli]] [[image-gen]]
 

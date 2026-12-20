@@ -36,7 +36,7 @@ ConardLi's open-source Skills collection, featuring web design, knowledge retrie
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[commaai-openpilot]] [[mattpocock-skills]] [[mksglu-context-mode]] [[hiveforensics-ai-knolo-core]]
+[[dietrichgebert-ponytail]] [[snailsploit-claude-red]] [[copilotkit-openbot]] [[shanraisshan-claude-code-best-practice]] [[1jehuang-jcode]]
 
 **所属领域**: [[ai-agent]] [[web]] [[image-gen]]
 

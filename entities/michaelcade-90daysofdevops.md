@@ -34,7 +34,7 @@ This repository started out as a learning in public project for myself and has n
 
 ## 相关项目
 
-[[mattpocock-skills]] [[nvidia-physicsnemo]] [[sickn33-agentic-awesome-skills]] [[koala73-worldmonitor]] [[mjmirza-app-store-compliance]]
+[[sickn33-agentic-awesome-skills]] [[snailsploit-claude-red]] [[nvm-sh-nvm]] [[koala73-worldmonitor]] [[xtool-org-xtool]]
 
 **所属领域**: [[cli]] [[devops]] [[education]]
 

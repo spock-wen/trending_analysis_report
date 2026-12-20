@@ -38,7 +38,7 @@ OpenAI Plugins
 
 ## 相关项目
 
-[[commaai-openpilot]] [[mattpocock-skills]] [[hiveforensics-ai-knolo-core]] [[mksglu-context-mode]] [[hkuds-vibe-trading]]
+[[dietrichgebert-ponytail]] [[snailsploit-claude-red]] [[1jehuang-jcode]] [[hiveforensics-ai-knolo-core]] [[leonxlnx-cinetic]]
 
 **所属领域**: [[ai-agent]]
 

@@ -34,7 +34,7 @@ An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that 
 
 ## 相关项目
 
-[[fastrepl-anarlog]] [[hiveforensics-ai-knolo-core]] [[nvidia-physicsnemo]] [[grokability-snipe-it]] [[swoole-typephp]]
+[[sickn33-agentic-awesome-skills]] [[unitycatalog-unitycatalog]] [[snailsploit-claude-red]] [[copilotkit-openbot]] [[swoole-typephp]]
 
 **所属领域**: [[cli]] [[data]] [[devops]] [[image-gen]]
 

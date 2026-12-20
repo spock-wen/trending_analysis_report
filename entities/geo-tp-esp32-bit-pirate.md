@@ -34,7 +34,7 @@ A Hardware Hacking Tool with Web-Based CLI That Speaks Every Protocol
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[mattpocock-skills]] [[qbittorrent-qbittorrent]] [[shanraisshan-claude-code-best-practice]] [[bitcoin-bitcoin]]
+[[sickn33-agentic-awesome-skills]] [[snailsploit-claude-red]] [[zeux-meshoptimizer]] [[mattpocock-skills]] [[shanraisshan-claude-code-best-practice]]
 
 **所属领域**: [[web]] [[cli]]
 

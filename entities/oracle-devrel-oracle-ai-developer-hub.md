@@ -34,7 +34,7 @@ Technical resources for AI developers to build applications, agents, and systems
 
 ## 相关项目
 
-[[lyogavin-airllm]] [[openai-openai-cookbook]] [[mattpocock-skills]] [[patchy631-ai-engineering-hub]] [[commaai-openpilot]]
+[[unitycatalog-unitycatalog]] [[snailsploit-claude-red]] [[openai-openai-cookbook]] [[google-gnm]] [[1jehuang-jcode]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

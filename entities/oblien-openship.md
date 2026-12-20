@@ -37,7 +37,7 @@ Self-hosted deployment platform
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[nvidia-physicsnemo]] [[immich-app-immich]] [[leonxlnx-cinetic]] [[koala73-worldmonitor]]
+[[immich-app-immich]] [[koala73-worldmonitor]] [[xtool-org-xtool]] [[ruvnet-ruflo]] [[openhackai-openhack]]
 
 **所属领域**: [[devops]]
 

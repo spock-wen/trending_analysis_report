@@ -36,7 +36,7 @@ A list of tools that are open-source, in-browser, and require no-signups!
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[shanraisshan-claude-code-best-practice]] [[immich-app-immich]] [[gofiber-fiber]] [[leonxlnx-cinetic]]
+[[immich-app-immich]] [[shanraisshan-claude-code-best-practice]] [[gofiber-fiber]] [[heygen-com-hyperframes]] [[openhackai-openhack]]
 
 **所属领域**: [[web]]
 

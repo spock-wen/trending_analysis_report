@@ -1,20 +1,20 @@
 ---
 title: "ag-ui-protocol/ag-ui"
 created: 2026-11-15
-updated: 2026-11-18
-last_active: 2026-11-18
+updated: 2026-12-21
+last_active: 2026-12-21
 type: tool
-tags: [typescript, ai-agent, web, rising]
-sources: [raw/trending/2026-11-18.json]
+tags: [typescript, ai-agent, web]
+sources: [raw/trending/2026-12-21.json]
 confidence: high
-trending_count_daily: 4
+trending_count_daily: 5
 trending_count_weekly: 0
 trending_count_monthly: 0
-consecutive_days: 4
+consecutive_days: 1
 first_trending: 2026-11-15
-last_trending: 2026-11-18
+last_trending: 2026-12-21
 peak_rank: 1
-total_stars: 19966
+total_stars: 23314
 language: "TypeScript"
 ---
 
@@ -23,13 +23,14 @@ language: "TypeScript"
 AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.
 
 - 语言: TypeScript
-- 上榜次数: 4 次
-- 连续上榜: 4 天
+- 上榜次数: 5 次
+- 连续上榜: 1 天
 - 最高排名: #1
 - 链接: [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui)
 
 ## 上榜历史
 
+  - 2026-12-21: #4, +91⭐
   - 2026-11-18: #10, +1444⭐
   - 2026-11-17: #1, +790⭐
   - 2026-11-16: #2, +393⭐
@@ -37,7 +38,7 @@ AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applicati
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[commaai-openpilot]] [[mattpocock-skills]] [[hkuds-vibe-trading]] [[immich-app-immich]]
+[[immich-app-immich]] [[snailsploit-claude-red]] [[shanraisshan-claude-code-best-practice]] [[1jehuang-jcode]] [[gofiber-fiber]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

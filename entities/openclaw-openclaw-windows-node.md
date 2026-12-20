@@ -35,7 +35,7 @@ Windows companion suite for OpenClaw - System Tray app, Shared library, Node, an
 
 ## 相关项目
 
-[[jiafeimiao-k-cat-discimagestudio]] [[mattpocock-skills]] [[sickn33-agentic-awesome-skills]] [[sonarr-sonarr]] [[obra-superpowers]]
+[[sickn33-agentic-awesome-skills]] [[snailsploit-claude-red]] [[jiafeimiao-k-cat-discimagestudio]] [[sonarr-sonarr]] [[mattpocock-skills]]
 
 **所属领域**: [[cli]]
 

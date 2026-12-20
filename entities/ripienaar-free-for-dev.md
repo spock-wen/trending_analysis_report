@@ -38,7 +38,7 @@ A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devo
 
 ## 相关项目
 
-[[heygen-com-hyperframes]] [[nvidia-physicsnemo]] [[gofiber-fiber]] [[cathrynlavery-diagram-design]] [[alchaincyf-huashu-design]]
+[[cathrynlavery-diagram-design]] [[koala73-worldmonitor]] [[xtool-org-xtool]] [[shanraisshan-claude-code-best-practice]] [[ruvnet-ruflo]]
 
 **所属领域**: [[web]] [[devops]]
 

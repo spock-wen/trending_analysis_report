@@ -38,7 +38,7 @@ language: "Python"
 
 ## 相关项目
 
-[[google-gemini-gemini-skills]] [[commaai-openpilot]] [[mattpocock-skills]] [[nvidia-physicsnemo]]
+[[sickn33-agentic-awesome-skills]] [[snailsploit-claude-red]] [[google-gnm]] [[1jehuang-jcode]] [[debpalash-voicestudio]]
 
 **所属领域**: [[ai-agent]]
 

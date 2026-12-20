@@ -35,5 +35,5 @@ language: "Java"
 
 ## 相关项目
 
-[[floci-io-floci]] [[unitycatalog-unitycatalog]] [[elastic-elasticsearch]] [[thealgorithms-java]]
+[[unitycatalog-unitycatalog]] [[floci-io-floci]] [[elastic-elasticsearch]] [[thealgorithms-java]]
 

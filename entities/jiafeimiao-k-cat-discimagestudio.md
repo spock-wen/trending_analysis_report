@@ -35,7 +35,7 @@ No description
 
 ## 相关项目
 
-[[hiveforensics-ai-knolo-core]] [[sonarr-sonarr]] [[purpledoubled-locally-uncensored]] [[copilotkit-openbot]] [[ntdevlabs-tiny11builder]]
+[[copilotkit-openbot]] [[sonarr-sonarr]] [[twobirdsfly-hentai-park]] [[hiveforensics-ai-knolo-core]] [[ntdevlabs-tiny11builder]]
 
 **所属领域**: [[image-gen]]
 

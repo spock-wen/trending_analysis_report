@@ -36,7 +36,7 @@ A refined collection of Hypervelocity Engineering components (instructions, prom
 
 ## 相关项目
 
-[[actions-runner-images]] [[commaai-openpilot]] [[mattpocock-skills]] [[hkuds-vibe-trading]] [[google-gemini-gemini-skills]]
+[[sickn33-agentic-awesome-skills]] [[snailsploit-claude-red]] [[raphire-win11debloat]] [[bwya77-vscode-dark-islands]] [[mattpocock-skills]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

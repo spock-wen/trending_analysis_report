@@ -34,7 +34,7 @@ Very low latency speech to text, intent recognition, and text to speech, for bui
 
 ## 相关项目
 
-[[commaai-openpilot]] [[mattpocock-skills]] [[qbittorrent-qbittorrent]] [[alishahryar1-free-claude-code]] [[hkuds-vibe-trading]]
+[[microsoft-vibevoice]] [[snailsploit-claude-red]] [[zeux-meshoptimizer]] [[1jehuang-jcode]] [[bitcoin-bitcoin]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

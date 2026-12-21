@@ -36,7 +36,7 @@ Learn how to design large-scale systems. Prep for the system design interview. I
 
 ## 相关项目
 
-[[sickn33-agentic-awesome-skills]] [[snailsploit-claude-red]] [[google-gnm]] [[ruvnet-ruflo]] [[debpalash-voicestudio]]
+[[scenario-labs-skills]] [[mengto-skills]] [[jamwithai-production-agentic-rag-course]] [[hkuds-vibe-trading]] [[hindsightai-hindsight]]
 
 **所属领域**: [[education]]
 

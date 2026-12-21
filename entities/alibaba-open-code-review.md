@@ -38,7 +38,7 @@ Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture c
 
 ## 相关项目
 
-[[unitycatalog-unitycatalog]] [[snailsploit-claude-red]] [[abhinavxd-libredesk]] [[weave-os-router]] [[google-gnm]]
+[[snailsploit-claude-red]] [[huskerminion-techo5]] [[fastrepl-anarlog]] [[hkuds-vibe-trading]] [[google-gnm]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

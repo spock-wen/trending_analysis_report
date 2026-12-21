@@ -35,7 +35,7 @@ Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude
 
 ## 相关项目
 
-[[dietrichgebert-ponytail]] [[sickn33-agentic-awesome-skills]] [[snailsploit-claude-red]] [[mattpocock-skills]] [[shanraisshan-claude-code-best-practice]]
+[[shanraisshan-claude-code-best-practice]] [[snailsploit-claude-red]] [[openai-plugins]] [[mengto-skills]] [[sickn33-agentic-awesome-skills]]
 
 **所属领域**: [[ai-agent]] [[web]] [[cli]]
 

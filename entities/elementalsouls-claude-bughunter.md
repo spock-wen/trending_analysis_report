@@ -38,7 +38,7 @@ A Claude Code skill bundle for bug hunting and external red-team work - 85 skill
 
 ## 相关项目
 
-[[sickn33-agentic-awesome-skills]] [[snailsploit-claude-red]] [[php-php-src]] [[koala73-worldmonitor]] [[xtool-org-xtool]]
+[[zeux-meshoptimizer]] [[scenario-labs-skills]] [[snailsploit-claude-red]] [[xtool-org-xtool]] [[php-php-src]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[devops]] [[erp]]
 

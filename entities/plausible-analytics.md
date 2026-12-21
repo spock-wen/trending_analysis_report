@@ -35,7 +35,7 @@ Open source, privacy-first web analytics. Lightweight, cookie-free Google Analyt
 
 ## 相关项目
 
-[[unitycatalog-unitycatalog]] [[snailsploit-claude-red]] [[google-gnm]] [[shanraisshan-claude-code-best-practice]] [[agentjido-jido]]
+[[shanraisshan-claude-code-best-practice]] [[snailsploit-claude-red]] [[agentjido-jido]] [[mengto-skills]] [[ag-ui-protocol-ag-ui]]
 
 **所属领域**: [[web]] [[data]] [[security]]
 

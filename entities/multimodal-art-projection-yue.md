@@ -37,7 +37,7 @@ YuE2: frontier music generation with symbolic planning, zero-shot covers, and ag
 
 ## 相关项目
 
-[[sickn33-agentic-awesome-skills]] [[microsoft-vibevoice]] [[snailsploit-claude-red]] [[copilotkit-openbot]] [[google-gnm]]
+[[scenario-labs-skills]] [[copilotkit-openbot]] [[huskerminion-techo5]] [[hkuds-vibe-trading]] [[debpalash-voicestudio]]
 
 **所属领域**: [[ai-agent]] [[image-gen]] [[audio]]
 

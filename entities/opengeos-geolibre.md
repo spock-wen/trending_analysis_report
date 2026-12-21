@@ -36,7 +36,7 @@ A lightweight, cloud-native GIS platform for visualizing, exploring, and analyzi
 
 ## 相关项目
 
-[[immich-app-immich]] [[snailsploit-claude-red]] [[unitycatalog-unitycatalog]] [[google-gnm]] [[shanraisshan-claude-code-best-practice]]
+[[shanraisshan-claude-code-best-practice]] [[snailsploit-claude-red]] [[mengto-skills]] [[immich-app-immich]] [[ag-ui-protocol-ag-ui]]
 
 **所属领域**: [[web]] [[data]]
 

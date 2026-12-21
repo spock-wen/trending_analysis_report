@@ -34,5 +34,5 @@ Control your Samsung appliances from Home Assistant over your home network, with
 
 ## 相关项目
 
-[[sickn33-agentic-awesome-skills]] [[google-gnm]] [[snailsploit-claude-red]] [[debpalash-voicestudio]]
+[[scenario-labs-skills]] [[hkuds-vibe-trading]] [[debpalash-voicestudio]] [[zhulinsen-daily_stock_analysis]]
 

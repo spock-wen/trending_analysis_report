@@ -37,7 +37,7 @@ A framework for building realtime voice AI agents 🤖🎙️📹
 
 ## 相关项目
 
-[[sickn33-agentic-awesome-skills]] [[microsoft-vibevoice]] [[snailsploit-claude-red]] [[google-gnm]] [[1jehuang-jcode]]
+[[scenario-labs-skills]] [[huskerminion-techo5]] [[hkuds-vibe-trading]] [[debpalash-voicestudio]] [[affaan-m-ecc]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

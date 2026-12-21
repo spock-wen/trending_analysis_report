@@ -35,5 +35,5 @@ Easily and securely send things from one computer to another 🐊 📦
 
 ## 相关项目
 
-[[aquasecurity-trivy]] [[abhinavxd-libredesk]] [[weave-os-router]] [[gofiber-fiber]]
+[[abhinavxd-libredesk]] [[aquasecurity-trivy]] [[huskerminion-techo5]] [[gofiber-fiber]]
 

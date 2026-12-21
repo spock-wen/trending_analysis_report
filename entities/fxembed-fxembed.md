@@ -34,7 +34,7 @@ Fix X/Twitter and Bluesky embeds! Use multiple images, videos, polls, translatio
 
 ## 相关项目
 
-[[immich-app-immich]] [[copilotkit-openbot]] [[openhackai-openhack]] [[hiveforensics-ai-knolo-core]] [[twobirdsfly-hentai-park]]
+[[scenario-labs-skills]] [[copilotkit-openbot]] [[immich-app-immich]] [[ag-ui-protocol-ag-ui]] [[openhackai-openhack]]
 
 **所属领域**: [[image-gen]]
 

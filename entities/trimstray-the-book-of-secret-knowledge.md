@@ -35,7 +35,7 @@ A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners,
 
 ## 相关项目
 
-[[sickn33-agentic-awesome-skills]] [[snailsploit-claude-red]] [[mattpocock-skills]] [[shanraisshan-claude-code-best-practice]] [[gofiber-fiber]]
+[[shanraisshan-claude-code-best-practice]] [[snailsploit-claude-red]] [[mengto-skills]] [[sickn33-agentic-awesome-skills]] [[ag-ui-protocol-ag-ui]]
 
 **所属领域**: [[web]] [[cli]]
 

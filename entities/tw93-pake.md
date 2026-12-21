@@ -35,7 +35,7 @@ language: "Rust"
 
 ## 相关项目
 
-[[sickn33-agentic-awesome-skills]] [[snailsploit-claude-red]] [[horizon-rust-horizon]] [[danieldaeschle-rusty-teams]] [[mattpocock-skills]]
+[[shanraisshan-claude-code-best-practice]] [[horizon-rust-horizon]] [[snailsploit-claude-red]] [[mengto-skills]] [[sickn33-agentic-awesome-skills]]
 
 **所属领域**: [[web]] [[cli]]
 

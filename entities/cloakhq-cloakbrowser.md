@@ -38,7 +38,7 @@ Stealth Chromium that passes every bot detection test. Drop-in Playwright replac
 
 ## 相关项目
 
-[[sickn33-agentic-awesome-skills]] [[snailsploit-claude-red]] [[php-php-src]] [[google-gnm]] [[zeux-meshoptimizer]]
+[[shanraisshan-claude-code-best-practice]] [[scenario-labs-skills]] [[snailsploit-claude-red]] [[php-php-src]] [[zeux-meshoptimizer]]
 
 **所属领域**: [[web]] [[security]] [[erp]]
 

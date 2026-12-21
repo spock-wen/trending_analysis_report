@@ -34,7 +34,7 @@ This repository started out as a learning in public project for myself and has n
 
 ## 相关项目
 
-[[sickn33-agentic-awesome-skills]] [[snailsploit-claude-red]] [[nvm-sh-nvm]] [[koala73-worldmonitor]] [[xtool-org-xtool]]
+[[snailsploit-claude-red]] [[xtool-org-xtool]] [[mengto-skills]] [[koala73-worldmonitor]] [[jamwithai-production-agentic-rag-course]]
 
 **所属领域**: [[cli]] [[devops]] [[education]]
 

@@ -38,7 +38,7 @@ Beautiful, Modern & Opinionated Linux
 
 ## 相关项目
 
-[[sickn33-agentic-awesome-skills]] [[snailsploit-claude-red]] [[nvm-sh-nvm]] [[mattpocock-skills]] [[mjmirza-app-store-compliance]]
+[[snailsploit-claude-red]] [[sickn33-agentic-awesome-skills]] [[nvm-sh-nvm]] [[obra-superpowers]] [[mattpocock-skills]]
 
 **所属领域**: [[cli]]
 

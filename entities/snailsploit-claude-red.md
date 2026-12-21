@@ -38,7 +38,7 @@ claude-red is a curated library of offensive security skills designed for the Cl
 
 ## 相关项目
 
-[[sickn33-agentic-awesome-skills]] [[unitycatalog-unitycatalog]] [[google-gnm]] [[mattpocock-skills]] [[1jehuang-jcode]]
+[[scenario-labs-skills]] [[sickn33-agentic-awesome-skills]] [[fastrepl-anarlog]] [[hkuds-vibe-trading]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]] [[security]]
 

@@ -34,7 +34,7 @@ Voice-to-text dictation app with local (Nvidia Parakeet/Whisper) and cloud model
 
 ## 相关项目
 
-[[dietrichgebert-ponytail]] [[microsoft-vibevoice]] [[snailsploit-claude-red]] [[alishahryar1-free-claude-code]] [[1jehuang-jcode]]
+[[snailsploit-claude-red]] [[scenario-labs-skills]] [[huskerminion-techo5]] [[openai-plugins]] [[hkuds-vibe-trading]]
 
 **所属领域**: [[ai-agent]] [[security]] [[audio]]
 

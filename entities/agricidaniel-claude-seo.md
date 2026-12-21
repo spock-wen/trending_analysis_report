@@ -34,7 +34,7 @@ Universal SEO skill for Claude Code. 26 sub-skills + 19 sub-agents covering tech
 
 ## 相关项目
 
-[[sickn33-agentic-awesome-skills]] [[unitycatalog-unitycatalog]] [[snailsploit-claude-red]] [[php-php-src]] [[google-gnm]]
+[[shanraisshan-claude-code-best-practice]] [[scenario-labs-skills]] [[snailsploit-claude-red]] [[php-php-src]] [[zeux-meshoptimizer]]
 
 **所属领域**: [[ai-agent]] [[web]] [[data]] [[erp]]
 

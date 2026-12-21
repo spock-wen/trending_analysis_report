@@ -34,7 +34,7 @@ Distributed reliable key-value store for the most critical data of a distributed
 
 ## 相关项目
 
-[[unitycatalog-unitycatalog]] [[snailsploit-claude-red]] [[abhinavxd-libredesk]] [[weave-os-router]] [[google-gnm]]
+[[snailsploit-claude-red]] [[huskerminion-techo5]] [[fastrepl-anarlog]] [[google-gnm]] [[aquasecurity-trivy]]
 
 **所属领域**: [[data]]
 

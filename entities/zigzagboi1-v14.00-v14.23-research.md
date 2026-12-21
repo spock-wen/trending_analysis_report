@@ -34,7 +34,7 @@ Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak research. Kernel R/W Is 
 
 ## 相关项目
 
-[[snailsploit-claude-red]] [[0x4m4-hexstrike-ai]] [[google-research-harness2]] [[1jehuang-jcode]] [[nvidia-physicsnemo]]
+[[chrislgarry-apollo-11]] [[google-research-harness2]] [[hkuds-vibe-trading]] [[nvidia-physicsnemo]] [[affaan-m-ecc]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

@@ -34,7 +34,7 @@ PowerShell for every system!
 
 ## 相关项目
 
-[[sickn33-agentic-awesome-skills]] [[snailsploit-claude-red]] [[jiafeimiao-k-cat-discimagestudio]] [[sonarr-sonarr]] [[mattpocock-skills]]
+[[snailsploit-claude-red]] [[ntdevlabs-tiny11builder]] [[zaneris-passenger]] [[sickn33-agentic-awesome-skills]] [[obra-superpowers]]
 
 **所属领域**: [[cli]]
 

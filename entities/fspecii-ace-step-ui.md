@@ -35,7 +35,7 @@ language: "JavaScript"
 
 ## 相关项目
 
-[[dietrichgebert-ponytail]] [[microsoft-vibevoice]] [[snailsploit-claude-red]] [[copilotkit-openbot]] [[1jehuang-jcode]]
+[[scenario-labs-skills]] [[copilotkit-openbot]] [[openai-plugins]] [[huskerminion-techo5]] [[hkuds-vibe-trading]]
 
 **所属领域**: [[ai-agent]] [[image-gen]] [[audio]]
 

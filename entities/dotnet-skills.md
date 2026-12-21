@@ -38,7 +38,7 @@ Repository for skills to assist AI coding agents with .NET and C#
 
 ## 相关项目
 
-[[snailsploit-claude-red]] [[jiafeimiao-k-cat-discimagestudio]] [[sonarr-sonarr]] [[1jehuang-jcode]] [[leonxlnx-cinetic]]
+[[ntdevlabs-tiny11builder]] [[zaneris-passenger]] [[hkuds-vibe-trading]] [[jiafeimiao-k-cat-discimagestudio]] [[affaan-m-ecc]]
 
 **所属领域**: [[ai-agent]]
 

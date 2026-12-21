@@ -36,7 +36,7 @@ Truly independent web browser
 
 ## 相关项目
 
-[[zeux-meshoptimizer]] [[shanraisshan-claude-code-best-practice]] [[gofiber-fiber]] [[bitcoin-bitcoin]] [[heygen-com-hyperframes]]
+[[zeux-meshoptimizer]] [[shanraisshan-claude-code-best-practice]] [[mengto-skills]] [[ag-ui-protocol-ag-ui]] [[gofiber-fiber]]
 
 **所属领域**: [[web]]
 

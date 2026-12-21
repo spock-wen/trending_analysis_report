@@ -38,7 +38,7 @@ Open-source live-chat, email support, omni-channel desk. An alternative to Inter
 
 ## 相关项目
 
-[[snailsploit-claude-red]] [[we-promise-sure]] [[rails-rails]] [[1jehuang-jcode]] [[leonxlnx-cinetic]]
+[[hkuds-vibe-trading]] [[we-promise-sure]] [[rails-rails]] [[docusealco-docuseal]] [[affaan-m-ecc]]
 
 **所属领域**: [[ai-agent]]
 

@@ -34,7 +34,7 @@ A WiFi security auditing software
 
 ## 相关项目
 
-[[snailsploit-claude-red]] [[horizon-rust-horizon]] [[danieldaeschle-rusty-teams]] [[1jehuang-jcode]] [[bittersecurity-decepticon]]
+[[horizon-rust-horizon]] [[snailsploit-claude-red]] [[fastrepl-anarlog]] [[hkuds-vibe-trading]] [[aquasecurity-trivy]]
 
 **所属领域**: [[ai-agent]] [[security]]
 

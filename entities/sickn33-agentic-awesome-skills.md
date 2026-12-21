@@ -35,7 +35,7 @@ language: "Python"
 
 ## 相关项目
 
-[[snailsploit-claude-red]] [[google-gnm]] [[mattpocock-skills]] [[1jehuang-jcode]] [[debpalash-voicestudio]]
+[[scenario-labs-skills]] [[snailsploit-claude-red]] [[hkuds-vibe-trading]] [[obra-superpowers]] [[mattpocock-skills]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

@@ -34,7 +34,7 @@ In-depth tutorials on LLMs, RAGs and real-world AI agent applications.
 
 ## 相关项目
 
-[[snailsploit-claude-red]] [[openai-openai-cookbook]] [[1jehuang-jcode]] [[ruvnet-ruflo]] [[hindsightai-hindsight]]
+[[lyogavin-airllm]] [[mengto-skills]] [[jamwithai-production-agentic-rag-course]] [[openai-openai-cookbook]] [[hkuds-vibe-trading]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

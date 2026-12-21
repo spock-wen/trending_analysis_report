@@ -34,7 +34,7 @@ A simple tool for coordinating several AI agents.
 
 ## 相关项目
 
-[[snailsploit-claude-red]] [[penpot-penpot]] [[1jehuang-jcode]] [[leonxlnx-cinetic]] [[ag-ui-protocol-ag-ui]]
+[[penpot-penpot]] [[hkuds-vibe-trading]] [[affaan-m-ecc]] [[1jehuang-jcode]] [[zhulinsen-daily_stock_analysis]]
 
 **所属领域**: [[ai-agent]]
 

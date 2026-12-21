@@ -34,7 +34,7 @@ language: "HTML"
 
 ## 相关项目
 
-[[cathrynlavery-diagram-design]] [[shanraisshan-claude-code-best-practice]] [[ruvnet-ruflo]] [[gofiber-fiber]] [[alchaincyf-huashu-design]]
+[[shanraisshan-claude-code-best-practice]] [[alchaincyf-huashu-design]] [[cathrynlavery-diagram-design]] [[mengto-skills]] [[jamwithai-production-agentic-rag-course]]
 
 **所属领域**: [[web]] [[education]]
 

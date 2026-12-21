@@ -34,7 +34,7 @@ GitHub Actions runner images
 
 ## 相关项目
 
-[[sickn33-agentic-awesome-skills]] [[snailsploit-claude-red]] [[copilotkit-openbot]] [[raphire-win11debloat]] [[bwya77-vscode-dark-islands]]
+[[snailsploit-claude-red]] [[scenario-labs-skills]] [[copilotkit-openbot]] [[sickn33-agentic-awesome-skills]] [[bwya77-vscode-dark-islands]]
 
 **所属领域**: [[cli]] [[image-gen]]
 

@@ -35,7 +35,7 @@ Harbor is a CNCF graduated open-source container registry to manage container im
 
 ## 相关项目
 
-[[snailsploit-claude-red]] [[copilotkit-openbot]] [[abhinavxd-libredesk]] [[weave-os-router]] [[1jehuang-jcode]]
+[[scenario-labs-skills]] [[huskerminion-techo5]] [[copilotkit-openbot]] [[hkuds-vibe-trading]] [[aquasecurity-trivy]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
 

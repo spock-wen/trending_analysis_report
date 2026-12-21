@@ -34,7 +34,7 @@ Open Source Identity and Access Management For Modern Applications and Services
 
 ## 相关项目
 
-[[unitycatalog-unitycatalog]] [[snailsploit-claude-red]] [[0x4m4-hexstrike-ai]] [[thealgorithms-java]] [[bittersecurity-decepticon]]
+[[snailsploit-claude-red]] [[elastic-elasticsearch]] [[floci-io-floci]] [[aquasecurity-trivy]] [[0x4m4-hexstrike-ai]]
 
 **所属领域**: [[security]]
 

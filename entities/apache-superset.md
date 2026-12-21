@@ -35,7 +35,7 @@ Apache Superset is a Data Visualization and Data Exploration Platform
 
 ## 相关项目
 
-[[immich-app-immich]] [[snailsploit-claude-red]] [[unitycatalog-unitycatalog]] [[google-gnm]] [[openhackai-openhack]]
+[[snailsploit-claude-red]] [[immich-app-immich]] [[ag-ui-protocol-ag-ui]] [[fastrepl-anarlog]] [[google-gnm]]
 
 **所属领域**: [[data]]
 

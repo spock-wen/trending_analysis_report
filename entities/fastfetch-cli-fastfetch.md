@@ -35,7 +35,7 @@ A maintained, feature-rich and performance oriented, neofetch like system inform
 
 ## 相关项目
 
-[[genymobile-scrcpy]] [[sickn33-agentic-awesome-skills]] [[snailsploit-claude-red]] [[php-php-src]] [[antirez-ds4]]
+[[php-php-src]] [[snailsploit-claude-red]] [[antirez-ds4]] [[sickn33-agentic-awesome-skills]] [[hkuds-vibe-trading]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

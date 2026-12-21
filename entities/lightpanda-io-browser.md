@@ -38,7 +38,7 @@ Lightpanda: the headless browser designed for AI and automation
 
 ## 相关项目
 
-[[ashhart-tensorfold]] [[snailsploit-claude-red]] [[shanraisshan-claude-code-best-practice]] [[1jehuang-jcode]] [[gofiber-fiber]]
+[[shanraisshan-claude-code-best-practice]] [[ashhart-tensorfold]] [[mengto-skills]] [[ag-ui-protocol-ag-ui]] [[hkuds-vibe-trading]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

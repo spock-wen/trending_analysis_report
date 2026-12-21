@@ -36,7 +36,7 @@ Advanced DNS tunneling VPN for censorship bypass, optimized beyond DNSTT and Sli
 
 ## 相关项目
 
-[[snailsploit-claude-red]] [[abhinavxd-libredesk]] [[weave-os-router]] [[gofiber-fiber]] [[bittersecurity-decepticon]]
+[[snailsploit-claude-red]] [[huskerminion-techo5]] [[aquasecurity-trivy]] [[0x4m4-hexstrike-ai]] [[gofiber-fiber]]
 
 **所属领域**: [[security]]
 

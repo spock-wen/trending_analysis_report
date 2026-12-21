@@ -34,7 +34,7 @@ Linux, Jenkins, AWS, SRE, Prometheus, Docker, Python, Ansible, Git, Kubernetes, 
 
 ## 相关项目
 
-[[sickn33-agentic-awesome-skills]] [[unitycatalog-unitycatalog]] [[snailsploit-claude-red]] [[koala73-worldmonitor]] [[xtool-org-xtool]]
+[[scenario-labs-skills]] [[snailsploit-claude-red]] [[xtool-org-xtool]] [[koala73-worldmonitor]] [[fastrepl-anarlog]]
 
 **所属领域**: [[data]] [[devops]]
 

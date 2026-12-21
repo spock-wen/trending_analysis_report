@@ -38,5 +38,5 @@ Open source inference engine that spreads models across your GPU, RAM, and SSD s
 
 ## 相关项目
 
-[[fastrepl-anarlog]] [[1jehuang-jcode]] [[horizon-rust-horizon]] [[danieldaeschle-rusty-teams]]
+[[horizon-rust-horizon]] [[1jehuang-jcode]] [[fastrepl-anarlog]] [[danieldaeschle-rusty-teams]]
 

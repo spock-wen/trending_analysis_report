@@ -38,7 +38,7 @@ Open-Source Frontier Voice AI
 
 ## 相关项目
 
-[[sickn33-agentic-awesome-skills]] [[snailsploit-claude-red]] [[google-gnm]] [[1jehuang-jcode]] [[debpalash-voicestudio]]
+[[scenario-labs-skills]] [[huskerminion-techo5]] [[hkuds-vibe-trading]] [[debpalash-voicestudio]] [[affaan-m-ecc]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

@@ -34,7 +34,7 @@ No description
 
 ## 相关项目
 
-[[sickn33-agentic-awesome-skills]] [[snailsploit-claude-red]] [[google-gnm]] [[debpalash-voicestudio]] [[nvidia-physicsnemo]]
+[[scenario-labs-skills]] [[hkuds-vibe-trading]] [[nvidia-physicsnemo]] [[debpalash-voicestudio]] [[affaan-m-ecc]]
 
 **所属领域**: [[science]]
 

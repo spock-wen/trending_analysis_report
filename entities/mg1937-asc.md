@@ -34,7 +34,7 @@ ASC is a super FAST Android decompiler front-end designed for Agents/Mobile Rese
 
 ## 相关项目
 
-[[sickn33-agentic-awesome-skills]] [[snailsploit-claude-red]] [[google-gnm]] [[google-research-harness2]] [[1jehuang-jcode]]
+[[scenario-labs-skills]] [[google-research-harness2]] [[hkuds-vibe-trading]] [[nvidia-physicsnemo]] [[debpalash-voicestudio]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

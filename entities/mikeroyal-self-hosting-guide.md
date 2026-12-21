@@ -34,7 +34,7 @@ Self-Hosting Guide. Learn all about locally hosting (on premises & private web s
 
 ## 相关项目
 
-[[snailsploit-claude-red]] [[shanraisshan-claude-code-best-practice]] [[1jehuang-jcode]] [[gofiber-fiber]] [[heygen-com-hyperframes]]
+[[shanraisshan-claude-code-best-practice]] [[mengto-skills]] [[jamwithai-production-agentic-rag-course]] [[ag-ui-protocol-ag-ui]] [[hkuds-vibe-trading]]
 
 **所属领域**: [[ai-agent]] [[web]] [[education]]
 

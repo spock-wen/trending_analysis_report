@@ -34,7 +34,7 @@ One has no future if one couldn't teach themself.
 
 ## 相关项目
 
-[[snailsploit-claude-red]] [[openai-openai-cookbook]] [[1jehuang-jcode]] [[ruvnet-ruflo]] [[patchy631-ai-engineering-hub]]
+[[lyogavin-airllm]] [[patchy631-ai-engineering-hub]] [[mengto-skills]] [[jamwithai-production-agentic-rag-course]] [[openai-openai-cookbook]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

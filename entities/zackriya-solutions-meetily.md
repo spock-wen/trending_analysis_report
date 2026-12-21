@@ -37,7 +37,7 @@ Privacy first, AI meeting assistant with 4x faster Parakeet/Whisper live transcr
 
 ## 相关项目
 
-[[unitycatalog-unitycatalog]] [[snailsploit-claude-red]] [[horizon-rust-horizon]] [[danieldaeschle-rusty-teams]] [[google-gnm]]
+[[shanraisshan-claude-code-best-practice]] [[horizon-rust-horizon]] [[snailsploit-claude-red]] [[mengto-skills]] [[ag-ui-protocol-ag-ui]]
 
 **所属领域**: [[ai-agent]] [[web]] [[data]] [[security]]
 

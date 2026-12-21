@@ -38,7 +38,7 @@ Open-source real-time global intelligence dashboard, REST API, and MCP server �
 
 ## 相关项目
 
-[[immich-app-immich]] [[snailsploit-claude-red]] [[xtool-org-xtool]] [[1jehuang-jcode]] [[ruvnet-ruflo]]
+[[xtool-org-xtool]] [[immich-app-immich]] [[ag-ui-protocol-ag-ui]] [[hkuds-vibe-trading]] [[ruvnet-ruflo]]
 
 **所属领域**: [[ai-agent]] [[devops]]
 

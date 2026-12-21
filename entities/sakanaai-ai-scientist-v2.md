@@ -35,7 +35,7 @@ The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic T
 
 ## 相关项目
 
-[[sickn33-agentic-awesome-skills]] [[snailsploit-claude-red]] [[php-php-src]] [[google-gnm]] [[zeux-meshoptimizer]]
+[[zeux-meshoptimizer]] [[scenario-labs-skills]] [[php-php-src]] [[elementalsouls-claude-bughunter]] [[google-research-harness2]]
 
 **所属领域**: [[ai-agent]] [[erp]] [[science]]
 

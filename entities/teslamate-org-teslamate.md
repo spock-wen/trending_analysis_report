@@ -35,7 +35,7 @@ A self-hosted data logger for your Tesla 🚘 [main maintainer=@JakobLichterfeld
 
 ## 相关项目
 
-[[unitycatalog-unitycatalog]] [[snailsploit-claude-red]] [[google-gnm]] [[plausible-analytics]] [[1jehuang-jcode]]
+[[snailsploit-claude-red]] [[plausible-analytics]] [[agentjido-jido]] [[fastrepl-anarlog]] [[hkuds-vibe-trading]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

@@ -34,7 +34,7 @@ A contact solver for physics-based simulations involving 👚 shells, 🪵 solid
 
 ## 相关项目
 
-[[sickn33-agentic-awesome-skills]] [[snailsploit-claude-red]] [[google-gnm]] [[mattpocock-skills]] [[debpalash-voicestudio]]
+[[snailsploit-claude-red]] [[scenario-labs-skills]] [[sickn33-agentic-awesome-skills]] [[hkuds-vibe-trading]] [[obra-superpowers]]
 
 **所属领域**: [[cli]]
 

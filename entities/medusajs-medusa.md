@@ -34,7 +34,7 @@ The world's most flexible commerce platform.
 
 ## 相关项目
 
-[[immich-app-immich]] [[php-php-src]] [[zeux-meshoptimizer]] [[openhackai-openhack]] [[obra-superpowers]]
+[[zeux-meshoptimizer]] [[php-php-src]] [[elementalsouls-claude-bughunter]] [[immich-app-immich]] [[ag-ui-protocol-ag-ui]]
 
 **所属领域**: [[erp]]
 

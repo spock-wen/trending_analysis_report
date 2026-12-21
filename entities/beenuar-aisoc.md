@@ -34,7 +34,7 @@ Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE
 
 ## 相关项目
 
-[[sickn33-agentic-awesome-skills]] [[snailsploit-claude-red]] [[copilotkit-openbot]] [[google-gnm]] [[1jehuang-jcode]]
+[[scenario-labs-skills]] [[snailsploit-claude-red]] [[copilotkit-openbot]] [[hkuds-vibe-trading]] [[aquasecurity-trivy]]
 
 **所属领域**: [[ai-agent]] [[security]] [[image-gen]]
 

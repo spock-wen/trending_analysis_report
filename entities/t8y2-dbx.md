@@ -35,7 +35,7 @@ language: "Rust"
 
 ## 相关项目
 
-[[sickn33-agentic-awesome-skills]] [[unitycatalog-unitycatalog]] [[snailsploit-claude-red]] [[horizon-rust-horizon]] [[danieldaeschle-rusty-teams]]
+[[horizon-rust-horizon]] [[snailsploit-claude-red]] [[sickn33-agentic-awesome-skills]] [[fastrepl-anarlog]] [[hkuds-vibe-trading]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]]
 

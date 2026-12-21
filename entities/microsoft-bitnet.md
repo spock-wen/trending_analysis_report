@@ -36,7 +36,7 @@ Official inference framework for 1-bit LLMs
 
 ## 相关项目
 
-[[snailsploit-claude-red]] [[zeux-meshoptimizer]] [[1jehuang-jcode]] [[bitcoin-bitcoin]] [[leonxlnx-cinetic]]
+[[zeux-meshoptimizer]] [[hkuds-vibe-trading]] [[affaan-m-ecc]] [[1jehuang-jcode]] [[qbittorrent-qbittorrent]]
 
 **所属领域**: [[ai-agent]]
 

@@ -38,7 +38,7 @@ Anti-AI-slop design skill for Claude Code, Cursor, and Codex.
 
 ## 相关项目
 
-[[snailsploit-claude-red]] [[shanraisshan-claude-code-best-practice]] [[1jehuang-jcode]] [[gofiber-fiber]] [[heygen-com-hyperframes]]
+[[shanraisshan-claude-code-best-practice]] [[mengto-skills]] [[ag-ui-protocol-ag-ui]] [[hkuds-vibe-trading]] [[diolinux-photogimp]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

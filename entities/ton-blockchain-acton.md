@@ -34,7 +34,7 @@ Toolchain for TON smart contract development and beyond
 
 ## 相关项目
 
-[[snailsploit-claude-red]] [[horizon-rust-horizon]] [[danieldaeschle-rusty-teams]] [[1jehuang-jcode]] [[leonxlnx-cinetic]]
+[[horizon-rust-horizon]] [[fastrepl-anarlog]] [[hkuds-vibe-trading]] [[danieldaeschle-rusty-teams]] [[affaan-m-ecc]]
 
 **所属领域**: [[ai-agent]]
 

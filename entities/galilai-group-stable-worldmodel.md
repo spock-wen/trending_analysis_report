@@ -35,7 +35,7 @@ A platform for reproducible world model research and evaluation
 
 ## 相关项目
 
-[[sickn33-agentic-awesome-skills]] [[snailsploit-claude-red]] [[copilotkit-openbot]] [[google-gnm]] [[google-research-harness2]]
+[[scenario-labs-skills]] [[copilotkit-openbot]] [[google-research-harness2]] [[hkuds-vibe-trading]] [[nvidia-physicsnemo]]
 
 **所属领域**: [[ai-agent]] [[image-gen]] [[science]]
 

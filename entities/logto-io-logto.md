@@ -35,7 +35,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[immich-app-immich]] [[snailsploit-claude-red]] [[koala73-worldmonitor]] [[xtool-org-xtool]] [[1jehuang-jcode]]
+[[xtool-org-xtool]] [[koala73-worldmonitor]] [[immich-app-immich]] [[ag-ui-protocol-ag-ui]] [[hkuds-vibe-trading]]
 
 **所属领域**: [[ai-agent]] [[devops]]
 

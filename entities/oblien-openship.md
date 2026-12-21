@@ -37,7 +37,7 @@ Self-hosted deployment platform
 
 ## 相关项目
 
-[[immich-app-immich]] [[koala73-worldmonitor]] [[xtool-org-xtool]] [[ruvnet-ruflo]] [[openhackai-openhack]]
+[[xtool-org-xtool]] [[koala73-worldmonitor]] [[immich-app-immich]] [[ag-ui-protocol-ag-ui]] [[ruvnet-ruflo]]
 
 **所属领域**: [[devops]]
 

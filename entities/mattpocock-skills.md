@@ -38,7 +38,7 @@ Skills for Real Engineers. Straight from my .agents directory.
 
 ## 相关项目
 
-[[sickn33-agentic-awesome-skills]] [[snailsploit-claude-red]] [[nvm-sh-nvm]] [[1jehuang-jcode]] [[mjmirza-app-store-compliance]]
+[[snailsploit-claude-red]] [[sickn33-agentic-awesome-skills]] [[nvm-sh-nvm]] [[hkuds-vibe-trading]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

@@ -36,7 +36,7 @@ Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanni
 
 ## 相关项目
 
-[[sickn33-agentic-awesome-skills]] [[immich-app-immich]] [[snailsploit-claude-red]] [[koala73-worldmonitor]] [[xtool-org-xtool]]
+[[snailsploit-claude-red]] [[xtool-org-xtool]] [[koala73-worldmonitor]] [[immich-app-immich]] [[sickn33-agentic-awesome-skills]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[devops]]
 

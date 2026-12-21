@@ -36,7 +36,7 @@ A coding agent for open models like Kimi K3
 
 ## 相关项目
 
-[[snailsploit-claude-red]] [[horizon-rust-horizon]] [[php-php-src]] [[danieldaeschle-rusty-teams]] [[zeux-meshoptimizer]]
+[[zeux-meshoptimizer]] [[horizon-rust-horizon]] [[php-php-src]] [[elementalsouls-claude-bughunter]] [[fastrepl-anarlog]]
 
 **所属领域**: [[ai-agent]] [[erp]]
 

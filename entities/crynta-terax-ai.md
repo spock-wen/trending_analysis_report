@@ -34,7 +34,7 @@ Lightweight (7MB) Terminal-first AI-native dev workspace
 
 ## 相关项目
 
-[[sickn33-agentic-awesome-skills]] [[immich-app-immich]] [[snailsploit-claude-red]] [[mattpocock-skills]] [[1jehuang-jcode]]
+[[snailsploit-claude-red]] [[immich-app-immich]] [[sickn33-agentic-awesome-skills]] [[ag-ui-protocol-ag-ui]] [[hkuds-vibe-trading]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

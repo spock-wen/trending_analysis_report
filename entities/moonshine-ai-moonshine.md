@@ -34,7 +34,7 @@ Very low latency speech to text, intent recognition, and text to speech, for bui
 
 ## 相关项目
 
-[[microsoft-vibevoice]] [[snailsploit-claude-red]] [[zeux-meshoptimizer]] [[1jehuang-jcode]] [[bitcoin-bitcoin]]
+[[zeux-meshoptimizer]] [[scenario-labs-skills]] [[huskerminion-techo5]] [[hkuds-vibe-trading]] [[affaan-m-ecc]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

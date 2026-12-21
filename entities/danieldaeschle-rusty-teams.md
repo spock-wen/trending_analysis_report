@@ -36,7 +36,7 @@ A fast, native Microsoft Teams chat client.
 
 ## 相关项目
 
-[[sickn33-agentic-awesome-skills]] [[snailsploit-claude-red]] [[horizon-rust-horizon]] [[mattpocock-skills]] [[1jehuang-jcode]]
+[[horizon-rust-horizon]] [[snailsploit-claude-red]] [[sickn33-agentic-awesome-skills]] [[fastrepl-anarlog]] [[obra-superpowers]]
 
 **所属领域**: [[cli]]
 

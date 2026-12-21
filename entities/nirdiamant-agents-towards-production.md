@@ -34,7 +34,7 @@ End-to-end, code-first tutorials for building production-grade GenAI agents. Fro
 
 ## 相关项目
 
-[[openai-openai-cookbook]] [[zeux-meshoptimizer]] [[nvidia-physicsnemo]] [[ag-ui-protocol-ag-ui]] [[ruvnet-ruflo]]
+[[patchy631-ai-engineering-hub]] [[mengto-skills]] [[koala73-worldmonitor]] [[jamwithai-production-agentic-rag-course]] [[ruvnet-ruflo]]
 
 **所属领域**: [[ai-agent]] [[devops]] [[education]] [[erp]]
 

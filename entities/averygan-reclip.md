@@ -36,7 +36,7 @@ Download videos from almost any website. Lightweight, self-hosted media download
 
 ## 相关项目
 
-[[sickn33-agentic-awesome-skills]] [[cathrynlavery-diagram-design]] [[snailsploit-claude-red]] [[mattpocock-skills]] [[shanraisshan-claude-code-best-practice]]
+[[shanraisshan-claude-code-best-practice]] [[alchaincyf-huashu-design]] [[snailsploit-claude-red]] [[cathrynlavery-diagram-design]] [[mengto-skills]]
 
 **所属领域**: [[web]] [[cli]]
 

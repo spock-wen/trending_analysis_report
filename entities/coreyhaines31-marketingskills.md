@@ -38,7 +38,7 @@ Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics
 
 ## 相关项目
 
-[[dietrichgebert-ponytail]] [[unitycatalog-unitycatalog]] [[snailsploit-claude-red]] [[google-gnm]] [[1jehuang-jcode]]
+[[snailsploit-claude-red]] [[openai-plugins]] [[fastrepl-anarlog]] [[hkuds-vibe-trading]] [[google-gnm]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

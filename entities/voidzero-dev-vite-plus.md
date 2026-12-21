@@ -35,7 +35,7 @@ Vite+ is the unified toolchain and entry point for web development. It manages y
 
 ## 相关项目
 
-[[snailsploit-claude-red]] [[horizon-rust-horizon]] [[danieldaeschle-rusty-teams]] [[shanraisshan-claude-code-best-practice]] [[1jehuang-jcode]]
+[[shanraisshan-claude-code-best-practice]] [[horizon-rust-horizon]] [[mengto-skills]] [[ag-ui-protocol-ag-ui]] [[fastrepl-anarlog]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

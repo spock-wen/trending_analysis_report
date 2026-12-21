@@ -38,7 +38,7 @@ Prompt as Code | GPT Image 2 / 2.5 提示词与案例库，530+ 个案例、20+ 
 
 ## 相关项目
 
-[[dietrichgebert-ponytail]] [[snailsploit-claude-red]] [[copilotkit-openbot]] [[1jehuang-jcode]] [[hiveforensics-ai-knolo-core]]
+[[scenario-labs-skills]] [[copilotkit-openbot]] [[openai-plugins]] [[hkuds-vibe-trading]] [[mksglu-context-mode]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
 

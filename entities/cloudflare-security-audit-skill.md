@@ -38,7 +38,7 @@ A coding-agent skill for multi-phase security audits with independently verified
 
 ## 相关项目
 
-[[dietrichgebert-ponytail]] [[snailsploit-claude-red]] [[1jehuang-jcode]] [[bittersecurity-decepticon]] [[hiveforensics-ai-knolo-core]]
+[[snailsploit-claude-red]] [[openai-plugins]] [[hkuds-vibe-trading]] [[mksglu-context-mode]] [[0x4m4-hexstrike-ai]]
 
 **所属领域**: [[ai-agent]] [[security]]
 

@@ -36,7 +36,7 @@ A refined collection of Hypervelocity Engineering components (instructions, prom
 
 ## 相关项目
 
-[[sickn33-agentic-awesome-skills]] [[snailsploit-claude-red]] [[raphire-win11debloat]] [[bwya77-vscode-dark-islands]] [[mattpocock-skills]]
+[[snailsploit-claude-red]] [[sickn33-agentic-awesome-skills]] [[bwya77-vscode-dark-islands]] [[hkuds-vibe-trading]] [[affaan-m-ecc]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

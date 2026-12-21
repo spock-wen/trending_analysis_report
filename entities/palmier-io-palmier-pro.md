@@ -38,7 +38,7 @@ macOS video editor built for AI
 
 ## 相关项目
 
-[[vorssaint-vorssaint-utils]] [[snailsploit-claude-red]] [[xtool-org-xtool]] [[seemoo-lab-openhaystack]] [[1jehuang-jcode]]
+[[xtool-org-xtool]] [[hkuds-vibe-trading]] [[vorssaint-vorssaint-utils]] [[manaflow-ai-cmux]] [[affaan-m-ecc]]
 
 **所属领域**: [[ai-agent]]
 

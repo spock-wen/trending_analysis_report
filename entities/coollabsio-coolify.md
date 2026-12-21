@@ -34,7 +34,7 @@ An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that 
 
 ## 相关项目
 
-[[sickn33-agentic-awesome-skills]] [[unitycatalog-unitycatalog]] [[snailsploit-claude-red]] [[copilotkit-openbot]] [[swoole-typephp]]
+[[snailsploit-claude-red]] [[xtool-org-xtool]] [[scenario-labs-skills]] [[grokability-snipe-it]] [[copilotkit-openbot]]
 
 **所属领域**: [[cli]] [[data]] [[devops]] [[image-gen]]
 

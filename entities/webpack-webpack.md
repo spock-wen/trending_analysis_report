@@ -34,7 +34,7 @@ A bundler for javascript and friends. Packs many modules into a few bundled asse
 
 ## 相关项目
 
-[[dietrichgebert-ponytail]] [[copilotkit-openbot]] [[shanraisshan-claude-code-best-practice]] [[gofiber-fiber]] [[heygen-com-hyperframes]]
+[[shanraisshan-claude-code-best-practice]] [[scenario-labs-skills]] [[copilotkit-openbot]] [[openai-plugins]] [[mengto-skills]]
 
 **所属领域**: [[web]] [[image-gen]]
 

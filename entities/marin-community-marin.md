@@ -37,7 +37,7 @@ Open-source framework for the research and development of foundation models.
 
 ## 相关项目
 
-[[sickn33-agentic-awesome-skills]] [[snailsploit-claude-red]] [[google-gnm]] [[debpalash-voicestudio]] [[nvidia-physicsnemo]]
+[[scenario-labs-skills]] [[google-research-harness2]] [[hkuds-vibe-trading]] [[nvidia-physicsnemo]] [[debpalash-voicestudio]]
 
 **所属领域**: [[science]]
 

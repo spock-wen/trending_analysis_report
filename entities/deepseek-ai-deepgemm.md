@@ -35,7 +35,7 @@ DeepGEMM: clean and efficient BLAS kernel library on GPU
 
 ## 相关项目
 
-[[snailsploit-claude-red]] [[1jehuang-jcode]] [[deepseek-ai-deepep]] [[leonxlnx-cinetic]] [[ag-ui-protocol-ag-ui]]
+[[hkuds-vibe-trading]] [[affaan-m-ecc]] [[moonshotai-flashkda]] [[1jehuang-jcode]] [[deepseek-ai-deepep]]
 
 **所属领域**: [[ai-agent]]
 

@@ -38,7 +38,7 @@ Firecrawl is the knowledge infrastructure to make your agents smarter. It connec
 
 ## 相关项目
 
-[[immich-app-immich]] [[snailsploit-claude-red]] [[koala73-worldmonitor]] [[xtool-org-xtool]] [[shanraisshan-claude-code-best-practice]]
+[[shanraisshan-claude-code-best-practice]] [[xtool-org-xtool]] [[mengto-skills]] [[koala73-worldmonitor]] [[immich-app-immich]]
 
 **所属领域**: [[ai-agent]] [[web]] [[devops]]
 

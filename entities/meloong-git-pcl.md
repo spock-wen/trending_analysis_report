@@ -34,7 +34,7 @@ Minecraft 启动器 Plain Craft Launcher（PCL）。
 
 ## 相关项目
 
-[[leonxlnx-cinetic]] [[snailsploit-claude-red]] [[1jehuang-jcode]] [[ag-ui-protocol-ag-ui]]
+[[affaan-m-ecc]] [[1jehuang-jcode]] [[hkuds-vibe-trading]] [[zhulinsen-daily_stock_analysis]]
 
 **所属领域**: [[ai-agent]]
 

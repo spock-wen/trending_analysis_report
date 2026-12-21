@@ -34,7 +34,7 @@ language: "HTML"
 
 ## 相关项目
 
-[[cathrynlavery-diagram-design]] [[copilotkit-openbot]] [[shanraisshan-claude-code-best-practice]] [[gofiber-fiber]] [[alchaincyf-huashu-design]]
+[[shanraisshan-claude-code-best-practice]] [[alchaincyf-huashu-design]] [[scenario-labs-skills]] [[copilotkit-openbot]] [[cathrynlavery-diagram-design]]
 
 **所属领域**: [[web]] [[image-gen]]
 

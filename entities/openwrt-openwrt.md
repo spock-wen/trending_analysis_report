@@ -34,7 +34,7 @@ This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is
 
 ## 相关项目
 
-[[genymobile-scrcpy]] [[php-php-src]] [[antirez-ds4]] [[shanraisshan-claude-code-best-practice]] [[gofiber-fiber]]
+[[shanraisshan-claude-code-best-practice]] [[php-php-src]] [[antirez-ds4]] [[mengto-skills]] [[ag-ui-protocol-ag-ui]]
 
 **所属领域**: [[web]]
 

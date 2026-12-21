@@ -35,7 +35,7 @@ Multi-account API gateway for Grok Build, Grok Web, and Grok Console
 
 ## 相关项目
 
-[[sickn33-agentic-awesome-skills]] [[snailsploit-claude-red]] [[abhinavxd-libredesk]] [[weave-os-router]] [[mattpocock-skills]]
+[[shanraisshan-claude-code-best-practice]] [[snailsploit-claude-red]] [[huskerminion-techo5]] [[mengto-skills]] [[sickn33-agentic-awesome-skills]]
 
 **所属领域**: [[web]] [[cli]]
 

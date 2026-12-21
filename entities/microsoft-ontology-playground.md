@@ -35,7 +35,7 @@ Free, open-source web app for learning about ontologies and Microsoft Fabric IQ.
 
 ## 相关项目
 
-[[immich-app-immich]] [[shanraisshan-claude-code-best-practice]] [[ruvnet-ruflo]] [[gofiber-fiber]] [[heygen-com-hyperframes]]
+[[shanraisshan-claude-code-best-practice]] [[mengto-skills]] [[jamwithai-production-agentic-rag-course]] [[immich-app-immich]] [[ag-ui-protocol-ag-ui]]
 
 **所属领域**: [[web]] [[education]]
 

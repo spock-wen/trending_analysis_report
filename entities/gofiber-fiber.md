@@ -35,7 +35,7 @@ language: "Go"
 
 ## 相关项目
 
-[[abhinavxd-libredesk]] [[weave-os-router]] [[shanraisshan-claude-code-best-practice]] [[heygen-com-hyperframes]] [[aquasecurity-trivy]]
+[[shanraisshan-claude-code-best-practice]] [[huskerminion-techo5]] [[mengto-skills]] [[ag-ui-protocol-ag-ui]] [[aquasecurity-trivy]]
 
 **所属领域**: [[web]]
 

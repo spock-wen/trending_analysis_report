@@ -35,5 +35,5 @@ Postgres rewritten in Rust, now passing 100% of the Postgres regression tests
 
 ## 相关项目
 
-[[fastrepl-anarlog]] [[1jehuang-jcode]] [[horizon-rust-horizon]] [[danieldaeschle-rusty-teams]]
+[[horizon-rust-horizon]] [[1jehuang-jcode]] [[fastrepl-anarlog]] [[danieldaeschle-rusty-teams]]
 

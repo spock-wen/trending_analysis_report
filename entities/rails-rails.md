@@ -34,7 +34,7 @@ Ruby on Rails
 
 ## 相关项目
 
-[[snailsploit-claude-red]] [[we-promise-sure]] [[1jehuang-jcode]] [[leonxlnx-cinetic]] [[docusealco-docuseal]]
+[[hkuds-vibe-trading]] [[we-promise-sure]] [[docusealco-docuseal]] [[affaan-m-ecc]] [[1jehuang-jcode]]
 
 **所属领域**: [[ai-agent]]
 

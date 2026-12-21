@@ -38,7 +38,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[immich-app-immich]] [[snailsploit-claude-red]] [[microsoft-vibevoice]] [[shanraisshan-claude-code-best-practice]] [[1jehuang-jcode]]
+[[shanraisshan-claude-code-best-practice]] [[scenario-labs-skills]] [[huskerminion-techo5]] [[mengto-skills]] [[immich-app-immich]]
 
 **所属领域**: [[ai-agent]] [[web]] [[audio]]
 

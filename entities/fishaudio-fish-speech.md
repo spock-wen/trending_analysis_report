@@ -37,7 +37,7 @@ SOTA Open Source TTS
 
 ## 相关项目
 
-[[sickn33-agentic-awesome-skills]] [[microsoft-vibevoice]] [[snailsploit-claude-red]] [[google-gnm]] [[debpalash-voicestudio]]
+[[scenario-labs-skills]] [[huskerminion-techo5]] [[hkuds-vibe-trading]] [[debpalash-voicestudio]] [[alishahryar1-free-claude-code]]
 
 **所属领域**: [[audio]]
 

@@ -34,7 +34,7 @@ Local AI anywhere, for everyone — LLM inference, chat UI, voice, agents, workf
 
 ## 相关项目
 
-[[sickn33-agentic-awesome-skills]] [[microsoft-vibevoice]] [[snailsploit-claude-red]] [[copilotkit-openbot]] [[google-gnm]]
+[[scenario-labs-skills]] [[copilotkit-openbot]] [[huskerminion-techo5]] [[hkuds-vibe-trading]] [[debpalash-voicestudio]]
 
 **所属领域**: [[ai-agent]] [[image-gen]] [[audio]]
 

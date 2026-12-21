@@ -35,5 +35,5 @@ Mattermost is an open source platform for secure collaboration across the entire
 
 ## 相关项目
 
-[[leonxlnx-cinetic]] [[immich-app-immich]] [[openhackai-openhack]] [[ag-ui-protocol-ag-ui]]
+[[ag-ui-protocol-ag-ui]] [[openhackai-openhack]] [[leonxlnx-cinetic]] [[immich-app-immich]]
 

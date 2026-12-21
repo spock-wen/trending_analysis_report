@@ -38,7 +38,7 @@ language: "HTML"
 
 ## 相关项目
 
-[[unitycatalog-unitycatalog]] [[cathrynlavery-diagram-design]] [[snailsploit-claude-red]] [[google-gnm]] [[shanraisshan-claude-code-best-practice]]
+[[shanraisshan-claude-code-best-practice]] [[alchaincyf-huashu-design]] [[snailsploit-claude-red]] [[cathrynlavery-diagram-design]] [[mengto-skills]]
 
 **所属领域**: [[ai-agent]] [[web]] [[data]]
 

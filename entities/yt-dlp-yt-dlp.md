@@ -34,7 +34,7 @@ A feature-rich command-line audio/video downloader
 
 ## 相关项目
 
-[[sickn33-agentic-awesome-skills]] [[microsoft-vibevoice]] [[snailsploit-claude-red]] [[google-gnm]] [[mattpocock-skills]]
+[[snailsploit-claude-red]] [[scenario-labs-skills]] [[huskerminion-techo5]] [[sickn33-agentic-awesome-skills]] [[hkuds-vibe-trading]]
 
 **所属领域**: [[cli]] [[audio]]
 

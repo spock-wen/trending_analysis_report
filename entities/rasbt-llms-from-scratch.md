@@ -36,7 +36,7 @@ Implement a ChatGPT-like LLM in PyTorch from scratch, step by step
 
 ## 相关项目
 
-[[snailsploit-claude-red]] [[openai-openai-cookbook]] [[1jehuang-jcode]] [[patchy631-ai-engineering-hub]] [[xiaolai-the-craft-of-selfteaching]]
+[[lyogavin-airllm]] [[patchy631-ai-engineering-hub]] [[openai-openai-cookbook]] [[hkuds-vibe-trading]] [[xiaolai-the-craft-of-selfteaching]]
 
 **所属领域**: [[ai-agent]]
 

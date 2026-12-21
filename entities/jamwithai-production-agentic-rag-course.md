@@ -37,7 +37,7 @@ No description
 
 ## 相关项目
 
-[[sickn33-agentic-awesome-skills]] [[snailsploit-claude-red]] [[google-gnm]] [[1jehuang-jcode]] [[ruvnet-ruflo]]
+[[scenario-labs-skills]] [[mengto-skills]] [[hkuds-vibe-trading]] [[hindsightai-hindsight]] [[debpalash-voicestudio]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

@@ -36,7 +36,7 @@ Become a cracked AI/ML Research Engineer
 
 ## 相关项目
 
-[[immich-app-immich]] [[snailsploit-claude-red]] [[google-research-harness2]] [[1jehuang-jcode]] [[openhackai-openhack]]
+[[immich-app-immich]] [[ag-ui-protocol-ag-ui]] [[google-research-harness2]] [[hkuds-vibe-trading]] [[nvidia-physicsnemo]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

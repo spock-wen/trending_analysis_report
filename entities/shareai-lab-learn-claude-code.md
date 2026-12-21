@@ -37,7 +37,7 @@ Bash is all you need - A nano claude code–like 「agent harness」, built from
 
 ## 相关项目
 
-[[immich-app-immich]] [[snailsploit-claude-red]] [[1jehuang-jcode]] [[ruvnet-ruflo]] [[openhackai-openhack]]
+[[mengto-skills]] [[jamwithai-production-agentic-rag-course]] [[immich-app-immich]] [[ag-ui-protocol-ag-ui]] [[hkuds-vibe-trading]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

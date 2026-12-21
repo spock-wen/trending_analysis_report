@@ -35,7 +35,7 @@ yoink any video from your terminal. no shady ads.
 
 ## 相关项目
 
-[[sickn33-agentic-awesome-skills]] [[immich-app-immich]] [[snailsploit-claude-red]] [[mattpocock-skills]] [[openhackai-openhack]]
+[[snailsploit-claude-red]] [[immich-app-immich]] [[sickn33-agentic-awesome-skills]] [[ag-ui-protocol-ag-ui]] [[obra-superpowers]]
 
 **所属领域**: [[cli]]
 

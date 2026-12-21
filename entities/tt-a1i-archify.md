@@ -38,7 +38,7 @@ Turn any idea, plan, or codebase into an interactive diagram or one-page answer:
 
 ## 相关项目
 
-[[dietrichgebert-ponytail]] [[snailsploit-claude-red]] [[1jehuang-jcode]] [[hiveforensics-ai-knolo-core]] [[leonxlnx-cinetic]]
+[[openai-plugins]] [[hkuds-vibe-trading]] [[mksglu-context-mode]] [[hiveforensics-ai-knolo-core]] [[affaan-m-ecc]]
 
 **所属领域**: [[ai-agent]]
 

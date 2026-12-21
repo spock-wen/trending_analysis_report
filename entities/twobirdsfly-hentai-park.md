@@ -37,7 +37,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[sickn33-agentic-awesome-skills]] [[immich-app-immich]] [[snailsploit-claude-red]] [[copilotkit-openbot]] [[mattpocock-skills]]
+[[snailsploit-claude-red]] [[scenario-labs-skills]] [[copilotkit-openbot]] [[immich-app-immich]] [[sickn33-agentic-awesome-skills]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[security]] [[image-gen]]
 

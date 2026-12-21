@@ -34,7 +34,7 @@ The new Windows Terminal and the original Windows console host, all in the same 
 
 ## 相关项目
 
-[[sickn33-agentic-awesome-skills]] [[snailsploit-claude-red]] [[zeux-meshoptimizer]] [[mattpocock-skills]] [[bitcoin-bitcoin]]
+[[zeux-meshoptimizer]] [[snailsploit-claude-red]] [[sickn33-agentic-awesome-skills]] [[obra-superpowers]] [[mattpocock-skills]]
 
 **所属领域**: [[cli]]
 

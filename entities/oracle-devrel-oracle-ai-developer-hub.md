@@ -34,7 +34,7 @@ Technical resources for AI developers to build applications, agents, and systems
 
 ## 相关项目
 
-[[unitycatalog-unitycatalog]] [[snailsploit-claude-red]] [[openai-openai-cookbook]] [[google-gnm]] [[1jehuang-jcode]]
+[[snailsploit-claude-red]] [[lyogavin-airllm]] [[patchy631-ai-engineering-hub]] [[openai-openai-cookbook]] [[hkuds-vibe-trading]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

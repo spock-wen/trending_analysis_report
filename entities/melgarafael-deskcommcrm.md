@@ -37,7 +37,7 @@ Open-source AI sales OS — self-hosted CRM with native AI agents + WhatsApp (WA
 
 ## 相关项目
 
-[[immich-app-immich]] [[snailsploit-claude-red]] [[php-php-src]] [[zeux-meshoptimizer]] [[1jehuang-jcode]]
+[[zeux-meshoptimizer]] [[php-php-src]] [[elementalsouls-claude-bughunter]] [[immich-app-immich]] [[ag-ui-protocol-ag-ui]]
 
 **所属领域**: [[ai-agent]] [[erp]]
 

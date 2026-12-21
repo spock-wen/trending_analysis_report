@@ -38,7 +38,7 @@ Open-source AI penetration testing tool to find and fix your app’s vulnerabili
 
 ## 相关项目
 
-[[sickn33-agentic-awesome-skills]] [[snailsploit-claude-red]] [[google-gnm]] [[1jehuang-jcode]] [[debpalash-voicestudio]]
+[[scenario-labs-skills]] [[hkuds-vibe-trading]] [[debpalash-voicestudio]] [[affaan-m-ecc]] [[1jehuang-jcode]]
 
 **所属领域**: [[ai-agent]]
 

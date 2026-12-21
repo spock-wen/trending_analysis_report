@@ -36,7 +36,7 @@ Developer-first error tracking and performance monitoring
 
 ## 相关项目
 
-[[sickn33-agentic-awesome-skills]] [[snailsploit-claude-red]] [[koala73-worldmonitor]] [[xtool-org-xtool]] [[google-gnm]]
+[[scenario-labs-skills]] [[xtool-org-xtool]] [[koala73-worldmonitor]] [[hkuds-vibe-trading]] [[ruvnet-ruflo]]
 
 **所属领域**: [[devops]]
 

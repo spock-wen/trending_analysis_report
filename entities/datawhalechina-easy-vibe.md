@@ -36,7 +36,7 @@ language: "JavaScript"
 
 ## 相关项目
 
-[[dietrichgebert-ponytail]] [[unitycatalog-unitycatalog]] [[snailsploit-claude-red]] [[google-gnm]] [[ruvnet-ruflo]]
+[[snailsploit-claude-red]] [[openai-plugins]] [[mengto-skills]] [[jamwithai-production-agentic-rag-course]] [[fastrepl-anarlog]]
 
 **所属领域**: [[data]] [[education]]
 

@@ -36,7 +36,7 @@ language: "Python"
 
 ## 相关项目
 
-[[sickn33-agentic-awesome-skills]] [[snailsploit-claude-red]] [[google-gnm]] [[debpalash-voicestudio]] [[bittersecurity-decepticon]]
+[[scenario-labs-skills]] [[snailsploit-claude-red]] [[hkuds-vibe-trading]] [[aquasecurity-trivy]] [[0x4m4-hexstrike-ai]]
 
 **所属领域**: [[security]]
 

@@ -34,7 +34,7 @@ language: ""
 
 ## 相关项目
 
-[[fastrepl-anarlog]] [[snailsploit-claude-red]] [[google-gnm]] [[unitycatalog-unitycatalog]]
+[[google-gnm]] [[snailsploit-claude-red]] [[fastrepl-anarlog]] [[zhulinsen-daily_stock_analysis]]
 
 **所属领域**: [[data]]
 

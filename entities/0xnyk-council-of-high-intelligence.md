@@ -35,7 +35,7 @@ language: "Shell"
 
 ## 相关项目
 
-[[sickn33-agentic-awesome-skills]] [[nvm-sh-nvm]] [[snailsploit-claude-red]] [[mattpocock-skills]] [[1jehuang-jcode]]
+[[snailsploit-claude-red]] [[sickn33-agentic-awesome-skills]] [[nvm-sh-nvm]] [[hkuds-vibe-trading]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

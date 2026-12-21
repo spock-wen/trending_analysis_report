@@ -34,7 +34,7 @@ Enterprise Architecture Governance & Vendor Procurement Toolkit
 
 ## 相关项目
 
-[[cathrynlavery-diagram-design]] [[php-php-src]] [[zeux-meshoptimizer]] [[shanraisshan-claude-code-best-practice]] [[gofiber-fiber]]
+[[shanraisshan-claude-code-best-practice]] [[alchaincyf-huashu-design]] [[php-php-src]] [[zeux-meshoptimizer]] [[cathrynlavery-diagram-design]]
 
 **所属领域**: [[web]] [[erp]]
 

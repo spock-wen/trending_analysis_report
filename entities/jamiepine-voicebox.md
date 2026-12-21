@@ -38,7 +38,7 @@ The open-source AI voice studio. Clone, dictate, create.
 
 ## 相关项目
 
-[[immich-app-immich]] [[snailsploit-claude-red]] [[microsoft-vibevoice]] [[1jehuang-jcode]] [[debpalash-voicestudio]]
+[[scenario-labs-skills]] [[huskerminion-techo5]] [[immich-app-immich]] [[ag-ui-protocol-ag-ui]] [[hkuds-vibe-trading]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

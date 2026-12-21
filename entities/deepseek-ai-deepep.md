@@ -35,7 +35,7 @@ DeepEP: an efficient expert-parallel communication library
 
 ## 相关项目
 
-[[snailsploit-claude-red]] [[1jehuang-jcode]] [[deepseek-ai-deepgemm]] [[leonxlnx-cinetic]] [[ag-ui-protocol-ag-ui]]
+[[deepseek-ai-deepgemm]] [[hkuds-vibe-trading]] [[affaan-m-ecc]] [[moonshotai-flashkda]] [[1jehuang-jcode]]
 
 **所属领域**: [[ai-agent]]
 

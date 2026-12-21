@@ -34,7 +34,7 @@ A Hardware Hacking Tool with Web-Based CLI That Speaks Every Protocol
 
 ## 相关项目
 
-[[sickn33-agentic-awesome-skills]] [[snailsploit-claude-red]] [[zeux-meshoptimizer]] [[mattpocock-skills]] [[shanraisshan-claude-code-best-practice]]
+[[zeux-meshoptimizer]] [[shanraisshan-claude-code-best-practice]] [[snailsploit-claude-red]] [[mengto-skills]] [[sickn33-agentic-awesome-skills]]
 
 **所属领域**: [[web]] [[cli]]
 

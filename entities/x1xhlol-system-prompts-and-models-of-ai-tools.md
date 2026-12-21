@@ -37,7 +37,7 @@ FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Juni
 
 ## 相关项目
 
-[[snailsploit-claude-red]] [[php-php-src]] [[zeux-meshoptimizer]] [[1jehuang-jcode]] [[obra-superpowers]]
+[[zeux-meshoptimizer]] [[php-php-src]] [[elementalsouls-claude-bughunter]] [[hkuds-vibe-trading]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]] [[erp]]
 

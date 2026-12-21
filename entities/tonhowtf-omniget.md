@@ -35,7 +35,7 @@ Download Udemy and Hotmart courses, YouTube videos, music and books — 1,800+ s
 
 ## 相关项目
 
-[[sickn33-agentic-awesome-skills]] [[microsoft-vibevoice]] [[snailsploit-claude-red]] [[horizon-rust-horizon]] [[danieldaeschle-rusty-teams]]
+[[horizon-rust-horizon]] [[snailsploit-claude-red]] [[scenario-labs-skills]] [[huskerminion-techo5]] [[mengto-skills]]
 
 **所属领域**: [[cli]] [[education]] [[audio]]
 

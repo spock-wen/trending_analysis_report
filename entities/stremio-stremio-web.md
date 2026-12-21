@@ -35,7 +35,7 @@ Stremio - Freedom to Stream
 
 ## 相关项目
 
-[[dietrichgebert-ponytail]] [[shanraisshan-claude-code-best-practice]] [[gofiber-fiber]] [[heygen-com-hyperframes]] [[hiveforensics-ai-knolo-core]]
+[[shanraisshan-claude-code-best-practice]] [[openai-plugins]] [[mengto-skills]] [[ag-ui-protocol-ag-ui]] [[mksglu-context-mode]]
 
 **所属领域**: [[web]]
 

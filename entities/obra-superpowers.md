@@ -38,7 +38,7 @@ An agentic skills framework & software development methodology that works.
 
 ## 相关项目
 
-[[sickn33-agentic-awesome-skills]] [[snailsploit-claude-red]] [[nvm-sh-nvm]] [[php-php-src]] [[zeux-meshoptimizer]]
+[[zeux-meshoptimizer]] [[snailsploit-claude-red]] [[php-php-src]] [[elementalsouls-claude-bughunter]] [[sickn33-agentic-awesome-skills]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[erp]]
 

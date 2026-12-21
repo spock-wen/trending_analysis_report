@@ -37,7 +37,7 @@ A Claude Code plugin that shows what's happening - context usage, active tools, 
 
 ## 相关项目
 
-[[dietrichgebert-ponytail]] [[microsoft-vibevoice]] [[snailsploit-claude-red]] [[1jehuang-jcode]] [[debpalash-voicestudio]]
+[[scenario-labs-skills]] [[huskerminion-techo5]] [[openai-plugins]] [[hkuds-vibe-trading]] [[mksglu-context-mode]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

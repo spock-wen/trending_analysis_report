@@ -35,7 +35,7 @@ Terraform enables you to safely and predictably create, change, and improve infr
 
 ## 相关项目
 
-[[snailsploit-claude-red]] [[abhinavxd-libredesk]] [[weave-os-router]] [[koala73-worldmonitor]] [[xtool-org-xtool]]
+[[xtool-org-xtool]] [[huskerminion-techo5]] [[koala73-worldmonitor]] [[hkuds-vibe-trading]] [[ruvnet-ruflo]]
 
 **所属领域**: [[ai-agent]] [[devops]]
 

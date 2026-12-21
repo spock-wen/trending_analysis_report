@@ -35,7 +35,7 @@ Code for Machine Learning for Algorithmic Trading, 2nd edition.
 
 ## 相关项目
 
-[[openai-openai-cookbook]] [[ruvnet-ruflo]] [[patchy631-ai-engineering-hub]] [[hindsightai-hindsight]] [[xiaolai-the-craft-of-selfteaching]]
+[[lyogavin-airllm]] [[patchy631-ai-engineering-hub]] [[mengto-skills]] [[jamwithai-production-agentic-rag-course]] [[openai-openai-cookbook]]
 
 **所属领域**: [[education]]
 

@@ -34,7 +34,7 @@ language: "C"
 
 ## 相关项目
 
-[[genymobile-scrcpy]] [[sickn33-agentic-awesome-skills]] [[snailsploit-claude-red]] [[php-php-src]] [[antirez-ds4]]
+[[snailsploit-claude-red]] [[php-php-src]] [[antirez-ds4]] [[sickn33-agentic-awesome-skills]] [[obra-superpowers]]
 
 **所属领域**: [[cli]]
 

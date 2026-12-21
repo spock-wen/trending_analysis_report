@@ -34,7 +34,7 @@ language: "Elixir"
 
 ## 相关项目
 
-[[snailsploit-claude-red]] [[plausible-analytics]] [[1jehuang-jcode]] [[teslamate-org-teslamate]] [[leonxlnx-cinetic]]
+[[plausible-analytics]] [[teslamate-org-teslamate]] [[hkuds-vibe-trading]] [[affaan-m-ecc]] [[1jehuang-jcode]]
 
 **所属领域**: [[ai-agent]]
 

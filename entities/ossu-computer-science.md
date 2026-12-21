@@ -34,7 +34,7 @@ language: "HTML"
 
 ## 相关项目
 
-[[cathrynlavery-diagram-design]] [[shanraisshan-claude-code-best-practice]] [[gofiber-fiber]] [[alchaincyf-huashu-design]] [[heygen-com-hyperframes]]
+[[shanraisshan-claude-code-best-practice]] [[alchaincyf-huashu-design]] [[cathrynlavery-diagram-design]] [[mengto-skills]] [[ag-ui-protocol-ag-ui]]
 
 **所属领域**: [[web]]
 

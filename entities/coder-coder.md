@@ -38,7 +38,7 @@ Secure environments for developers and their agents
 
 ## 相关项目
 
-[[snailsploit-claude-red]] [[abhinavxd-libredesk]] [[weave-os-router]] [[1jehuang-jcode]] [[gofiber-fiber]]
+[[huskerminion-techo5]] [[hkuds-vibe-trading]] [[aquasecurity-trivy]] [[gofiber-fiber]] [[abhinavxd-libredesk]]
 
 **所属领域**: [[ai-agent]]
 

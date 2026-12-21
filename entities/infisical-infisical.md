@@ -37,7 +37,7 @@ Infisical is the open-source platform for securing secrets, certificates, access
 
 ## 相关项目
 
-[[immich-app-immich]] [[snailsploit-claude-red]] [[1jehuang-jcode]] [[openhackai-openhack]] [[leonxlnx-cinetic]]
+[[immich-app-immich]] [[ag-ui-protocol-ag-ui]] [[hkuds-vibe-trading]] [[openhackai-openhack]] [[leonxlnx-cinetic]]
 
 **所属领域**: [[ai-agent]]
 

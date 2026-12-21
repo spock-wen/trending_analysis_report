@@ -38,7 +38,7 @@ language: "Python"
 
 ## 相关项目
 
-[[sickn33-agentic-awesome-skills]] [[snailsploit-claude-red]] [[google-gnm]] [[mattpocock-skills]] [[shanraisshan-claude-code-best-practice]]
+[[shanraisshan-claude-code-best-practice]] [[scenario-labs-skills]] [[snailsploit-claude-red]] [[mengto-skills]] [[sickn33-agentic-awesome-skills]]
 
 **所属领域**: [[ai-agent]] [[web]] [[cli]]
 

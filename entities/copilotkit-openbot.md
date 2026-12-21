@@ -38,7 +38,7 @@ The open, self-hostable alternative to closed AI bots. Production-ready, fully c
 
 ## 相关项目
 
-[[immich-app-immich]] [[snailsploit-claude-red]] [[1jehuang-jcode]] [[openhackai-openhack]] [[hiveforensics-ai-knolo-core]]
+[[scenario-labs-skills]] [[immich-app-immich]] [[ag-ui-protocol-ag-ui]] [[hkuds-vibe-trading]] [[openhackai-openhack]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
 

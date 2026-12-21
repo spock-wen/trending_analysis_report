@@ -35,7 +35,7 @@ A curated list of Artificial Intelligence (AI) courses, books, video lectures an
 
 ## 相关项目
 
-[[snailsploit-claude-red]] [[google-research-harness2]] [[1jehuang-jcode]] [[ruvnet-ruflo]] [[hindsightai-hindsight]]
+[[mengto-skills]] [[jamwithai-production-agentic-rag-course]] [[google-research-harness2]] [[hkuds-vibe-trading]] [[nvidia-physicsnemo]]
 
 **所属领域**: [[ai-agent]] [[education]] [[science]]
 

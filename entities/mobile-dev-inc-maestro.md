@@ -34,7 +34,7 @@ Painless E2E Automation for Mobile and Web
 
 ## 相关项目
 
-[[ravindu644-droidspaces-oss]] [[snailsploit-claude-red]] [[bannedbook-fanqiang]] [[shanraisshan-claude-code-best-practice]] [[1jehuang-jcode]]
+[[bannedbook-fanqiang]] [[shanraisshan-claude-code-best-practice]] [[mahlernim-google-timeline-visualizer]] [[ravindu644-droidspaces-oss]] [[mengto-skills]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

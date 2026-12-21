@@ -35,7 +35,7 @@ An advanced guide which might benefit you a lot 🎉 . 韩先凯的人生进阶�
 
 ## 相关项目
 
-[[dietrichgebert-ponytail]] [[snailsploit-claude-red]] [[1jehuang-jcode]] [[hiveforensics-ai-knolo-core]] [[leonxlnx-cinetic]]
+[[openai-plugins]] [[hkuds-vibe-trading]] [[mksglu-context-mode]] [[hiveforensics-ai-knolo-core]] [[affaan-m-ecc]]
 
 **所属领域**: [[ai-agent]]
 

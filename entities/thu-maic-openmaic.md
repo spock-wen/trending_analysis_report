@@ -38,7 +38,7 @@ Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learnin
 
 ## 相关项目
 
-[[sickn33-agentic-awesome-skills]] [[immich-app-immich]] [[snailsploit-claude-red]] [[mattpocock-skills]] [[1jehuang-jcode]]
+[[snailsploit-claude-red]] [[mengto-skills]] [[jamwithai-production-agentic-rag-course]] [[immich-app-immich]] [[sickn33-agentic-awesome-skills]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[education]]
 

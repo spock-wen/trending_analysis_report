@@ -34,7 +34,7 @@ language: "Python"
 
 ## 相关项目
 
-[[sickn33-agentic-awesome-skills]] [[snailsploit-claude-red]] [[copilotkit-openbot]] [[google-gnm]] [[debpalash-voicestudio]]
+[[scenario-labs-skills]] [[copilotkit-openbot]] [[hkuds-vibe-trading]] [[debpalash-voicestudio]] [[hiveforensics-ai-knolo-core]]
 
 **所属领域**: [[image-gen]]
 

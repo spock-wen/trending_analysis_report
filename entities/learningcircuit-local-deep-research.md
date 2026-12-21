@@ -34,7 +34,7 @@ language: "Python"
 
 ## 相关项目
 
-[[sickn33-agentic-awesome-skills]] [[snailsploit-claude-red]] [[google-gnm]] [[google-research-harness2]] [[1jehuang-jcode]]
+[[scenario-labs-skills]] [[snailsploit-claude-red]] [[mengto-skills]] [[jamwithai-production-agentic-rag-course]] [[google-research-harness2]]
 
 **所属领域**: [[ai-agent]] [[security]] [[education]] [[science]]
 

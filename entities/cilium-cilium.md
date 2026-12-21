@@ -34,7 +34,7 @@ eBPF-based Networking, Security, and Observability
 
 ## 相关项目
 
-[[snailsploit-claude-red]] [[abhinavxd-libredesk]] [[weave-os-router]] [[koala73-worldmonitor]] [[xtool-org-xtool]]
+[[xtool-org-xtool]] [[snailsploit-claude-red]] [[huskerminion-techo5]] [[koala73-worldmonitor]] [[ruvnet-ruflo]]
 
 **所属领域**: [[devops]] [[security]]
 

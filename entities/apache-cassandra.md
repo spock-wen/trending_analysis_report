@@ -34,7 +34,7 @@ Open source transactional distributed database. Linear scalability and proven fa
 
 ## 相关项目
 
-[[unitycatalog-unitycatalog]] [[snailsploit-claude-red]] [[koala73-worldmonitor]] [[xtool-org-xtool]] [[google-gnm]]
+[[snailsploit-claude-red]] [[elastic-elasticsearch]] [[xtool-org-xtool]] [[koala73-worldmonitor]] [[fastrepl-anarlog]]
 
 **所属领域**: [[data]] [[devops]]
 

@@ -34,7 +34,7 @@ Replace port numbers with stable, named local URLs. For humans and agents.
 
 ## 相关项目
 
-[[immich-app-immich]] [[snailsploit-claude-red]] [[copilotkit-openbot]] [[1jehuang-jcode]] [[openhackai-openhack]]
+[[scenario-labs-skills]] [[copilotkit-openbot]] [[immich-app-immich]] [[ag-ui-protocol-ag-ui]] [[hkuds-vibe-trading]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
 

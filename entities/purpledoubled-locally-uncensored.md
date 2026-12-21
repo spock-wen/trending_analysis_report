@@ -35,7 +35,7 @@ The all-in-one local AI studio for your desktop: chat, image and video generatio
 
 ## 相关项目
 
-[[sickn33-agentic-awesome-skills]] [[immich-app-immich]] [[snailsploit-claude-red]] [[copilotkit-openbot]] [[mattpocock-skills]]
+[[snailsploit-claude-red]] [[scenario-labs-skills]] [[copilotkit-openbot]] [[immich-app-immich]] [[sickn33-agentic-awesome-skills]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[image-gen]]
 

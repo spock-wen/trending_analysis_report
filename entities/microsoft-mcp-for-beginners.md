@@ -34,7 +34,7 @@ This open-source curriculum introduces the fundamentals of Model Context Protoco
 
 ## 相关项目
 
-[[snailsploit-claude-red]] [[openai-openai-cookbook]] [[1jehuang-jcode]] [[ruvnet-ruflo]] [[patchy631-ai-engineering-hub]]
+[[lyogavin-airllm]] [[patchy631-ai-engineering-hub]] [[mengto-skills]] [[jamwithai-production-agentic-rag-course]] [[openai-openai-cookbook]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

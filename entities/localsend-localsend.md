@@ -35,7 +35,7 @@ An open-source cross-platform alternative to AirDrop
 
 ## 相关项目
 
-[[snailsploit-claude-red]] [[flutter-skills]] [[chen08209-flclash]] [[1jehuang-jcode]] [[ag-ui-protocol-ag-ui]]
+[[flutter-flutter]] [[chen08209-flclash]] [[hkuds-vibe-trading]] [[affaan-m-ecc]] [[1jehuang-jcode]]
 
 **所属领域**: [[ai-agent]]
 

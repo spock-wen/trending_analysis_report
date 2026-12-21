@@ -34,5 +34,5 @@ freehire — the open-source search engine for job seekers
 
 ## 相关项目
 
-[[aquasecurity-trivy]] [[abhinavxd-libredesk]] [[weave-os-router]] [[gofiber-fiber]]
+[[abhinavxd-libredesk]] [[aquasecurity-trivy]] [[huskerminion-techo5]] [[gofiber-fiber]]
 

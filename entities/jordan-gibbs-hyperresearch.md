@@ -34,7 +34,7 @@ Agent-driven research knowledge base. Agents collect, search, and synthesize web
 
 ## 相关项目
 
-[[sickn33-agentic-awesome-skills]] [[snailsploit-claude-red]] [[google-gnm]] [[shanraisshan-claude-code-best-practice]] [[1jehuang-jcode]]
+[[shanraisshan-claude-code-best-practice]] [[scenario-labs-skills]] [[mengto-skills]] [[ag-ui-protocol-ag-ui]] [[google-research-harness2]]
 
 **所属领域**: [[ai-agent]] [[web]] [[science]]
 

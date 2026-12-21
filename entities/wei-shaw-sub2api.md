@@ -34,7 +34,7 @@ Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅
 
 ## 相关项目
 
-[[snailsploit-claude-red]] [[abhinavxd-libredesk]] [[weave-os-router]] [[1jehuang-jcode]] [[gofiber-fiber]]
+[[huskerminion-techo5]] [[hkuds-vibe-trading]] [[aquasecurity-trivy]] [[gofiber-fiber]] [[abhinavxd-libredesk]]
 
 **所属领域**: [[ai-agent]]
 

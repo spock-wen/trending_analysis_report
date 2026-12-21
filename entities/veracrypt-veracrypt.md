@@ -34,7 +34,7 @@ Disk encryption with strong security based on TrueCrypt
 
 ## 相关项目
 
-[[genymobile-scrcpy]] [[snailsploit-claude-red]] [[php-php-src]] [[antirez-ds4]] [[nginx-nginx]]
+[[php-php-src]] [[snailsploit-claude-red]] [[antirez-ds4]] [[genymobile-scrcpy]] [[aquasecurity-trivy]]
 
 **所属领域**: [[security]]
 

@@ -37,7 +37,7 @@ Next generation e2e testing framework for web and mobile apps.
 
 ## 相关项目
 
-[[immich-app-immich]] [[copilotkit-openbot]] [[shanraisshan-claude-code-best-practice]] [[gofiber-fiber]] [[heygen-com-hyperframes]]
+[[shanraisshan-claude-code-best-practice]] [[scenario-labs-skills]] [[copilotkit-openbot]] [[mengto-skills]] [[immich-app-immich]]
 
 **所属领域**: [[web]] [[image-gen]]
 

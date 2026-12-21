@@ -38,7 +38,7 @@ language: "Python"
 
 ## 相关项目
 
-[[sickn33-agentic-awesome-skills]] [[unitycatalog-unitycatalog]] [[snailsploit-claude-red]] [[koala73-worldmonitor]] [[xtool-org-xtool]]
+[[shanraisshan-claude-code-best-practice]] [[scenario-labs-skills]] [[snailsploit-claude-red]] [[xtool-org-xtool]] [[mengto-skills]]
 
 **所属领域**: [[ai-agent]] [[web]] [[data]] [[devops]]
 

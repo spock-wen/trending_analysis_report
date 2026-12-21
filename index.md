@@ -1,13 +1,13 @@
 # GitHub Trending Wiki Index
 
 > 内容目录。所有 wiki 页面按类型分组，每条一行：wikilink + 摘要。
-> 最后更新：2026-12-21 | 总页面：979
+> 最后更新：2026-12-22 | 总页面：983
 
 ## Entities
 
 - [[0x4m4-hexstrike-ai|hexstrike-ai]] — HexStrike AI MCP Agents is an advanced MCP server that lets ...
 - [[0xnyk-council-of-high-intelligence|council-of-high-intelligence]] — 18 AI personas deliberate your hardest decisions across mult...
-- [[1jehuang-jcode|jcode]] — High performance coding agent harness written in Rust, built...
+- [[1jehuang-jcode|jcode]] — High performance coding agent harness written in Rust, built... 🆕
 - [[3b1b-manim|manim]] — Animation engine for explanatory math videos
 - [[666ghj-bettafish|BettaFish]] — 微舆：人人可用的多Agent舆情分析助手，打破信息茧房，还原舆情原貌，预测未来走向，辅助决策！从0实现，不依赖任何框架。
 - [[666ghj-mirofish|MiroFish]] — A Simple and Universal Swarm Intelligence Engine, Predicting...
@@ -23,7 +23,7 @@
 - [[actions-runner-images|runner-images]] — GitHub Actions runner images
 - [[activeloopai-hivemind|hivemind]] — One brain for all your agents
 - [[addyosmani-agent-skills|agent-skills]] — Production-grade engineering skills for AI coding agents. 🔥
-- [[affaan-m-ecc|ECC]] — The agent harness performance optimization system. Skills, i... 🆕
+- [[affaan-m-ecc|ECC]] — The agent harness performance optimization system. Skills, i...
 - [[affaan-m-everything-claude-code|everything-claude-code]] — The agent harness performance optimization system. Skills, i...
 - [[ag-ui-protocol-ag-ui|ag-ui]] — AG-UI: the Agent-User Interaction Protocol. Bring Agents int...
 - [[agalwood-motrix|Motrix]] — A full-featured download manager. 🆕
@@ -228,9 +228,10 @@
 - [[dayuanjiang-next-ai-draw-io|next-ai-draw-io]] — A next.js web application that integrates AI capabilities wi...
 - [[dbt-labs-dbt-core|dbt-core]] — dbt enables data analysts and engineers to transform their d...
 - [[deanchensj-jiangshan-map|jiangshan-map]] — 江山时序 · 中国历史交互地图时间轴 (403 BCE – Present) | Interactive Histori...
-- [[debpalash-voicestudio|VoiceStudio]] — VoiceStudio is the open-source, fully-local ElevenLabs alter...
+- [[debpalash-voicestudio|VoiceStudio]] — VoiceStudio is the open-source, fully-local ElevenLabs alter... 🆕
 - [[decolua-9router|9router]] — Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor... 🔥
 - [[deepfakes-faceswap|faceswap]] — Deepfakes Software For All
+- [[deepseek-ai-3fs|3FS]] — A high-performance distributed file system designed to addre... 🆕
 - [[deepseek-ai-awesome-deepseek-agent|awesome-deepseek-agent]] — No description
 - [[deepseek-ai-deepep|DeepEP]] — DeepEP: an efficient expert-parallel communication library 🆕
 - [[deepseek-ai-deepgemm|DeepGEMM]] — DeepGEMM: clean and efficient BLAS kernel library on GPU
@@ -347,13 +348,13 @@
 - [[google-deepmind-weathernext|weathernext]] — No description 🆕
 - [[google-gemini-gemini-cli|gemini-cli]] — An open-source AI agent that brings the power of Gemini dire...
 - [[google-gemini-gemini-skills|gemini-skills]] — Skills for the Gemini API, SDK and model/agent interactions 🔥
-- [[google-gnm|GNM]] — An open ecosystem of parametric human models and perception ... 🆕
+- [[google-gnm|GNM]] — An open ecosystem of parametric human models and perception ... 🔥
 - [[google-googletest|googletest]] — GoogleTest - Google Testing and Mocking Framework 🔥
 - [[google-guava|guava]] — Google core libraries for Java 🔥
 - [[google-labs-code-stitch-skills|stitch-skills]] — A library of Agent Skills designed to work with the Stitch M... 🔥
 - [[google-magika|magika]] — Fast and accurate AI powered file content types detection 🔥
 - [[google-osv-scanner|osv-scanner]] — Vulnerability scanner written in Go which uses the data prov...
-- [[google-research-harness2|harness2]] — No description 🆕
+- [[google-research-harness2|harness2]] — No description
 - [[google-research-paper-orchestra|paper-orchestra]] — PaperOrchestra is a multi-agent framework for automated AI r... 🔥
 - [[google-research-timesfm|timesfm]] — TimesFM (Time Series Foundation Model) is a pretrained time-... 🔥
 - [[google-skills|skills]] — Agent Skills for Google products and technologies 🔥
@@ -385,7 +386,7 @@
 - [[heygen-com-hyperframes|hyperframes]] — Open-source AI video editor: edit your own footage, or creat... 🔥
 - [[higgsfield-ai-higgsfield|higgsfield]] — Fault-tolerant, highly scalable GPU orchestration, and a mac... 🆕
 - [[hindsightai-hindsight|hindsight]] — Hindsight: Agent Memory That Learns 🔥
-- [[hiveforensics-ai-knolo-core|knolo-core]] — The open framework AI agents use to share knowledge with one... 🆕
+- [[hiveforensics-ai-knolo-core|knolo-core]] — The open framework AI agents use to share knowledge with one... 🔥
 - [[hkuds-ai-trader|AI-Trader]] — "AI-Trader: 100% Fully-Automated Agent-Native Trading"
 - [[hkuds-cli-anything|CLI-Anything]] — "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub:... 🔥
 - [[hkuds-deeptutor|DeepTutor]] — DeepTutor: Lifelong Personalized Tutoring. https://deeptutor... 🔥
@@ -409,6 +410,7 @@
 - [[humanlayer-12-factor-agents|12-factor-agents]] — What are the principles we can use to build LLM-powered soft... 🆕
 - [[humanlayer-skills|skills]] — No description 🆕
 - [[hunxbyts-ghosttrack|GhostTrack]] — Useful tool to track location or mobile number
+- [[huskerminion-techo5|techo5]] — Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine L... 🆕
 - [[huxingyi-autoremesher|autoremesher]] — Automatic quad remeshing tool 🆕
 - [[hyprwm-hyprland|Hyprland]] — Hyprland is an independent, highly customizable, dynamic til... 🆕
 - [[ibelick-ui-skills|ui-skills]] — Skills for Design Engineers
@@ -552,6 +554,7 @@
 - [[melgarafael-deskcommcrm|DeskcommCRM]] — Open-source AI sales OS — self-hosted CRM with native AI age...
 - [[meloong-git-pcl|PCL]] — Minecraft 启动器 Plain Craft Launcher（PCL）。
 - [[mempalace-mempalace|mempalace]] — The best-benchmarked open-source AI memory system. And it's ...
+- [[mengto-skills|Skills]] — Agent skills for designers and builders using Codex, Claude,... 🆕
 - [[mervinpraison-praisonai|PraisonAI]] — Private AI agents for highly regulated teams, and for anyone...
 - [[meshery-meshery|meshery]] — Meshery, the cloud native manager 🔥
 - [[meta-astryx|astryx]] — An open source design system that's fully customizable and a... 🔥
@@ -628,6 +631,7 @@
 - [[nvidia-ai-blueprints-video-search-and-summarization|video-search-and-summarization]] — Suite of reference architectures for building GPU-accelerate... 🆕
 - [[nvidia-auto-ontology|auto-ontology]] — Auto Ontology is a Python framework for building semantic, g... 🔥
 - [[nvidia-cosmos|cosmos]] — NVIDIA Cosmos is an open platform of world models, datasets,... 🆕
+- [[nvidia-garak|garak]] — the LLM vulnerability scanner 🆕
 - [[nvidia-model-optimizer|Model-Optimizer]] — A unified library of SOTA model optimization techniques like... 🔥
 - [[nvidia-nemo-switchyard|Switchyard]] — Switchyard lets LLM applications route traffic across models... 🆕
 - [[nvidia-openshell|OpenShell]] — OpenShell is the safe, private runtime for autonomous AI age... 🆕
@@ -772,7 +776,7 @@
 - [[sakanaai-ai-scientist-v2|AI-Scientist-v2]] — The AI Scientist-v2: Workshop-Level Automated Scientific Dis... 🆕
 - [[sansan0-trendradar|TrendRadar]] — ⭐AI-driven public opinion & trend monitor with multi-platfor...
 - [[santifer-career-ops|career-ops]] — Open-source AI job search: scan job portals, evaluate listin... 🔥
-- [[scenario-labs-skills|skills]] — Get production-ready images, video, audio, and 3D from any A... 🆕
+- [[scenario-labs-skills|skills]] — Get production-ready images, video, audio, and 3D from any A...
 - [[schollz-croc|croc]] — Easily and securely send things from one computer to another... 🆕
 - [[seemoo-lab-openhaystack|openhaystack]] — Build your own 'AirTags' 🏷 today! Framework for tracking per...
 - [[semantica-agi-semantica|semantica]] — Graph-Native Infrastructure for Context and Accountable AI S... 🔥
@@ -961,7 +965,7 @@
 - [[zhaoxuya520-reverse-skill|reverse-skill]] — Reverse Engineering / Authorized Penetration Testing / Secur...
 - [[zhouxiaoka-autoclip|autoclip]] — AutoClip｜The open-source OpusClip alternative — local-first ... 🔥
 - [[zhulinsen-daily_stock_analysis|daily_stock_analysis]] — LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powere...
-- [[zigzagboi1-v14.00-v14.23-research|V14.00-v14.23-Research]] — Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak rese... 🆕
+- [[zigzagboi1-v14.00-v14.23-research|V14.00-v14.23-Research]] — Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak rese...
 - [[zilliztech-claude-context|claude-context]] — Code search MCP for Claude Code. Make entire codebase the co... 🔥
 - [[zuodaotech-everyone-can-use-english|everyone-can-use-english]] — 人人都能用英语
 - [[zyronon-typewords|TypeWords]] — Practice English, one strike, one step forward; 练习英语，一次敲击，一点...

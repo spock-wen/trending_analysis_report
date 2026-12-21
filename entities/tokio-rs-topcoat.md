@@ -35,7 +35,7 @@ A batteries-included framework for building web apps
 
 ## 相关项目
 
-[[horizon-rust-horizon]] [[danieldaeschle-rusty-teams]] [[shanraisshan-claude-code-best-practice]] [[1jehuang-jcode]] [[gofiber-fiber]]
+[[shanraisshan-claude-code-best-practice]] [[horizon-rust-horizon]] [[mengto-skills]] [[ag-ui-protocol-ag-ui]] [[fastrepl-anarlog]]
 
 **所属领域**: [[web]]
 

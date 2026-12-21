@@ -37,7 +37,7 @@ Ansible is a radically simple IT automation platform that makes your application
 
 ## 相关项目
 
-[[sickn33-agentic-awesome-skills]] [[snailsploit-claude-red]] [[koala73-worldmonitor]] [[xtool-org-xtool]] [[google-gnm]]
+[[shanraisshan-claude-code-best-practice]] [[scenario-labs-skills]] [[xtool-org-xtool]] [[mengto-skills]] [[koala73-worldmonitor]]
 
 **所属领域**: [[ai-agent]] [[web]] [[devops]]
 

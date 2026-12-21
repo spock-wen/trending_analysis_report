@@ -37,7 +37,7 @@ The go-to web for your AI coding agent — local-first search, fetch, crawl & re
 
 ## 相关项目
 
-[[immich-app-immich]] [[snailsploit-claude-red]] [[shanraisshan-claude-code-best-practice]] [[1jehuang-jcode]] [[gofiber-fiber]]
+[[shanraisshan-claude-code-best-practice]] [[mengto-skills]] [[immich-app-immich]] [[ag-ui-protocol-ag-ui]] [[google-research-harness2]]
 
 **所属领域**: [[ai-agent]] [[web]] [[science]]
 

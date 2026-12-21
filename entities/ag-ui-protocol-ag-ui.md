@@ -38,7 +38,7 @@ AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applicati
 
 ## 相关项目
 
-[[immich-app-immich]] [[snailsploit-claude-red]] [[shanraisshan-claude-code-best-practice]] [[1jehuang-jcode]] [[gofiber-fiber]]
+[[shanraisshan-claude-code-best-practice]] [[mengto-skills]] [[immich-app-immich]] [[hkuds-vibe-trading]] [[openhackai-openhack]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

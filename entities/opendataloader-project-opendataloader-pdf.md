@@ -38,7 +38,7 @@ PDF Parser for AI-ready data. Automate PDF accessibility. Open-source.
 
 ## 相关项目
 
-[[unitycatalog-unitycatalog]] [[snailsploit-claude-red]] [[google-gnm]] [[thealgorithms-java]] [[1jehuang-jcode]]
+[[snailsploit-claude-red]] [[elastic-elasticsearch]] [[fastrepl-anarlog]] [[hkuds-vibe-trading]] [[google-gnm]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

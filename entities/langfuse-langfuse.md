@@ -34,7 +34,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[immich-app-immich]] [[snailsploit-claude-red]] [[unitycatalog-unitycatalog]] [[koala73-worldmonitor]] [[xtool-org-xtool]]
+[[snailsploit-claude-red]] [[xtool-org-xtool]] [[koala73-worldmonitor]] [[immich-app-immich]] [[ag-ui-protocol-ag-ui]]
 
 **所属领域**: [[ai-agent]] [[data]] [[devops]]
 

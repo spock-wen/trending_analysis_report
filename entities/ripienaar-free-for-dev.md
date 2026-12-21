@@ -38,7 +38,7 @@ A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devo
 
 ## 相关项目
 
-[[cathrynlavery-diagram-design]] [[koala73-worldmonitor]] [[xtool-org-xtool]] [[shanraisshan-claude-code-best-practice]] [[ruvnet-ruflo]]
+[[shanraisshan-claude-code-best-practice]] [[alchaincyf-huashu-design]] [[xtool-org-xtool]] [[cathrynlavery-diagram-design]] [[mengto-skills]]
 
 **所属领域**: [[web]] [[devops]]
 

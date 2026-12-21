@@ -34,7 +34,7 @@ No description
 
 ## 相关项目
 
-[[snailsploit-claude-red]] [[chen08209-flclash]] [[1jehuang-jcode]] [[localsend-localsend]] [[ag-ui-protocol-ag-ui]]
+[[localsend-localsend]] [[flutter-flutter]] [[chen08209-flclash]] [[hkuds-vibe-trading]] [[affaan-m-ecc]]
 
 **所属领域**: [[ai-agent]]
 

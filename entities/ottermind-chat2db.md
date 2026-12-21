@@ -35,7 +35,7 @@ language: "Java"
 
 ## 相关项目
 
-[[sickn33-agentic-awesome-skills]] [[unitycatalog-unitycatalog]] [[snailsploit-claude-red]] [[google-gnm]] [[mattpocock-skills]]
+[[snailsploit-claude-red]] [[elastic-elasticsearch]] [[sickn33-agentic-awesome-skills]] [[fastrepl-anarlog]] [[hkuds-vibe-trading]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]]
 

@@ -35,7 +35,7 @@ language: "Python"
 
 ## 相关项目
 
-[[sickn33-agentic-awesome-skills]] [[unitycatalog-unitycatalog]] [[snailsploit-claude-red]] [[google-gnm]] [[google-research-harness2]]
+[[scenario-labs-skills]] [[snailsploit-claude-red]] [[fastrepl-anarlog]] [[hkuds-vibe-trading]] [[google-research-harness2]]
 
 **所属领域**: [[ai-agent]] [[data]] [[security]] [[science]]
 

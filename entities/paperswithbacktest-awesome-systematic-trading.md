@@ -38,7 +38,7 @@ A curated list of awesome libraries, packages, strategies, books, blogs, tutoria
 
 ## 相关项目
 
-[[sickn33-agentic-awesome-skills]] [[snailsploit-claude-red]] [[google-gnm]] [[ruvnet-ruflo]] [[debpalash-voicestudio]]
+[[scenario-labs-skills]] [[mengto-skills]] [[jamwithai-production-agentic-rag-course]] [[google-research-harness2]] [[hkuds-vibe-trading]]
 
 **所属领域**: [[education]] [[science]]
 

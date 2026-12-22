@@ -38,7 +38,7 @@ A coding-agent skill for multi-phase security audits with independently verified
 
 ## 相关项目
 
-[[snailsploit-claude-red]] [[openai-plugins]] [[hkuds-vibe-trading]] [[mksglu-context-mode]] [[0x4m4-hexstrike-ai]]
+[[snailsploit-claude-red]] [[hkuds-vibe-trading]] [[earendil-works-pi]] [[0x4m4-hexstrike-ai]] [[1jehuang-jcode]]
 
 **所属领域**: [[ai-agent]] [[security]]
 

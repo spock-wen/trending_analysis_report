@@ -36,7 +36,7 @@ The open framework AI agents use to share knowledge with one another. Pack knowl
 
 ## 相关项目
 
-[[scenario-labs-skills]] [[copilotkit-openbot]] [[openai-plugins]] [[hkuds-vibe-trading]] [[mksglu-context-mode]]
+[[hkuds-vibe-trading]] [[scenario-labs-skills]] [[hacksider-deep-live-cam]] [[earendil-works-pi]] [[1jehuang-jcode]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
 

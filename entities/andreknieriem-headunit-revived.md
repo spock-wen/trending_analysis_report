@@ -34,5 +34,5 @@ Headunit App for displaying Android Auto
 
 ## 相关项目
 
-[[bannedbook-fanqiang]] [[android-skills]] [[mahlernim-google-timeline-visualizer]] [[ravindu644-droidspaces-oss]]
+[[android-skills]] [[bannedbook-fanqiang]] [[ravindu644-droidspaces-oss]] [[mahlernim-google-timeline-visualizer]]
 

@@ -38,7 +38,7 @@ language: "Python"
 
 ## 相关项目
 
-[[shanraisshan-claude-code-best-practice]] [[scenario-labs-skills]] [[snailsploit-claude-red]] [[xtool-org-xtool]] [[mengto-skills]]
+[[hkuds-vibe-trading]] [[alibaba-open-code-review]] [[hacksider-deep-live-cam]] [[kalil0321-reverse-api-engineer]] [[earendil-works-pi]]
 
 **所属领域**: [[ai-agent]] [[web]] [[data]] [[devops]]
 

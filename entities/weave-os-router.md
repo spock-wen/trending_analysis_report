@@ -35,7 +35,7 @@ Model router for agentic systems. Routes every prompt to the right model in <50m
 
 ## 相关项目
 
-[[huskerminion-techo5]] [[hkuds-vibe-trading]] [[aquasecurity-trivy]] [[gofiber-fiber]] [[abhinavxd-libredesk]]
+[[hkuds-vibe-trading]] [[huskerminion-techo5]] [[earendil-works-pi]] [[1jehuang-jcode]] [[alibaba-open-code-review]]
 
 **所属领域**: [[ai-agent]]
 

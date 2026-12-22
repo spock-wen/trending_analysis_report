@@ -37,7 +37,7 @@ language: "Python"
 
 ## 相关项目
 
-[[scenario-labs-skills]] [[huskerminion-techo5]] [[mengto-skills]] [[jamwithai-production-agentic-rag-course]] [[hkuds-vibe-trading]]
+[[hindsightai-hindsight]] [[hkuds-vibe-trading]] [[scenario-labs-skills]] [[hacksider-deep-live-cam]] [[huskerminion-techo5]]
 
 **所属领域**: [[ai-agent]] [[education]] [[audio]]
 

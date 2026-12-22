@@ -36,7 +36,7 @@ Official inference framework for 1-bit LLMs
 
 ## 相关项目
 
-[[zeux-meshoptimizer]] [[hkuds-vibe-trading]] [[affaan-m-ecc]] [[1jehuang-jcode]] [[qbittorrent-qbittorrent]]
+[[jesdga95-basalt]] [[hkuds-vibe-trading]] [[earendil-works-pi]] [[1jehuang-jcode]] [[qbittorrent-qbittorrent]]
 
 **所属领域**: [[ai-agent]]
 

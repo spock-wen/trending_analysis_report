@@ -36,7 +36,7 @@ language: "JavaScript"
 
 ## 相关项目
 
-[[snailsploit-claude-red]] [[openai-plugins]] [[mengto-skills]] [[jamwithai-production-agentic-rag-course]] [[fastrepl-anarlog]]
+[[hindsightai-hindsight]] [[xiaomingx-ai-money-maker-handbook]] [[zhulinsen-daily_stock_analysis]] [[jamwithai-production-agentic-rag-course]] [[twbs-bootstrap]]
 
 **所属领域**: [[data]] [[education]]
 

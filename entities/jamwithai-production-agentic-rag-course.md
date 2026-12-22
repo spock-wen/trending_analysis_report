@@ -37,7 +37,7 @@ No description
 
 ## 相关项目
 
-[[scenario-labs-skills]] [[mengto-skills]] [[hkuds-vibe-trading]] [[hindsightai-hindsight]] [[debpalash-voicestudio]]
+[[hindsightai-hindsight]] [[hkuds-vibe-trading]] [[hacksider-deep-live-cam]] [[earendil-works-pi]] [[1jehuang-jcode]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

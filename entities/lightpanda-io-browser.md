@@ -38,7 +38,7 @@ Lightpanda: the headless browser designed for AI and automation
 
 ## 相关项目
 
-[[shanraisshan-claude-code-best-practice]] [[ashhart-tensorfold]] [[mengto-skills]] [[ag-ui-protocol-ag-ui]] [[hkuds-vibe-trading]]
+[[hkuds-vibe-trading]] [[kalil0321-reverse-api-engineer]] [[earendil-works-pi]] [[ashhart-tensorfold]] [[nvidia-noca]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

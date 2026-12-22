@@ -34,7 +34,7 @@ Very low latency speech to text, intent recognition, and text to speech, for bui
 
 ## 相关项目
 
-[[zeux-meshoptimizer]] [[scenario-labs-skills]] [[huskerminion-techo5]] [[hkuds-vibe-trading]] [[affaan-m-ecc]]
+[[jesdga95-basalt]] [[hkuds-vibe-trading]] [[scenario-labs-skills]] [[huskerminion-techo5]] [[earendil-works-pi]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

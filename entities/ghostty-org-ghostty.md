@@ -34,7 +34,7 @@ language: "Zig"
 
 ## 相关项目
 
-[[snailsploit-claude-red]] [[ashhart-tensorfold]] [[lightpanda-io-browser]] [[sickn33-agentic-awesome-skills]] [[obra-superpowers]]
+[[hacksider-deep-live-cam]] [[kalil0321-reverse-api-engineer]] [[lightpanda-io-browser]] [[ashhart-tensorfold]] [[nvidia-noca]]
 
 **所属领域**: [[cli]]
 

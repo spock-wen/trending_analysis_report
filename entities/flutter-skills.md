@@ -34,7 +34,7 @@ No description
 
 ## 相关项目
 
-[[localsend-localsend]] [[flutter-flutter]] [[chen08209-flclash]] [[hkuds-vibe-trading]] [[affaan-m-ecc]]
+[[hkuds-vibe-trading]] [[earendil-works-pi]] [[1jehuang-jcode]] [[chen08209-flclash]] [[flutter-flutter]]
 
 **所属领域**: [[ai-agent]]
 

@@ -37,7 +37,7 @@ Privacy first, AI meeting assistant with 4x faster Parakeet/Whisper live transcr
 
 ## 相关项目
 
-[[shanraisshan-claude-code-best-practice]] [[horizon-rust-horizon]] [[snailsploit-claude-red]] [[mengto-skills]] [[ag-ui-protocol-ag-ui]]
+[[snailsploit-claude-red]] [[hkuds-vibe-trading]] [[alibaba-open-code-review]] [[kalil0321-reverse-api-engineer]] [[zhulinsen-daily_stock_analysis]]
 
 **所属领域**: [[ai-agent]] [[web]] [[data]] [[security]]
 

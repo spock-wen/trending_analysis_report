@@ -34,7 +34,7 @@ A curated list of awesome remote jobs and resources. Inspired by https://github.
 
 ## 相关项目
 
-[[shanraisshan-claude-code-best-practice]] [[ag-ui-protocol-ag-ui]] [[mengto-skills]] [[gofiber-fiber]]
+[[twbs-bootstrap]] [[nvidia-noca]] [[kalil0321-reverse-api-engineer]] [[mengto-skills]]
 
 **所属领域**: [[web]]
 

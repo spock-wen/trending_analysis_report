@@ -34,7 +34,7 @@ This repository started out as a learning in public project for myself and has n
 
 ## 相关项目
 
-[[snailsploit-claude-red]] [[xtool-org-xtool]] [[mengto-skills]] [[koala73-worldmonitor]] [[jamwithai-production-agentic-rag-course]]
+[[hindsightai-hindsight]] [[nvidia-physicsnemo]] [[hacksider-deep-live-cam]] [[kalil0321-reverse-api-engineer]] [[earendil-works-pi]]
 
 **所属领域**: [[cli]] [[devops]] [[education]]
 

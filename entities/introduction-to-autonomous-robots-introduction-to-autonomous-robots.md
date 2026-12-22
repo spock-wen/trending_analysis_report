@@ -35,7 +35,7 @@ Introduction to Autonomous Robots
 
 ## 相关项目
 
-[[hkuds-vibe-trading]] [[cs341-illinois-coursebook]] [[affaan-m-ecc]] [[1jehuang-jcode]] [[zhulinsen-daily_stock_analysis]]
+[[hkuds-vibe-trading]] [[earendil-works-pi]] [[1jehuang-jcode]] [[google-skills]] [[cs341-illinois-coursebook]]
 
 **所属领域**: [[ai-agent]]
 

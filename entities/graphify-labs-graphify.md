@@ -38,7 +38,7 @@ Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryab
 
 ## 相关项目
 
-[[scenario-labs-skills]] [[snailsploit-claude-red]] [[sickn33-agentic-awesome-skills]] [[fastrepl-anarlog]] [[hkuds-vibe-trading]]
+[[hkuds-vibe-trading]] [[zhulinsen-daily_stock_analysis]] [[hacksider-deep-live-cam]] [[kalil0321-reverse-api-engineer]] [[earendil-works-pi]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]]
 

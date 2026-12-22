@@ -34,7 +34,7 @@ The CLI and skills that turn any coding assistant into an expert at creating, ev
 
 ## 相关项目
 
-[[scenario-labs-skills]] [[snailsploit-claude-red]] [[xtool-org-xtool]] [[koala73-worldmonitor]] [[sickn33-agentic-awesome-skills]]
+[[hkuds-vibe-trading]] [[nvidia-physicsnemo]] [[hacksider-deep-live-cam]] [[kalil0321-reverse-api-engineer]] [[earendil-works-pi]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[devops]]
 

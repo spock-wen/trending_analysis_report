@@ -34,7 +34,7 @@ An advanced Web Panel • Built for SagerNet/Sing-Box
 
 ## 相关项目
 
-[[shanraisshan-claude-code-best-practice]] [[huskerminion-techo5]] [[mengto-skills]] [[ag-ui-protocol-ag-ui]] [[aquasecurity-trivy]]
+[[kalil0321-reverse-api-engineer]] [[huskerminion-techo5]] [[nvidia-noca]] [[twbs-bootstrap]] [[alibaba-open-code-review]]
 
 **所属领域**: [[web]]
 

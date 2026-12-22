@@ -38,7 +38,7 @@ There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next
 
 ## 相关项目
 
-[[snailsploit-claude-red]] [[immich-app-immich]] [[ag-ui-protocol-ag-ui]] [[hkuds-vibe-trading]] [[openhackai-openhack]]
+[[leonxlnx-cinetic]] [[hkuds-vibe-trading]] [[openhackai-openhack]] [[snailsploit-claude-red]] [[earendil-works-pi]]
 
 **所属领域**: [[ai-agent]] [[security]]
 

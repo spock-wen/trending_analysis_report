@@ -37,7 +37,7 @@ A modern platform for visual, flexible, and extensible graph-based investigation
 
 ## 相关项目
 
-[[snailsploit-claude-red]] [[immich-app-immich]] [[ag-ui-protocol-ag-ui]] [[openhackai-openhack]] [[0x4m4-hexstrike-ai]]
+[[leonxlnx-cinetic]] [[openhackai-openhack]] [[snailsploit-claude-red]] [[earendil-works-pi]] [[0x4m4-hexstrike-ai]]
 
 **所属领域**: [[security]]
 

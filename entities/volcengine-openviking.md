@@ -38,7 +38,7 @@ Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG 
 
 ## 相关项目
 
-[[scenario-labs-skills]] [[snailsploit-claude-red]] [[fastrepl-anarlog]] [[hkuds-vibe-trading]] [[google-gnm]]
+[[hkuds-vibe-trading]] [[zhulinsen-daily_stock_analysis]] [[hacksider-deep-live-cam]] [[earendil-works-pi]] [[1jehuang-jcode]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

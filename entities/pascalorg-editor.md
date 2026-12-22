@@ -38,7 +38,7 @@ Open-source 3D architectural editor with a local CLI, MCP tools, and practical w
 
 ## 相关项目
 
-[[snailsploit-claude-red]] [[immich-app-immich]] [[sickn33-agentic-awesome-skills]] [[ag-ui-protocol-ag-ui]] [[hkuds-vibe-trading]]
+[[leonxlnx-cinetic]] [[hkuds-vibe-trading]] [[openhackai-openhack]] [[hacksider-deep-live-cam]] [[kalil0321-reverse-api-engineer]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

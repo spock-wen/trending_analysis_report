@@ -38,7 +38,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[shanraisshan-claude-code-best-practice]] [[scenario-labs-skills]] [[huskerminion-techo5]] [[mengto-skills]] [[immich-app-immich]]
+[[leonxlnx-cinetic]] [[hkuds-vibe-trading]] [[openhackai-openhack]] [[kalil0321-reverse-api-engineer]] [[scenario-labs-skills]]
 
 **所属领域**: [[ai-agent]] [[web]] [[audio]]
 

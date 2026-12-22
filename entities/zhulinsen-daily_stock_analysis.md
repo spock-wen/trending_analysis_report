@@ -38,7 +38,7 @@ LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、�
 
 ## 相关项目
 
-[[scenario-labs-skills]] [[snailsploit-claude-red]] [[fastrepl-anarlog]] [[hkuds-vibe-trading]] [[google-gnm]]
+[[hkuds-vibe-trading]] [[hacksider-deep-live-cam]] [[earendil-works-pi]] [[1jehuang-jcode]] [[google-gnm]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

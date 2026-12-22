@@ -37,7 +37,7 @@ A lightweight, lightning-fast, in-process vector database
 
 ## 相关项目
 
-[[zeux-meshoptimizer]] [[snailsploit-claude-red]] [[fastrepl-anarlog]] [[google-gnm]] [[qbittorrent-qbittorrent]]
+[[jesdga95-basalt]] [[zhulinsen-daily_stock_analysis]] [[qbittorrent-qbittorrent]] [[zeux-meshoptimizer]] [[fastrepl-anarlog]]
 
 **所属领域**: [[data]]
 

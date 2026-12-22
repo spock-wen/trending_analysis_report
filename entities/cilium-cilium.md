@@ -34,7 +34,7 @@ eBPF-based Networking, Security, and Observability
 
 ## 相关项目
 
-[[xtool-org-xtool]] [[snailsploit-claude-red]] [[huskerminion-techo5]] [[koala73-worldmonitor]] [[ruvnet-ruflo]]
+[[snailsploit-claude-red]] [[nvidia-physicsnemo]] [[koala73-worldmonitor]] [[huskerminion-techo5]] [[ruvnet-ruflo]]
 
 **所属领域**: [[devops]] [[security]]
 

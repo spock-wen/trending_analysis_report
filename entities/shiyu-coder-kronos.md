@@ -38,5 +38,5 @@ Kronos: A Foundation Model for the Language of Financial Markets
 
 ## 相关项目
 
-[[scenario-labs-skills]] [[hkuds-vibe-trading]] [[debpalash-voicestudio]] [[zhulinsen-daily_stock_analysis]]
+[[google-skills]] [[hkuds-vibe-trading]] [[google-gnm]] [[hacksider-deep-live-cam]]
 

@@ -34,5 +34,5 @@ TypeScript-to-Native Compiler
 
 ## 相关项目
 
-[[ag-ui-protocol-ag-ui]] [[openhackai-openhack]] [[leonxlnx-cinetic]] [[immich-app-immich]]
+[[earendil-works-pi]] [[leonxlnx-cinetic]] [[openhackai-openhack]] [[vitejs-vite]]
 

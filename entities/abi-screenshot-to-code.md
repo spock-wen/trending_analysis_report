@@ -35,7 +35,7 @@ Drop in a screenshot and convert it to clean code (HTML/Tailwind/React/Vue)
 
 ## 相关项目
 
-[[shanraisshan-claude-code-best-practice]] [[scenario-labs-skills]] [[mengto-skills]] [[ag-ui-protocol-ag-ui]] [[hkuds-vibe-trading]]
+[[hkuds-vibe-trading]] [[hacksider-deep-live-cam]] [[kalil0321-reverse-api-engineer]] [[earendil-works-pi]] [[nvidia-noca]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

@@ -36,7 +36,7 @@ The open-source, cross-platform API client for GraphQL, REST, WebSockets, SSE an
 
 ## 相关项目
 
-[[shanraisshan-claude-code-best-practice]] [[snailsploit-claude-red]] [[mengto-skills]] [[immich-app-immich]] [[sickn33-agentic-awesome-skills]]
+[[leonxlnx-cinetic]] [[openhackai-openhack]] [[kalil0321-reverse-api-engineer]] [[hacksider-deep-live-cam]] [[earendil-works-pi]]
 
 **所属领域**: [[web]] [[cli]]
 

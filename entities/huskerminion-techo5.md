@@ -34,7 +34,7 @@ Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Andr
 
 ## 相关项目
 
-[[scenario-labs-skills]] [[hkuds-vibe-trading]] [[aquasecurity-trivy]] [[debpalash-voicestudio]] [[gofiber-fiber]]
+[[hkuds-vibe-trading]] [[scenario-labs-skills]] [[earendil-works-pi]] [[alishahryar1-free-claude-code]] [[1jehuang-jcode]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

@@ -35,7 +35,7 @@ language: "Rust"
 
 ## 相关项目
 
-[[horizon-rust-horizon]] [[snailsploit-claude-red]] [[sickn33-agentic-awesome-skills]] [[fastrepl-anarlog]] [[hkuds-vibe-trading]]
+[[hkuds-vibe-trading]] [[zhulinsen-daily_stock_analysis]] [[hacksider-deep-live-cam]] [[kalil0321-reverse-api-engineer]] [[earendil-works-pi]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]]
 

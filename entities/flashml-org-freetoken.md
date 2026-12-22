@@ -35,7 +35,7 @@ FreeToken brings datacenter-scale model serving to your desktop. Run massive mod
 
 ## 相关项目
 
-[[scenario-labs-skills]] [[snailsploit-claude-red]] [[fastrepl-anarlog]] [[hkuds-vibe-trading]] [[google-gnm]]
+[[hkuds-vibe-trading]] [[zhulinsen-daily_stock_analysis]] [[hacksider-deep-live-cam]] [[google-gnm]] [[fastrepl-anarlog]]
 
 **所属领域**: [[data]]
 

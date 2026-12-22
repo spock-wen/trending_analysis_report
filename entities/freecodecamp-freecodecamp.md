@@ -38,7 +38,7 @@ freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming,
 
 ## 相关项目
 
-[[mengto-skills]] [[jamwithai-production-agentic-rag-course]] [[immich-app-immich]] [[ag-ui-protocol-ag-ui]] [[openhackai-openhack]]
+[[hindsightai-hindsight]] [[leonxlnx-cinetic]] [[openhackai-openhack]] [[earendil-works-pi]] [[jamwithai-production-agentic-rag-course]]
 
 **所属领域**: [[education]]
 

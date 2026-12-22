@@ -34,7 +34,7 @@ AI that sees your screen, listens to your conversations and tells you what to do
 
 ## 相关项目
 
-[[localsend-localsend]] [[flutter-flutter]] [[chen08209-flclash]] [[hkuds-vibe-trading]] [[affaan-m-ecc]]
+[[hkuds-vibe-trading]] [[earendil-works-pi]] [[flutter-skills]] [[1jehuang-jcode]] [[chen08209-flclash]]
 
 **所属领域**: [[ai-agent]]
 

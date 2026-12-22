@@ -36,7 +36,7 @@ Download videos from almost any website. Lightweight, self-hosted media download
 
 ## 相关项目
 
-[[shanraisshan-claude-code-best-practice]] [[alchaincyf-huashu-design]] [[snailsploit-claude-red]] [[cathrynlavery-diagram-design]] [[mengto-skills]]
+[[shanraisshan-claude-code-best-practice]] [[kalil0321-reverse-api-engineer]] [[hacksider-deep-live-cam]] [[earendil-works-pi]] [[nvidia-noca]]
 
 **所属领域**: [[web]] [[cli]]
 

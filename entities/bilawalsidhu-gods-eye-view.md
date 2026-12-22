@@ -38,7 +38,7 @@ A spy satellite simulator in your browser, except the data is real. Live open so
 
 ## 相关项目
 
-[[shanraisshan-claude-code-best-practice]] [[snailsploit-claude-red]] [[openai-plugins]] [[mengto-skills]] [[ag-ui-protocol-ag-ui]]
+[[zhulinsen-daily_stock_analysis]] [[kalil0321-reverse-api-engineer]] [[nvidia-noca]] [[fastrepl-anarlog]] [[hiveforensics-ai-knolo-core]]
 
 **所属领域**: [[web]] [[data]]
 

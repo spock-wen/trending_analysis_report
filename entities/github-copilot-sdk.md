@@ -38,7 +38,7 @@ Multi-platform SDK for integrating GitHub Copilot Agent into apps and services
 
 ## 相关项目
 
-[[elastic-elasticsearch]] [[hkuds-vibe-trading]] [[floci-io-floci]] [[1jehuang-jcode]] [[unitycatalog-unitycatalog]]
+[[hkuds-vibe-trading]] [[floci-io-floci]] [[earendil-works-pi]] [[unitycatalog-unitycatalog]] [[1jehuang-jcode]]
 
 **所属领域**: [[ai-agent]]
 

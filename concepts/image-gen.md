@@ -1,7 +1,7 @@
 ---
 title: "image-gen"
 created: 2026-05-31
-updated: 2026-12-22
+updated: 2026-12-23
 type: concept
 tags: [image-gen]
 confidence: medium
@@ -9,15 +9,15 @@ confidence: medium
 
 # image-gen
 
-## 领域项目（共 49 个，今日上榜 2 个）
+## 领域项目（共 50 个，今日上榜 2 个）
 
-[[scenario-labs-skills]] [[hiveforensics-ai-knolo-core]] [[twobirdsfly-hentai-park]] [[copilotkit-openbot]] [[purpledoubled-locally-uncensored]] [[unslothai-unsloth]] [[goharbor-harbor]] [[arnasdon-wacrm]] [[nvidia-skillevaluator]] [[likely7-veyra-nrvideo]] [[nvidia-auto-ontology]] [[conardli-garden-skills]] [[jiafeimiao-k-cat-discimagestudio]] [[beenuar-aisoc]] [[coollabsio-coolify]] [[openbmb-voxcpm]] [[comfy-org-comfyui]] [[ntdevlabs-tiny11builder]] [[trycua-cua]] [[tester-army-e2e]] [[actions-runner-images]] [[fxembed-fxembed]] [[multimodal-art-projection-yue]] [[freestylefly-awesome-gpt-image-2]] [[vercel-labs-portless]] [[osmantic-ods]] [[tooljet-tooljet]] [[infiniflow-ragflow]] [[lightningpixel-modly]] [[webpack-webpack]] [[prisma-prisma]] [[ahmadibrahiim-website-downloader]] [[karakeep-app-karakeep]] [[safishamsi-graphify]] [[anil-matcha-open-generative-ai]] [[universal-debloater-alliance-universal-android-debloater-next-generation]] [[paddlepaddle-paddleocr]] [[openmoss-moss-tts]] [[galilai-group-stable-worldmodel]] [[hkuds-vimax]] [[nvlabs-sana]] [[light-heart-labs-dreamserver]] [[automatic1111-stable-diffusion-webui]] [[z-lab-dflash]] [[fspecii-ace-step-ui]] [[sharex-sharex]] [[hacksider-deep-live-cam]] [[hkuds-lightrag]] [[langflow-ai-openrag]]
+[[hacksider-deep-live-cam]] [[vitejs-vite]] [[scenario-labs-skills]] [[hiveforensics-ai-knolo-core]] [[twobirdsfly-hentai-park]] [[copilotkit-openbot]] [[purpledoubled-locally-uncensored]] [[unslothai-unsloth]] [[goharbor-harbor]] [[arnasdon-wacrm]] [[nvidia-skillevaluator]] [[likely7-veyra-nrvideo]] [[nvidia-auto-ontology]] [[conardli-garden-skills]] [[jiafeimiao-k-cat-discimagestudio]] [[beenuar-aisoc]] [[coollabsio-coolify]] [[openbmb-voxcpm]] [[comfy-org-comfyui]] [[ntdevlabs-tiny11builder]] [[trycua-cua]] [[tester-army-e2e]] [[actions-runner-images]] [[fxembed-fxembed]] [[multimodal-art-projection-yue]] [[freestylefly-awesome-gpt-image-2]] [[vercel-labs-portless]] [[osmantic-ods]] [[tooljet-tooljet]] [[infiniflow-ragflow]] [[lightningpixel-modly]] [[webpack-webpack]] [[prisma-prisma]] [[ahmadibrahiim-website-downloader]] [[karakeep-app-karakeep]] [[safishamsi-graphify]] [[anil-matcha-open-generative-ai]] [[universal-debloater-alliance-universal-android-debloater-next-generation]] [[paddlepaddle-paddleocr]] [[openmoss-moss-tts]] [[galilai-group-stable-worldmodel]] [[hkuds-vimax]] [[nvlabs-sana]] [[light-heart-labs-dreamserver]] [[automatic1111-stable-diffusion-webui]] [[z-lab-dflash]] [[fspecii-ace-step-ui]] [[sharex-sharex]] [[hkuds-lightrag]] [[langflow-ai-openrag]]
 
 ## 语言分布
 
-Python 21个, TypeScript 10个, JavaScript 7个, C# 3个, Go 2个, Rust 2个, C++ 1个, PHP 1个, PowerShell 1个, HTML 1个
+Python 21个, TypeScript 11个, JavaScript 7个, C# 3个, Go 2个, Rust 2个, C++ 1个, PHP 1个, PowerShell 1个, HTML 1个
 
 ## 趋势观察
 
-49 个 image-gen 领域项目被追踪，其中 2 个今日同时上榜，反映该领域持续活跃。
+50 个 image-gen 领域项目被追踪，其中 2 个今日同时上榜，反映该领域持续活跃。
 

@@ -34,7 +34,7 @@ Free and open-source macOS menu bar toolkit.
 
 ## 相关项目
 
-[[xtool-org-xtool]] [[hkuds-vibe-trading]] [[manaflow-ai-cmux]] [[affaan-m-ecc]] [[1jehuang-jcode]]
+[[hkuds-vibe-trading]] [[earendil-works-pi]] [[seemoo-lab-openhaystack]] [[1jehuang-jcode]] [[xtool-org-xtool]]
 
 **所属领域**: [[ai-agent]]
 

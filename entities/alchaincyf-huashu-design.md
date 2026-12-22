@@ -34,7 +34,7 @@ Huashu Design 3.0 · 在 agent 里打一句话，拿回能交付的设计：网�
 
 ## 相关项目
 
-[[shanraisshan-claude-code-best-practice]] [[cathrynlavery-diagram-design]] [[mengto-skills]] [[ag-ui-protocol-ag-ui]] [[hkuds-vibe-trading]]
+[[hkuds-vibe-trading]] [[shanraisshan-claude-code-best-practice]] [[kalil0321-reverse-api-engineer]] [[earendil-works-pi]] [[jakubantalik-transitions.dev]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

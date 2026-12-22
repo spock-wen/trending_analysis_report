@@ -34,7 +34,7 @@ A living pixel-art station where real AI agents do real work. Local-first deskto
 
 ## 相关项目
 
-[[openai-plugins]] [[hkuds-vibe-trading]] [[mksglu-context-mode]] [[hiveforensics-ai-knolo-core]] [[affaan-m-ecc]]
+[[hkuds-vibe-trading]] [[earendil-works-pi]] [[1jehuang-jcode]] [[hiveforensics-ai-knolo-core]] [[twbs-bootstrap]]
 
 **所属领域**: [[ai-agent]]
 

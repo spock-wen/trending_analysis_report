@@ -34,7 +34,7 @@ In-depth tutorials on LLMs, RAGs and real-world AI agent applications.
 
 ## 相关项目
 
-[[lyogavin-airllm]] [[mengto-skills]] [[jamwithai-production-agentic-rag-course]] [[openai-openai-cookbook]] [[hkuds-vibe-trading]]
+[[hindsightai-hindsight]] [[xiaolai-the-craft-of-selfteaching]] [[hkuds-vibe-trading]] [[earendil-works-pi]] [[1jehuang-jcode]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

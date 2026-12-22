@@ -34,5 +34,5 @@ dev tools, env vars, task runner
 
 ## 相关项目
 
-[[horizon-rust-horizon]] [[1jehuang-jcode]] [[fastrepl-anarlog]] [[danieldaeschle-rusty-teams]]
+[[danieldaeschle-rusty-teams]] [[1jehuang-jcode]] [[fastrepl-anarlog]] [[horizon-rust-horizon]]
 

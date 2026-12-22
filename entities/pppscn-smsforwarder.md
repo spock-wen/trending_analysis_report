@@ -34,7 +34,7 @@ language: "Kotlin"
 
 ## 相关项目
 
-[[bannedbook-fanqiang]] [[shanraisshan-claude-code-best-practice]] [[mahlernim-google-timeline-visualizer]] [[ravindu644-droidspaces-oss]] [[mengto-skills]]
+[[mahlernim-google-timeline-visualizer]] [[ravindu644-droidspaces-oss]] [[kalil0321-reverse-api-engineer]] [[nvidia-noca]] [[bannedbook-fanqiang]]
 
 **所属领域**: [[web]]
 

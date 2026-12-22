@@ -34,7 +34,7 @@ AI coding assistant skill (Claude Code, Codex, OpenCode, Cursor, Gemini CLI, and
 
 ## 相关项目
 
-[[copilotkit-openbot]] [[koala73-worldmonitor]] [[google-research-harness2]] [[ruvnet-ruflo]] [[snailsploit-claude-red]]
+[[hkuds-vibe-trading]] [[zhulinsen-daily_stock_analysis]] [[hacksider-deep-live-cam]] [[xtool-org-xtool]] [[google-gnm]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]] [[devops]] [[image-gen]] [[science]]
 

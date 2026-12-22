@@ -38,7 +38,7 @@ OpenShell is the safe, private runtime for autonomous AI agents.
 
 ## 相关项目
 
-[[horizon-rust-horizon]] [[snailsploit-claude-red]] [[sickn33-agentic-awesome-skills]] [[fastrepl-anarlog]] [[hkuds-vibe-trading]]
+[[hkuds-vibe-trading]] [[hacksider-deep-live-cam]] [[kalil0321-reverse-api-engineer]] [[earendil-works-pi]] [[nvidia-noca]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

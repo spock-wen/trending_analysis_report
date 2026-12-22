@@ -34,7 +34,7 @@ VSCode theme based off the easemate IDE and Jetbrains islands theme
 
 ## 相关项目
 
-[[snailsploit-claude-red]] [[sickn33-agentic-awesome-skills]] [[hkuds-vibe-trading]] [[affaan-m-ecc]] [[raphire-win11debloat]]
+[[raphire-win11debloat]] [[hkuds-vibe-trading]] [[hacksider-deep-live-cam]] [[kalil0321-reverse-api-engineer]] [[earendil-works-pi]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

@@ -36,7 +36,7 @@ Mesh optimization library that makes meshes smaller and faster to render
 
 ## 相关项目
 
-[[php-php-src]] [[elementalsouls-claude-bughunter]] [[obra-superpowers]] [[qbittorrent-qbittorrent]] [[deepseek-ai-3fs]]
+[[jesdga95-basalt]] [[elementalsouls-claude-bughunter]] [[php-php-src]] [[qbittorrent-qbittorrent]] [[obra-superpowers]]
 
 **所属领域**: [[erp]]
 

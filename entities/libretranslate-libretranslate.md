@@ -34,5 +34,5 @@ Free and Open Source Machine Translation API. Self-hosted, offline capable and e
 
 ## 相关项目
 
-[[scenario-labs-skills]] [[hkuds-vibe-trading]] [[debpalash-voicestudio]] [[zhulinsen-daily_stock_analysis]]
+[[google-skills]] [[hkuds-vibe-trading]] [[google-gnm]] [[hacksider-deep-live-cam]]
 

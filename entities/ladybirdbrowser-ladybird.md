@@ -36,7 +36,7 @@ Truly independent web browser
 
 ## 相关项目
 
-[[zeux-meshoptimizer]] [[shanraisshan-claude-code-best-practice]] [[mengto-skills]] [[ag-ui-protocol-ag-ui]] [[gofiber-fiber]]
+[[jesdga95-basalt]] [[deepseek-ai-3fs]] [[kalil0321-reverse-api-engineer]] [[nvidia-noca]] [[qbittorrent-qbittorrent]]
 
 **所属领域**: [[web]]
 

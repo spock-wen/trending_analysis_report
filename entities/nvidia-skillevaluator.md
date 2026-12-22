@@ -36,7 +36,7 @@ Multi-tier framework for evaluating AI agent skills and plugins with quality gat
 
 ## 相关项目
 
-[[scenario-labs-skills]] [[snailsploit-claude-red]] [[copilotkit-openbot]] [[fastrepl-anarlog]] [[hkuds-vibe-trading]]
+[[hkuds-vibe-trading]] [[zhulinsen-daily_stock_analysis]] [[hacksider-deep-live-cam]] [[scenario-labs-skills]] [[earendil-works-pi]]
 
 **所属领域**: [[ai-agent]] [[data]] [[image-gen]]
 

@@ -34,7 +34,7 @@ Training neural networks on Apple Neural Engine via reverse-engineered private A
 
 ## 相关项目
 
-[[hkuds-vibe-trading]] [[pookjw-hermesenabler]] [[affaan-m-ecc]] [[1jehuang-jcode]] [[zhulinsen-daily_stock_analysis]]
+[[hkuds-vibe-trading]] [[pookjw-hermesenabler]] [[earendil-works-pi]] [[1jehuang-jcode]] [[google-skills]]
 
 **所属领域**: [[ai-agent]]
 

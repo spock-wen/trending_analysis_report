@@ -35,7 +35,7 @@ A platform for reproducible world model research and evaluation
 
 ## 相关项目
 
-[[scenario-labs-skills]] [[copilotkit-openbot]] [[google-research-harness2]] [[hkuds-vibe-trading]] [[nvidia-physicsnemo]]
+[[hkuds-vibe-trading]] [[scenario-labs-skills]] [[hacksider-deep-live-cam]] [[nvidia-physicsnemo]] [[earendil-works-pi]]
 
 **所属领域**: [[ai-agent]] [[image-gen]] [[science]]
 

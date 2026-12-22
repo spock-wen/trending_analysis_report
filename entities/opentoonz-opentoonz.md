@@ -34,5 +34,5 @@ OpenToonz - An open-source full-featured 2D animation creation software
 
 ## 相关项目
 
-[[zeux-meshoptimizer]] [[qbittorrent-qbittorrent]] [[deepseek-ai-3fs]] [[jesdga95-basalt]]
+[[jesdga95-basalt]] [[qbittorrent-qbittorrent]] [[zeux-meshoptimizer]] [[deepseek-ai-3fs]]
 

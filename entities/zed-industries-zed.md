@@ -35,5 +35,5 @@ Code at the speed of thought – Zed is a high-performance, multiplayer code edi
 
 ## 相关项目
 
-[[horizon-rust-horizon]] [[1jehuang-jcode]] [[fastrepl-anarlog]] [[danieldaeschle-rusty-teams]]
+[[danieldaeschle-rusty-teams]] [[1jehuang-jcode]] [[fastrepl-anarlog]] [[horizon-rust-horizon]]
 

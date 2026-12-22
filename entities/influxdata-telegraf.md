@@ -37,7 +37,7 @@ Agent for collecting, processing, aggregating, and writing metrics, logs, and ot
 
 ## 相关项目
 
-[[snailsploit-claude-red]] [[huskerminion-techo5]] [[fastrepl-anarlog]] [[hkuds-vibe-trading]] [[google-gnm]]
+[[hkuds-vibe-trading]] [[zhulinsen-daily_stock_analysis]] [[huskerminion-techo5]] [[earendil-works-pi]] [[1jehuang-jcode]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

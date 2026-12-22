@@ -35,7 +35,7 @@ qBittorrent BitTorrent client
 
 ## 相关项目
 
-[[zeux-meshoptimizer]] [[snailsploit-claude-red]] [[sickn33-agentic-awesome-skills]] [[obra-superpowers]] [[mattpocock-skills]]
+[[jesdga95-basalt]] [[hacksider-deep-live-cam]] [[kalil0321-reverse-api-engineer]] [[earendil-works-pi]] [[nvidia-noca]]
 
 **所属领域**: [[cli]]
 

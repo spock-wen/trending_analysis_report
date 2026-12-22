@@ -35,7 +35,7 @@ Agent skills for Obsidian. Teach your agent to use Obsidian CLI and open formats
 
 ## 相关项目
 
-[[snailsploit-claude-red]] [[mengto-skills]] [[jamwithai-production-agentic-rag-course]] [[sickn33-agentic-awesome-skills]] [[hkuds-vibe-trading]]
+[[hindsightai-hindsight]] [[hkuds-vibe-trading]] [[hacksider-deep-live-cam]] [[kalil0321-reverse-api-engineer]] [[earendil-works-pi]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[education]]
 

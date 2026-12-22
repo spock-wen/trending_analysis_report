@@ -36,7 +36,7 @@ Offline, privacy-first grammar checker. Fast, open-source, Rust-powered
 
 ## 相关项目
 
-[[horizon-rust-horizon]] [[snailsploit-claude-red]] [[fastrepl-anarlog]] [[aquasecurity-trivy]] [[0x4m4-hexstrike-ai]]
+[[snailsploit-claude-red]] [[0x4m4-hexstrike-ai]] [[1jehuang-jcode]] [[horizon-rust-horizon]] [[fastrepl-anarlog]]
 
 **所属领域**: [[security]]
 

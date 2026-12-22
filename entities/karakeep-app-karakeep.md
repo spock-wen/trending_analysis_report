@@ -34,7 +34,7 @@ A self-hostable bookmark-everything app (links, notes and images) with AI-based 
 
 ## 相关项目
 
-[[scenario-labs-skills]] [[copilotkit-openbot]] [[immich-app-immich]] [[ag-ui-protocol-ag-ui]] [[hkuds-vibe-trading]]
+[[leonxlnx-cinetic]] [[hkuds-vibe-trading]] [[openhackai-openhack]] [[hacksider-deep-live-cam]] [[scenario-labs-skills]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
 

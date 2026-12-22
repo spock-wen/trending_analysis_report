@@ -37,7 +37,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[snailsploit-claude-red]] [[scenario-labs-skills]] [[copilotkit-openbot]] [[immich-app-immich]] [[sickn33-agentic-awesome-skills]]
+[[leonxlnx-cinetic]] [[hkuds-vibe-trading]] [[openhackai-openhack]] [[hacksider-deep-live-cam]] [[kalil0321-reverse-api-engineer]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[security]] [[image-gen]]
 

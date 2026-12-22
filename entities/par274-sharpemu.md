@@ -35,5 +35,5 @@ An experimental PlayStation 5 emulator project.
 
 ## 相关项目
 
-[[jiafeimiao-k-cat-discimagestudio]] [[sonarr-sonarr]] [[ntdevlabs-tiny11builder]] [[zaneris-passenger]]
+[[ntdevlabs-tiny11builder]] [[sonarr-sonarr]] [[zaneris-passenger]] [[jiafeimiao-k-cat-discimagestudio]]
 

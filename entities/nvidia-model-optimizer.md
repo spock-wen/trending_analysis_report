@@ -36,7 +36,7 @@ A unified library of SOTA model optimization techniques like quantization, disti
 
 ## 相关项目
 
-[[scenario-labs-skills]] [[xtool-org-xtool]] [[mengto-skills]] [[koala73-worldmonitor]] [[jamwithai-production-agentic-rag-course]]
+[[hindsightai-hindsight]] [[hkuds-vibe-trading]] [[nvidia-physicsnemo]] [[hacksider-deep-live-cam]] [[koala73-worldmonitor]]
 
 **所属领域**: [[ai-agent]] [[devops]] [[education]]
 

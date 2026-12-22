@@ -35,7 +35,7 @@ A Patch for GIMP 3+ for Photoshop Users
 
 ## 相关项目
 
-[[shanraisshan-claude-code-best-practice]] [[php-php-src]] [[zeux-meshoptimizer]] [[elementalsouls-claude-bughunter]] [[mengto-skills]]
+[[elementalsouls-claude-bughunter]] [[kalil0321-reverse-api-engineer]] [[nutlope-hallmark]] [[php-php-src]] [[nvidia-noca]]
 
 **所属领域**: [[web]] [[erp]]
 

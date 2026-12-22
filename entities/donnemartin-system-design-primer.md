@@ -36,7 +36,7 @@ Learn how to design large-scale systems. Prep for the system design interview. I
 
 ## 相关项目
 
-[[scenario-labs-skills]] [[mengto-skills]] [[jamwithai-production-agentic-rag-course]] [[hkuds-vibe-trading]] [[hindsightai-hindsight]]
+[[hindsightai-hindsight]] [[hkuds-vibe-trading]] [[hacksider-deep-live-cam]] [[jamwithai-production-agentic-rag-course]] [[google-gnm]]
 
 **所属领域**: [[education]]
 

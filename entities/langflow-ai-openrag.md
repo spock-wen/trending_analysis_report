@@ -36,7 +36,7 @@ OpenRAG is a comprehensive, single package Retrieval-Augmented Generation platfo
 
 ## 相关项目
 
-[[scenario-labs-skills]] [[snailsploit-claude-red]] [[copilotkit-openbot]] [[sickn33-agentic-awesome-skills]] [[hkuds-vibe-trading]]
+[[hkuds-vibe-trading]] [[scenario-labs-skills]] [[hacksider-deep-live-cam]] [[kalil0321-reverse-api-engineer]] [[earendil-works-pi]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[image-gen]]
 

@@ -37,7 +37,7 @@ A gallery that showcases on-device ML/GenAI use cases and allows people to try a
 
 ## 相关项目
 
-[[bannedbook-fanqiang]] [[mahlernim-google-timeline-visualizer]] [[ravindu644-droidspaces-oss]] [[hkuds-vibe-trading]] [[android-skills]]
+[[mahlernim-google-timeline-visualizer]] [[ravindu644-droidspaces-oss]] [[hkuds-vibe-trading]] [[earendil-works-pi]] [[1jehuang-jcode]]
 
 **所属领域**: [[ai-agent]]
 

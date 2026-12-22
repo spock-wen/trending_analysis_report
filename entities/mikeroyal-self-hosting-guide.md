@@ -34,7 +34,7 @@ Self-Hosting Guide. Learn all about locally hosting (on premises & private web s
 
 ## 相关项目
 
-[[shanraisshan-claude-code-best-practice]] [[mengto-skills]] [[jamwithai-production-agentic-rag-course]] [[ag-ui-protocol-ag-ui]] [[hkuds-vibe-trading]]
+[[hindsightai-hindsight]] [[xiaomingx-ai-money-maker-handbook]] [[hkuds-vibe-trading]] [[kalil0321-reverse-api-engineer]] [[earendil-works-pi]]
 
 **所属领域**: [[ai-agent]] [[web]] [[education]]
 

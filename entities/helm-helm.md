@@ -34,5 +34,5 @@ The Kubernetes Package Manager
 
 ## 相关项目
 
-[[abhinavxd-libredesk]] [[aquasecurity-trivy]] [[huskerminion-techo5]] [[gofiber-fiber]]
+[[huskerminion-techo5]] [[gofiber-fiber]] [[aquasecurity-trivy]] [[alibaba-open-code-review]]
 

@@ -35,7 +35,7 @@ language: "Java"
 
 ## 相关项目
 
-[[snailsploit-claude-red]] [[elastic-elasticsearch]] [[sickn33-agentic-awesome-skills]] [[fastrepl-anarlog]] [[hkuds-vibe-trading]]
+[[hkuds-vibe-trading]] [[alibaba-open-code-review]] [[hacksider-deep-live-cam]] [[floci-io-floci]] [[earendil-works-pi]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]]
 

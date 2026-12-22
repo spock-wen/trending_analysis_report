@@ -34,7 +34,7 @@ Free, open-source Windows optimization tool for performance, privacy, and simpli
 
 ## 相关项目
 
-[[snailsploit-claude-red]] [[ntdevlabs-tiny11builder]] [[zaneris-passenger]] [[jiafeimiao-k-cat-discimagestudio]] [[aquasecurity-trivy]]
+[[ntdevlabs-tiny11builder]] [[snailsploit-claude-red]] [[jiafeimiao-k-cat-discimagestudio]] [[0x4m4-hexstrike-ai]] [[zaneris-passenger]]
 
 **所属领域**: [[security]]
 

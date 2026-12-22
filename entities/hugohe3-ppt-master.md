@@ -36,7 +36,7 @@ AI turns documents or topics into real, native PowerPoint decks—with native sh
 
 ## 相关项目
 
-[[zeux-meshoptimizer]] [[scenario-labs-skills]] [[snailsploit-claude-red]] [[php-php-src]] [[elementalsouls-claude-bughunter]]
+[[hkuds-vibe-trading]] [[zhulinsen-daily_stock_analysis]] [[hacksider-deep-live-cam]] [[php-php-src]] [[earendil-works-pi]]
 
 **所属领域**: [[ai-agent]] [[data]] [[erp]] [[audio]]
 

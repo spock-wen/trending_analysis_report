@@ -36,7 +36,7 @@ Big AI models on any consumer hardware: one-click install for Windows / Linux / 
 
 ## 相关项目
 
-[[zeux-meshoptimizer]] [[snailsploit-claude-red]] [[sickn33-agentic-awesome-skills]] [[hkuds-vibe-trading]] [[affaan-m-ecc]]
+[[jesdga95-basalt]] [[hkuds-vibe-trading]] [[hacksider-deep-live-cam]] [[kalil0321-reverse-api-engineer]] [[earendil-works-pi]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

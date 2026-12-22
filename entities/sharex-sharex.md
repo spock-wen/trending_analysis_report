@@ -34,7 +34,7 @@ ShareX is a free and open-source application that enables users to capture or re
 
 ## 相关项目
 
-[[scenario-labs-skills]] [[copilotkit-openbot]] [[ntdevlabs-tiny11builder]] [[zaneris-passenger]] [[jiafeimiao-k-cat-discimagestudio]]
+[[ntdevlabs-tiny11builder]] [[jiafeimiao-k-cat-discimagestudio]] [[hacksider-deep-live-cam]] [[zaneris-passenger]] [[vitejs-vite]]
 
 **所属领域**: [[image-gen]]
 

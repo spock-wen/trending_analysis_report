@@ -37,7 +37,7 @@ Next generation e2e testing framework for web and mobile apps.
 
 ## 相关项目
 
-[[shanraisshan-claude-code-best-practice]] [[scenario-labs-skills]] [[copilotkit-openbot]] [[mengto-skills]] [[immich-app-immich]]
+[[leonxlnx-cinetic]] [[openhackai-openhack]] [[kalil0321-reverse-api-engineer]] [[hacksider-deep-live-cam]] [[earendil-works-pi]]
 
 **所属领域**: [[web]] [[image-gen]]
 

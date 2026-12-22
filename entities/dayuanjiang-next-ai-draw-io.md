@@ -34,7 +34,7 @@ A next.js web application that integrates AI capabilities with draw.io diagrams.
 
 ## 相关项目
 
-[[shanraisshan-claude-code-best-practice]] [[snailsploit-claude-red]] [[mengto-skills]] [[immich-app-immich]] [[sickn33-agentic-awesome-skills]]
+[[leonxlnx-cinetic]] [[hkuds-vibe-trading]] [[openhackai-openhack]] [[kalil0321-reverse-api-engineer]] [[hacksider-deep-live-cam]]
 
 **所属领域**: [[ai-agent]] [[web]] [[cli]]
 

@@ -36,7 +36,7 @@ Open Source AI trading agent that operates autonomously across 1000+ markets - P
 
 ## 相关项目
 
-[[zeux-meshoptimizer]] [[php-php-src]] [[elementalsouls-claude-bughunter]] [[immich-app-immich]] [[ag-ui-protocol-ag-ui]]
+[[leonxlnx-cinetic]] [[hkuds-vibe-trading]] [[openhackai-openhack]] [[elementalsouls-claude-bughunter]] [[php-php-src]]
 
 **所属领域**: [[ai-agent]] [[erp]]
 

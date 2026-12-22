@@ -35,7 +35,7 @@ OpenBao is a software solution to manage, store, and distribute sensitive data i
 
 ## 相关项目
 
-[[snailsploit-claude-red]] [[huskerminion-techo5]] [[fastrepl-anarlog]] [[google-gnm]] [[aquasecurity-trivy]]
+[[zhulinsen-daily_stock_analysis]] [[huskerminion-techo5]] [[fastrepl-anarlog]] [[google-gnm]] [[alibaba-open-code-review]]
 
 **所属领域**: [[data]]
 

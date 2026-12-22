@@ -37,7 +37,7 @@ Instant, Concurrent, Secure & Lightweight Sandbox for AI Agents.
 
 ## 相关项目
 
-[[horizon-rust-horizon]] [[fastrepl-anarlog]] [[hkuds-vibe-trading]] [[danieldaeschle-rusty-teams]] [[affaan-m-ecc]]
+[[hkuds-vibe-trading]] [[earendil-works-pi]] [[1jehuang-jcode]] [[horizon-rust-horizon]] [[fastrepl-anarlog]]
 
 **所属领域**: [[ai-agent]]
 

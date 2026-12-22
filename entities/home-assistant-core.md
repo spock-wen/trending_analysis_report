@@ -36,7 +36,7 @@ language: "Python"
 
 ## 相关项目
 
-[[scenario-labs-skills]] [[snailsploit-claude-red]] [[hkuds-vibe-trading]] [[aquasecurity-trivy]] [[0x4m4-hexstrike-ai]]
+[[snailsploit-claude-red]] [[hkuds-vibe-trading]] [[hacksider-deep-live-cam]] [[0x4m4-hexstrike-ai]] [[google-gnm]]
 
 **所属领域**: [[security]]
 

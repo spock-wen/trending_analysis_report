@@ -34,7 +34,7 @@ dbt enables data analysts and engineers to transform their data using the same p
 
 ## 相关项目
 
-[[horizon-rust-horizon]] [[snailsploit-claude-red]] [[fastrepl-anarlog]] [[google-gnm]] [[danieldaeschle-rusty-teams]]
+[[zhulinsen-daily_stock_analysis]] [[1jehuang-jcode]] [[horizon-rust-horizon]] [[fastrepl-anarlog]] [[google-gnm]]
 
 **所属领域**: [[data]]
 

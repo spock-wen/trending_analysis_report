@@ -34,5 +34,5 @@ b站会员购购票辅助工具
 
 ## 相关项目
 
-[[scenario-labs-skills]] [[hkuds-vibe-trading]] [[debpalash-voicestudio]] [[zhulinsen-daily_stock_analysis]]
+[[google-skills]] [[hkuds-vibe-trading]] [[google-gnm]] [[hacksider-deep-live-cam]]
 

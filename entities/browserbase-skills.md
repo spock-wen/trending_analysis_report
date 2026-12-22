@@ -38,7 +38,7 @@ Claude Agent SDK with a web browsing tool
 
 ## 相关项目
 
-[[shanraisshan-claude-code-best-practice]] [[openai-plugins]] [[mengto-skills]] [[ag-ui-protocol-ag-ui]] [[hkuds-vibe-trading]]
+[[hkuds-vibe-trading]] [[kalil0321-reverse-api-engineer]] [[earendil-works-pi]] [[nvidia-noca]] [[1jehuang-jcode]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

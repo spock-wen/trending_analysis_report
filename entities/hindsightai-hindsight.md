@@ -36,7 +36,7 @@ Hindsight: Agent Memory That Learns
 
 ## 相关项目
 
-[[scenario-labs-skills]] [[mengto-skills]] [[jamwithai-production-agentic-rag-course]] [[hkuds-vibe-trading]] [[debpalash-voicestudio]]
+[[hkuds-vibe-trading]] [[hacksider-deep-live-cam]] [[earendil-works-pi]] [[1jehuang-jcode]] [[jamwithai-production-agentic-rag-course]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

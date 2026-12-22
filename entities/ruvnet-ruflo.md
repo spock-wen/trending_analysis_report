@@ -38,7 +38,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[xtool-org-xtool]] [[mengto-skills]] [[koala73-worldmonitor]] [[immich-app-immich]] [[jamwithai-production-agentic-rag-course]]
+[[hindsightai-hindsight]] [[leonxlnx-cinetic]] [[hkuds-vibe-trading]] [[openhackai-openhack]] [[nvidia-physicsnemo]]
 
 **所属领域**: [[ai-agent]] [[devops]] [[education]]
 

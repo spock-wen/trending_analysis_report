@@ -37,7 +37,7 @@ The Open-Source Multimodal AI Agent Stack: Connecting Cutting-Edge AI Models and
 
 ## 相关项目
 
-[[xtool-org-xtool]] [[koala73-worldmonitor]] [[immich-app-immich]] [[ag-ui-protocol-ag-ui]] [[hkuds-vibe-trading]]
+[[leonxlnx-cinetic]] [[hkuds-vibe-trading]] [[openhackai-openhack]] [[nvidia-physicsnemo]] [[koala73-worldmonitor]]
 
 **所属领域**: [[ai-agent]] [[devops]]
 

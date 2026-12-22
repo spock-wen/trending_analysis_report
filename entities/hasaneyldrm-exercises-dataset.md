@@ -38,7 +38,7 @@ language: "HTML"
 
 ## 相关项目
 
-[[shanraisshan-claude-code-best-practice]] [[alchaincyf-huashu-design]] [[snailsploit-claude-red]] [[cathrynlavery-diagram-design]] [[mengto-skills]]
+[[hkuds-vibe-trading]] [[shanraisshan-claude-code-best-practice]] [[kalil0321-reverse-api-engineer]] [[alibaba-open-code-review]] [[earendil-works-pi]]
 
 **所属领域**: [[ai-agent]] [[web]] [[data]]
 

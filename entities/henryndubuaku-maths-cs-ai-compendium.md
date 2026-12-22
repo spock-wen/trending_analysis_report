@@ -36,7 +36,7 @@ Become a cracked AI/ML Research Engineer
 
 ## 相关项目
 
-[[immich-app-immich]] [[ag-ui-protocol-ag-ui]] [[google-research-harness2]] [[hkuds-vibe-trading]] [[nvidia-physicsnemo]]
+[[leonxlnx-cinetic]] [[hkuds-vibe-trading]] [[openhackai-openhack]] [[nvidia-physicsnemo]] [[earendil-works-pi]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

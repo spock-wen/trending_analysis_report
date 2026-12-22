@@ -38,7 +38,7 @@ Skills for Real Engineers. Straight from my .agents directory.
 
 ## 相关项目
 
-[[snailsploit-claude-red]] [[sickn33-agentic-awesome-skills]] [[nvm-sh-nvm]] [[hkuds-vibe-trading]] [[obra-superpowers]]
+[[hkuds-vibe-trading]] [[hacksider-deep-live-cam]] [[kalil0321-reverse-api-engineer]] [[earendil-works-pi]] [[nvidia-noca]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

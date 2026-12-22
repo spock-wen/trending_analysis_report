@@ -1,7 +1,7 @@
 ---
 title: "TypeScript Ecosystem Surge"
 created: 2026-06-08
-updated: 2026-12-21
+updated: 2026-12-23
 type: concept
 tags: [typescript, surge]
 confidence: medium
@@ -11,11 +11,11 @@ confidence: medium
 
 ## 信号概述
 
-2026-12-21 检测到 TypeScript 领域有 4 个项目同时上榜，表明该语言生态近期活跃度显著上升。
+2026-12-23 检测到 TypeScript 领域有 4 个项目同时上榜，表明该语言生态近期活跃度显著上升。
 
 ## 上榜项目（4 个）
 
-[[leonxlnx-cinetic]] [[ag-ui-protocol-ag-ui]] [[immich-app-immich]] [[openhackai-openhack]]
+[[openhackai-openhack]] [[earendil-works-pi]] [[vitejs-vite]] [[leonxlnx-cinetic]]
 
 ## 语言分布
 

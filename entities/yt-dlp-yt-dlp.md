@@ -34,7 +34,7 @@ A feature-rich command-line audio/video downloader
 
 ## 相关项目
 
-[[snailsploit-claude-red]] [[scenario-labs-skills]] [[huskerminion-techo5]] [[sickn33-agentic-awesome-skills]] [[hkuds-vibe-trading]]
+[[hkuds-vibe-trading]] [[scenario-labs-skills]] [[hacksider-deep-live-cam]] [[kalil0321-reverse-api-engineer]] [[earendil-works-pi]]
 
 **所属领域**: [[cli]] [[audio]]
 

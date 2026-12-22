@@ -35,7 +35,7 @@ LiteRT, successor to TensorFlow Lite. is Google's On-device framework for high-p
 
 ## 相关项目
 
-[[zeux-meshoptimizer]] [[xtool-org-xtool]] [[koala73-worldmonitor]] [[hkuds-vibe-trading]] [[affaan-m-ecc]]
+[[jesdga95-basalt]] [[hkuds-vibe-trading]] [[nvidia-physicsnemo]] [[koala73-worldmonitor]] [[ruvnet-ruflo]]
 
 **所属领域**: [[ai-agent]] [[devops]]
 

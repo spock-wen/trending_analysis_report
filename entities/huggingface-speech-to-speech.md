@@ -37,7 +37,7 @@ Build local voice agents with open-source models
 
 ## 相关项目
 
-[[scenario-labs-skills]] [[huskerminion-techo5]] [[hkuds-vibe-trading]] [[debpalash-voicestudio]] [[affaan-m-ecc]]
+[[hkuds-vibe-trading]] [[scenario-labs-skills]] [[hacksider-deep-live-cam]] [[huskerminion-techo5]] [[earendil-works-pi]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

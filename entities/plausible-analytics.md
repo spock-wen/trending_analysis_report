@@ -35,7 +35,7 @@ Open source, privacy-first web analytics. Lightweight, cookie-free Google Analyt
 
 ## 相关项目
 
-[[shanraisshan-claude-code-best-practice]] [[snailsploit-claude-red]] [[agentjido-jido]] [[mengto-skills]] [[ag-ui-protocol-ag-ui]]
+[[snailsploit-claude-red]] [[zhulinsen-daily_stock_analysis]] [[kalil0321-reverse-api-engineer]] [[nvidia-noca]] [[agentjido-jido]]
 
 **所属领域**: [[web]] [[data]] [[security]]
 

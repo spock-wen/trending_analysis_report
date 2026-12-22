@@ -35,7 +35,7 @@ No description
 
 ## 相关项目
 
-[[scenario-labs-skills]] [[copilotkit-openbot]] [[ntdevlabs-tiny11builder]] [[zaneris-passenger]] [[hiveforensics-ai-knolo-core]]
+[[ntdevlabs-tiny11builder]] [[hacksider-deep-live-cam]] [[zaneris-passenger]] [[vitejs-vite]] [[hiveforensics-ai-knolo-core]]
 
 **所属领域**: [[image-gen]]
 

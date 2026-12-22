@@ -34,7 +34,7 @@ Technical resources for AI developers to build applications, agents, and systems
 
 ## 相关项目
 
-[[snailsploit-claude-red]] [[lyogavin-airllm]] [[patchy631-ai-engineering-hub]] [[openai-openai-cookbook]] [[hkuds-vibe-trading]]
+[[patchy631-ai-engineering-hub]] [[xiaolai-the-craft-of-selfteaching]] [[hkuds-vibe-trading]] [[zhulinsen-daily_stock_analysis]] [[earendil-works-pi]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

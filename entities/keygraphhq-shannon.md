@@ -38,7 +38,7 @@ Shannon is an AI pentester for web applications and APIs. It analyzes your sourc
 
 ## 相关项目
 
-[[shanraisshan-claude-code-best-practice]] [[mengto-skills]] [[immich-app-immich]] [[ag-ui-protocol-ag-ui]] [[hkuds-vibe-trading]]
+[[leonxlnx-cinetic]] [[hkuds-vibe-trading]] [[openhackai-openhack]] [[kalil0321-reverse-api-engineer]] [[earendil-works-pi]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

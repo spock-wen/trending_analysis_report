@@ -38,7 +38,7 @@ The #1 agentic social search engine. AI agent skill that researches any topic ac
 
 ## 相关项目
 
-[[scenario-labs-skills]] [[google-research-harness2]] [[hkuds-vibe-trading]] [[nvidia-physicsnemo]] [[debpalash-voicestudio]]
+[[hkuds-vibe-trading]] [[nvidia-physicsnemo]] [[hacksider-deep-live-cam]] [[earendil-works-pi]] [[1jehuang-jcode]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

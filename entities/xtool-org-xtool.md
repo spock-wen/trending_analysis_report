@@ -36,7 +36,7 @@ Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linu
 
 ## 相关项目
 
-[[koala73-worldmonitor]] [[ruvnet-ruflo]] [[nvidia-physicsnemo]] [[vorssaint-vorssaint-utils]] [[manaflow-ai-cmux]]
+[[nvidia-physicsnemo]] [[koala73-worldmonitor]] [[ruvnet-ruflo]] [[seemoo-lab-openhaystack]] [[vorssaint-vorssaint-utils]]
 
 **所属领域**: [[devops]]
 

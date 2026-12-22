@@ -37,7 +37,7 @@ Deepseek to API: A lightweight, high-performance full-stack middleware convertin
 
 ## 相关项目
 
-[[snailsploit-claude-red]] [[huskerminion-techo5]] [[sickn33-agentic-awesome-skills]] [[hkuds-vibe-trading]] [[obra-superpowers]]
+[[hkuds-vibe-trading]] [[hacksider-deep-live-cam]] [[huskerminion-techo5]] [[earendil-works-pi]] [[nvidia-noca]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

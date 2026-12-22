@@ -38,7 +38,7 @@ Learn AI Engineering! Learn it. Build it. Ship it for others.
 
 ## 相关项目
 
-[[scenario-labs-skills]] [[mengto-skills]] [[jamwithai-production-agentic-rag-course]] [[hkuds-vibe-trading]] [[hindsightai-hindsight]]
+[[hindsightai-hindsight]] [[hkuds-vibe-trading]] [[hacksider-deep-live-cam]] [[earendil-works-pi]] [[1jehuang-jcode]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

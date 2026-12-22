@@ -34,7 +34,7 @@ A practical Douyin downloader for both single-item and profile batch downloads, 
 
 ## 相关项目
 
-[[shanraisshan-claude-code-best-practice]] [[scenario-labs-skills]] [[snailsploit-claude-red]] [[mengto-skills]] [[ag-ui-protocol-ag-ui]]
+[[hkuds-vibe-trading]] [[alibaba-open-code-review]] [[hacksider-deep-live-cam]] [[kalil0321-reverse-api-engineer]] [[zhulinsen-daily_stock_analysis]]
 
 **所属领域**: [[web]] [[data]]
 

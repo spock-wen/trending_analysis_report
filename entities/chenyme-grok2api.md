@@ -35,7 +35,7 @@ Multi-account API gateway for Grok Build, Grok Web, and Grok Console
 
 ## 相关项目
 
-[[shanraisshan-claude-code-best-practice]] [[snailsploit-claude-red]] [[huskerminion-techo5]] [[mengto-skills]] [[sickn33-agentic-awesome-skills]]
+[[kalil0321-reverse-api-engineer]] [[huskerminion-techo5]] [[earendil-works-pi]] [[nvidia-noca]] [[hacksider-deep-live-cam]]
 
 **所属领域**: [[web]] [[cli]]
 

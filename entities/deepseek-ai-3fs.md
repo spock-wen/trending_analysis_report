@@ -1,20 +1,20 @@
 ---
 title: "deepseek-ai/3FS"
 created: 2026-12-22
-updated: 2026-12-22
-last_active: 2026-12-22
+updated: 2026-12-23
+last_active: 2026-12-23
 type: tool
 tags: [cpp, ai-agent]
-sources: [raw/trending/2026-12-22.json]
-confidence: low
-trending_count_daily: 1
+sources: [raw/trending/2026-12-23.json]
+confidence: medium
+trending_count_daily: 2
 trending_count_weekly: 0
 trending_count_monthly: 0
-consecutive_days: 1
+consecutive_days: 2
 first_trending: 2026-12-22
-last_trending: 2026-12-22
-peak_rank: 13
-total_stars: 11565
+last_trending: 2026-12-23
+peak_rank: 3
+total_stars: 12105
 language: "C++"
 ---
 
@@ -23,18 +23,19 @@ language: "C++"
 A high-performance distributed file system designed to address the challenges of AI training and inference workloads.
 
 - 语言: C++
-- 上榜次数: 1 次
-- 连续上榜: 1 天
-- 最高排名: #13
+- 上榜次数: 2 次
+- 连续上榜: 2 天
+- 最高排名: #3
 - 链接: [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS)
 
 ## 上榜历史
 
+  - 2026-12-23: #3, +568⭐
   - 2026-12-22: #13, +482⭐
 
 ## 相关项目
 
-[[zeux-meshoptimizer]] [[hkuds-vibe-trading]] [[affaan-m-ecc]] [[qbittorrent-qbittorrent]] [[1jehuang-jcode]]
+[[jesdga95-basalt]] [[hkuds-vibe-trading]] [[earendil-works-pi]] [[1jehuang-jcode]] [[qbittorrent-qbittorrent]]
 
 **所属领域**: [[ai-agent]]
 

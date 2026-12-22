@@ -37,7 +37,7 @@ web development for the rest of us
 
 ## 相关项目
 
-[[shanraisshan-claude-code-best-practice]] [[openai-plugins]] [[mengto-skills]] [[ag-ui-protocol-ag-ui]] [[mksglu-context-mode]]
+[[kalil0321-reverse-api-engineer]] [[nvidia-noca]] [[hiveforensics-ai-knolo-core]] [[twbs-bootstrap]] [[affaan-m-ecc]]
 
 **所属领域**: [[web]]
 

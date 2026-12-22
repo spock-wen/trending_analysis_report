@@ -34,7 +34,7 @@ language: "HTML"
 
 ## 相关项目
 
-[[shanraisshan-claude-code-best-practice]] [[alchaincyf-huashu-design]] [[scenario-labs-skills]] [[copilotkit-openbot]] [[cathrynlavery-diagram-design]]
+[[shanraisshan-claude-code-best-practice]] [[kalil0321-reverse-api-engineer]] [[hacksider-deep-live-cam]] [[nvidia-noca]] [[jakubantalik-transitions.dev]]
 
 **所属领域**: [[web]] [[image-gen]]
 

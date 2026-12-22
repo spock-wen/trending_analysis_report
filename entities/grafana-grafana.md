@@ -34,7 +34,7 @@ The open and composable observability and data visualization platform. Visualize
 
 ## 相关项目
 
-[[snailsploit-claude-red]] [[xtool-org-xtool]] [[koala73-worldmonitor]] [[immich-app-immich]] [[ag-ui-protocol-ag-ui]]
+[[leonxlnx-cinetic]] [[openhackai-openhack]] [[zhulinsen-daily_stock_analysis]] [[nvidia-physicsnemo]] [[koala73-worldmonitor]]
 
 **所属领域**: [[data]] [[devops]]
 

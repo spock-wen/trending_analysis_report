@@ -38,7 +38,7 @@ The open-source AI voice studio. Clone, dictate, create.
 
 ## 相关项目
 
-[[scenario-labs-skills]] [[huskerminion-techo5]] [[immich-app-immich]] [[ag-ui-protocol-ag-ui]] [[hkuds-vibe-trading]]
+[[leonxlnx-cinetic]] [[hkuds-vibe-trading]] [[openhackai-openhack]] [[scenario-labs-skills]] [[huskerminion-techo5]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

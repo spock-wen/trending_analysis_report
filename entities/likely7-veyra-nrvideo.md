@@ -35,7 +35,7 @@ Bring PS5 GTA6 to 120FPS with DLSS 5. An advanced Windows video player and captu
 
 ## 相关项目
 
-[[zeux-meshoptimizer]] [[scenario-labs-skills]] [[copilotkit-openbot]] [[hkuds-vibe-trading]] [[affaan-m-ecc]]
+[[jesdga95-basalt]] [[hkuds-vibe-trading]] [[scenario-labs-skills]] [[hacksider-deep-live-cam]] [[earendil-works-pi]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
 

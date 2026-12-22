@@ -38,7 +38,7 @@ language: "Rust"
 
 ## 相关项目
 
-[[horizon-rust-horizon]] [[xtool-org-xtool]] [[koala73-worldmonitor]] [[fastrepl-anarlog]] [[ruvnet-ruflo]]
+[[nvidia-physicsnemo]] [[koala73-worldmonitor]] [[ruvnet-ruflo]] [[1jehuang-jcode]] [[horizon-rust-horizon]]
 
 **所属领域**: [[devops]]
 

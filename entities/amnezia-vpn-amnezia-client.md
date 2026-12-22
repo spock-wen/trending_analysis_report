@@ -34,7 +34,7 @@ Amnezia VPN Client (Desktop+Mobile)
 
 ## 相关项目
 
-[[zeux-meshoptimizer]] [[snailsploit-claude-red]] [[sickn33-agentic-awesome-skills]] [[affaan-m-ecc]] [[obra-superpowers]]
+[[jesdga95-basalt]] [[snailsploit-claude-red]] [[hacksider-deep-live-cam]] [[kalil0321-reverse-api-engineer]] [[earendil-works-pi]]
 
 **所属领域**: [[cli]] [[security]]
 

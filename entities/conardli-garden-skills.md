@@ -36,7 +36,7 @@ ConardLi's open-source Skills collection, featuring web design, knowledge retrie
 
 ## 相关项目
 
-[[shanraisshan-claude-code-best-practice]] [[scenario-labs-skills]] [[copilotkit-openbot]] [[openai-plugins]] [[mengto-skills]]
+[[hkuds-vibe-trading]] [[scenario-labs-skills]] [[kalil0321-reverse-api-engineer]] [[hacksider-deep-live-cam]] [[earendil-works-pi]]
 
 **所属领域**: [[ai-agent]] [[web]] [[image-gen]]
 

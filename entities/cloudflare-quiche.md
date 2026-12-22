@@ -35,7 +35,7 @@ language: "Rust"
 
 ## 相关项目
 
-[[shanraisshan-claude-code-best-practice]] [[horizon-rust-horizon]] [[mengto-skills]] [[ag-ui-protocol-ag-ui]] [[fastrepl-anarlog]]
+[[kalil0321-reverse-api-engineer]] [[nvidia-noca]] [[1jehuang-jcode]] [[horizon-rust-horizon]] [[fastrepl-anarlog]]
 
 **所属领域**: [[web]]
 

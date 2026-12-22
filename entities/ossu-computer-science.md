@@ -34,7 +34,7 @@ language: "HTML"
 
 ## 相关项目
 
-[[shanraisshan-claude-code-best-practice]] [[alchaincyf-huashu-design]] [[cathrynlavery-diagram-design]] [[mengto-skills]] [[ag-ui-protocol-ag-ui]]
+[[shanraisshan-claude-code-best-practice]] [[kalil0321-reverse-api-engineer]] [[nvidia-noca]] [[jakubantalik-transitions.dev]] [[cathrynlavery-diagram-design]]
 
 **所属领域**: [[web]]
 

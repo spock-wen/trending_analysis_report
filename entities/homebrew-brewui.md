@@ -34,5 +34,5 @@ language: "Swift"
 
 ## 相关项目
 
-[[xtool-org-xtool]] [[vorssaint-vorssaint-utils]] [[seemoo-lab-openhaystack]] [[manaflow-ai-cmux]]
+[[manaflow-ai-cmux]] [[xtool-org-xtool]] [[seemoo-lab-openhaystack]] [[vorssaint-vorssaint-utils]]
 

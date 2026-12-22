@@ -37,7 +37,7 @@ A Claude Code plugin that shows what's happening - context usage, active tools, 
 
 ## 相关项目
 
-[[scenario-labs-skills]] [[huskerminion-techo5]] [[openai-plugins]] [[hkuds-vibe-trading]] [[mksglu-context-mode]]
+[[hkuds-vibe-trading]] [[scenario-labs-skills]] [[huskerminion-techo5]] [[earendil-works-pi]] [[alishahryar1-free-claude-code]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

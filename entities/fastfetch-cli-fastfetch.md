@@ -35,7 +35,7 @@ A maintained, feature-rich and performance oriented, neofetch like system inform
 
 ## 相关项目
 
-[[php-php-src]] [[snailsploit-claude-red]] [[antirez-ds4]] [[sickn33-agentic-awesome-skills]] [[hkuds-vibe-trading]]
+[[hkuds-vibe-trading]] [[hacksider-deep-live-cam]] [[php-php-src]] [[antirez-ds4]] [[earendil-works-pi]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

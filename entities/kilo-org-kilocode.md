@@ -35,7 +35,7 @@ Kilo is the all-in-one agentic engineering platform. Build, ship, and iterate fa
 
 ## 相关项目
 
-[[immich-app-immich]] [[ag-ui-protocol-ag-ui]] [[hkuds-vibe-trading]] [[openhackai-openhack]] [[leonxlnx-cinetic]]
+[[leonxlnx-cinetic]] [[hkuds-vibe-trading]] [[openhackai-openhack]] [[earendil-works-pi]] [[1jehuang-jcode]]
 
 **所属领域**: [[ai-agent]]
 

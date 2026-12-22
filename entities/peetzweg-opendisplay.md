@@ -34,7 +34,7 @@ Free, open-source Sidecar/Duet alternative — use your iPhone or iPad as a true
 
 ## 相关项目
 
-[[xtool-org-xtool]] [[koala73-worldmonitor]] [[ruvnet-ruflo]] [[nvidia-physicsnemo]] [[vorssaint-vorssaint-utils]]
+[[nvidia-physicsnemo]] [[koala73-worldmonitor]] [[ruvnet-ruflo]] [[seemoo-lab-openhaystack]] [[xtool-org-xtool]]
 
 **所属领域**: [[devops]]
 

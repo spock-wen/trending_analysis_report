@@ -37,7 +37,7 @@ Self-hosted deployment platform
 
 ## 相关项目
 
-[[xtool-org-xtool]] [[koala73-worldmonitor]] [[immich-app-immich]] [[ag-ui-protocol-ag-ui]] [[ruvnet-ruflo]]
+[[leonxlnx-cinetic]] [[nvidia-physicsnemo]] [[openhackai-openhack]] [[koala73-worldmonitor]] [[ruvnet-ruflo]]
 
 **所属领域**: [[devops]]
 

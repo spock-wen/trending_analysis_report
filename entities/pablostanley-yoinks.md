@@ -35,7 +35,7 @@ yoink any video from your terminal. no shady ads.
 
 ## 相关项目
 
-[[snailsploit-claude-red]] [[immich-app-immich]] [[sickn33-agentic-awesome-skills]] [[ag-ui-protocol-ag-ui]] [[obra-superpowers]]
+[[leonxlnx-cinetic]] [[openhackai-openhack]] [[hacksider-deep-live-cam]] [[kalil0321-reverse-api-engineer]] [[earendil-works-pi]]
 
 **所属领域**: [[cli]]
 

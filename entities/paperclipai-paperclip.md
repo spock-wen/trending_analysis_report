@@ -38,7 +38,7 @@ The open-source app everyone uses to manage agents at work
 
 ## 相关项目
 
-[[snailsploit-claude-red]] [[immich-app-immich]] [[sickn33-agentic-awesome-skills]] [[ag-ui-protocol-ag-ui]] [[google-research-harness2]]
+[[leonxlnx-cinetic]] [[hkuds-vibe-trading]] [[openhackai-openhack]] [[hacksider-deep-live-cam]] [[kalil0321-reverse-api-engineer]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[science]]
 

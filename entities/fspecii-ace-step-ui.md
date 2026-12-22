@@ -35,7 +35,7 @@ language: "JavaScript"
 
 ## 相关项目
 
-[[scenario-labs-skills]] [[copilotkit-openbot]] [[openai-plugins]] [[huskerminion-techo5]] [[hkuds-vibe-trading]]
+[[hkuds-vibe-trading]] [[scenario-labs-skills]] [[hacksider-deep-live-cam]] [[huskerminion-techo5]] [[earendil-works-pi]]
 
 **所属领域**: [[ai-agent]] [[image-gen]] [[audio]]
 

@@ -37,7 +37,7 @@ language: "Jupyter Notebook"
 
 ## 相关项目
 
-[[lyogavin-airllm]] [[patchy631-ai-engineering-hub]] [[mengto-skills]] [[jamwithai-production-agentic-rag-course]] [[openai-openai-cookbook]]
+[[patchy631-ai-engineering-hub]] [[xiaolai-the-craft-of-selfteaching]] [[hindsightai-hindsight]] [[hkuds-vibe-trading]] [[earendil-works-pi]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

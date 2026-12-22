@@ -38,7 +38,7 @@ Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, 
 
 ## 相关项目
 
-[[scenario-labs-skills]] [[copilotkit-openbot]] [[hkuds-vibe-trading]] [[debpalash-voicestudio]] [[hiveforensics-ai-knolo-core]]
+[[hkuds-vibe-trading]] [[scenario-labs-skills]] [[hacksider-deep-live-cam]] [[earendil-works-pi]] [[1jehuang-jcode]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
 

@@ -35,7 +35,7 @@ Command-line tool that allows searching and downloading app packages (known as i
 
 ## 相关项目
 
-[[snailsploit-claude-red]] [[huskerminion-techo5]] [[sickn33-agentic-awesome-skills]] [[obra-superpowers]] [[aquasecurity-trivy]]
+[[hacksider-deep-live-cam]] [[huskerminion-techo5]] [[earendil-works-pi]] [[nvidia-noca]] [[kalil0321-reverse-api-engineer]]
 
 **所属领域**: [[cli]]
 

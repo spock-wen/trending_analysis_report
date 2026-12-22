@@ -35,5 +35,5 @@ Open-source, self-hosted customer support desk in a single binary. A lightweight
 
 ## 相关项目
 
-[[aquasecurity-trivy]] [[huskerminion-techo5]] [[gofiber-fiber]]
+[[huskerminion-techo5]] [[gofiber-fiber]] [[aquasecurity-trivy]] [[alibaba-open-code-review]]
 

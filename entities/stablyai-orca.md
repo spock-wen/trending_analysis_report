@@ -38,7 +38,7 @@ Orca is the place for working with a fleet of agents (e.g. Grok Bot, Claude Code
 
 ## 相关项目
 
-[[immich-app-immich]] [[ag-ui-protocol-ag-ui]] [[hkuds-vibe-trading]] [[openhackai-openhack]] [[leonxlnx-cinetic]]
+[[leonxlnx-cinetic]] [[hkuds-vibe-trading]] [[openhackai-openhack]] [[earendil-works-pi]] [[1jehuang-jcode]]
 
 **所属领域**: [[ai-agent]]
 

@@ -34,7 +34,7 @@ language: "C"
 
 ## 相关项目
 
-[[snailsploit-claude-red]] [[php-php-src]] [[antirez-ds4]] [[sickn33-agentic-awesome-skills]] [[obra-superpowers]]
+[[hacksider-deep-live-cam]] [[php-php-src]] [[antirez-ds4]] [[earendil-works-pi]] [[nginx-nginx]]
 
 **所属领域**: [[cli]]
 

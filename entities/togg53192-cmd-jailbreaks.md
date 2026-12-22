@@ -38,7 +38,7 @@ LIST OF ALL MY JAILBREAKS
 
 ## 相关项目
 
-[[affaan-m-ecc]] [[1jehuang-jcode]] [[hkuds-vibe-trading]] [[zhulinsen-daily_stock_analysis]]
+[[earendil-works-pi]] [[1jehuang-jcode]] [[google-skills]] [[hkuds-vibe-trading]]
 
 **所属领域**: [[ai-agent]]
 

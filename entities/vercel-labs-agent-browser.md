@@ -38,7 +38,7 @@ Browser automation CLI for AI agents
 
 ## 相关项目
 
-[[shanraisshan-claude-code-best-practice]] [[horizon-rust-horizon]] [[snailsploit-claude-red]] [[mengto-skills]] [[sickn33-agentic-awesome-skills]]
+[[hkuds-vibe-trading]] [[kalil0321-reverse-api-engineer]] [[hacksider-deep-live-cam]] [[earendil-works-pi]] [[nvidia-noca]]
 
 **所属领域**: [[ai-agent]] [[web]] [[cli]]
 

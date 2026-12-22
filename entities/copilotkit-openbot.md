@@ -38,7 +38,7 @@ The open, self-hostable alternative to closed AI bots. Production-ready, fully c
 
 ## 相关项目
 
-[[scenario-labs-skills]] [[immich-app-immich]] [[ag-ui-protocol-ag-ui]] [[hkuds-vibe-trading]] [[openhackai-openhack]]
+[[leonxlnx-cinetic]] [[hkuds-vibe-trading]] [[openhackai-openhack]] [[hacksider-deep-live-cam]] [[scenario-labs-skills]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
 

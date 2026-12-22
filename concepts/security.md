@@ -1,7 +1,7 @@
 ---
 title: "security"
 created: 2026-05-26
-updated: 2026-12-22
+updated: 2026-12-23
 type: concept
 tags: [security]
 confidence: medium
@@ -9,7 +9,7 @@ confidence: medium
 
 # security
 
-## 领域项目（共 37 个，今日上榜 1 个）
+## 领域项目（共 37 个，今日上榜 0 个）
 
 [[affaan-m-ecc]] [[snailsploit-claude-red]] [[0x4m4-hexstrike-ai]] [[aquasecurity-trivy]] [[bittersecurity-decepticon]] [[twobirdsfly-hentai-park]] [[cloudflare-security-audit-skill]] [[mjmirza-app-store-compliance]] [[toeverything-affine]] [[martin-olivier-airgorah]] [[openai-codex-security]] [[beenuar-aisoc]] [[nvidia-skillspector]] [[xerj-org-xerj]] [[nationalsecurityagency-ghidra]] [[zhaoxuya520-reverse-skill]] [[cilium-cilium]] [[reconurge-flowsint]] [[openwhispr-openwhispr]] [[kaifcodec-user-scanner]] [[tashfeenahmed-freellmapi]] [[mukul975-anthropic-cybersecurity-skills]] [[uber-adr]] [[amnezia-vpn-amnezia-client]] [[automattic-harper]] [[home-assistant-core]] [[zackriya-solutions-meetily]] [[veracrypt-veracrypt]] [[keycloak-keycloak]] [[universal-debloater-alliance-universal-android-debloater-next-generation]] [[itsfatduck-optimizerduck]] [[masterking32-masterdnsvpn]] [[cloakhq-cloakbrowser]] [[plausible-analytics]] [[learningcircuit-local-deep-research]] [[affaan-m-everything-claude-code]] [[ed1s0nz-cyberstrikeai]]
 
@@ -19,5 +19,5 @@ Python 11个, TypeScript 5个, Rust 5个, JavaScript 4个, Go 4个, Java 2个, S
 
 ## 趋势观察
 
-37 个 security 领域项目被追踪，其中 1 个今日同时上榜，反映该领域持续活跃。
+37 个 security 领域项目被追踪，其中 0 个今日同时上榜，反映该领域持续活跃。
 

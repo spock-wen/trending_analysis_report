@@ -34,7 +34,7 @@ GitHub Actions runner images
 
 ## 相关项目
 
-[[snailsploit-claude-red]] [[scenario-labs-skills]] [[copilotkit-openbot]] [[sickn33-agentic-awesome-skills]] [[bwya77-vscode-dark-islands]]
+[[raphire-win11debloat]] [[hacksider-deep-live-cam]] [[kalil0321-reverse-api-engineer]] [[earendil-works-pi]] [[nvidia-noca]]
 
 **所属领域**: [[cli]] [[image-gen]]
 

@@ -36,7 +36,7 @@ A list of tools that are open-source, in-browser, and require no-signups!
 
 ## 相关项目
 
-[[shanraisshan-claude-code-best-practice]] [[mengto-skills]] [[immich-app-immich]] [[ag-ui-protocol-ag-ui]] [[openhackai-openhack]]
+[[leonxlnx-cinetic]] [[openhackai-openhack]] [[kalil0321-reverse-api-engineer]] [[earendil-works-pi]] [[nvidia-noca]]
 
 **所属领域**: [[web]]
 

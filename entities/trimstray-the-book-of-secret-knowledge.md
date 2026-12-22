@@ -35,7 +35,7 @@ A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners,
 
 ## 相关项目
 
-[[shanraisshan-claude-code-best-practice]] [[snailsploit-claude-red]] [[mengto-skills]] [[sickn33-agentic-awesome-skills]] [[ag-ui-protocol-ag-ui]]
+[[kalil0321-reverse-api-engineer]] [[hacksider-deep-live-cam]] [[earendil-works-pi]] [[nvidia-noca]] [[twbs-bootstrap]]
 
 **所属领域**: [[web]] [[cli]]
 

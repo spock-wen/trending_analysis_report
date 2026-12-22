@@ -38,7 +38,7 @@ High-performance code intelligence MCP server. Indexes codebases into a persiste
 
 ## 相关项目
 
-[[php-php-src]] [[snailsploit-claude-red]] [[antirez-ds4]] [[fastrepl-anarlog]] [[hkuds-vibe-trading]]
+[[hkuds-vibe-trading]] [[zhulinsen-daily_stock_analysis]] [[php-php-src]] [[antirez-ds4]] [[earendil-works-pi]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

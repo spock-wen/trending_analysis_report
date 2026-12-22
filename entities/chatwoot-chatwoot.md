@@ -38,7 +38,7 @@ Open-source live-chat, email support, omni-channel desk. An alternative to Inter
 
 ## 相关项目
 
-[[hkuds-vibe-trading]] [[we-promise-sure]] [[rails-rails]] [[docusealco-docuseal]] [[affaan-m-ecc]]
+[[we-promise-sure]] [[docusealco-docuseal]] [[hkuds-vibe-trading]] [[earendil-works-pi]] [[rails-rails]]
 
 **所属领域**: [[ai-agent]]
 

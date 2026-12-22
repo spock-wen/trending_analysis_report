@@ -36,7 +36,7 @@ Developer-first error tracking and performance monitoring
 
 ## 相关项目
 
-[[scenario-labs-skills]] [[xtool-org-xtool]] [[koala73-worldmonitor]] [[hkuds-vibe-trading]] [[ruvnet-ruflo]]
+[[nvidia-physicsnemo]] [[hkuds-vibe-trading]] [[hacksider-deep-live-cam]] [[koala73-worldmonitor]] [[ruvnet-ruflo]]
 
 **所属领域**: [[devops]]
 

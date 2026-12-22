@@ -35,7 +35,7 @@ A full-stack AI Red Teaming platform securing AI ecosystems via Agent Scan, Skil
 
 ## 相关项目
 
-[[scenario-labs-skills]] [[xtool-org-xtool]] [[koala73-worldmonitor]] [[hkuds-vibe-trading]] [[ruvnet-ruflo]]
+[[hkuds-vibe-trading]] [[nvidia-physicsnemo]] [[hacksider-deep-live-cam]] [[koala73-worldmonitor]] [[earendil-works-pi]]
 
 **所属领域**: [[ai-agent]] [[devops]]
 

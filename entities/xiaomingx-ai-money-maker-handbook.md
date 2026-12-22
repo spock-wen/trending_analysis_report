@@ -36,7 +36,7 @@ ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更�
 
 ## 相关项目
 
-[[shanraisshan-claude-code-best-practice]] [[mengto-skills]] [[jamwithai-production-agentic-rag-course]] [[ag-ui-protocol-ag-ui]] [[hkuds-vibe-trading]]
+[[hindsightai-hindsight]] [[hkuds-vibe-trading]] [[kalil0321-reverse-api-engineer]] [[nutlope-hallmark]] [[earendil-works-pi]]
 
 **所属领域**: [[ai-agent]] [[web]] [[education]]
 

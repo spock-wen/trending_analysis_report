@@ -36,7 +36,7 @@ The Prometheus monitoring system and time series database.
 
 ## 相关项目
 
-[[snailsploit-claude-red]] [[xtool-org-xtool]] [[huskerminion-techo5]] [[koala73-worldmonitor]] [[fastrepl-anarlog]]
+[[zhulinsen-daily_stock_analysis]] [[nvidia-physicsnemo]] [[koala73-worldmonitor]] [[huskerminion-techo5]] [[ruvnet-ruflo]]
 
 **所属领域**: [[data]] [[devops]]
 

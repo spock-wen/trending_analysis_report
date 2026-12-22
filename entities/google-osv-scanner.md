@@ -34,7 +34,7 @@ Vulnerability scanner written in Go which uses the data provided by https://osv.
 
 ## 相关项目
 
-[[shanraisshan-claude-code-best-practice]] [[snailsploit-claude-red]] [[huskerminion-techo5]] [[mengto-skills]] [[ag-ui-protocol-ag-ui]]
+[[zhulinsen-daily_stock_analysis]] [[kalil0321-reverse-api-engineer]] [[huskerminion-techo5]] [[nvidia-noca]] [[twbs-bootstrap]]
 
 **所属领域**: [[web]] [[data]]
 

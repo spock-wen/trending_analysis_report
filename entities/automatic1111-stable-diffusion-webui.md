@@ -34,7 +34,7 @@ Stable Diffusion web UI
 
 ## 相关项目
 
-[[shanraisshan-claude-code-best-practice]] [[scenario-labs-skills]] [[copilotkit-openbot]] [[mengto-skills]] [[ag-ui-protocol-ag-ui]]
+[[hkuds-vibe-trading]] [[scenario-labs-skills]] [[hacksider-deep-live-cam]] [[kalil0321-reverse-api-engineer]] [[nvidia-noca]]
 
 **所属领域**: [[web]] [[image-gen]]
 

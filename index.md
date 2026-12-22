@@ -1,13 +1,13 @@
 # GitHub Trending Wiki Index
 
 > 内容目录。所有 wiki 页面按类型分组，每条一行：wikilink + 摘要。
-> 最后更新：2026-12-22 | 总页面：983
+> 最后更新：2026-12-23 | 总页面：989
 
 ## Entities
 
 - [[0x4m4-hexstrike-ai|hexstrike-ai]] — HexStrike AI MCP Agents is an advanced MCP server that lets ...
 - [[0xnyk-council-of-high-intelligence|council-of-high-intelligence]] — 18 AI personas deliberate your hardest decisions across mult...
-- [[1jehuang-jcode|jcode]] — High performance coding agent harness written in Rust, built... 🆕
+- [[1jehuang-jcode|jcode]] — High performance coding agent harness written in Rust, built... 🔥
 - [[3b1b-manim|manim]] — Animation engine for explanatory math videos
 - [[666ghj-bettafish|BettaFish]] — 微舆：人人可用的多Agent舆情分析助手，打破信息茧房，还原舆情原貌，预测未来走向，辅助决策！从0实现，不依赖任何框架。
 - [[666ghj-mirofish|MiroFish]] — A Simple and Universal Swarm Intelligence Engine, Predicting...
@@ -48,7 +48,7 @@
 - [[alchaincyf-zhangxuefeng-skill|zhangxuefeng-skill]] — 张雪峰.skill — 张雪峰的认知操作系统。高考志愿/考研/职业规划的实战思维框架。由女娲.skill生成。
 - [[alexsjones-llmfit|llmfit]] — Hundreds of models & providers. One command to find what run... 🆕
 - [[alexzhang13-rlm|rlm]] — General plug-and-play inference library for Recursive Langua...
-- [[alibaba-open-code-review|open-code-review]] — Secure, fast, efficient, battle-tested at Alibaba's scale. H... 🔥
+- [[alibaba-open-code-review|open-code-review]] — Secure, fast, efficient, battle-tested at Alibaba's scale. H...
 - [[alibaba-opensandbox|OpenSandbox]] — OpenSandbox is a general-purpose sandbox platform for AI app... 🆕
 - [[alibaba-page-agent|page-agent]] — JavaScript in-page GUI agent. Control web interfaces with na... 🆕
 - [[alibaba-zvec|zvec]] — A lightweight, lightning-fast, in-process vector database
@@ -357,7 +357,7 @@
 - [[google-research-harness2|harness2]] — No description
 - [[google-research-paper-orchestra|paper-orchestra]] — PaperOrchestra is a multi-agent framework for automated AI r... 🔥
 - [[google-research-timesfm|timesfm]] — TimesFM (Time Series Foundation Model) is a pretrained time-... 🔥
-- [[google-skills|skills]] — Agent Skills for Google products and technologies 🔥
+- [[google-skills|skills]] — Agent Skills for Google products and technologies
 - [[googlechrome-modern-web-guidance-src|modern-web-guidance-src]] — Keep your coding agent up to date with the latest web best p... 🔥
 - [[googlecloudplatform-generative-ai|generative-ai]] — Sample code and notebooks for Generative AI on Google Cloud,... 🆕
 - [[gorhill-ublock|uBlock]] — uBlock Origin - An efficient blocker for Chromium and Firefo...
@@ -392,7 +392,7 @@
 - [[hkuds-deeptutor|DeepTutor]] — DeepTutor: Lifelong Personalized Tutoring. https://deeptutor... 🔥
 - [[hkuds-lightrag|LightRAG]] — [EMNLP2025] "LightRAG: Simple and Fast Retrieval-Augmented G...
 - [[hkuds-rag-anything|RAG-Anything]] — "RAG-Anything: All-in-One RAG Framework" 🆕
-- [[hkuds-vibe-trading|Vibe-Trading]] — "Vibe-Trading: Your Personal Trading Agent"
+- [[hkuds-vibe-trading|Vibe-Trading]] — "Vibe-Trading: Your Personal Trading Agent" 🆕
 - [[hkuds-vimax|ViMax]] — "ViMax: Agentic Video Generation (Director, Screenwriter, Pr... 🆕
 - [[hmbown-deepseek-tui|DeepSeek-TUI]] — Coding agent for DeepSeek models that runs in your terminal 🔥
 - [[hmjz100-linkswift|LinkSwift]] — 一个基于 JavaScript 的网盘文件下载地址获取工具。基于【网盘直链下载助手】修改 ，支持 百度网盘 / 阿里云盘...
@@ -410,7 +410,7 @@
 - [[humanlayer-12-factor-agents|12-factor-agents]] — What are the principles we can use to build LLM-powered soft... 🆕
 - [[humanlayer-skills|skills]] — No description 🆕
 - [[hunxbyts-ghosttrack|GhostTrack]] — Useful tool to track location or mobile number
-- [[huskerminion-techo5|techo5]] — Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine L... 🆕
+- [[huskerminion-techo5|techo5]] — Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine L...
 - [[huxingyi-autoremesher|autoremesher]] — Automatic quad remeshing tool 🆕
 - [[hyprwm-hyprland|Hyprland]] — Hyprland is an independent, highly customizable, dynamic til... 🆕
 - [[ibelick-ui-skills|ui-skills]] — Skills for Design Engineers
@@ -433,6 +433,7 @@
 - [[itzcrazykns-perplexica|Perplexica]] — Perplexica is an AI-powered answering engine.
 - [[iv-org-invidious|invidious]] — Invidious is an alternative front-end to YouTube
 - [[jackwener-opencli|OpenCLI]] — Make Any Website your CLI & automate your logged-in Chrome f... 🆕
+- [[jakubantalik-transitions.dev|transitions.dev]] — UI motion agent, a library of 43+ crafted transitions, a ski... 🆕
 - [[jamiepine-voicebox|voicebox]] — The open-source AI voice studio. Clone, dictate, create. 🆕
 - [[jamwithai-production-agentic-rag-course|production-agentic-rag-course]] — No description
 - [[jarrodwatts-claude-hud|claude-hud]] — A Claude Code plugin that shows what's happening - context u...
@@ -464,6 +465,7 @@
 - [[k1tbyte-wand-enhancer|Wand-Enhancer]] — Advanced UX and interoperability extension for Wand (WeMod) ...
 - [[kaifcodec-user-scanner|user-scanner]] — 🕵️‍♂️ (2-in-1) Email & Username OSINT suite for deep data ex...
 - [[kajisho5-ffmpeg-skill|ffmpeg-skill]] — Local video editor for coding agents: 42 FFmpeg tools with a...
+- [[kalil0321-reverse-api-engineer|reverse-api-engineer]] — Reverse engineer any website into a typed API client. Works ... 🆕
 - [[karakeep-app-karakeep|karakeep]] — A self-hostable bookmark-everything app (links, notes and im...
 - [[karpathy-nanochat|nanochat]] — The best ChatGPT that $100 can buy.
 - [[karpathy-nn-zero-to-hero|nn-zero-to-hero]] — Neural Networks: Zero to Hero
@@ -616,6 +618,7 @@
 - [[nautechsystems-nautilus_trader|nautilus_trader]] — A high-performance algorithmic trading platform and event-dr...
 - [[nesquena-hermes-webui|hermes-webui]] — Hermes WebUI: The best way to use Hermes Agent from the web ... 🔥
 - [[newton-physics-newton|newton]] — An open-source, GPU-accelerated physics simulation engine bu...
+- [[nextlevelbuilder-ui-ux-pro-max-skill|ui-ux-pro-max-skill]] — An AI skill that provides design intelligence for building p... 🆕
 - [[nginx-nginx|nginx]] — The official NGINX Open Source repository. 🔥
 - [[nicobailon-pi-subagents|pi-subagents]] — Pi extension for async subagent delegation with truncation, ...
 - [[nightly-labs-openbot|openbot]] — A local-first desktop workspace for persistent AI teammates.... 🔥
@@ -634,6 +637,7 @@
 - [[nvidia-garak|garak]] — the LLM vulnerability scanner 🆕
 - [[nvidia-model-optimizer|Model-Optimizer]] — A unified library of SOTA model optimization techniques like... 🔥
 - [[nvidia-nemo-switchyard|Switchyard]] — Switchyard lets LLM applications route traffic across models... 🆕
+- [[nvidia-noca|NOCA]] — NVIDIA Open Computer Agent (NOCA): a computer-use agent and ... 🆕
 - [[nvidia-openshell|OpenShell]] — OpenShell is the safe, private runtime for autonomous AI age... 🆕
 - [[nvidia-personaplex|personaplex]] — PersonaPlex code. 🆕
 - [[nvidia-physicsnemo|physicsnemo]] — PhysicsNeMo is an open-source framework for researching, imp... 🆕
@@ -670,7 +674,7 @@
 - [[opendatalab-mineru|MinerU]] — Transforms complex documents like PDFs and Office docs into ...
 - [[opendataloader-project-opendataloader-pdf|opendataloader-pdf]] — PDF Parser for AI-ready data. Automate PDF accessibility. Op...
 - [[opengeos-geolibre|GeoLibre]] — A lightweight, cloud-native GIS platform for visualizing, ex... 🔥
-- [[openhackai-openhack|OpenHack]] — The #1 Open Source Pentest Harness 🆕
+- [[openhackai-openhack|OpenHack]] — The #1 Open Source Pentest Harness 🔥
 - [[openinterpreter-openinterpreter|openinterpreter]] — A coding agent for open models like Kimi K3 🔥
 - [[openmoss-moss-tts|MOSS-TTS]] — MOSS‑TTS Family is an open‑source speech and sound generatio...
 - [[openssl-openssl|openssl]] — General purpose TLS and crypto library
@@ -884,6 +888,7 @@
 - [[tt-a1i-archify|archify]] — Turn any idea, plan, or codebase into an interactive diagram...
 - [[tursodatabase-turso|turso]] — Turso is an in-process SQL database, compatible with SQLite. 🔥
 - [[tw93-pake|Pake]] — 🤱🏻 Turn any webpage into a desktop app with one command. 🆕
+- [[twbs-bootstrap|bootstrap]] — The most popular HTML, CSS, and JavaScript framework for dev... 🆕
 - [[twentyhq-twenty|twenty]] — The open alternative to Salesforce, designed for AI.
 - [[twobirdsfly-hentai-park|Hentai-Park]] — 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护... 🔥
 - [[twostraws-swiftui-agent-skill|SwiftUI-Agent-Skill]] — SwiftUI agent skill for Claude Code, Codex, and other AI too...
@@ -915,6 +920,7 @@
 - [[virattt-dexter|dexter]] — An autonomous agent for deep financial research 🔥
 - [[virgiliojr94-book-to-skill|book-to-skill]] — Turn any technical book PDF into a Claude Code skill — ready... 🆕
 - [[vitali87-code-graph-rag|code-graph-rag]] — The ultimate RAG for your monorepo. Query, understand, and e... 🔥
+- [[vitejs-vite|vite]] — Next generation frontend tooling. It's fast! 🆕
 - [[vllm-project-vllm-ascend|vllm-ascend]] — Community maintained hardware plugin for vLLM on Huawei Asce...
 - [[vllm-project-vllm|vllm]] — A high-throughput and memory-efficient inference and serving... 🆕
 - [[voidzero-dev-vite-plus|vite-plus]] — Vite+ is the unified toolchain and entry point for web devel... 🆕

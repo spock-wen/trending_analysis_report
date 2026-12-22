@@ -34,7 +34,7 @@ language: "Python"
 
 ## 相关项目
 
-[[scenario-labs-skills]] [[snailsploit-claude-red]] [[mengto-skills]] [[jamwithai-production-agentic-rag-course]] [[google-research-harness2]]
+[[hindsightai-hindsight]] [[snailsploit-claude-red]] [[hkuds-vibe-trading]] [[nvidia-physicsnemo]] [[hacksider-deep-live-cam]]
 
 **所属领域**: [[ai-agent]] [[security]] [[education]] [[science]]
 

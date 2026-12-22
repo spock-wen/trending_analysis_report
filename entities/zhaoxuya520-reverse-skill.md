@@ -38,7 +38,7 @@ Reverse Engineering / Authorized Penetration Testing / Security Research Skill R
 
 ## 相关项目
 
-[[snailsploit-claude-red]] [[sickn33-agentic-awesome-skills]] [[bwya77-vscode-dark-islands]] [[hkuds-vibe-trading]] [[affaan-m-ecc]]
+[[raphire-win11debloat]] [[snailsploit-claude-red]] [[hkuds-vibe-trading]] [[nvidia-physicsnemo]] [[hacksider-deep-live-cam]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[security]] [[science]]
 

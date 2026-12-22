@@ -36,7 +36,7 @@ Next-generation ORM for Node.js & TypeScript | PostgreSQL, MySQL, MariaDB, SQL S
 
 ## 相关项目
 
-[[snailsploit-claude-red]] [[scenario-labs-skills]] [[copilotkit-openbot]] [[immich-app-immich]] [[ag-ui-protocol-ag-ui]]
+[[leonxlnx-cinetic]] [[openhackai-openhack]] [[zhulinsen-daily_stock_analysis]] [[hacksider-deep-live-cam]] [[earendil-works-pi]]
 
 **所属领域**: [[data]] [[image-gen]]
 

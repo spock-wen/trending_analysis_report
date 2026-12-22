@@ -38,7 +38,7 @@ The most powerful and modular diffusion model GUI, api and backend with a graph/
 
 ## 相关项目
 
-[[scenario-labs-skills]] [[copilotkit-openbot]] [[hkuds-vibe-trading]] [[debpalash-voicestudio]] [[hiveforensics-ai-knolo-core]]
+[[hkuds-vibe-trading]] [[scenario-labs-skills]] [[hacksider-deep-live-cam]] [[vitejs-vite]] [[google-gnm]]
 
 **所属领域**: [[image-gen]]
 

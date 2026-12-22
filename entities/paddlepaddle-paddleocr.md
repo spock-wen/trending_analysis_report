@@ -37,7 +37,7 @@ Turn any PDF or image document into structured data for your AI. A powerful, lig
 
 ## 相关项目
 
-[[scenario-labs-skills]] [[snailsploit-claude-red]] [[copilotkit-openbot]] [[fastrepl-anarlog]] [[hkuds-vibe-trading]]
+[[hkuds-vibe-trading]] [[zhulinsen-daily_stock_analysis]] [[hacksider-deep-live-cam]] [[scenario-labs-skills]] [[earendil-works-pi]]
 
 **所属领域**: [[ai-agent]] [[data]] [[image-gen]]
 

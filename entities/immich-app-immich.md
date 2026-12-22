@@ -38,5 +38,5 @@ High performance self-hosted photo and video management solution.
 
 ## 相关项目
 
-[[ag-ui-protocol-ag-ui]] [[openhackai-openhack]] [[leonxlnx-cinetic]]
+[[earendil-works-pi]] [[leonxlnx-cinetic]] [[openhackai-openhack]] [[vitejs-vite]]
 

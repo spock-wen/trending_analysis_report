@@ -35,7 +35,7 @@ An Open Source Machine Learning Framework for Everyone
 
 ## 相关项目
 
-[[zeux-meshoptimizer]] [[mengto-skills]] [[jamwithai-production-agentic-rag-course]] [[hindsightai-hindsight]] [[xiaomingx-ai-money-maker-handbook]]
+[[jesdga95-basalt]] [[hindsightai-hindsight]] [[deepseek-ai-3fs]] [[jamwithai-production-agentic-rag-course]] [[qbittorrent-qbittorrent]]
 
 **所属领域**: [[education]]
 

@@ -34,7 +34,7 @@ Painless E2E Automation for Mobile and Web
 
 ## 相关项目
 
-[[bannedbook-fanqiang]] [[shanraisshan-claude-code-best-practice]] [[mahlernim-google-timeline-visualizer]] [[ravindu644-droidspaces-oss]] [[mengto-skills]]
+[[mahlernim-google-timeline-visualizer]] [[ravindu644-droidspaces-oss]] [[hkuds-vibe-trading]] [[kalil0321-reverse-api-engineer]] [[earendil-works-pi]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

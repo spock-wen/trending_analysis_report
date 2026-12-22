@@ -36,7 +36,7 @@ Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex an
 
 ## 相关项目
 
-[[huskerminion-techo5]] [[hkuds-vibe-trading]] [[aquasecurity-trivy]] [[gofiber-fiber]] [[abhinavxd-libredesk]]
+[[hkuds-vibe-trading]] [[huskerminion-techo5]] [[earendil-works-pi]] [[1jehuang-jcode]] [[alibaba-open-code-review]]
 
 **所属领域**: [[ai-agent]]
 

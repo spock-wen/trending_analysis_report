@@ -38,7 +38,7 @@ macOS video editor built for AI
 
 ## 相关项目
 
-[[xtool-org-xtool]] [[hkuds-vibe-trading]] [[vorssaint-vorssaint-utils]] [[manaflow-ai-cmux]] [[affaan-m-ecc]]
+[[hkuds-vibe-trading]] [[earendil-works-pi]] [[seemoo-lab-openhaystack]] [[1jehuang-jcode]] [[xtool-org-xtool]]
 
 **所属领域**: [[ai-agent]]
 

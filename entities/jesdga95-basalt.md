@@ -36,5 +36,5 @@ Local inference engine optimized for NVIDIA Blackwell
 
 ## 相关项目
 
-[[zeux-meshoptimizer]] [[qbittorrent-qbittorrent]] [[deepseek-ai-3fs]]
+[[qbittorrent-qbittorrent]] [[zeux-meshoptimizer]] [[deepseek-ai-3fs]]
 

@@ -38,7 +38,7 @@ language: "Python"
 
 ## 相关项目
 
-[[scenario-labs-skills]] [[snailsploit-claude-red]] [[sickn33-agentic-awesome-skills]] [[hkuds-vibe-trading]] [[obra-superpowers]]
+[[snailsploit-claude-red]] [[hkuds-vibe-trading]] [[hacksider-deep-live-cam]] [[kalil0321-reverse-api-engineer]] [[earendil-works-pi]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[security]]
 

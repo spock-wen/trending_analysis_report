@@ -38,7 +38,7 @@ OpenAI Plugins
 
 ## 相关项目
 
-[[hkuds-vibe-trading]] [[mksglu-context-mode]] [[hiveforensics-ai-knolo-core]] [[affaan-m-ecc]] [[1jehuang-jcode]]
+[[hkuds-vibe-trading]] [[earendil-works-pi]] [[1jehuang-jcode]] [[hiveforensics-ai-knolo-core]] [[twbs-bootstrap]]
 
 **所属领域**: [[ai-agent]]
 

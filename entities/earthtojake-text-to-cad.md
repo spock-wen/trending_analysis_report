@@ -38,7 +38,7 @@ Give your agent CAD superpowers.
 
 ## 相关项目
 
-[[zeux-meshoptimizer]] [[scenario-labs-skills]] [[php-php-src]] [[elementalsouls-claude-bughunter]] [[hkuds-vibe-trading]]
+[[hkuds-vibe-trading]] [[elementalsouls-claude-bughunter]] [[hacksider-deep-live-cam]] [[php-php-src]] [[earendil-works-pi]]
 
 **所属领域**: [[ai-agent]] [[erp]]
 

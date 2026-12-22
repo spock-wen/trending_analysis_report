@@ -38,7 +38,7 @@ Fastest and only macOS Dictation app with on-device STT and custom trained AI en
 
 ## 相关项目
 
-[[shanraisshan-claude-code-best-practice]] [[xtool-org-xtool]] [[scenario-labs-skills]] [[huskerminion-techo5]] [[mengto-skills]]
+[[hkuds-vibe-trading]] [[scenario-labs-skills]] [[kalil0321-reverse-api-engineer]] [[huskerminion-techo5]] [[earendil-works-pi]]
 
 **所属领域**: [[ai-agent]] [[web]] [[audio]]
 

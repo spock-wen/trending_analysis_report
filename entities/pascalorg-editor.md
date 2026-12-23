@@ -38,7 +38,7 @@ Open-source 3D architectural editor with a local CLI, MCP tools, and practical w
 
 ## 相关项目
 
-[[leonxlnx-cinetic]] [[hkuds-vibe-trading]] [[openhackai-openhack]] [[hacksider-deep-live-cam]] [[kalil0321-reverse-api-engineer]]
+[[1jehuang-jcode]] [[google-skills]] [[vitejs-vite]] [[openhackai-openhack]] [[hacksider-deep-live-cam]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

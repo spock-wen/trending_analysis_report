@@ -35,5 +35,5 @@ Deepfakes Software For All
 
 ## 相关项目
 
-[[google-skills]] [[hkuds-vibe-trading]] [[google-gnm]] [[hacksider-deep-live-cam]]
+[[hacksider-deep-live-cam]] [[google-gnm]] [[google-skills]] [[hkuds-vibe-trading]]
 

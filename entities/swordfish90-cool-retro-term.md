@@ -34,7 +34,7 @@ A good looking terminal emulator which mimics the old cathode display...
 
 ## 相关项目
 
-[[earendil-works-pi]] [[nvidia-noca]] [[kalil0321-reverse-api-engineer]] [[hacksider-deep-live-cam]]
+[[sickn33-agentic-awesome-skills]] [[hacksider-deep-live-cam]] [[nvidia-noca]] [[earendil-works-pi]]
 
 **所属领域**: [[cli]]
 

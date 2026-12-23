@@ -38,7 +38,7 @@ CLI tool for configuring and monitoring Claude Code
 
 ## 相关项目
 
-[[hkuds-vibe-trading]] [[nvidia-physicsnemo]] [[hacksider-deep-live-cam]] [[kalil0321-reverse-api-engineer]] [[earendil-works-pi]]
+[[1jehuang-jcode]] [[google-skills]] [[xtool-org-xtool]] [[ruvnet-ruflo]] [[hacksider-deep-live-cam]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[devops]]
 

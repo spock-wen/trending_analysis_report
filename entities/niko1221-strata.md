@@ -36,7 +36,7 @@ Big AI models on any consumer hardware: one-click install for Windows / Linux / 
 
 ## 相关项目
 
-[[jesdga95-basalt]] [[hkuds-vibe-trading]] [[hacksider-deep-live-cam]] [[kalil0321-reverse-api-engineer]] [[earendil-works-pi]]
+[[1jehuang-jcode]] [[google-skills]] [[jesdga95-basalt]] [[hacksider-deep-live-cam]] [[sickn33-agentic-awesome-skills]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

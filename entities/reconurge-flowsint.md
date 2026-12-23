@@ -37,7 +37,7 @@ A modern platform for visual, flexible, and extensible graph-based investigation
 
 ## 相关项目
 
-[[leonxlnx-cinetic]] [[openhackai-openhack]] [[snailsploit-claude-red]] [[earendil-works-pi]] [[0x4m4-hexstrike-ai]]
+[[vitejs-vite]] [[openhackai-openhack]] [[0x4m4-hexstrike-ai]] [[snailsploit-claude-red]] [[affaan-m-ecc]]
 
 **所属领域**: [[security]]
 

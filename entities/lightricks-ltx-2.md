@@ -37,7 +37,7 @@ Official Python inference and LoRA trainer package for the LTX-2 audio–video g
 
 ## 相关项目
 
-[[hkuds-vibe-trading]] [[scenario-labs-skills]] [[hacksider-deep-live-cam]] [[huskerminion-techo5]] [[earendil-works-pi]]
+[[1jehuang-jcode]] [[google-skills]] [[hacksider-deep-live-cam]] [[alishahryar1-free-claude-code]] [[huskerminion-techo5]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

@@ -35,5 +35,5 @@ The Free Software Media System - Server Backend & API
 
 ## 相关项目
 
-[[ntdevlabs-tiny11builder]] [[sonarr-sonarr]] [[zaneris-passenger]] [[jiafeimiao-k-cat-discimagestudio]]
+[[zaneris-passenger]] [[sonarr-sonarr]] [[jiafeimiao-k-cat-discimagestudio]] [[ntdevlabs-tiny11builder]]
 

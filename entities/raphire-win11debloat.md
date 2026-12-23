@@ -36,7 +36,7 @@ A simple, lightweight PowerShell script that allows you to remove pre-installed 
 
 ## 相关项目
 
-[[hacksider-deep-live-cam]] [[kalil0321-reverse-api-engineer]] [[earendil-works-pi]] [[nvidia-noca]] [[actions-runner-images]]
+[[zhaoxuya520-reverse-skill]] [[hacksider-deep-live-cam]] [[actions-runner-images]] [[bwya77-vscode-dark-islands]] [[sickn33-agentic-awesome-skills]]
 
 **所属领域**: [[cli]]
 

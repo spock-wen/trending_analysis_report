@@ -35,7 +35,7 @@ language: "Python"
 
 ## 相关项目
 
-[[snailsploit-claude-red]] [[hkuds-vibe-trading]] [[zhulinsen-daily_stock_analysis]] [[hacksider-deep-live-cam]] [[nvidia-physicsnemo]]
+[[1jehuang-jcode]] [[google-skills]] [[fastrepl-anarlog]] [[alibaba-open-code-review]] [[hacksider-deep-live-cam]]
 
 **所属领域**: [[ai-agent]] [[data]] [[security]] [[science]]
 

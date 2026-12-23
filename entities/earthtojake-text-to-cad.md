@@ -38,7 +38,7 @@ Give your agent CAD superpowers.
 
 ## 相关项目
 
-[[hkuds-vibe-trading]] [[elementalsouls-claude-bughunter]] [[hacksider-deep-live-cam]] [[php-php-src]] [[earendil-works-pi]]
+[[1jehuang-jcode]] [[google-skills]] [[obra-superpowers]] [[elementalsouls-claude-bughunter]] [[hacksider-deep-live-cam]]
 
 **所属领域**: [[ai-agent]] [[erp]]
 

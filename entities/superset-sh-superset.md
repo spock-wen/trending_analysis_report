@@ -34,7 +34,7 @@ IDE for the AI Agents Era - Run an army of Claude Code, Codex, etc. on your mach
 
 ## 相关项目
 
-[[leonxlnx-cinetic]] [[hkuds-vibe-trading]] [[openhackai-openhack]] [[earendil-works-pi]] [[1jehuang-jcode]]
+[[1jehuang-jcode]] [[google-skills]] [[vitejs-vite]] [[openhackai-openhack]] [[leonxlnx-cinetic]]
 
 **所属领域**: [[ai-agent]]
 

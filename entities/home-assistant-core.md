@@ -36,7 +36,7 @@ language: "Python"
 
 ## 相关项目
 
-[[snailsploit-claude-red]] [[hkuds-vibe-trading]] [[hacksider-deep-live-cam]] [[0x4m4-hexstrike-ai]] [[google-gnm]]
+[[google-skills]] [[hacksider-deep-live-cam]] [[0x4m4-hexstrike-ai]] [[snailsploit-claude-red]] [[affaan-m-ecc]]
 
 **所属领域**: [[security]]
 

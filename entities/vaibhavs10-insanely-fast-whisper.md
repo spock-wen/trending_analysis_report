@@ -35,7 +35,7 @@ No description
 
 ## 相关项目
 
-[[patchy631-ai-engineering-hub]] [[xiaolai-the-craft-of-selfteaching]] [[hkuds-vibe-trading]] [[earendil-works-pi]] [[1jehuang-jcode]]
+[[1jehuang-jcode]] [[google-skills]] [[openai-openai-cookbook]] [[xiaolai-the-craft-of-selfteaching]] [[patchy631-ai-engineering-hub]]
 
 **所属领域**: [[ai-agent]]
 

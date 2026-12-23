@@ -38,7 +38,7 @@ Free, local plugin that keeps tool output out of your coding agent's context win
 
 ## 相关项目
 
-[[hkuds-vibe-trading]] [[alibaba-open-code-review]] [[hacksider-deep-live-cam]] [[kalil0321-reverse-api-engineer]] [[earendil-works-pi]]
+[[twbs-bootstrap]] [[1jehuang-jcode]] [[google-skills]] [[fastrepl-anarlog]] [[alibaba-open-code-review]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]]
 

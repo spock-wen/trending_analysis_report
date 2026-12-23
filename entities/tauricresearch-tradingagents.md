@@ -38,7 +38,7 @@ TradingAgents: Towards Agentic Finance Research
 
 ## 相关项目
 
-[[leonxlnx-cinetic]] [[hkuds-vibe-trading]] [[openhackai-openhack]] [[nvidia-physicsnemo]] [[earendil-works-pi]]
+[[1jehuang-jcode]] [[google-skills]] [[vitejs-vite]] [[openhackai-openhack]] [[zigzagboi1-v14.00-v14.23-research]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

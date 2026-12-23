@@ -38,7 +38,7 @@ Original Apollo 11 Guidance Computer (AGC) source code for the command and lunar
 
 ## 相关项目
 
-[[kalil0321-reverse-api-engineer]] [[hacksider-deep-live-cam]] [[earendil-works-pi]] [[nvidia-noca]] [[zigzagboi1-v14.00-v14.23-research]]
+[[hacksider-deep-live-cam]] [[zigzagboi1-v14.00-v14.23-research]] [[sickn33-agentic-awesome-skills]] [[nvidia-noca]] [[earendil-works-pi]]
 
 **所属领域**: [[cli]]
 

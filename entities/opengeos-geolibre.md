@@ -36,7 +36,7 @@ A lightweight, cloud-native GIS platform for visualizing, exploring, and analyzi
 
 ## 相关项目
 
-[[leonxlnx-cinetic]] [[openhackai-openhack]] [[zhulinsen-daily_stock_analysis]] [[kalil0321-reverse-api-engineer]] [[earendil-works-pi]]
+[[twbs-bootstrap]] [[fastrepl-anarlog]] [[vitejs-vite]] [[alibaba-open-code-review]] [[openhackai-openhack]]
 
 **所属领域**: [[web]] [[data]]
 

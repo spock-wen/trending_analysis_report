@@ -37,7 +37,7 @@ Self-hosted deployment platform
 
 ## 相关项目
 
-[[leonxlnx-cinetic]] [[nvidia-physicsnemo]] [[openhackai-openhack]] [[koala73-worldmonitor]] [[ruvnet-ruflo]]
+[[vitejs-vite]] [[xtool-org-xtool]] [[ruvnet-ruflo]] [[openhackai-openhack]] [[leonxlnx-cinetic]]
 
 **所属领域**: [[devops]]
 

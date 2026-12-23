@@ -34,7 +34,7 @@ Stable Diffusion web UI
 
 ## 相关项目
 
-[[hkuds-vibe-trading]] [[scenario-labs-skills]] [[hacksider-deep-live-cam]] [[kalil0321-reverse-api-engineer]] [[nvidia-noca]]
+[[twbs-bootstrap]] [[google-skills]] [[vitejs-vite]] [[hacksider-deep-live-cam]] [[mengto-skills]]
 
 **所属领域**: [[web]] [[image-gen]]
 

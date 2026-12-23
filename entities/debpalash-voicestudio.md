@@ -38,7 +38,7 @@ VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice clo
 
 ## 相关项目
 
-[[scenario-labs-skills]] [[hkuds-vibe-trading]] [[hacksider-deep-live-cam]] [[huskerminion-techo5]] [[alishahryar1-free-claude-code]]
+[[google-skills]] [[hacksider-deep-live-cam]] [[alishahryar1-free-claude-code]] [[huskerminion-techo5]] [[hkuds-vibe-trading]]
 
 **所属领域**: [[audio]]
 

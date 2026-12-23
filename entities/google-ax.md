@@ -37,7 +37,7 @@ Google's open agentic orchestration runtime
 
 ## 相关项目
 
-[[hkuds-vibe-trading]] [[huskerminion-techo5]] [[earendil-works-pi]] [[1jehuang-jcode]] [[alibaba-open-code-review]]
+[[1jehuang-jcode]] [[google-skills]] [[alibaba-open-code-review]] [[huskerminion-techo5]] [[gofiber-fiber]]
 
 **所属领域**: [[ai-agent]]
 

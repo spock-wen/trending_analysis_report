@@ -34,7 +34,7 @@ End-to-end, code-first tutorials for building production-grade GenAI agents. Fro
 
 ## 相关项目
 
-[[hindsightai-hindsight]] [[hkuds-vibe-trading]] [[php-php-src]] [[jamwithai-production-agentic-rag-course]] [[xtool-org-xtool]]
+[[openai-openai-cookbook]] [[xtool-org-xtool]] [[ruvnet-ruflo]] [[elementalsouls-claude-bughunter]] [[mengto-skills]]
 
 **所属领域**: [[ai-agent]] [[devops]] [[education]] [[erp]]
 

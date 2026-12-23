@@ -35,7 +35,7 @@ Fullstack app framework for web, desktop, and mobile.
 
 ## 相关项目
 
-[[kalil0321-reverse-api-engineer]] [[nvidia-noca]] [[1jehuang-jcode]] [[horizon-rust-horizon]] [[fastrepl-anarlog]]
+[[twbs-bootstrap]] [[1jehuang-jcode]] [[fastrepl-anarlog]] [[horizon-rust-horizon]] [[mengto-skills]]
 
 **所属领域**: [[web]]
 

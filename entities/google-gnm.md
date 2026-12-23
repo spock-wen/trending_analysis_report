@@ -1,20 +1,20 @@
 ---
 title: "google/GNM"
 created: 2026-12-20
-updated: 2026-12-23
-last_active: 2026-12-23
+updated: 2026-12-24
+last_active: 2026-12-24
 type: tool
 tags: [python, data, rising]
-sources: [raw/trending/2026-12-23.json]
+sources: [raw/trending/2026-12-24.json]
 confidence: high
-trending_count_daily: 4
+trending_count_daily: 5
 trending_count_weekly: 0
 trending_count_monthly: 0
-consecutive_days: 4
+consecutive_days: 5
 first_trending: 2026-12-20
-last_trending: 2026-12-23
+last_trending: 2026-12-24
 peak_rank: 1
-total_stars: 8159
+total_stars: 8949
 language: "Python"
 ---
 
@@ -23,13 +23,14 @@ language: "Python"
 An open ecosystem of parametric human models and perception stacks, starting with GNM Head.
 
 - 语言: Python
-- 上榜次数: 4 次
-- 连续上榜: 4 天
+- 上榜次数: 5 次
+- 连续上榜: 5 天
 - 最高排名: #1
 - 链接: [google/GNM](https://github.com/google/GNM)
 
 ## 上榜历史
 
+  - 2026-12-24: #2, +1059⭐
   - 2026-12-23: #2, +2300⭐
   - 2026-12-22: #2, +1826⭐
   - 2026-12-21: #1, +1241⭐
@@ -37,7 +38,7 @@ An open ecosystem of parametric human models and perception stacks, starting wit
 
 ## 相关项目
 
-[[hkuds-vibe-trading]] [[zhulinsen-daily_stock_analysis]] [[hacksider-deep-live-cam]] [[fastrepl-anarlog]] [[alibaba-open-code-review]]
+[[google-skills]] [[fastrepl-anarlog]] [[alibaba-open-code-review]] [[hacksider-deep-live-cam]] [[zhulinsen-daily_stock_analysis]]
 
 **所属领域**: [[data]]
 

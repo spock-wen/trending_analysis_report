@@ -38,5 +38,5 @@ Tool for automatic PS5 executables porting to Linux and Windows
 
 ## 相关项目
 
-[[jesdga95-basalt]] [[qbittorrent-qbittorrent]] [[zeux-meshoptimizer]] [[deepseek-ai-3fs]]
+[[deepseek-ai-3fs]] [[jesdga95-basalt]] [[zeux-meshoptimizer]] [[qbittorrent-qbittorrent]]
 

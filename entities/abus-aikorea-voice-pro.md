@@ -34,7 +34,7 @@ Gradio WebUI for creators and developers, featuring key TTS (Edge-TTS, kokoro) a
 
 ## 相关项目
 
-[[hkuds-vibe-trading]] [[scenario-labs-skills]] [[hacksider-deep-live-cam]] [[kalil0321-reverse-api-engineer]] [[earendil-works-pi]]
+[[twbs-bootstrap]] [[1jehuang-jcode]] [[google-skills]] [[hacksider-deep-live-cam]] [[mengto-skills]]
 
 **所属领域**: [[ai-agent]] [[web]] [[audio]]
 

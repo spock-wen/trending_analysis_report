@@ -34,7 +34,7 @@ Ruby on Rails
 
 ## 相关项目
 
-[[we-promise-sure]] [[docusealco-docuseal]] [[hkuds-vibe-trading]] [[earendil-works-pi]] [[1jehuang-jcode]]
+[[1jehuang-jcode]] [[google-skills]] [[docusealco-docuseal]] [[we-promise-sure]] [[chatwoot-chatwoot]]
 
 **所属领域**: [[ai-agent]]
 

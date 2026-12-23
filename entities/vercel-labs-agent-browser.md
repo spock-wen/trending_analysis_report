@@ -38,7 +38,7 @@ Browser automation CLI for AI agents
 
 ## 相关项目
 
-[[hkuds-vibe-trading]] [[kalil0321-reverse-api-engineer]] [[hacksider-deep-live-cam]] [[earendil-works-pi]] [[nvidia-noca]]
+[[twbs-bootstrap]] [[1jehuang-jcode]] [[fastrepl-anarlog]] [[google-skills]] [[horizon-rust-horizon]]
 
 **所属领域**: [[ai-agent]] [[web]] [[cli]]
 

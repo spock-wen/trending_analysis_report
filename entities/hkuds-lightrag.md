@@ -34,7 +34,7 @@ language: "Python"
 
 ## 相关项目
 
-[[hkuds-vibe-trading]] [[scenario-labs-skills]] [[hacksider-deep-live-cam]] [[vitejs-vite]] [[google-gnm]]
+[[google-skills]] [[vitejs-vite]] [[hacksider-deep-live-cam]] [[hiveforensics-ai-knolo-core]] [[hkuds-vibe-trading]]
 
 **所属领域**: [[image-gen]]
 

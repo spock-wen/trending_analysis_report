@@ -34,7 +34,7 @@ Agent-driven research knowledge base. Agents collect, search, and synthesize web
 
 ## 相关项目
 
-[[hkuds-vibe-trading]] [[nvidia-physicsnemo]] [[hacksider-deep-live-cam]] [[kalil0321-reverse-api-engineer]] [[earendil-works-pi]]
+[[twbs-bootstrap]] [[1jehuang-jcode]] [[google-skills]] [[hacksider-deep-live-cam]] [[mengto-skills]]
 
 **所属领域**: [[ai-agent]] [[web]] [[science]]
 

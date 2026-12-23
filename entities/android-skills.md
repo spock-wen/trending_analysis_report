@@ -36,7 +36,7 @@ No description
 
 ## 相关项目
 
-[[mahlernim-google-timeline-visualizer]] [[hkuds-vibe-trading]] [[ravindu644-droidspaces-oss]] [[earendil-works-pi]] [[1jehuang-jcode]]
+[[1jehuang-jcode]] [[google-skills]] [[ravindu644-droidspaces-oss]] [[bannedbook-fanqiang]] [[hkuds-vibe-trading]]
 
 **所属领域**: [[ai-agent]]
 

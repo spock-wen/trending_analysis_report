@@ -34,7 +34,7 @@ This repository started out as a learning in public project for myself and has n
 
 ## 相关项目
 
-[[hindsightai-hindsight]] [[nvidia-physicsnemo]] [[hacksider-deep-live-cam]] [[kalil0321-reverse-api-engineer]] [[earendil-works-pi]]
+[[obra-superpowers]] [[xtool-org-xtool]] [[ruvnet-ruflo]] [[hacksider-deep-live-cam]] [[mattpocock-skills]]
 
 **所属领域**: [[cli]] [[devops]] [[education]]
 

@@ -34,7 +34,7 @@ This open-source curriculum introduces the fundamentals of Model Context Protoco
 
 ## 相关项目
 
-[[patchy631-ai-engineering-hub]] [[xiaolai-the-craft-of-selfteaching]] [[hindsightai-hindsight]] [[hkuds-vibe-trading]] [[earendil-works-pi]]
+[[1jehuang-jcode]] [[google-skills]] [[openai-openai-cookbook]] [[mengto-skills]] [[xiaolai-the-craft-of-selfteaching]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

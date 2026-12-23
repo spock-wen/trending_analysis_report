@@ -34,7 +34,7 @@ Curated list of project-based tutorials
 
 ## 相关项目
 
-[[hindsightai-hindsight]] [[hkuds-vibe-trading]] [[hacksider-deep-live-cam]] [[jamwithai-production-agentic-rag-course]] [[google-gnm]]
+[[google-skills]] [[hacksider-deep-live-cam]] [[mengto-skills]] [[jamwithai-production-agentic-rag-course]] [[xiaomingx-ai-money-maker-handbook]]
 
 **所属领域**: [[education]]
 

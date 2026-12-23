@@ -35,7 +35,7 @@ GitNexus: The Zero-Server Code Intelligence Engine - GitNexus is a client-side k
 
 ## 相关项目
 
-[[leonxlnx-cinetic]] [[hkuds-vibe-trading]] [[openhackai-openhack]] [[kalil0321-reverse-api-engineer]] [[hacksider-deep-live-cam]]
+[[twbs-bootstrap]] [[1jehuang-jcode]] [[google-skills]] [[vitejs-vite]] [[openhackai-openhack]]
 
 **所属领域**: [[ai-agent]] [[web]] [[cli]]
 

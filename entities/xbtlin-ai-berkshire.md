@@ -38,7 +38,7 @@ AI 时代的伯克希尔：基于 Claude Code / Codex 的价值投资研究框�
 
 ## 相关项目
 
-[[hkuds-vibe-trading]] [[nvidia-physicsnemo]] [[hacksider-deep-live-cam]] [[earendil-works-pi]] [[1jehuang-jcode]]
+[[1jehuang-jcode]] [[google-skills]] [[hacksider-deep-live-cam]] [[zigzagboi1-v14.00-v14.23-research]] [[affaan-m-ecc]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

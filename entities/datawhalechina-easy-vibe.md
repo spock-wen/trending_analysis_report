@@ -36,7 +36,7 @@ language: "JavaScript"
 
 ## 相关项目
 
-[[hindsightai-hindsight]] [[xiaomingx-ai-money-maker-handbook]] [[zhulinsen-daily_stock_analysis]] [[jamwithai-production-agentic-rag-course]] [[twbs-bootstrap]]
+[[twbs-bootstrap]] [[fastrepl-anarlog]] [[alibaba-open-code-review]] [[mengto-skills]] [[zhulinsen-daily_stock_analysis]]
 
 **所属领域**: [[data]] [[education]]
 

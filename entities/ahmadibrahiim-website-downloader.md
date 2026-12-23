@@ -34,7 +34,7 @@ language: "HTML"
 
 ## 相关项目
 
-[[shanraisshan-claude-code-best-practice]] [[kalil0321-reverse-api-engineer]] [[hacksider-deep-live-cam]] [[nvidia-noca]] [[jakubantalik-transitions.dev]]
+[[twbs-bootstrap]] [[jakubantalik-transitions.dev]] [[vitejs-vite]] [[hacksider-deep-live-cam]] [[mengto-skills]]
 
 **所属领域**: [[web]] [[image-gen]]
 

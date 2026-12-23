@@ -34,7 +34,7 @@ The open-source cloud for agents & devs. Including Auth, Databases, Storage, Fun
 
 ## 相关项目
 
-[[leonxlnx-cinetic]] [[hkuds-vibe-trading]] [[openhackai-openhack]] [[zhulinsen-daily_stock_analysis]] [[earendil-works-pi]]
+[[1jehuang-jcode]] [[google-skills]] [[vitejs-vite]] [[fastrepl-anarlog]] [[alibaba-open-code-review]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

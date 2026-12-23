@@ -38,7 +38,7 @@ Taste-Skill - gives your AI good taste. stops the AI from generating boring, gen
 
 ## 相关项目
 
-[[hkuds-vibe-trading]] [[earendil-works-pi]] [[1jehuang-jcode]] [[hiveforensics-ai-knolo-core]] [[twbs-bootstrap]]
+[[twbs-bootstrap]] [[1jehuang-jcode]] [[google-skills]] [[openai-plugins]] [[affaan-m-ecc]]
 
 **所属领域**: [[ai-agent]]
 

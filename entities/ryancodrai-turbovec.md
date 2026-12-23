@@ -38,7 +38,7 @@ A vector index built on TurboQuant, written in Rust with Python bindings
 
 ## 相关项目
 
-[[hkuds-vibe-trading]] [[earendil-works-pi]] [[1jehuang-jcode]] [[horizon-rust-horizon]] [[fastrepl-anarlog]]
+[[1jehuang-jcode]] [[fastrepl-anarlog]] [[google-skills]] [[horizon-rust-horizon]] [[danieldaeschle-rusty-teams]]
 
 **所属领域**: [[ai-agent]]
 

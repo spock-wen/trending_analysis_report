@@ -36,7 +36,7 @@ The open-source, cross-platform API client for GraphQL, REST, WebSockets, SSE an
 
 ## 相关项目
 
-[[leonxlnx-cinetic]] [[openhackai-openhack]] [[kalil0321-reverse-api-engineer]] [[hacksider-deep-live-cam]] [[earendil-works-pi]]
+[[twbs-bootstrap]] [[vitejs-vite]] [[openhackai-openhack]] [[mengto-skills]] [[hacksider-deep-live-cam]]
 
 **所属领域**: [[web]] [[cli]]
 

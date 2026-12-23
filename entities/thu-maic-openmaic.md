@@ -38,7 +38,7 @@ Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learnin
 
 ## 相关项目
 
-[[hindsightai-hindsight]] [[leonxlnx-cinetic]] [[hkuds-vibe-trading]] [[openhackai-openhack]] [[hacksider-deep-live-cam]]
+[[1jehuang-jcode]] [[google-skills]] [[vitejs-vite]] [[openhackai-openhack]] [[hacksider-deep-live-cam]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[education]]
 

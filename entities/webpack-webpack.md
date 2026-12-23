@@ -34,7 +34,7 @@ A bundler for javascript and friends. Packs many modules into a few bundled asse
 
 ## 相关项目
 
-[[kalil0321-reverse-api-engineer]] [[hacksider-deep-live-cam]] [[nvidia-noca]] [[vitejs-vite]] [[hiveforensics-ai-knolo-core]]
+[[twbs-bootstrap]] [[vitejs-vite]] [[hacksider-deep-live-cam]] [[mengto-skills]] [[openai-plugins]]
 
 **所属领域**: [[web]] [[image-gen]]
 

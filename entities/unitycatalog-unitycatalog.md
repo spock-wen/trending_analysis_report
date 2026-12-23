@@ -34,7 +34,7 @@ Open, Multi-modal Catalog for Data & AI
 
 ## 相关项目
 
-[[hkuds-vibe-trading]] [[alibaba-open-code-review]] [[zhulinsen-daily_stock_analysis]] [[floci-io-floci]] [[earendil-works-pi]]
+[[1jehuang-jcode]] [[google-skills]] [[fastrepl-anarlog]] [[alibaba-open-code-review]] [[zhulinsen-daily_stock_analysis]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

@@ -36,7 +36,7 @@ Kimi Code CLI is your next CLI agent.
 
 ## 相关项目
 
-[[hkuds-vibe-trading]] [[hacksider-deep-live-cam]] [[kalil0321-reverse-api-engineer]] [[earendil-works-pi]] [[nvidia-noca]]
+[[1jehuang-jcode]] [[google-skills]] [[hacksider-deep-live-cam]] [[sickn33-agentic-awesome-skills]] [[nvidia-noca]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

@@ -34,7 +34,7 @@ A practical Douyin downloader for both single-item and profile batch downloads, 
 
 ## 相关项目
 
-[[hkuds-vibe-trading]] [[alibaba-open-code-review]] [[hacksider-deep-live-cam]] [[kalil0321-reverse-api-engineer]] [[zhulinsen-daily_stock_analysis]]
+[[twbs-bootstrap]] [[google-skills]] [[fastrepl-anarlog]] [[alibaba-open-code-review]] [[hacksider-deep-live-cam]]
 
 **所属领域**: [[web]] [[data]]
 

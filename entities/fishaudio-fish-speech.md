@@ -37,7 +37,7 @@ SOTA Open Source TTS
 
 ## 相关项目
 
-[[hkuds-vibe-trading]] [[scenario-labs-skills]] [[hacksider-deep-live-cam]] [[huskerminion-techo5]] [[alishahryar1-free-claude-code]]
+[[google-skills]] [[hacksider-deep-live-cam]] [[alishahryar1-free-claude-code]] [[huskerminion-techo5]] [[hkuds-vibe-trading]]
 
 **所属领域**: [[audio]]
 

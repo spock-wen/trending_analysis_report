@@ -34,7 +34,7 @@ language: "HTML"
 
 ## 相关项目
 
-[[hindsightai-hindsight]] [[xiaomingx-ai-money-maker-handbook]] [[shanraisshan-claude-code-best-practice]] [[kalil0321-reverse-api-engineer]] [[nvidia-noca]]
+[[twbs-bootstrap]] [[jakubantalik-transitions.dev]] [[mengto-skills]] [[jamwithai-production-agentic-rag-course]] [[kalil0321-reverse-api-engineer]]
 
 **所属领域**: [[web]] [[education]]
 

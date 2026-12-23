@@ -36,7 +36,7 @@ A coding agent for open models like Kimi K3
 
 ## 相关项目
 
-[[hkuds-vibe-trading]] [[elementalsouls-claude-bughunter]] [[php-php-src]] [[earendil-works-pi]] [[1jehuang-jcode]]
+[[1jehuang-jcode]] [[fastrepl-anarlog]] [[google-skills]] [[horizon-rust-horizon]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]] [[erp]]
 

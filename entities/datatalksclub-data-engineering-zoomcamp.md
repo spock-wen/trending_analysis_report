@@ -35,7 +35,7 @@ Data Engineering Zoomcamp is a free 9-week course on building production-ready d
 
 ## 相关项目
 
-[[patchy631-ai-engineering-hub]] [[xiaolai-the-craft-of-selfteaching]] [[hindsightai-hindsight]] [[zhulinsen-daily_stock_analysis]] [[xiaomingx-ai-money-maker-handbook]]
+[[fastrepl-anarlog]] [[openai-openai-cookbook]] [[alibaba-open-code-review]] [[mengto-skills]] [[zhulinsen-daily_stock_analysis]]
 
 **所属领域**: [[data]] [[education]]
 

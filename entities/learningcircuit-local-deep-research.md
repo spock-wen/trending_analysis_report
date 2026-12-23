@@ -34,7 +34,7 @@ language: "Python"
 
 ## 相关项目
 
-[[hindsightai-hindsight]] [[snailsploit-claude-red]] [[hkuds-vibe-trading]] [[nvidia-physicsnemo]] [[hacksider-deep-live-cam]]
+[[1jehuang-jcode]] [[google-skills]] [[hacksider-deep-live-cam]] [[0x4m4-hexstrike-ai]] [[mengto-skills]]
 
 **所属领域**: [[ai-agent]] [[security]] [[education]] [[science]]
 

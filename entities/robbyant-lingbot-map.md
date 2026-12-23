@@ -38,7 +38,7 @@ language: "Python"
 
 ## 相关项目
 
-[[hkuds-vibe-trading]] [[zhulinsen-daily_stock_analysis]] [[hacksider-deep-live-cam]] [[nvidia-physicsnemo]] [[google-research-harness2]]
+[[google-skills]] [[fastrepl-anarlog]] [[alibaba-open-code-review]] [[hacksider-deep-live-cam]] [[zhulinsen-daily_stock_analysis]]
 
 **所属领域**: [[data]] [[science]]
 

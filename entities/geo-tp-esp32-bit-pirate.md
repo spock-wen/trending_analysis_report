@@ -34,7 +34,7 @@ A Hardware Hacking Tool with Web-Based CLI That Speaks Every Protocol
 
 ## 相关项目
 
-[[jesdga95-basalt]] [[deepseek-ai-3fs]] [[kalil0321-reverse-api-engineer]] [[hacksider-deep-live-cam]] [[earendil-works-pi]]
+[[twbs-bootstrap]] [[jesdga95-basalt]] [[hacksider-deep-live-cam]] [[mengto-skills]] [[kalil0321-reverse-api-engineer]]
 
 **所属领域**: [[web]] [[cli]]
 

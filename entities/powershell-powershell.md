@@ -34,7 +34,7 @@ PowerShell for every system!
 
 ## 相关项目
 
-[[ntdevlabs-tiny11builder]] [[jiafeimiao-k-cat-discimagestudio]] [[hacksider-deep-live-cam]] [[kalil0321-reverse-api-engineer]] [[earendil-works-pi]]
+[[jiafeimiao-k-cat-discimagestudio]] [[ntdevlabs-tiny11builder]] [[hacksider-deep-live-cam]] [[sickn33-agentic-awesome-skills]] [[nvidia-noca]]
 
 **所属领域**: [[cli]]
 

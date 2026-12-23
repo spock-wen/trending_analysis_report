@@ -34,7 +34,7 @@ A simple tool for coordinating several AI agents.
 
 ## 相关项目
 
-[[hkuds-vibe-trading]] [[earendil-works-pi]] [[1jehuang-jcode]] [[penpot-penpot]] [[google-skills]]
+[[1jehuang-jcode]] [[google-skills]] [[penpot-penpot]] [[hkuds-vibe-trading]] [[earendil-works-pi]]
 
 **所属领域**: [[ai-agent]]
 

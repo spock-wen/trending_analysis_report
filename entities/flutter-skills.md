@@ -34,7 +34,7 @@ No description
 
 ## 相关项目
 
-[[hkuds-vibe-trading]] [[earendil-works-pi]] [[1jehuang-jcode]] [[chen08209-flclash]] [[flutter-flutter]]
+[[1jehuang-jcode]] [[google-skills]] [[flutter-flutter]] [[hkuds-vibe-trading]] [[localsend-localsend]]
 
 **所属领域**: [[ai-agent]]
 

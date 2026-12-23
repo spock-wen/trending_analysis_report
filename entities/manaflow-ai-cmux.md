@@ -37,7 +37,7 @@ Open source Ghostty-based macOS terminal with vertical tabs and notifications fo
 
 ## 相关项目
 
-[[hkuds-vibe-trading]] [[hacksider-deep-live-cam]] [[kalil0321-reverse-api-engineer]] [[earendil-works-pi]] [[seemoo-lab-openhaystack]]
+[[seemoo-lab-openhaystack]] [[1jehuang-jcode]] [[google-skills]] [[xtool-org-xtool]] [[hacksider-deep-live-cam]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

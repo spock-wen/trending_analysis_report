@@ -38,7 +38,7 @@ Reverse Engineering / Authorized Penetration Testing / Security Research Skill R
 
 ## 相关项目
 
-[[raphire-win11debloat]] [[snailsploit-claude-red]] [[hkuds-vibe-trading]] [[nvidia-physicsnemo]] [[hacksider-deep-live-cam]]
+[[1jehuang-jcode]] [[google-skills]] [[hacksider-deep-live-cam]] [[0x4m4-hexstrike-ai]] [[zigzagboi1-v14.00-v14.23-research]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[security]] [[science]]
 

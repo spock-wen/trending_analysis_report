@@ -35,7 +35,7 @@ Why is this running? Trace any process, port, container, or file back to what st
 
 ## 相关项目
 
-[[hkuds-vibe-trading]] [[hacksider-deep-live-cam]] [[huskerminion-techo5]] [[earendil-works-pi]] [[nvidia-noca]]
+[[1jehuang-jcode]] [[google-skills]] [[alibaba-open-code-review]] [[hacksider-deep-live-cam]] [[sickn33-agentic-awesome-skills]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

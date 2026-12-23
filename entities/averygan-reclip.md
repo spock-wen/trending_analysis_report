@@ -36,7 +36,7 @@ Download videos from almost any website. Lightweight, self-hosted media download
 
 ## 相关项目
 
-[[shanraisshan-claude-code-best-practice]] [[kalil0321-reverse-api-engineer]] [[hacksider-deep-live-cam]] [[earendil-works-pi]] [[nvidia-noca]]
+[[twbs-bootstrap]] [[jakubantalik-transitions.dev]] [[hacksider-deep-live-cam]] [[mengto-skills]] [[kalil0321-reverse-api-engineer]]
 
 **所属领域**: [[web]] [[cli]]
 

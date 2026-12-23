@@ -38,5 +38,5 @@ A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通
 
 ## 相关项目
 
-[[google-skills]] [[hkuds-vibe-trading]] [[google-gnm]] [[hacksider-deep-live-cam]]
+[[hacksider-deep-live-cam]] [[google-gnm]] [[google-skills]] [[hkuds-vibe-trading]]
 

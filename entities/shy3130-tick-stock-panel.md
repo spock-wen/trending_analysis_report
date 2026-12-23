@@ -34,7 +34,7 @@ TSP自托管、零运维的 A 股「选股 + 监控 + 回测」量化工作台 |
 
 ## 相关项目
 
-[[hkuds-vibe-trading]] [[hacksider-deep-live-cam]] [[earendil-works-pi]] [[1jehuang-jcode]] [[google-gnm]]
+[[1jehuang-jcode]] [[google-skills]] [[hacksider-deep-live-cam]] [[hkuds-vibe-trading]] [[google-gnm]]
 
 **所属领域**: [[ai-agent]]
 

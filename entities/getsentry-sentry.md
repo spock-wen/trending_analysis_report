@@ -36,7 +36,7 @@ Developer-first error tracking and performance monitoring
 
 ## 相关项目
 
-[[nvidia-physicsnemo]] [[hkuds-vibe-trading]] [[hacksider-deep-live-cam]] [[koala73-worldmonitor]] [[ruvnet-ruflo]]
+[[google-skills]] [[xtool-org-xtool]] [[ruvnet-ruflo]] [[hacksider-deep-live-cam]] [[nvidia-physicsnemo]]
 
 **所属领域**: [[devops]]
 

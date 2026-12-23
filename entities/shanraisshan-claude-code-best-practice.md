@@ -38,7 +38,7 @@ from vibe coding to agentic engineering - practice makes claude perfect
 
 ## 相关项目
 
-[[hkuds-vibe-trading]] [[kalil0321-reverse-api-engineer]] [[earendil-works-pi]] [[jakubantalik-transitions.dev]] [[nvidia-noca]]
+[[twbs-bootstrap]] [[1jehuang-jcode]] [[jakubantalik-transitions.dev]] [[google-skills]] [[mengto-skills]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

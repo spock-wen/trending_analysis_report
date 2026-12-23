@@ -34,5 +34,5 @@ Prettier is an opinionated code formatter.
 
 ## 相关项目
 
-[[affaan-m-ecc]] [[openai-plugins]] [[hiveforensics-ai-knolo-core]] [[twbs-bootstrap]]
+[[twbs-bootstrap]] [[affaan-m-ecc]] [[hiveforensics-ai-knolo-core]] [[openai-plugins]]
 

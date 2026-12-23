@@ -37,7 +37,7 @@ Bash is all you need - A nano claude code–like 「agent harness」, built from
 
 ## 相关项目
 
-[[hindsightai-hindsight]] [[leonxlnx-cinetic]] [[hkuds-vibe-trading]] [[openhackai-openhack]] [[earendil-works-pi]]
+[[1jehuang-jcode]] [[google-skills]] [[vitejs-vite]] [[openhackai-openhack]] [[mengto-skills]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

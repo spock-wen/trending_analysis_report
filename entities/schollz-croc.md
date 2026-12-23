@@ -35,5 +35,5 @@ Easily and securely send things from one computer to another 🐊 📦
 
 ## 相关项目
 
-[[huskerminion-techo5]] [[gofiber-fiber]] [[aquasecurity-trivy]] [[alibaba-open-code-review]]
+[[aquasecurity-trivy]] [[huskerminion-techo5]] [[gofiber-fiber]] [[alibaba-open-code-review]]
 

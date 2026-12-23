@@ -36,7 +36,7 @@ Next-generation ORM for Node.js & TypeScript | PostgreSQL, MySQL, MariaDB, SQL S
 
 ## 相关项目
 
-[[leonxlnx-cinetic]] [[openhackai-openhack]] [[zhulinsen-daily_stock_analysis]] [[hacksider-deep-live-cam]] [[earendil-works-pi]]
+[[fastrepl-anarlog]] [[vitejs-vite]] [[alibaba-open-code-review]] [[openhackai-openhack]] [[hacksider-deep-live-cam]]
 
 **所属领域**: [[data]] [[image-gen]]
 

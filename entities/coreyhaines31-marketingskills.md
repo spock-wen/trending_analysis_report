@@ -38,7 +38,7 @@ Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics
 
 ## 相关项目
 
-[[hkuds-vibe-trading]] [[alibaba-open-code-review]] [[zhulinsen-daily_stock_analysis]] [[earendil-works-pi]] [[1jehuang-jcode]]
+[[twbs-bootstrap]] [[1jehuang-jcode]] [[google-skills]] [[fastrepl-anarlog]] [[alibaba-open-code-review]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

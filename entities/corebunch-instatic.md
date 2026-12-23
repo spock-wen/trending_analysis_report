@@ -37,7 +37,7 @@ The open-source alternative to Webflow, Framer and WordPress. Agentic self-hoste
 
 ## 相关项目
 
-[[leonxlnx-cinetic]] [[hkuds-vibe-trading]] [[openhackai-openhack]] [[kalil0321-reverse-api-engineer]] [[alibaba-open-code-review]]
+[[twbs-bootstrap]] [[1jehuang-jcode]] [[google-skills]] [[vitejs-vite]] [[fastrepl-anarlog]]
 
 **所属领域**: [[ai-agent]] [[web]] [[data]]
 

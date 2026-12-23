@@ -38,7 +38,7 @@ The agent that grows with you
 
 ## 相关项目
 
-[[hkuds-vibe-trading]] [[nvidia-physicsnemo]] [[hacksider-deep-live-cam]] [[earendil-works-pi]] [[1jehuang-jcode]]
+[[1jehuang-jcode]] [[google-skills]] [[hacksider-deep-live-cam]] [[zigzagboi1-v14.00-v14.23-research]] [[affaan-m-ecc]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

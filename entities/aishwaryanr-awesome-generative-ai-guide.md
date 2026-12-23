@@ -34,7 +34,7 @@ A one stop repository for generative AI research updates, interview resources, n
 
 ## 相关项目
 
-[[hkuds-vibe-trading]] [[shanraisshan-claude-code-best-practice]] [[kalil0321-reverse-api-engineer]] [[nvidia-physicsnemo]] [[earendil-works-pi]]
+[[twbs-bootstrap]] [[1jehuang-jcode]] [[jakubantalik-transitions.dev]] [[google-skills]] [[mengto-skills]]
 
 **所属领域**: [[ai-agent]] [[web]] [[science]]
 

@@ -34,5 +34,5 @@ Fast, secure, efficient backup program
 
 ## 相关项目
 
-[[huskerminion-techo5]] [[gofiber-fiber]] [[aquasecurity-trivy]] [[alibaba-open-code-review]]
+[[aquasecurity-trivy]] [[huskerminion-techo5]] [[gofiber-fiber]] [[alibaba-open-code-review]]
 

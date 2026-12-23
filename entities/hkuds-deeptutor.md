@@ -38,7 +38,7 @@ DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.
 
 ## 相关项目
 
-[[hkuds-vibe-trading]] [[hacksider-deep-live-cam]] [[kalil0321-reverse-api-engineer]] [[nvidia-noca]] [[google-gnm]]
+[[twbs-bootstrap]] [[google-skills]] [[hacksider-deep-live-cam]] [[mengto-skills]] [[kalil0321-reverse-api-engineer]]
 
 **所属领域**: [[web]]
 

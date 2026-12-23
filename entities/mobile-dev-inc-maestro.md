@@ -34,7 +34,7 @@ Painless E2E Automation for Mobile and Web
 
 ## 相关项目
 
-[[mahlernim-google-timeline-visualizer]] [[ravindu644-droidspaces-oss]] [[hkuds-vibe-trading]] [[kalil0321-reverse-api-engineer]] [[earendil-works-pi]]
+[[twbs-bootstrap]] [[android-skills]] [[1jehuang-jcode]] [[google-skills]] [[ravindu644-droidspaces-oss]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

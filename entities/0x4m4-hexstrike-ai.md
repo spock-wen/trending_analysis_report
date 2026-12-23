@@ -34,7 +34,7 @@ HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, G
 
 ## 相关项目
 
-[[snailsploit-claude-red]] [[hkuds-vibe-trading]] [[nvidia-physicsnemo]] [[hacksider-deep-live-cam]] [[earendil-works-pi]]
+[[1jehuang-jcode]] [[google-skills]] [[hacksider-deep-live-cam]] [[zigzagboi1-v14.00-v14.23-research]] [[snailsploit-claude-red]]
 
 **所属领域**: [[ai-agent]] [[security]] [[science]]
 

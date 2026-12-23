@@ -38,7 +38,7 @@ A meta-skill that designs domain-specific agent teams, defines specialized agent
 
 ## 相关项目
 
-[[hkuds-vibe-trading]] [[shanraisshan-claude-code-best-practice]] [[kalil0321-reverse-api-engineer]] [[earendil-works-pi]] [[jakubantalik-transitions.dev]]
+[[twbs-bootstrap]] [[1jehuang-jcode]] [[jakubantalik-transitions.dev]] [[google-skills]] [[mengto-skills]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

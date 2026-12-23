@@ -34,5 +34,5 @@ Apache Maven core
 
 ## 相关项目
 
-[[floci-io-floci]] [[elastic-elasticsearch]] [[thealgorithms-java]] [[unitycatalog-unitycatalog]]
+[[thealgorithms-java]] [[elastic-elasticsearch]] [[floci-io-floci]] [[unitycatalog-unitycatalog]]
 

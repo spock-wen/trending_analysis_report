@@ -34,7 +34,7 @@ Voice-to-text dictation app with local (Nvidia Parakeet/Whisper) and cloud model
 
 ## 相关项目
 
-[[snailsploit-claude-red]] [[hkuds-vibe-trading]] [[scenario-labs-skills]] [[huskerminion-techo5]] [[earendil-works-pi]]
+[[twbs-bootstrap]] [[1jehuang-jcode]] [[google-skills]] [[0x4m4-hexstrike-ai]] [[openai-plugins]]
 
 **所属领域**: [[ai-agent]] [[security]] [[audio]]
 

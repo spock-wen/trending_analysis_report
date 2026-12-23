@@ -34,7 +34,7 @@ Claude Code Dedicated Development Harness - Achieving High-Quality Development T
 
 ## 相关项目
 
-[[hkuds-vibe-trading]] [[hacksider-deep-live-cam]] [[kalil0321-reverse-api-engineer]] [[earendil-works-pi]] [[nvidia-noca]]
+[[1jehuang-jcode]] [[google-skills]] [[obra-superpowers]] [[hacksider-deep-live-cam]] [[mattpocock-skills]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

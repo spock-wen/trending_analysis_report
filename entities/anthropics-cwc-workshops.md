@@ -34,7 +34,7 @@ No description
 
 ## 相关项目
 
-[[leonxlnx-cinetic]] [[openhackai-openhack]] [[elementalsouls-claude-bughunter]] [[php-php-src]] [[earendil-works-pi]]
+[[vitejs-vite]] [[obra-superpowers]] [[elementalsouls-claude-bughunter]] [[openhackai-openhack]] [[leonxlnx-cinetic]]
 
 **所属领域**: [[erp]]
 

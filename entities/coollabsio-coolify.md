@@ -34,7 +34,7 @@ An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that 
 
 ## 相关项目
 
-[[zhulinsen-daily_stock_analysis]] [[nvidia-physicsnemo]] [[hacksider-deep-live-cam]] [[symfony-symfony]] [[earendil-works-pi]]
+[[fastrepl-anarlog]] [[vitejs-vite]] [[alibaba-open-code-review]] [[xtool-org-xtool]] [[hacksider-deep-live-cam]]
 
 **所属领域**: [[cli]] [[data]] [[devops]] [[image-gen]]
 

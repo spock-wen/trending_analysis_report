@@ -38,7 +38,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[hindsightai-hindsight]] [[leonxlnx-cinetic]] [[hkuds-vibe-trading]] [[openhackai-openhack]] [[nvidia-physicsnemo]]
+[[1jehuang-jcode]] [[google-skills]] [[vitejs-vite]] [[xtool-org-xtool]] [[openhackai-openhack]]
 
 **所属领域**: [[ai-agent]] [[devops]] [[education]]
 

@@ -34,7 +34,7 @@ Give Claude Code a subconscious
 
 ## 相关项目
 
-[[leonxlnx-cinetic]] [[hkuds-vibe-trading]] [[openhackai-openhack]] [[earendil-works-pi]] [[1jehuang-jcode]]
+[[1jehuang-jcode]] [[google-skills]] [[vitejs-vite]] [[openhackai-openhack]] [[leonxlnx-cinetic]]
 
 **所属领域**: [[ai-agent]]
 

@@ -35,7 +35,7 @@ language: "Rust"
 
 ## 相关项目
 
-[[kalil0321-reverse-api-engineer]] [[hacksider-deep-live-cam]] [[earendil-works-pi]] [[nvidia-noca]] [[1jehuang-jcode]]
+[[twbs-bootstrap]] [[1jehuang-jcode]] [[fastrepl-anarlog]] [[horizon-rust-horizon]] [[hacksider-deep-live-cam]]
 
 **所属领域**: [[web]] [[cli]]
 

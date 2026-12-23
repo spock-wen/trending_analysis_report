@@ -35,7 +35,7 @@ A fancy self-hosted monitoring tool
 
 ## 相关项目
 
-[[nvidia-physicsnemo]] [[koala73-worldmonitor]] [[ruvnet-ruflo]] [[xtool-org-xtool]] [[hiveforensics-ai-knolo-core]]
+[[twbs-bootstrap]] [[xtool-org-xtool]] [[ruvnet-ruflo]] [[openai-plugins]] [[affaan-m-ecc]]
 
 **所属领域**: [[devops]]
 

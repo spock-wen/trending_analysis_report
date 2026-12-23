@@ -34,7 +34,7 @@ GitHub Actions runner images
 
 ## 相关项目
 
-[[raphire-win11debloat]] [[hacksider-deep-live-cam]] [[kalil0321-reverse-api-engineer]] [[earendil-works-pi]] [[nvidia-noca]]
+[[zhaoxuya520-reverse-skill]] [[vitejs-vite]] [[hacksider-deep-live-cam]] [[bwya77-vscode-dark-islands]] [[sickn33-agentic-awesome-skills]]
 
 **所属领域**: [[cli]] [[image-gen]]
 

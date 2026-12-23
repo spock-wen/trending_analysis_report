@@ -38,7 +38,7 @@ Your Personal AI super intelligence. A brain that builds a local-first memory of
 
 ## 相关项目
 
-[[hkuds-vibe-trading]] [[nvidia-physicsnemo]] [[earendil-works-pi]] [[1jehuang-jcode]] [[horizon-rust-horizon]]
+[[1jehuang-jcode]] [[fastrepl-anarlog]] [[google-skills]] [[horizon-rust-horizon]] [[zigzagboi1-v14.00-v14.23-research]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

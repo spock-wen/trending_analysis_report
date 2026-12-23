@@ -37,7 +37,7 @@ Simple, unified interface to multiple Generative AI providers
 
 ## 相关项目
 
-[[hkuds-vibe-trading]] [[hacksider-deep-live-cam]] [[earendil-works-pi]] [[1jehuang-jcode]] [[google-gnm]]
+[[1jehuang-jcode]] [[google-skills]] [[hacksider-deep-live-cam]] [[hkuds-vibe-trading]] [[google-gnm]]
 
 **所属领域**: [[ai-agent]]
 

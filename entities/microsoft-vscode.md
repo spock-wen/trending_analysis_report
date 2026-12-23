@@ -35,5 +35,5 @@ Visual Studio Code
 
 ## 相关项目
 
-[[earendil-works-pi]] [[leonxlnx-cinetic]] [[openhackai-openhack]] [[vitejs-vite]]
+[[openhackai-openhack]] [[leonxlnx-cinetic]] [[vitejs-vite]] [[earendil-works-pi]]
 

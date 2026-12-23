@@ -36,7 +36,7 @@ A collection of projects designed to help developers quickly get started with bu
 
 ## 相关项目
 
-[[hkuds-vibe-trading]] [[nvidia-physicsnemo]] [[hacksider-deep-live-cam]] [[koala73-worldmonitor]] [[earendil-works-pi]]
+[[1jehuang-jcode]] [[google-skills]] [[xtool-org-xtool]] [[ruvnet-ruflo]] [[hacksider-deep-live-cam]]
 
 **所属领域**: [[ai-agent]] [[devops]]
 

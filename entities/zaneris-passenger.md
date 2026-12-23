@@ -35,7 +35,7 @@ A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back d
 
 ## 相关项目
 
-[[ntdevlabs-tiny11builder]] [[hkuds-vibe-trading]] [[jiafeimiao-k-cat-discimagestudio]] [[zhulinsen-daily_stock_analysis]] [[earendil-works-pi]]
+[[1jehuang-jcode]] [[google-skills]] [[fastrepl-anarlog]] [[jiafeimiao-k-cat-discimagestudio]] [[ntdevlabs-tiny11builder]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

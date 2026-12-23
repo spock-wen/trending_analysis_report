@@ -34,7 +34,7 @@ WinUI app for building smaller, customized Windows 11 images.
 
 ## 相关项目
 
-[[jiafeimiao-k-cat-discimagestudio]] [[hacksider-deep-live-cam]] [[zaneris-passenger]] [[vitejs-vite]] [[hiveforensics-ai-knolo-core]]
+[[vitejs-vite]] [[jiafeimiao-k-cat-discimagestudio]] [[hacksider-deep-live-cam]] [[hiveforensics-ai-knolo-core]] [[zaneris-passenger]]
 
 **所属领域**: [[image-gen]]
 

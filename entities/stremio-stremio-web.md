@@ -35,7 +35,7 @@ Stremio - Freedom to Stream
 
 ## 相关项目
 
-[[kalil0321-reverse-api-engineer]] [[nvidia-noca]] [[hiveforensics-ai-knolo-core]] [[twbs-bootstrap]] [[affaan-m-ecc]]
+[[twbs-bootstrap]] [[mengto-skills]] [[openai-plugins]] [[kalil0321-reverse-api-engineer]] [[nvidia-noca]]
 
 **所属领域**: [[web]]
 

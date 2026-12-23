@@ -38,7 +38,7 @@ Autonomous Hacking Agent for Red Team
 
 ## 相关项目
 
-[[snailsploit-claude-red]] [[hkuds-vibe-trading]] [[hacksider-deep-live-cam]] [[earendil-works-pi]] [[0x4m4-hexstrike-ai]]
+[[1jehuang-jcode]] [[google-skills]] [[hacksider-deep-live-cam]] [[0x4m4-hexstrike-ai]] [[snailsploit-claude-red]]
 
 **所属领域**: [[ai-agent]] [[security]]
 

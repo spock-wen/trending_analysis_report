@@ -36,7 +36,7 @@ A refined collection of Hypervelocity Engineering components (instructions, prom
 
 ## 相关项目
 
-[[raphire-win11debloat]] [[hkuds-vibe-trading]] [[hacksider-deep-live-cam]] [[kalil0321-reverse-api-engineer]] [[earendil-works-pi]]
+[[1jehuang-jcode]] [[zhaoxuya520-reverse-skill]] [[google-skills]] [[hacksider-deep-live-cam]] [[actions-runner-images]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

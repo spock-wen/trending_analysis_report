@@ -34,7 +34,7 @@ The open and composable observability and data visualization platform. Visualize
 
 ## 相关项目
 
-[[leonxlnx-cinetic]] [[openhackai-openhack]] [[zhulinsen-daily_stock_analysis]] [[nvidia-physicsnemo]] [[koala73-worldmonitor]]
+[[fastrepl-anarlog]] [[vitejs-vite]] [[alibaba-open-code-review]] [[xtool-org-xtool]] [[openhackai-openhack]]
 
 **所属领域**: [[data]] [[devops]]
 

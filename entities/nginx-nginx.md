@@ -38,5 +38,5 @@ The official NGINX Open Source repository.
 
 ## 相关项目
 
-[[php-php-src]] [[antirez-ds4]] [[genymobile-scrcpy]]
+[[antirez-ds4]] [[php-php-src]] [[genymobile-scrcpy]]
 

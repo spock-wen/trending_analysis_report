@@ -38,7 +38,7 @@ Turn Claude Code into a full game dev studio — 49 AI agents, 72 workflow skill
 
 ## 相关项目
 
-[[hkuds-vibe-trading]] [[hacksider-deep-live-cam]] [[kalil0321-reverse-api-engineer]] [[earendil-works-pi]] [[nvidia-noca]]
+[[1jehuang-jcode]] [[google-skills]] [[obra-superpowers]] [[hacksider-deep-live-cam]] [[mattpocock-skills]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

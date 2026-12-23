@@ -35,7 +35,7 @@ Open source, privacy-first web analytics. Lightweight, cookie-free Google Analyt
 
 ## 相关项目
 
-[[snailsploit-claude-red]] [[zhulinsen-daily_stock_analysis]] [[kalil0321-reverse-api-engineer]] [[nvidia-noca]] [[agentjido-jido]]
+[[twbs-bootstrap]] [[fastrepl-anarlog]] [[alibaba-open-code-review]] [[0x4m4-hexstrike-ai]] [[mengto-skills]]
 
 **所属领域**: [[web]] [[data]] [[security]]
 

@@ -34,7 +34,7 @@ An open-source Android app to let you browse YouTube and other services freely.
 
 ## 相关项目
 
-[[hacksider-deep-live-cam]] [[kalil0321-reverse-api-engineer]] [[earendil-works-pi]] [[nvidia-noca]] [[mattpocock-skills]]
+[[obra-superpowers]] [[hacksider-deep-live-cam]] [[mattpocock-skills]] [[mjmirza-app-store-compliance]] [[sickn33-agentic-awesome-skills]]
 
 **所属领域**: [[cli]]
 

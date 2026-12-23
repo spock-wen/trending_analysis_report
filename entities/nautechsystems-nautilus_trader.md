@@ -34,5 +34,5 @@ A high-performance algorithmic trading platform and event-driven backtester
 
 ## 相关项目
 
-[[danieldaeschle-rusty-teams]] [[1jehuang-jcode]] [[fastrepl-anarlog]] [[horizon-rust-horizon]]
+[[1jehuang-jcode]] [[fastrepl-anarlog]] [[danieldaeschle-rusty-teams]] [[horizon-rust-horizon]]
 

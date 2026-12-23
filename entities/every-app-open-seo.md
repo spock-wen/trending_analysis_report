@@ -38,5 +38,5 @@ Open source alternative to Semrush and Ahrefs
 
 ## 相关项目
 
-[[earendil-works-pi]] [[leonxlnx-cinetic]] [[openhackai-openhack]] [[vitejs-vite]]
+[[openhackai-openhack]] [[leonxlnx-cinetic]] [[vitejs-vite]] [[earendil-works-pi]]
 

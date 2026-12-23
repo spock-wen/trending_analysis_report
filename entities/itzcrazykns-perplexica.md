@@ -34,7 +34,7 @@ Perplexica is an AI-powered answering engine.
 
 ## 相关项目
 
-[[leonxlnx-cinetic]] [[hkuds-vibe-trading]] [[openhackai-openhack]] [[elementalsouls-claude-bughunter]] [[php-php-src]]
+[[1jehuang-jcode]] [[google-skills]] [[vitejs-vite]] [[obra-superpowers]] [[elementalsouls-claude-bughunter]]
 
 **所属领域**: [[ai-agent]] [[erp]]
 

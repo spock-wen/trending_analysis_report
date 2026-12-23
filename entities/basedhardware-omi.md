@@ -34,7 +34,7 @@ AI that sees your screen, listens to your conversations and tells you what to do
 
 ## 相关项目
 
-[[hkuds-vibe-trading]] [[earendil-works-pi]] [[flutter-skills]] [[1jehuang-jcode]] [[chen08209-flclash]]
+[[1jehuang-jcode]] [[google-skills]] [[hkuds-vibe-trading]] [[flutter-flutter]] [[flutter-skills]]
 
 **所属领域**: [[ai-agent]]
 

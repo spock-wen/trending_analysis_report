@@ -34,7 +34,7 @@ language: "Elixir"
 
 ## 相关项目
 
-[[hkuds-vibe-trading]] [[earendil-works-pi]] [[1jehuang-jcode]] [[teslamate-org-teslamate]] [[plausible-analytics]]
+[[1jehuang-jcode]] [[google-skills]] [[plausible-analytics]] [[teslamate-org-teslamate]] [[hkuds-vibe-trading]]
 
 **所属领域**: [[ai-agent]]
 

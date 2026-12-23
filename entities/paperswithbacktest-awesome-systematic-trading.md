@@ -38,7 +38,7 @@ A curated list of awesome libraries, packages, strategies, books, blogs, tutoria
 
 ## 相关项目
 
-[[hindsightai-hindsight]] [[hkuds-vibe-trading]] [[nvidia-physicsnemo]] [[hacksider-deep-live-cam]] [[jamwithai-production-agentic-rag-course]]
+[[google-skills]] [[hacksider-deep-live-cam]] [[mengto-skills]] [[zigzagboi1-v14.00-v14.23-research]] [[jamwithai-production-agentic-rag-course]]
 
 **所属领域**: [[education]] [[science]]
 

@@ -38,7 +38,7 @@ LIST OF ALL MY JAILBREAKS
 
 ## 相关项目
 
-[[earendil-works-pi]] [[1jehuang-jcode]] [[google-skills]] [[hkuds-vibe-trading]]
+[[1jehuang-jcode]] [[google-skills]] [[earendil-works-pi]] [[hkuds-vibe-trading]]
 
 **所属领域**: [[ai-agent]]
 

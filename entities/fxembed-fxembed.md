@@ -34,7 +34,7 @@ Fix X/Twitter and Bluesky embeds! Use multiple images, videos, polls, translatio
 
 ## 相关项目
 
-[[leonxlnx-cinetic]] [[openhackai-openhack]] [[hacksider-deep-live-cam]] [[earendil-works-pi]] [[vitejs-vite]]
+[[vitejs-vite]] [[openhackai-openhack]] [[hacksider-deep-live-cam]] [[hiveforensics-ai-knolo-core]] [[leonxlnx-cinetic]]
 
 **所属领域**: [[image-gen]]
 

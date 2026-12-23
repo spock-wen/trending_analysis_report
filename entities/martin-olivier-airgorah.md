@@ -34,7 +34,7 @@ A WiFi security auditing software
 
 ## 相关项目
 
-[[snailsploit-claude-red]] [[hkuds-vibe-trading]] [[earendil-works-pi]] [[0x4m4-hexstrike-ai]] [[1jehuang-jcode]]
+[[1jehuang-jcode]] [[fastrepl-anarlog]] [[google-skills]] [[horizon-rust-horizon]] [[0x4m4-hexstrike-ai]]
 
 **所属领域**: [[ai-agent]] [[security]]
 

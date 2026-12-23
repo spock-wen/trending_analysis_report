@@ -35,7 +35,7 @@ Local voice dictation for mac, windows and linux
 
 ## 相关项目
 
-[[huskerminion-techo5]] [[alishahryar1-free-claude-code]] [[1jehuang-jcode]] [[horizon-rust-horizon]] [[fastrepl-anarlog]]
+[[1jehuang-jcode]] [[fastrepl-anarlog]] [[horizon-rust-horizon]] [[alishahryar1-free-claude-code]] [[danieldaeschle-rusty-teams]]
 
 **所属领域**: [[audio]]
 

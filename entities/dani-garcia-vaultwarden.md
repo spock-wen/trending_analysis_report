@@ -36,5 +36,5 @@ Unofficial Bitwarden compatible server written in Rust, formerly known as bitwar
 
 ## 相关项目
 
-[[danieldaeschle-rusty-teams]] [[1jehuang-jcode]] [[fastrepl-anarlog]] [[horizon-rust-horizon]]
+[[1jehuang-jcode]] [[fastrepl-anarlog]] [[danieldaeschle-rusty-teams]] [[horizon-rust-horizon]]
 

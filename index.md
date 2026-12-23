@@ -1,7 +1,7 @@
 # GitHub Trending Wiki Index
 
 > 内容目录。所有 wiki 页面按类型分组，每条一行：wikilink + 摘要。
-> 最后更新：2026-12-23 | 总页面：989
+> 最后更新：2026-12-24 | 总页面：989
 
 ## Entities
 
@@ -48,7 +48,7 @@
 - [[alchaincyf-zhangxuefeng-skill|zhangxuefeng-skill]] — 张雪峰.skill — 张雪峰的认知操作系统。高考志愿/考研/职业规划的实战思维框架。由女娲.skill生成。
 - [[alexsjones-llmfit|llmfit]] — Hundreds of models & providers. One command to find what run... 🆕
 - [[alexzhang13-rlm|rlm]] — General plug-and-play inference library for Recursive Langua...
-- [[alibaba-open-code-review|open-code-review]] — Secure, fast, efficient, battle-tested at Alibaba's scale. H...
+- [[alibaba-open-code-review|open-code-review]] — Secure, fast, efficient, battle-tested at Alibaba's scale. H... 🆕
 - [[alibaba-opensandbox|OpenSandbox]] — OpenSandbox is a general-purpose sandbox platform for AI app... 🆕
 - [[alibaba-page-agent|page-agent]] — JavaScript in-page GUI agent. Control web interfaces with na... 🆕
 - [[alibaba-zvec|zvec]] — A lightweight, lightning-fast, in-process vector database
@@ -231,7 +231,7 @@
 - [[debpalash-voicestudio|VoiceStudio]] — VoiceStudio is the open-source, fully-local ElevenLabs alter... 🆕
 - [[decolua-9router|9router]] — Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor... 🔥
 - [[deepfakes-faceswap|faceswap]] — Deepfakes Software For All
-- [[deepseek-ai-3fs|3FS]] — A high-performance distributed file system designed to addre... 🆕
+- [[deepseek-ai-3fs|3FS]] — A high-performance distributed file system designed to addre... 🔥
 - [[deepseek-ai-awesome-deepseek-agent|awesome-deepseek-agent]] — No description
 - [[deepseek-ai-deepep|DeepEP]] — DeepEP: an efficient expert-parallel communication library 🆕
 - [[deepseek-ai-deepgemm|DeepGEMM]] — DeepGEMM: clean and efficient BLAS kernel library on GPU
@@ -260,7 +260,7 @@
 - [[dreammis-social-auto-upload|social-auto-upload]] — 自动化上传视频到社交媒体：抖音、小红书、视频号、tiktok、youtube、bilibili
 - [[dsx-ai-factory-nvke|nvke]] — NVIDIA Kubernetes Engine (NVKE). A management plane for GPU ... 🆕
 - [[duartesantos8-opengym|openGym]] — Self-hosted gym & body-weight tracker — plan routines, log w... 🔥
-- [[earendil-works-pi|pi]] — AI agent toolkit: unified LLM API, agent loop, TUI, coding a...
+- [[earendil-works-pi|pi]] — AI agent toolkit: unified LLM API, agent loop, TUI, coding a... 🆕
 - [[earthtojake-text-to-cad|text-to-cad]] — Give your agent CAD superpowers. 🔥
 - [[ed1s0nz-cyberstrikeai|CyberStrikeAI]] — CyberStrikeAI is an AI-native security testing platform buil...
 - [[effect-ts-effect|effect]] — Build production-ready applications in TypeScript 🆕
@@ -354,10 +354,10 @@
 - [[google-labs-code-stitch-skills|stitch-skills]] — A library of Agent Skills designed to work with the Stitch M... 🔥
 - [[google-magika|magika]] — Fast and accurate AI powered file content types detection 🔥
 - [[google-osv-scanner|osv-scanner]] — Vulnerability scanner written in Go which uses the data prov...
-- [[google-research-harness2|harness2]] — No description
+- [[google-research-harness2|harness2]] — No description 🆕
 - [[google-research-paper-orchestra|paper-orchestra]] — PaperOrchestra is a multi-agent framework for automated AI r... 🔥
 - [[google-research-timesfm|timesfm]] — TimesFM (Time Series Foundation Model) is a pretrained time-... 🔥
-- [[google-skills|skills]] — Agent Skills for Google products and technologies
+- [[google-skills|skills]] — Agent Skills for Google products and technologies 🆕
 - [[googlechrome-modern-web-guidance-src|modern-web-guidance-src]] — Keep your coding agent up to date with the latest web best p... 🔥
 - [[googlecloudplatform-generative-ai|generative-ai]] — Sample code and notebooks for Generative AI on Google Cloud,... 🆕
 - [[gorhill-ublock|uBlock]] — uBlock Origin - An efficient blocker for Chromium and Firefo...
@@ -369,7 +369,7 @@
 - [[grokability-snipe-it|snipe-it]] — A free open source IT asset/license management system
 - [[grpc-grpc|grpc]] — C++ based gRPC (C++, Python, Ruby, Objective-C, PHP, C#)
 - [[gsd-build-get-shit-done|get-shit-done]] — A light-weight and powerful meta-prompting, context engineer...
-- [[hacksider-deep-live-cam|Deep-Live-Cam]] — real time face swap and one-click video deepfake with only a...
+- [[hacksider-deep-live-cam|Deep-Live-Cam]] — real time face swap and one-click video deepfake with only a... 🆕
 - [[handsomestwei-patent-disclosure-skill|patent-disclosure-skill]] — 中国专利.skill：专利点挖掘与交底书（发明/实用/外观）编写，通俗解读专利，嗅探政策动向，辅助审查答复。 🔥
 - [[harbourmasters-lighthouse|Lighthouse]] — No description
 - [[hardikpandya-stop-slop|stop-slop]] — A skill file for removing AI tells from prose 🔥
@@ -392,7 +392,7 @@
 - [[hkuds-deeptutor|DeepTutor]] — DeepTutor: Lifelong Personalized Tutoring. https://deeptutor... 🔥
 - [[hkuds-lightrag|LightRAG]] — [EMNLP2025] "LightRAG: Simple and Fast Retrieval-Augmented G...
 - [[hkuds-rag-anything|RAG-Anything]] — "RAG-Anything: All-in-One RAG Framework" 🆕
-- [[hkuds-vibe-trading|Vibe-Trading]] — "Vibe-Trading: Your Personal Trading Agent" 🆕
+- [[hkuds-vibe-trading|Vibe-Trading]] — "Vibe-Trading: Your Personal Trading Agent" 🔥
 - [[hkuds-vimax|ViMax]] — "ViMax: Agentic Video Generation (Director, Screenwriter, Pr... 🆕
 - [[hmbown-deepseek-tui|DeepSeek-TUI]] — Coding agent for DeepSeek models that runs in your terminal 🔥
 - [[hmjz100-linkswift|LinkSwift]] — 一个基于 JavaScript 的网盘文件下载地址获取工具。基于【网盘直链下载助手】修改 ，支持 百度网盘 / 阿里云盘...
@@ -556,7 +556,7 @@
 - [[melgarafael-deskcommcrm|DeskcommCRM]] — Open-source AI sales OS — self-hosted CRM with native AI age...
 - [[meloong-git-pcl|PCL]] — Minecraft 启动器 Plain Craft Launcher（PCL）。
 - [[mempalace-mempalace|mempalace]] — The best-benchmarked open-source AI memory system. And it's ...
-- [[mengto-skills|Skills]] — Agent skills for designers and builders using Codex, Claude,... 🆕
+- [[mengto-skills|Skills]] — Agent skills for designers and builders using Codex, Claude,... 🔥
 - [[mervinpraison-praisonai|PraisonAI]] — Private AI agents for highly regulated teams, and for anyone...
 - [[meshery-meshery|meshery]] — Meshery, the cloud native manager 🔥
 - [[meta-astryx|astryx]] — An open source design system that's fully customizable and a... 🔥
@@ -634,7 +634,7 @@
 - [[nvidia-ai-blueprints-video-search-and-summarization|video-search-and-summarization]] — Suite of reference architectures for building GPU-accelerate... 🆕
 - [[nvidia-auto-ontology|auto-ontology]] — Auto Ontology is a Python framework for building semantic, g... 🔥
 - [[nvidia-cosmos|cosmos]] — NVIDIA Cosmos is an open platform of world models, datasets,... 🆕
-- [[nvidia-garak|garak]] — the LLM vulnerability scanner 🆕
+- [[nvidia-garak|garak]] — the LLM vulnerability scanner 🔥
 - [[nvidia-model-optimizer|Model-Optimizer]] — A unified library of SOTA model optimization techniques like... 🔥
 - [[nvidia-nemo-switchyard|Switchyard]] — Switchyard lets LLM applications route traffic across models... 🆕
 - [[nvidia-noca|NOCA]] — NVIDIA Open Computer Agent (NOCA): a computer-use agent and ... 🆕
@@ -795,7 +795,7 @@
 - [[shiyu-coder-kronos|Kronos]] — Kronos: A Foundation Model for the Language of Financial Mar...
 - [[shubhamsaboo-awesome-llm-apps|awesome-llm-apps]] — 100+ AI Agents, Agent Skills and RAG Apps - Free and Open So...
 - [[shy3130-tick-stock-panel|tick-stock-panel]] — TSP自托管、零运维的 A 股「选股 + 监控 + 回测」量化工作台 | LLM能力驱使策略定制+个股分析+复盘 | 自...
-- [[sickn33-agentic-awesome-skills|agentic-awesome-skills]] — 3,823+ reusable AI agent skills for Claude Code, Codex, Curs... 🆕
+- [[sickn33-agentic-awesome-skills|agentic-awesome-skills]] — 3,925+ reusable AI agent skills for Claude Code, Codex, Curs...
 - [[siddharthvaddem-openscreen|openscreen]] — Create stunning demos for free. Open-source, no subscription... 🔥
 - [[significant-gravitas-autogpt|AutoGPT]] — AutoGPT is the vision of accessible AI for everyone, to use ... 🆕
 - [[simoneavogadro-android-reverse-engineering-skill|android-reverse-engineering-skill]] — Claude Code skill to support Android app's reverse engineeri... 🆕

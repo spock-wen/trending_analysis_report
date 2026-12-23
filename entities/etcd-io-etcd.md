@@ -34,7 +34,7 @@ Distributed reliable key-value store for the most critical data of a distributed
 
 ## 相关项目
 
-[[zhulinsen-daily_stock_analysis]] [[huskerminion-techo5]] [[fastrepl-anarlog]] [[google-gnm]] [[alibaba-open-code-review]]
+[[fastrepl-anarlog]] [[alibaba-open-code-review]] [[zhulinsen-daily_stock_analysis]] [[huskerminion-techo5]] [[gofiber-fiber]]
 
 **所属领域**: [[data]]
 

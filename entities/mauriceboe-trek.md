@@ -35,5 +35,5 @@ A self-hosted travel/trip planner with real-time collaboration, interactive maps
 
 ## 相关项目
 
-[[openhackai-openhack]] [[leonxlnx-cinetic]] [[vitejs-vite]] [[earendil-works-pi]]
+[[earendil-works-pi]] [[anthropics-sandbox-runtime]] [[pingdotgg-t3code]] [[stablyai-orca]]
 

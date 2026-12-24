@@ -37,7 +37,7 @@ The #1 Open Source Pentest Harness
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[google-skills]] [[vitejs-vite]] [[leonxlnx-cinetic]] [[hkuds-vibe-trading]]
+[[anthropics-skills]] [[earendil-works-pi]] [[stablyai-orca]] [[pingdotgg-t3code]] [[google-skills]]
 
 **所属领域**: [[ai-agent]]
 

@@ -38,7 +38,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[twbs-bootstrap]] [[1jehuang-jcode]] [[google-skills]] [[vitejs-vite]] [[openhackai-openhack]]
+[[debpalash-voicestudio]] [[anthropics-skills]] [[earendil-works-pi]] [[stablyai-orca]] [[huskerminion-techo5]]
 
 **所属领域**: [[ai-agent]] [[web]] [[audio]]
 

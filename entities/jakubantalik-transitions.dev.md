@@ -35,7 +35,7 @@ UI motion agent, a library of 43+ crafted transitions, a skill that fits your wo
 
 ## 相关项目
 
-[[twbs-bootstrap]] [[1jehuang-jcode]] [[google-skills]] [[mengto-skills]] [[kalil0321-reverse-api-engineer]]
+[[shanraisshan-claude-code-best-practice]] [[anthropics-skills]] [[earendil-works-pi]] [[stablyai-orca]] [[nvidia-noca]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

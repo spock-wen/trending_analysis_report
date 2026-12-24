@@ -34,7 +34,7 @@ Amnezia VPN Client (Desktop+Mobile)
 
 ## 相关项目
 
-[[jesdga95-basalt]] [[aquasecurity-trivy]] [[hacksider-deep-live-cam]] [[0x4m4-hexstrike-ai]] [[snailsploit-claude-red]]
+[[0x4m4-hexstrike-ai]] [[jesdga95-basalt]] [[earendil-works-pi]] [[f-prompts.chat]] [[qbittorrent-qbittorrent]]
 
 **所属领域**: [[cli]] [[security]]
 

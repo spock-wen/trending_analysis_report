@@ -35,7 +35,7 @@ LLM Inference Engine for Metal, CUDA and Vulkan.
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[google-skills]] [[ghostty-org-ghostty]] [[hkuds-vibe-trading]] [[lightpanda-io-browser]]
+[[anthropics-skills]] [[earendil-works-pi]] [[ghostty-org-ghostty]] [[stablyai-orca]] [[lightpanda-io-browser]]
 
 **所属领域**: [[ai-agent]]
 

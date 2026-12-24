@@ -38,7 +38,7 @@ Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[google-skills]] [[fastrepl-anarlog]] [[alibaba-open-code-review]] [[hacksider-deep-live-cam]]
+[[0x4m4-hexstrike-ai]] [[earendil-works-pi]] [[anthropics-skills]] [[zhulinsen-daily_stock_analysis]] [[stablyai-orca]]
 
 **所属领域**: [[ai-agent]] [[data]] [[security]]
 

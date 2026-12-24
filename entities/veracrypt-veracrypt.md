@@ -34,7 +34,7 @@ Disk encryption with strong security based on TrueCrypt
 
 ## 相关项目
 
-[[antirez-ds4]] [[aquasecurity-trivy]] [[0x4m4-hexstrike-ai]] [[snailsploit-claude-red]] [[genymobile-scrcpy]]
+[[0x4m4-hexstrike-ai]] [[antirez-ds4]] [[genymobile-scrcpy]] [[f-prompts.chat]] [[snailsploit-claude-red]]
 
 **所属领域**: [[security]]
 

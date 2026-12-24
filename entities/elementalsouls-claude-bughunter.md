@@ -38,7 +38,7 @@ A Claude Code skill bundle for bug hunting and external red-team work - 85 skill
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[google-skills]] [[obra-superpowers]] [[xtool-org-xtool]] [[ruvnet-ruflo]]
+[[earendil-works-pi]] [[anthropics-skills]] [[stablyai-orca]] [[xtool-org-xtool]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[devops]] [[erp]]
 

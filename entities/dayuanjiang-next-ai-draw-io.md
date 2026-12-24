@@ -34,7 +34,7 @@ A next.js web application that integrates AI capabilities with draw.io diagrams.
 
 ## 相关项目
 
-[[twbs-bootstrap]] [[1jehuang-jcode]] [[google-skills]] [[vitejs-vite]] [[openhackai-openhack]]
+[[anthropics-skills]] [[earendil-works-pi]] [[stablyai-orca]] [[pingdotgg-t3code]] [[nvidia-noca]]
 
 **所属领域**: [[ai-agent]] [[web]] [[cli]]
 

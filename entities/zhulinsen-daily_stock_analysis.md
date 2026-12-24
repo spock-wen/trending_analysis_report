@@ -38,7 +38,7 @@ LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、�
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[google-skills]] [[fastrepl-anarlog]] [[alibaba-open-code-review]] [[hacksider-deep-live-cam]]
+[[earendil-works-pi]] [[anthropics-skills]] [[stablyai-orca]] [[fastrepl-anarlog]] [[google-gnm]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

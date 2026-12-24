@@ -36,7 +36,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[google-skills]] [[vitejs-vite]] [[openhackai-openhack]] [[0x4m4-hexstrike-ai]]
+[[0x4m4-hexstrike-ai]] [[anthropics-skills]] [[earendil-works-pi]] [[stablyai-orca]] [[f-prompts.chat]]
 
 **所属领域**: [[ai-agent]] [[security]]
 

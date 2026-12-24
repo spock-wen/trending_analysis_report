@@ -38,7 +38,7 @@ Lightning-Fast, On-Device, Multilingual TTS running natively via ONNX.
 
 ## 相关项目
 
-[[seemoo-lab-openhaystack]] [[xtool-org-xtool]] [[manaflow-ai-cmux]] [[alishahryar1-free-claude-code]] [[huskerminion-techo5]]
+[[manaflow-ai-cmux]] [[debpalash-voicestudio]] [[xtool-org-xtool]] [[huskerminion-techo5]] [[vorssaint-vorssaint-utils]]
 
 **所属领域**: [[audio]]
 

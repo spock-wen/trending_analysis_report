@@ -34,7 +34,7 @@ A free, open source, and extensible speech-to-text application that works comple
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[fastrepl-anarlog]] [[google-skills]] [[horizon-rust-horizon]] [[alishahryar1-free-claude-code]]
+[[debpalash-voicestudio]] [[anthropics-skills]] [[earendil-works-pi]] [[fastrepl-anarlog]] [[stablyai-orca]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

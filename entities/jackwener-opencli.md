@@ -35,7 +35,7 @@ Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude
 
 ## 相关项目
 
-[[twbs-bootstrap]] [[1jehuang-jcode]] [[google-skills]] [[hacksider-deep-live-cam]] [[mengto-skills]]
+[[anthropics-skills]] [[hiveforensics-ai-knolo-core]] [[google-gemini-demolab]] [[earendil-works-pi]] [[stablyai-orca]]
 
 **所属领域**: [[ai-agent]] [[web]] [[cli]]
 

@@ -36,7 +36,7 @@ OCR model that handles complex tables, forms, handwriting with full layout.
 
 ## 相关项目
 
-[[google-skills]] [[fastrepl-anarlog]] [[alibaba-open-code-review]] [[hacksider-deep-live-cam]] [[zhulinsen-daily_stock_analysis]]
+[[anthropics-skills]] [[zhulinsen-daily_stock_analysis]] [[fastrepl-anarlog]] [[google-gnm]] [[berriai-litellm]]
 
 **所属领域**: [[data]]
 

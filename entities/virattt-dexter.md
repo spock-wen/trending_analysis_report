@@ -38,7 +38,7 @@ An autonomous agent for deep financial research
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[google-skills]] [[vitejs-vite]] [[openhackai-openhack]] [[zigzagboi1-v14.00-v14.23-research]]
+[[anthropics-skills]] [[earendil-works-pi]] [[stablyai-orca]] [[google-research-harness2]] [[affaan-m-ecc]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

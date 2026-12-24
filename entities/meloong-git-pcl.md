@@ -34,7 +34,7 @@ Minecraft 启动器 Plain Craft Launcher（PCL）。
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[google-skills]] [[earendil-works-pi]] [[hkuds-vibe-trading]]
+[[stablyai-orca]] [[anthropics-skills]] [[earendil-works-pi]] [[google-skills]]
 
 **所属领域**: [[ai-agent]]
 

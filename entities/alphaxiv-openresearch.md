@@ -38,7 +38,7 @@ Turn your coding agents into research agents
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[fastrepl-anarlog]] [[google-skills]] [[horizon-rust-horizon]] [[zigzagboi1-v14.00-v14.23-research]]
+[[anthropics-skills]] [[earendil-works-pi]] [[fastrepl-anarlog]] [[stablyai-orca]] [[google-research-harness2]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

@@ -38,7 +38,7 @@ Prompt as Code | GPT Image 2 / 2.5 提示词与案例库，530+ 个案例、20+ 
 
 ## 相关项目
 
-[[twbs-bootstrap]] [[1jehuang-jcode]] [[google-skills]] [[vitejs-vite]] [[hacksider-deep-live-cam]]
+[[anthropics-skills]] [[hiveforensics-ai-knolo-core]] [[google-gemini-demolab]] [[earendil-works-pi]] [[stablyai-orca]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
 

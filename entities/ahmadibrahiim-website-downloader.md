@@ -34,7 +34,7 @@ language: "HTML"
 
 ## 相关项目
 
-[[twbs-bootstrap]] [[jakubantalik-transitions.dev]] [[vitejs-vite]] [[hacksider-deep-live-cam]] [[mengto-skills]]
+[[shanraisshan-claude-code-best-practice]] [[jakubantalik-transitions.dev]] [[hiveforensics-ai-knolo-core]] [[mengto-skills]] [[cathrynlavery-diagram-design]]
 
 **所属领域**: [[web]] [[image-gen]]
 

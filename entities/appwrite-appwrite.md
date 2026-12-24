@@ -34,7 +34,7 @@ The open-source cloud for agents & devs. Including Auth, Databases, Storage, Fun
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[google-skills]] [[vitejs-vite]] [[fastrepl-anarlog]] [[alibaba-open-code-review]]
+[[anthropics-skills]] [[earendil-works-pi]] [[zhulinsen-daily_stock_analysis]] [[stablyai-orca]] [[fastrepl-anarlog]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

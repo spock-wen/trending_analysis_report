@@ -34,7 +34,7 @@ Very low latency speech to text, intent recognition, and text to speech, for bui
 
 ## 相关项目
 
-[[debpalash-voicestudio]] [[1jehuang-jcode]] [[google-skills]] [[jesdga95-basalt]] [[alishahryar1-free-claude-code]]
+[[jesdga95-basalt]] [[debpalash-voicestudio]] [[anthropics-skills]] [[earendil-works-pi]] [[stablyai-orca]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

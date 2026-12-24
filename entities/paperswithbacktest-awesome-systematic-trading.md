@@ -38,7 +38,7 @@ A curated list of awesome libraries, packages, strategies, books, blogs, tutoria
 
 ## 相关项目
 
-[[google-skills]] [[hacksider-deep-live-cam]] [[mengto-skills]] [[zigzagboi1-v14.00-v14.23-research]] [[jamwithai-production-agentic-rag-course]]
+[[hindsightai-hindsight]] [[anthropics-skills]] [[xiaomingx-ai-money-maker-handbook]] [[google-research-harness2]] [[affaan-m-ecc]]
 
 **所属领域**: [[education]] [[science]]
 

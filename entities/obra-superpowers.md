@@ -38,7 +38,7 @@ An agentic skills framework & software development methodology that works.
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[google-skills]] [[elementalsouls-claude-bughunter]] [[hacksider-deep-live-cam]] [[mattpocock-skills]]
+[[nvm-sh-nvm]] [[earendil-works-pi]] [[anthropics-skills]] [[mjmirza-app-store-compliance]] [[stablyai-orca]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[erp]]
 

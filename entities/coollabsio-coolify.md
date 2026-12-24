@@ -34,7 +34,7 @@ An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that 
 
 ## 相关项目
 
-[[fastrepl-anarlog]] [[vitejs-vite]] [[alibaba-open-code-review]] [[xtool-org-xtool]] [[hacksider-deep-live-cam]]
+[[earendil-works-pi]] [[zhulinsen-daily_stock_analysis]] [[swoole-typephp]] [[fastrepl-anarlog]] [[xtool-org-xtool]]
 
 **所属领域**: [[cli]] [[data]] [[devops]] [[image-gen]]
 

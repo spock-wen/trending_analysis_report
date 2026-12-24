@@ -34,7 +34,7 @@ CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. S
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[fastrepl-anarlog]] [[google-skills]] [[horizon-rust-horizon]] [[hacksider-deep-live-cam]]
+[[anthropics-skills]] [[earendil-works-pi]] [[fastrepl-anarlog]] [[stablyai-orca]] [[nvidia-noca]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

@@ -35,7 +35,7 @@ Checkstyle is a development tool to help programmers write Java code that adhere
 
 ## 相关项目
 
-[[hacksider-deep-live-cam]] [[unitycatalog-unitycatalog]] [[sickn33-agentic-awesome-skills]] [[nvidia-noca]] [[floci-io-floci]]
+[[earendil-works-pi]] [[thealgorithms-java]] [[floci-io-floci]] [[kalil0321-reverse-api-engineer]] [[elastic-elasticsearch]]
 
 **所属领域**: [[cli]]
 

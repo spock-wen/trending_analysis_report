@@ -35,5 +35,5 @@ A fast, helpful, and open-source document parser
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[fastrepl-anarlog]] [[danieldaeschle-rusty-teams]] [[horizon-rust-horizon]]
+[[danieldaeschle-rusty-teams]] [[pydantic-monty]] [[1jehuang-jcode]] [[fastrepl-anarlog]]
 

@@ -37,7 +37,7 @@ The go-to web for your AI coding agent — local-first search, fetch, crawl & re
 
 ## 相关项目
 
-[[twbs-bootstrap]] [[1jehuang-jcode]] [[google-skills]] [[vitejs-vite]] [[openhackai-openhack]]
+[[anthropics-skills]] [[earendil-works-pi]] [[stablyai-orca]] [[google-research-harness2]] [[affaan-m-ecc]]
 
 **所属领域**: [[ai-agent]] [[web]] [[science]]
 

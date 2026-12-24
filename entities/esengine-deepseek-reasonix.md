@@ -38,7 +38,7 @@ DeepSeek-native AI coding agent for your terminal. Engineered around prefix-cach
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[google-skills]] [[alibaba-open-code-review]] [[hacksider-deep-live-cam]] [[sickn33-agentic-awesome-skills]]
+[[anthropics-skills]] [[earendil-works-pi]] [[stablyai-orca]] [[huskerminion-techo5]] [[aquasecurity-trivy]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

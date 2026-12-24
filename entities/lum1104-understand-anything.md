@@ -38,7 +38,7 @@ Graphs that teach > graphs that impress. Turn any code into an interactive knowl
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[google-skills]] [[vitejs-vite]] [[openhackai-openhack]] [[hacksider-deep-live-cam]]
+[[hindsightai-hindsight]] [[anthropics-skills]] [[earendil-works-pi]] [[stablyai-orca]] [[xiaomingx-ai-money-maker-handbook]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[education]]
 

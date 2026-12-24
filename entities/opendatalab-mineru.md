@@ -36,7 +36,7 @@ Transforms complex documents like PDFs and Office docs into LLM-ready markdown/J
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[google-skills]] [[fastrepl-anarlog]] [[alibaba-open-code-review]] [[hacksider-deep-live-cam]]
+[[earendil-works-pi]] [[anthropics-skills]] [[zhulinsen-daily_stock_analysis]] [[stablyai-orca]] [[fastrepl-anarlog]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

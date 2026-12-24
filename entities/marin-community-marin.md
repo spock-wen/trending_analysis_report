@@ -37,7 +37,7 @@ Open-source framework for the research and development of foundation models.
 
 ## 相关项目
 
-[[google-skills]] [[hacksider-deep-live-cam]] [[zigzagboi1-v14.00-v14.23-research]] [[affaan-m-ecc]] [[nvidia-physicsnemo]]
+[[anthropics-skills]] [[google-research-harness2]] [[affaan-m-ecc]] [[zigzagboi1-v14.00-v14.23-research]] [[berriai-litellm]]
 
 **所属领域**: [[science]]
 

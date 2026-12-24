@@ -36,7 +36,7 @@ Pretty fancy and modern terminal file manager
 
 ## 相关项目
 
-[[alibaba-open-code-review]] [[hacksider-deep-live-cam]] [[sickn33-agentic-awesome-skills]] [[nvidia-noca]] [[huskerminion-techo5]]
+[[earendil-works-pi]] [[huskerminion-techo5]] [[aquasecurity-trivy]] [[gofiber-fiber]] [[kalil0321-reverse-api-engineer]]
 
 **所属领域**: [[cli]]
 

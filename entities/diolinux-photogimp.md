@@ -35,7 +35,7 @@ A Patch for GIMP 3+ for Photoshop Users
 
 ## 相关项目
 
-[[twbs-bootstrap]] [[obra-superpowers]] [[elementalsouls-claude-bughunter]] [[mengto-skills]] [[kalil0321-reverse-api-engineer]]
+[[nutlope-hallmark]] [[xiaomingx-ai-money-maker-handbook]] [[obra-superpowers]] [[mengto-skills]] [[twbs-bootstrap]]
 
 **所属领域**: [[web]] [[erp]]
 

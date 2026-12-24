@@ -38,5 +38,5 @@ Automation foundation model for tiny devices: 2-bit, 8-29 MB, tool calls, struct
 
 ## 相关项目
 
-[[hacksider-deep-live-cam]] [[google-gnm]] [[google-skills]] [[hkuds-vibe-trading]]
+[[anthropics-skills]] [[google-skills]] [[hacksider-deep-live-cam]] [[berriai-litellm]]
 

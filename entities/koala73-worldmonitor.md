@@ -38,7 +38,7 @@ Open-source real-time global intelligence dashboard, REST API, and MCP server �
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[google-skills]] [[vitejs-vite]] [[xtool-org-xtool]] [[ruvnet-ruflo]]
+[[anthropics-skills]] [[earendil-works-pi]] [[stablyai-orca]] [[xtool-org-xtool]] [[pingdotgg-t3code]]
 
 **所属领域**: [[ai-agent]] [[devops]]
 

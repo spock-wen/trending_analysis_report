@@ -37,7 +37,7 @@ Next generation e2e testing framework for web and mobile apps.
 
 ## 相关项目
 
-[[twbs-bootstrap]] [[vitejs-vite]] [[openhackai-openhack]] [[mengto-skills]] [[hacksider-deep-live-cam]]
+[[earendil-works-pi]] [[hiveforensics-ai-knolo-core]] [[stablyai-orca]] [[anthropics-sandbox-runtime]] [[pingdotgg-t3code]]
 
 **所属领域**: [[web]] [[image-gen]]
 

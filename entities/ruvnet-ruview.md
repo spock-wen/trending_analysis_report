@@ -38,7 +38,7 @@ language: "Rust"
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[fastrepl-anarlog]] [[horizon-rust-horizon]] [[xtool-org-xtool]] [[ruvnet-ruflo]]
+[[fastrepl-anarlog]] [[xtool-org-xtool]] [[danieldaeschle-rusty-teams]] [[pydantic-monty]] [[koala73-worldmonitor]]
 
 **所属领域**: [[devops]]
 

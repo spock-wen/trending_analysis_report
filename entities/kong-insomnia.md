@@ -36,7 +36,7 @@ The open-source, cross-platform API client for GraphQL, REST, WebSockets, SSE an
 
 ## 相关项目
 
-[[twbs-bootstrap]] [[vitejs-vite]] [[openhackai-openhack]] [[mengto-skills]] [[hacksider-deep-live-cam]]
+[[earendil-works-pi]] [[stablyai-orca]] [[anthropics-sandbox-runtime]] [[pingdotgg-t3code]] [[mengto-skills]]
 
 **所属领域**: [[web]] [[cli]]
 

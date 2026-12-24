@@ -34,7 +34,7 @@ Claude Code Dedicated Development Harness - Achieving High-Quality Development T
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[google-skills]] [[obra-superpowers]] [[hacksider-deep-live-cam]] [[mattpocock-skills]]
+[[nvm-sh-nvm]] [[anthropics-skills]] [[earendil-works-pi]] [[mjmirza-app-store-compliance]] [[stablyai-orca]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

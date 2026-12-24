@@ -34,7 +34,7 @@ Garry's Opinionated OpenClaw/Hermes Agent Brain
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[google-skills]] [[vitejs-vite]] [[openhackai-openhack]] [[leonxlnx-cinetic]]
+[[anthropics-skills]] [[earendil-works-pi]] [[stablyai-orca]] [[pingdotgg-t3code]] [[google-skills]]
 
 **所属领域**: [[ai-agent]]
 

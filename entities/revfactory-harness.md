@@ -38,7 +38,7 @@ A meta-skill that designs domain-specific agent teams, defines specialized agent
 
 ## 相关项目
 
-[[twbs-bootstrap]] [[1jehuang-jcode]] [[jakubantalik-transitions.dev]] [[google-skills]] [[mengto-skills]]
+[[shanraisshan-claude-code-best-practice]] [[jakubantalik-transitions.dev]] [[anthropics-skills]] [[earendil-works-pi]] [[stablyai-orca]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

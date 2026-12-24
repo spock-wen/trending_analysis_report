@@ -34,7 +34,7 @@ Declarative Continuous Deployment for Kubernetes
 
 ## 相关项目
 
-[[alibaba-open-code-review]] [[xtool-org-xtool]] [[ruvnet-ruflo]] [[nvidia-physicsnemo]] [[huskerminion-techo5]]
+[[xtool-org-xtool]] [[huskerminion-techo5]] [[aquasecurity-trivy]] [[gofiber-fiber]] [[koala73-worldmonitor]]
 
 **所属领域**: [[devops]]
 

@@ -35,7 +35,7 @@ Let AI agents use your real, logged-in browser without interrupting your work. C
 
 ## 相关项目
 
-[[twbs-bootstrap]] [[1jehuang-jcode]] [[google-skills]] [[vitejs-vite]] [[openhackai-openhack]]
+[[anthropics-skills]] [[earendil-works-pi]] [[stablyai-orca]] [[pingdotgg-t3code]] [[nvidia-noca]]
 
 **所属领域**: [[ai-agent]] [[web]] [[cli]]
 

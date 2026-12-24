@@ -36,7 +36,7 @@ OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn
 
 ## 相关项目
 
-[[twbs-bootstrap]] [[1jehuang-jcode]] [[google-skills]] [[hacksider-deep-live-cam]] [[mengto-skills]]
+[[earendil-works-pi]] [[anthropics-skills]] [[stablyai-orca]] [[nvidia-noca]] [[mengto-skills]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

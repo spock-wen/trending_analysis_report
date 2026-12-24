@@ -37,7 +37,7 @@ Ansible is a radically simple IT automation platform that makes your application
 
 ## 相关项目
 
-[[twbs-bootstrap]] [[1jehuang-jcode]] [[google-skills]] [[xtool-org-xtool]] [[ruvnet-ruflo]]
+[[earendil-works-pi]] [[anthropics-skills]] [[stablyai-orca]] [[xtool-org-xtool]] [[nvidia-noca]]
 
 **所属领域**: [[ai-agent]] [[web]] [[devops]]
 

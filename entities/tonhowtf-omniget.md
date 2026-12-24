@@ -35,7 +35,7 @@ Download Udemy and Hotmart courses, YouTube videos, music and books — 1,800+ s
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[fastrepl-anarlog]] [[horizon-rust-horizon]] [[hacksider-deep-live-cam]] [[mengto-skills]]
+[[hindsightai-hindsight]] [[debpalash-voicestudio]] [[earendil-works-pi]] [[fastrepl-anarlog]] [[huskerminion-techo5]]
 
 **所属领域**: [[cli]] [[education]] [[audio]]
 

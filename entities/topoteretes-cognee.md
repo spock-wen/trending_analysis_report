@@ -36,7 +36,7 @@ Cognee is the open-source AI memory platform for agents. Give your AI agents per
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[google-skills]] [[hacksider-deep-live-cam]] [[hkuds-vibe-trading]] [[google-gnm]]
+[[earendil-works-pi]] [[anthropics-skills]] [[stablyai-orca]] [[berriai-litellm]] [[hacksider-deep-live-cam]]
 
 **所属领域**: [[ai-agent]]
 

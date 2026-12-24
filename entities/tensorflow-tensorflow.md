@@ -35,7 +35,7 @@ An Open Source Machine Learning Framework for Everyone
 
 ## 相关项目
 
-[[jesdga95-basalt]] [[mengto-skills]] [[jamwithai-production-agentic-rag-course]] [[xiaomingx-ai-money-maker-handbook]] [[hindsightai-hindsight]]
+[[hindsightai-hindsight]] [[jesdga95-basalt]] [[qbittorrent-qbittorrent]] [[xiaomingx-ai-money-maker-handbook]] [[mengto-skills]]
 
 **所属领域**: [[education]]
 

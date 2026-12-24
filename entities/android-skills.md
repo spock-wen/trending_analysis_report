@@ -36,7 +36,7 @@ No description
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[google-skills]] [[ravindu644-droidspaces-oss]] [[bannedbook-fanqiang]] [[hkuds-vibe-trading]]
+[[anthropics-skills]] [[earendil-works-pi]] [[stablyai-orca]] [[bannedbook-fanqiang]] [[ravindu644-droidspaces-oss]]
 
 **所属领域**: [[ai-agent]]
 

@@ -36,7 +36,7 @@ language: "JavaScript"
 
 ## 相关项目
 
-[[twbs-bootstrap]] [[fastrepl-anarlog]] [[alibaba-open-code-review]] [[mengto-skills]] [[zhulinsen-daily_stock_analysis]]
+[[hindsightai-hindsight]] [[hiveforensics-ai-knolo-core]] [[zhulinsen-daily_stock_analysis]] [[google-gemini-demolab]] [[fastrepl-anarlog]]
 
 **所属领域**: [[data]] [[education]]
 

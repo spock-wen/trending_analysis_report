@@ -1,7 +1,7 @@
 # GitHub Trending Wiki Index
 
 > 内容目录。所有 wiki 页面按类型分组，每条一行：wikilink + 摘要。
-> 最后更新：2026-12-24 | 总页面：989
+> 最后更新：2026-12-25 | 总页面：994
 
 ## Entities
 
@@ -48,7 +48,7 @@
 - [[alchaincyf-zhangxuefeng-skill|zhangxuefeng-skill]] — 张雪峰.skill — 张雪峰的认知操作系统。高考志愿/考研/职业规划的实战思维框架。由女娲.skill生成。
 - [[alexsjones-llmfit|llmfit]] — Hundreds of models & providers. One command to find what run... 🆕
 - [[alexzhang13-rlm|rlm]] — General plug-and-play inference library for Recursive Langua...
-- [[alibaba-open-code-review|open-code-review]] — Secure, fast, efficient, battle-tested at Alibaba's scale. H... 🆕
+- [[alibaba-open-code-review|open-code-review]] — Secure, fast, efficient, battle-tested at Alibaba's scale. H... 🔥
 - [[alibaba-opensandbox|OpenSandbox]] — OpenSandbox is a general-purpose sandbox platform for AI app... 🆕
 - [[alibaba-page-agent|page-agent]] — JavaScript in-page GUI agent. Control web interfaces with na... 🆕
 - [[alibaba-zvec|zvec]] — A lightweight, lightning-fast, in-process vector database
@@ -85,7 +85,8 @@
 - [[anthropics-cwc-workshops|cwc-workshops]] — No description
 - [[anthropics-financial-services|financial-services]] — No description 🔥
 - [[anthropics-knowledge-work-plugins|knowledge-work-plugins]] — Open source repository of plugins primarily intended for kno... 🆕
-- [[anthropics-skills|skills]] — Public repository for Agent Skills 🔥
+- [[anthropics-sandbox-runtime|sandbox-runtime]] — A lightweight sandboxing tool for enforcing filesystem and n... 🆕
+- [[anthropics-skills|skills]] — Public repository for Agent Skills
 - [[antirez-ds4|ds4]] — DeepSeek 4 Flash and PRO local inference engine for Metal, C... 🆕
 - [[antoinezambelli-forge|forge]] — A Python framework for self-hosted LLM tool-calling and mult...
 - [[antoniaci-blackbird|blackbird]] — An OSINT tool to search for accounts by username and email i...
@@ -260,7 +261,7 @@
 - [[dreammis-social-auto-upload|social-auto-upload]] — 自动化上传视频到社交媒体：抖音、小红书、视频号、tiktok、youtube、bilibili
 - [[dsx-ai-factory-nvke|nvke]] — NVIDIA Kubernetes Engine (NVKE). A management plane for GPU ... 🆕
 - [[duartesantos8-opengym|openGym]] — Self-hosted gym & body-weight tracker — plan routines, log w... 🔥
-- [[earendil-works-pi|pi]] — AI agent toolkit: unified LLM API, agent loop, TUI, coding a... 🆕
+- [[earendil-works-pi|pi]] — AI agent toolkit: unified LLM API, agent loop, TUI, coding a... 🔥
 - [[earthtojake-text-to-cad|text-to-cad]] — Give your agent CAD superpowers. 🔥
 - [[ed1s0nz-cyberstrikeai|CyberStrikeAI]] — CyberStrikeAI is an AI-native security testing platform buil...
 - [[effect-ts-effect|effect]] — Build production-ready applications in TypeScript 🆕
@@ -281,6 +282,7 @@
 - [[everyinc-compound-engineering-plugin|compound-engineering-plugin]] — Official Compound Engineering plugin for Claude Code, Codex,...
 - [[evomap-evolver|evolver]] — The GEP-Powered Self-Evolution Engine for AI Agents. Genome ... 🆕
 - [[expo-skills|skills]] — A collection of AI agent skills for working with Expo projec...
+- [[f-prompts.chat|prompts.chat]] — f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect... 🆕
 - [[facebook-astryx|astryx]] — An open source design system that's fully customizable and a...
 - [[fareedkhan-dev-kimi-k3-in-c|kimi-k3-in-c]] — A 2.78-trillion-parameter Kimi K3 running inference on a sin...
 - [[fareedkhan-dev-train-llm-from-scratch|train-llm-from-scratch]] — A straightforward method for training your LLM, from downloa...
@@ -346,6 +348,7 @@
 - [[google-ax|ax]] — Google's open agentic orchestration runtime 🔥
 - [[google-deepmind-mujoco|mujoco]] — Multi-Joint dynamics with Contact. A general purpose physics... 🔥
 - [[google-deepmind-weathernext|weathernext]] — No description 🆕
+- [[google-gemini-demolab|demolab]] — Skills, prompts, and scripts used to build and reproduce Gem... 🆕
 - [[google-gemini-gemini-cli|gemini-cli]] — An open-source AI agent that brings the power of Gemini dire...
 - [[google-gemini-gemini-skills|gemini-skills]] — Skills for the Gemini API, SDK and model/agent interactions 🔥
 - [[google-gnm|GNM]] — An open ecosystem of parametric human models and perception ... 🔥
@@ -357,7 +360,7 @@
 - [[google-research-harness2|harness2]] — No description 🆕
 - [[google-research-paper-orchestra|paper-orchestra]] — PaperOrchestra is a multi-agent framework for automated AI r... 🔥
 - [[google-research-timesfm|timesfm]] — TimesFM (Time Series Foundation Model) is a pretrained time-... 🔥
-- [[google-skills|skills]] — Agent Skills for Google products and technologies 🆕
+- [[google-skills|skills]] — Agent Skills for Google products and technologies 🔥
 - [[googlechrome-modern-web-guidance-src|modern-web-guidance-src]] — Keep your coding agent up to date with the latest web best p... 🔥
 - [[googlecloudplatform-generative-ai|generative-ai]] — Sample code and notebooks for Generative AI on Google Cloud,... 🆕
 - [[gorhill-ublock|uBlock]] — uBlock Origin - An efficient blocker for Chromium and Firefo...
@@ -369,7 +372,7 @@
 - [[grokability-snipe-it|snipe-it]] — A free open source IT asset/license management system
 - [[grpc-grpc|grpc]] — C++ based gRPC (C++, Python, Ruby, Objective-C, PHP, C#)
 - [[gsd-build-get-shit-done|get-shit-done]] — A light-weight and powerful meta-prompting, context engineer...
-- [[hacksider-deep-live-cam|Deep-Live-Cam]] — real time face swap and one-click video deepfake with only a... 🆕
+- [[hacksider-deep-live-cam|Deep-Live-Cam]] — real time face swap and one-click video deepfake with only a... 🔥
 - [[handsomestwei-patent-disclosure-skill|patent-disclosure-skill]] — 中国专利.skill：专利点挖掘与交底书（发明/实用/外观）编写，通俗解读专利，嗅探政策动向，辅助审查答复。 🔥
 - [[harbourmasters-lighthouse|Lighthouse]] — No description
 - [[hardikpandya-stop-slop|stop-slop]] — A skill file for removing AI tells from prose 🔥
@@ -465,7 +468,7 @@
 - [[k1tbyte-wand-enhancer|Wand-Enhancer]] — Advanced UX and interoperability extension for Wand (WeMod) ...
 - [[kaifcodec-user-scanner|user-scanner]] — 🕵️‍♂️ (2-in-1) Email & Username OSINT suite for deep data ex...
 - [[kajisho5-ffmpeg-skill|ffmpeg-skill]] — Local video editor for coding agents: 42 FFmpeg tools with a...
-- [[kalil0321-reverse-api-engineer|reverse-api-engineer]] — Reverse engineer any website into a typed API client. Works ... 🆕
+- [[kalil0321-reverse-api-engineer|reverse-api-engineer]] — Reverse engineer any website into a typed API client. Works ... 🔥
 - [[karakeep-app-karakeep|karakeep]] — A self-hostable bookmark-everything app (links, notes and im...
 - [[karpathy-nanochat|nanochat]] — The best ChatGPT that $100 can buy.
 - [[karpathy-nn-zero-to-hero|nn-zero-to-hero]] — Neural Networks: Zero to Hero
@@ -618,7 +621,7 @@
 - [[nautechsystems-nautilus_trader|nautilus_trader]] — A high-performance algorithmic trading platform and event-dr...
 - [[nesquena-hermes-webui|hermes-webui]] — Hermes WebUI: The best way to use Hermes Agent from the web ... 🔥
 - [[newton-physics-newton|newton]] — An open-source, GPU-accelerated physics simulation engine bu...
-- [[nextlevelbuilder-ui-ux-pro-max-skill|ui-ux-pro-max-skill]] — An AI skill that provides design intelligence for building p... 🆕
+- [[nextlevelbuilder-ui-ux-pro-max-skill|ui-ux-pro-max-skill]] — An AI skill that provides design intelligence for building p... 🔥
 - [[nginx-nginx|nginx]] — The official NGINX Open Source repository. 🔥
 - [[nicobailon-pi-subagents|pi-subagents]] — Pi extension for async subagent delegation with truncation, ...
 - [[nightly-labs-openbot|openbot]] — A local-first desktop workspace for persistent AI teammates.... 🔥
@@ -637,7 +640,7 @@
 - [[nvidia-garak|garak]] — the LLM vulnerability scanner 🔥
 - [[nvidia-model-optimizer|Model-Optimizer]] — A unified library of SOTA model optimization techniques like... 🔥
 - [[nvidia-nemo-switchyard|Switchyard]] — Switchyard lets LLM applications route traffic across models... 🆕
-- [[nvidia-noca|NOCA]] — NVIDIA Open Computer Agent (NOCA): a computer-use agent and ... 🆕
+- [[nvidia-noca|NOCA]] — NVIDIA Open Computer Agent (NOCA): a computer-use agent and ... 🔥
 - [[nvidia-openshell|OpenShell]] — OpenShell is the safe, private runtime for autonomous AI age... 🆕
 - [[nvidia-personaplex|personaplex]] — PersonaPlex code. 🆕
 - [[nvidia-physicsnemo|physicsnemo]] — PhysicsNeMo is an open-source framework for researching, imp... 🆕
@@ -710,7 +713,7 @@
 - [[permissionlesstech-bitchat|bitchat]] — bluetooth mesh chat, IRC vibes
 - [[php-php-src|php-src]] — The PHP Interpreter
 - [[phuryn-pm-skills|pm-skills]] — PM Skills Marketplace: 100+ agentic skills, commands, and pl... 🔥
-- [[pingdotgg-t3code|t3code]] — No description 🔥
+- [[pingdotgg-t3code|t3code]] — The best way to control Claude Code, Codex and more from any...
 - [[pkuflyingpig-cs-self-learning|cs-self-learning]] — 计算机自学指南
 - [[plausible-analytics|analytics]] — Open source, privacy-first web analytics. Lightweight, cooki... 🆕
 - [[playcanvas-supersplat|supersplat]] — 3D Gaussian Splat Editor
@@ -736,6 +739,7 @@
 - [[punkpeye-awesome-mcp-servers|awesome-mcp-servers]] — A collection of MCP servers.
 - [[puppeteer-puppeteer|puppeteer]] — JavaScript API for Chrome and Firefox
 - [[purpledoubled-locally-uncensored|locally-uncensored]] — The all-in-one local AI studio for your desktop: chat, image... 🆕
+- [[pydantic-monty|monty]] — A secure Python sandbox, written in Rust, for code written b... 🆕
 - [[pytest-dev-pytest|pytest]] — The pytest framework makes it easy to write small tests, yet...
 - [[pytorch-pytorch|pytorch]] — Tensors and Dynamic neural networks in Python with strong GP... 🆕
 - [[qbittorrent-qbittorrent|qBittorrent]] — qBittorrent BitTorrent client
@@ -812,7 +816,7 @@
 - [[soxoj-maigret|maigret]] — 🕵️‍♂️ Collect a dossier on a person by username from 3000+ s...
 - [[spotify-portal-ai-plugins|portal-ai-plugins]] — No description
 - [[st-tech-ppf-contact-solver|ppf-contact-solver]] — A contact solver for physics-based simulations involving 👚 s...
-- [[stablyai-orca|orca]] — Orca is the place for working with a fleet of agents (e.g. G... 🔥
+- [[stablyai-orca|orca]] — Orca lets you run a fleet of bots with your own subscription...
 - [[stefan-jansen-machine-learning-for-trading|machine-learning-for-trading]] — Code for Machine Learning for Algorithmic Trading, 2nd editi... 🆕
 - [[steipete-codexbar|CodexBar]] — Show usage stats for OpenAI Codex and Claude Code, without h... 🔥
 - [[stirling-tools-stirling-pdf|Stirling-PDF]] — - 语言: TypeScript
@@ -942,6 +946,7 @@
 - [[wonderwhy-er-desktopcommandermcp|DesktopCommanderMCP]] — This is MCP server for Claude that gives it terminal control... 🔥
 - [[workweave-router|router]] — Model router for agentic systems. Routes every prompt to the...
 - [[worldflowai-everything-claude-code|everything-claude-code]] — Claude Code toolkit - agents, commands, skills, rules, and h...
+- [[x119-openihu|OpenIHU]] — Take control of your Volvo. 🆕
 - [[x1xhlol-system-prompts-and-models-of-ai-tools|system-prompts-and-models-of-ai-tools]] — FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cu...
 - [[xbtlin-ai-berkshire|ai-berkshire]] — AI 时代的伯克希尔：基于 Claude Code / Codex 的价值投资研究框架。巴菲特·芒格·段永平·李录四大师... 🔥
 - [[xerj-org-xerj|xerj]] — XERJ is the new way for AI to search data. Its autoindex cap... 🔥

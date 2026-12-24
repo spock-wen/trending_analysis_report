@@ -35,7 +35,7 @@ Private AI agents for highly regulated teams, and for anyone who wants AI on the
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[google-skills]] [[hacksider-deep-live-cam]] [[hkuds-vibe-trading]] [[google-gnm]]
+[[earendil-works-pi]] [[anthropics-skills]] [[stablyai-orca]] [[berriai-litellm]] [[hacksider-deep-live-cam]]
 
 **所属领域**: [[ai-agent]]
 

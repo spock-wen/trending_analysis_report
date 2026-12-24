@@ -34,7 +34,7 @@ The CLI and skills that turn any coding assistant into an expert at creating, ev
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[google-skills]] [[xtool-org-xtool]] [[ruvnet-ruflo]] [[hacksider-deep-live-cam]]
+[[earendil-works-pi]] [[anthropics-skills]] [[stablyai-orca]] [[xtool-org-xtool]] [[nvidia-noca]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[devops]]
 

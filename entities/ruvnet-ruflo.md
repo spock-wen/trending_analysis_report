@@ -38,7 +38,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[google-skills]] [[vitejs-vite]] [[xtool-org-xtool]] [[openhackai-openhack]]
+[[hindsightai-hindsight]] [[anthropics-skills]] [[earendil-works-pi]] [[stablyai-orca]] [[xtool-org-xtool]]
 
 **所属领域**: [[ai-agent]] [[devops]] [[education]]
 

@@ -38,7 +38,7 @@ The open-source AI voice studio. Clone, dictate, create.
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[google-skills]] [[vitejs-vite]] [[openhackai-openhack]] [[alishahryar1-free-claude-code]]
+[[debpalash-voicestudio]] [[anthropics-skills]] [[earendil-works-pi]] [[stablyai-orca]] [[huskerminion-techo5]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

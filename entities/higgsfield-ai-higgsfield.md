@@ -35,7 +35,7 @@ Fault-tolerant, highly scalable GPU orchestration, and a machine learning framew
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[google-skills]] [[openai-openai-cookbook]] [[mengto-skills]] [[xiaolai-the-craft-of-selfteaching]]
+[[hindsightai-hindsight]] [[anthropics-skills]] [[earendil-works-pi]] [[lyogavin-airllm]] [[stablyai-orca]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

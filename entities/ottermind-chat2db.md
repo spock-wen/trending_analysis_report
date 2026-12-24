@@ -35,7 +35,7 @@ language: "Java"
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[google-skills]] [[fastrepl-anarlog]] [[alibaba-open-code-review]] [[hacksider-deep-live-cam]]
+[[anthropics-skills]] [[earendil-works-pi]] [[thealgorithms-java]] [[stablyai-orca]] [[fastrepl-anarlog]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]]
 

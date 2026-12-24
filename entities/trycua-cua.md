@@ -38,7 +38,7 @@ Scale computer-use 2.0 with open-source drivers, cross-OS fleets, and benchmarks
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[fastrepl-anarlog]] [[google-skills]] [[horizon-rust-horizon]] [[vitejs-vite]]
+[[anthropics-skills]] [[earendil-works-pi]] [[zhulinsen-daily_stock_analysis]] [[fastrepl-anarlog]] [[stablyai-orca]]
 
 **所属领域**: [[ai-agent]] [[data]] [[image-gen]]
 

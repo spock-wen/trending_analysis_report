@@ -34,7 +34,7 @@ A framework for building, orchestrating and deploying AI agents and multi-agent 
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[google-skills]] [[xtool-org-xtool]] [[ruvnet-ruflo]] [[hacksider-deep-live-cam]]
+[[earendil-works-pi]] [[anthropics-skills]] [[stablyai-orca]] [[xtool-org-xtool]] [[berriai-litellm]]
 
 **所属领域**: [[ai-agent]] [[devops]]
 

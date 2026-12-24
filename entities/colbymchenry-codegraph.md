@@ -38,7 +38,7 @@ Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, C
 
 ## 相关项目
 
-[[antirez-ds4]] [[1jehuang-jcode]] [[google-skills]] [[genymobile-scrcpy]] [[php-php-src]]
+[[antirez-ds4]] [[anthropics-skills]] [[earendil-works-pi]] [[genymobile-scrcpy]] [[stablyai-orca]]
 
 **所属领域**: [[ai-agent]]
 

@@ -38,7 +38,7 @@ Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, 
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[google-skills]] [[vitejs-vite]] [[hacksider-deep-live-cam]] [[hiveforensics-ai-knolo-core]]
+[[earendil-works-pi]] [[anthropics-skills]] [[hiveforensics-ai-knolo-core]] [[stablyai-orca]] [[berriai-litellm]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
 

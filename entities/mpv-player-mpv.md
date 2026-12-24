@@ -34,7 +34,7 @@ language: "C"
 
 ## 相关项目
 
-[[antirez-ds4]] [[hacksider-deep-live-cam]] [[genymobile-scrcpy]] [[sickn33-agentic-awesome-skills]] [[nvidia-noca]]
+[[antirez-ds4]] [[earendil-works-pi]] [[genymobile-scrcpy]] [[nginx-nginx]] [[kalil0321-reverse-api-engineer]]
 
 **所属领域**: [[cli]]
 

@@ -35,5 +35,5 @@ git push no-mistakes
 
 ## 相关项目
 
-[[aquasecurity-trivy]] [[huskerminion-techo5]] [[gofiber-fiber]] [[alibaba-open-code-review]]
+[[gofiber-fiber]] [[huskerminion-techo5]] [[alibaba-open-code-review]] [[aquasecurity-trivy]]
 

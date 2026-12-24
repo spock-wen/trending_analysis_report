@@ -34,7 +34,7 @@ No description
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[google-skills]] [[flutter-flutter]] [[hkuds-vibe-trading]] [[localsend-localsend]]
+[[flutter-flutter]] [[earendil-works-pi]] [[anthropics-skills]] [[stablyai-orca]] [[chen08209-flclash]]
 
 **所属领域**: [[ai-agent]]
 

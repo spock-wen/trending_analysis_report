@@ -38,7 +38,7 @@ High performance coding agent harness written in Rust, built for heavy multi-age
 
 ## 相关项目
 
-[[fastrepl-anarlog]] [[google-skills]] [[horizon-rust-horizon]] [[danieldaeschle-rusty-teams]] [[hkuds-vibe-trading]]
+[[anthropics-skills]] [[earendil-works-pi]] [[fastrepl-anarlog]] [[stablyai-orca]] [[danieldaeschle-rusty-teams]]
 
 **所属领域**: [[ai-agent]]
 

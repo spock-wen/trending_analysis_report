@@ -38,7 +38,7 @@ DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.
 
 ## 相关项目
 
-[[twbs-bootstrap]] [[google-skills]] [[hacksider-deep-live-cam]] [[mengto-skills]] [[kalil0321-reverse-api-engineer]]
+[[anthropics-skills]] [[mengto-skills]] [[twbs-bootstrap]] [[berriai-litellm]] [[google-skills]]
 
 **所属领域**: [[web]]
 

@@ -38,7 +38,7 @@ language: "Python"
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[google-skills]] [[hacksider-deep-live-cam]] [[google-gnm]] [[earendil-works-pi]]
+[[earendil-works-pi]] [[anthropics-skills]] [[stablyai-orca]] [[berriai-litellm]] [[hacksider-deep-live-cam]]
 
 **所属领域**: [[ai-agent]]
 

@@ -34,7 +34,7 @@ A lightweight, LXC-like container runtime for Android and Linux. Run full Linux 
 
 ## 相关项目
 
-[[android-skills]] [[1jehuang-jcode]] [[google-skills]] [[bannedbook-fanqiang]] [[hkuds-vibe-trading]]
+[[earendil-works-pi]] [[anthropics-skills]] [[stablyai-orca]] [[bannedbook-fanqiang]] [[google-skills]]
 
 **所属领域**: [[ai-agent]]
 

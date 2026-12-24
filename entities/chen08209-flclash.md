@@ -35,7 +35,7 @@ A multi-platform proxy client based on ClashMeta,simple and easy to use, open-so
 
 ## 相关项目
 
-[[hacksider-deep-live-cam]] [[sickn33-agentic-awesome-skills]] [[nvidia-noca]] [[flutter-flutter]] [[flutter-skills]]
+[[flutter-flutter]] [[earendil-works-pi]] [[flutter-skills]] [[localsend-localsend]] [[kalil0321-reverse-api-engineer]]
 
 **所属领域**: [[cli]]
 

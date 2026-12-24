@@ -35,7 +35,7 @@ An open-source cross-platform alternative to AirDrop
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[google-skills]] [[flutter-flutter]] [[flutter-skills]] [[hkuds-vibe-trading]]
+[[flutter-flutter]] [[anthropics-skills]] [[earendil-works-pi]] [[stablyai-orca]] [[chen08209-flclash]]
 
 **所属领域**: [[ai-agent]]
 

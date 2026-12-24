@@ -38,7 +38,7 @@ The agent harness performance optimization system. Skills, instincts, memory, se
 
 ## 相关项目
 
-[[twbs-bootstrap]] [[1jehuang-jcode]] [[google-skills]] [[0x4m4-hexstrike-ai]] [[zigzagboi1-v14.00-v14.23-research]]
+[[0x4m4-hexstrike-ai]] [[anthropics-skills]] [[hiveforensics-ai-knolo-core]] [[earendil-works-pi]] [[google-gemini-demolab]]
 
 **所属领域**: [[ai-agent]] [[security]] [[science]]
 

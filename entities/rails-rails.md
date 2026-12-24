@@ -34,7 +34,7 @@ Ruby on Rails
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[google-skills]] [[docusealco-docuseal]] [[we-promise-sure]] [[chatwoot-chatwoot]]
+[[anthropics-skills]] [[earendil-works-pi]] [[stablyai-orca]] [[docusealco-docuseal]] [[we-promise-sure]]
 
 **所属领域**: [[ai-agent]]
 

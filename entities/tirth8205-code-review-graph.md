@@ -38,7 +38,7 @@ Local-first code intelligence graph for MCP and CLI. Builds a persistent map of 
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[google-skills]] [[hacksider-deep-live-cam]] [[sickn33-agentic-awesome-skills]] [[nvidia-noca]]
+[[earendil-works-pi]] [[anthropics-skills]] [[stablyai-orca]] [[nvidia-noca]] [[berriai-litellm]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

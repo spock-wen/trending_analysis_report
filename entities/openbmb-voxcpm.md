@@ -38,7 +38,7 @@ VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice D
 
 ## 相关项目
 
-[[google-skills]] [[vitejs-vite]] [[hacksider-deep-live-cam]] [[hiveforensics-ai-knolo-core]] [[alishahryar1-free-claude-code]]
+[[debpalash-voicestudio]] [[anthropics-skills]] [[hiveforensics-ai-knolo-core]] [[huskerminion-techo5]] [[berriai-litellm]]
 
 **所属领域**: [[image-gen]] [[audio]]
 

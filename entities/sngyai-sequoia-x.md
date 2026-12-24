@@ -34,7 +34,7 @@ A股自动选股系统 — 多种技术形态自动扫描，收盘后自动运�
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[google-skills]] [[hacksider-deep-live-cam]] [[hkuds-vibe-trading]] [[google-gnm]]
+[[earendil-works-pi]] [[anthropics-skills]] [[stablyai-orca]] [[berriai-litellm]] [[hacksider-deep-live-cam]]
 
 **所属领域**: [[ai-agent]]
 

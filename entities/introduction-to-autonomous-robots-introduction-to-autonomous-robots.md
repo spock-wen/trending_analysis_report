@@ -35,7 +35,7 @@ Introduction to Autonomous Robots
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[google-skills]] [[cs341-illinois-coursebook]] [[hkuds-vibe-trading]] [[earendil-works-pi]]
+[[anthropics-skills]] [[earendil-works-pi]] [[stablyai-orca]] [[cs341-illinois-coursebook]] [[google-skills]]
 
 **所属领域**: [[ai-agent]]
 

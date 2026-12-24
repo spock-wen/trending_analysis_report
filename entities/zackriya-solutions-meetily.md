@@ -37,7 +37,7 @@ Privacy first, AI meeting assistant with 4x faster Parakeet/Whisper live transcr
 
 ## 相关项目
 
-[[twbs-bootstrap]] [[1jehuang-jcode]] [[fastrepl-anarlog]] [[google-skills]] [[horizon-rust-horizon]]
+[[anthropics-skills]] [[earendil-works-pi]] [[zhulinsen-daily_stock_analysis]] [[f-prompts.chat]] [[google-gnm]]
 
 **所属领域**: [[ai-agent]] [[web]] [[data]] [[security]]
 

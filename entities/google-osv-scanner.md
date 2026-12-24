@@ -34,7 +34,7 @@ Vulnerability scanner written in Go which uses the data provided by https://osv.
 
 ## 相关项目
 
-[[twbs-bootstrap]] [[fastrepl-anarlog]] [[alibaba-open-code-review]] [[mengto-skills]] [[zhulinsen-daily_stock_analysis]]
+[[zhulinsen-daily_stock_analysis]] [[fastrepl-anarlog]] [[huskerminion-techo5]] [[aquasecurity-trivy]] [[google-gnm]]
 
 **所属领域**: [[web]] [[data]]
 

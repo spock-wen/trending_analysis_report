@@ -38,7 +38,7 @@ Cinematic launch films and motion design from code, directed by your coding agen
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[google-skills]] [[vitejs-vite]] [[openhackai-openhack]] [[hkuds-vibe-trading]]
+[[anthropics-skills]] [[earendil-works-pi]] [[stablyai-orca]] [[pingdotgg-t3code]] [[google-skills]]
 
 **所属领域**: [[ai-agent]]
 

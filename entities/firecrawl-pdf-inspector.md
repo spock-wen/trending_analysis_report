@@ -38,5 +38,5 @@ Fast Rust library for PDF inspection, classification, and text extraction. Intel
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[fastrepl-anarlog]] [[danieldaeschle-rusty-teams]] [[horizon-rust-horizon]]
+[[danieldaeschle-rusty-teams]] [[pydantic-monty]] [[1jehuang-jcode]] [[fastrepl-anarlog]]
 

@@ -35,5 +35,5 @@ Smart PVR for newsgroup and bittorrent users.
 
 ## 相关项目
 
-[[zaneris-passenger]] [[jiafeimiao-k-cat-discimagestudio]] [[ntdevlabs-tiny11builder]]
+[[ntdevlabs-tiny11builder]] [[zaneris-passenger]] [[jiafeimiao-k-cat-discimagestudio]]
 

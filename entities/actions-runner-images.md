@@ -34,7 +34,7 @@ GitHub Actions runner images
 
 ## 相关项目
 
-[[zhaoxuya520-reverse-skill]] [[vitejs-vite]] [[hacksider-deep-live-cam]] [[bwya77-vscode-dark-islands]] [[sickn33-agentic-awesome-skills]]
+[[earendil-works-pi]] [[hiveforensics-ai-knolo-core]] [[vitejs-vite]] [[zhaoxuya520-reverse-skill]] [[kalil0321-reverse-api-engineer]]
 
 **所属领域**: [[cli]] [[image-gen]]
 

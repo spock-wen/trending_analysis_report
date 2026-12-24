@@ -38,7 +38,7 @@ language: "Python"
 
 ## 相关项目
 
-[[google-skills]] [[fastrepl-anarlog]] [[alibaba-open-code-review]] [[hacksider-deep-live-cam]] [[zhulinsen-daily_stock_analysis]]
+[[anthropics-skills]] [[zhulinsen-daily_stock_analysis]] [[fastrepl-anarlog]] [[google-gnm]] [[google-research-harness2]]
 
 **所属领域**: [[data]] [[science]]
 

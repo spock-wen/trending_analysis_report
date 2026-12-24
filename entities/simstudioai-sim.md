@@ -34,7 +34,7 @@ Build, deploy, and orchestrate AI agents. Sim is the central intelligence layer 
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[google-skills]] [[vitejs-vite]] [[xtool-org-xtool]] [[ruvnet-ruflo]]
+[[anthropics-skills]] [[earendil-works-pi]] [[stablyai-orca]] [[xtool-org-xtool]] [[koala73-worldmonitor]]
 
 **所属领域**: [[ai-agent]] [[devops]]
 

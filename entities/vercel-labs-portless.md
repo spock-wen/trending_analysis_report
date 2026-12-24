@@ -34,7 +34,7 @@ Replace port numbers with stable, named local URLs. For humans and agents.
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[google-skills]] [[vitejs-vite]] [[openhackai-openhack]] [[hacksider-deep-live-cam]]
+[[anthropics-skills]] [[earendil-works-pi]] [[hiveforensics-ai-knolo-core]] [[stablyai-orca]] [[pingdotgg-t3code]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
 

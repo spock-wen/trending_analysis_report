@@ -36,17 +36,7 @@ language: "Python"
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[google-skills]] [[hacksider-deep-live-cam]] [[nvidia-noca]] [[hkuds-vibe-trading]]
+[[earendil-works-pi]] [[anthropics-skills]] [[stablyai-orca]] [[nvidia-noca]] [[berriai-litellm]]
 
 **所属领域**: [[ai-agent]] [[cli]]
-
-
-## ⚠️ 描述变更（2026-12-24）
-
-该项目描述近期发生过重大变化，可能存在定位调整：
-
-- **旧描述**: 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
-- **新描述**: 3,925+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
-
-> 此标记由 P1 Contradiction Detection 自动生成，需人工审核。
 

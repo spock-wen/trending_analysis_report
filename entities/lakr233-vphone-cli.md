@@ -35,7 +35,7 @@ No description
 
 ## 相关项目
 
-[[seemoo-lab-openhaystack]] [[xtool-org-xtool]] [[hacksider-deep-live-cam]] [[manaflow-ai-cmux]] [[sickn33-agentic-awesome-skills]]
+[[manaflow-ai-cmux]] [[earendil-works-pi]] [[xtool-org-xtool]] [[vorssaint-vorssaint-utils]] [[seemoo-lab-openhaystack]]
 
 **所属领域**: [[cli]]
 

@@ -35,7 +35,7 @@ No description
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[google-skills]] [[openai-openai-cookbook]] [[xiaolai-the-craft-of-selfteaching]] [[patchy631-ai-engineering-hub]]
+[[anthropics-skills]] [[earendil-works-pi]] [[lyogavin-airllm]] [[stablyai-orca]] [[openai-openai-cookbook]]
 
 **所属领域**: [[ai-agent]]
 

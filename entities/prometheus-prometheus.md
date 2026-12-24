@@ -36,7 +36,7 @@ The Prometheus monitoring system and time series database.
 
 ## 相关项目
 
-[[fastrepl-anarlog]] [[alibaba-open-code-review]] [[xtool-org-xtool]] [[ruvnet-ruflo]] [[zhulinsen-daily_stock_analysis]]
+[[zhulinsen-daily_stock_analysis]] [[fastrepl-anarlog]] [[xtool-org-xtool]] [[huskerminion-techo5]] [[aquasecurity-trivy]]
 
 **所属领域**: [[data]] [[devops]]
 

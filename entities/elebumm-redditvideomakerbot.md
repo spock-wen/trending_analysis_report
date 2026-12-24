@@ -35,7 +35,7 @@ Create Reddit Videos with just✨ one command ✨
 
 ## 相关项目
 
-[[google-skills]] [[hacksider-deep-live-cam]] [[sickn33-agentic-awesome-skills]] [[nvidia-noca]] [[hkuds-vibe-trading]]
+[[earendil-works-pi]] [[anthropics-skills]] [[nvidia-noca]] [[berriai-litellm]] [[kalil0321-reverse-api-engineer]]
 
 **所属领域**: [[cli]]
 

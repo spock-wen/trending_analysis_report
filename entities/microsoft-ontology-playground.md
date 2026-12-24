@@ -35,7 +35,7 @@ Free, open-source web app for learning about ontologies and Microsoft Fabric IQ.
 
 ## 相关项目
 
-[[twbs-bootstrap]] [[vitejs-vite]] [[openhackai-openhack]] [[mengto-skills]] [[jamwithai-production-agentic-rag-course]]
+[[hindsightai-hindsight]] [[earendil-works-pi]] [[stablyai-orca]] [[anthropics-sandbox-runtime]] [[xiaomingx-ai-money-maker-handbook]]
 
 **所属领域**: [[web]] [[education]]
 

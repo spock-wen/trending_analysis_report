@@ -35,7 +35,7 @@ The AI that really does things. Any OS. Any Platform. The lobster way. 🦞
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[google-skills]] [[vitejs-vite]] [[openhackai-openhack]] [[leonxlnx-cinetic]]
+[[anthropics-skills]] [[earendil-works-pi]] [[stablyai-orca]] [[pingdotgg-t3code]] [[google-skills]]
 
 **所属领域**: [[ai-agent]]
 

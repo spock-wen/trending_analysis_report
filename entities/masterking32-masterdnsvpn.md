@@ -36,7 +36,7 @@ Advanced DNS tunneling VPN for censorship bypass, optimized beyond DNSTT and Sli
 
 ## 相关项目
 
-[[alibaba-open-code-review]] [[0x4m4-hexstrike-ai]] [[snailsploit-claude-red]] [[affaan-m-ecc]] [[huskerminion-techo5]]
+[[0x4m4-hexstrike-ai]] [[f-prompts.chat]] [[huskerminion-techo5]] [[aquasecurity-trivy]] [[snailsploit-claude-red]]
 
 **所属领域**: [[security]]
 

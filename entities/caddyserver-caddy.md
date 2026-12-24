@@ -35,7 +35,7 @@ Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS
 
 ## 相关项目
 
-[[twbs-bootstrap]] [[alibaba-open-code-review]] [[mengto-skills]] [[kalil0321-reverse-api-engineer]] [[nvidia-noca]]
+[[huskerminion-techo5]] [[aquasecurity-trivy]] [[mengto-skills]] [[twbs-bootstrap]] [[gofiber-fiber]]
 
 **所属领域**: [[web]]
 

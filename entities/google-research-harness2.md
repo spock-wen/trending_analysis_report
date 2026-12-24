@@ -36,7 +36,7 @@ No description
 
 ## 相关项目
 
-[[google-skills]] [[hacksider-deep-live-cam]] [[zigzagboi1-v14.00-v14.23-research]] [[affaan-m-ecc]] [[nvidia-physicsnemo]]
+[[anthropics-skills]] [[affaan-m-ecc]] [[zigzagboi1-v14.00-v14.23-research]] [[berriai-litellm]] [[nvidia-physicsnemo]]
 
 **所属领域**: [[science]]
 

@@ -34,7 +34,7 @@ A feature-rich command-line audio/video downloader
 
 ## 相关项目
 
-[[google-skills]] [[hacksider-deep-live-cam]] [[sickn33-agentic-awesome-skills]] [[nvidia-noca]] [[alishahryar1-free-claude-code]]
+[[debpalash-voicestudio]] [[earendil-works-pi]] [[anthropics-skills]] [[huskerminion-techo5]] [[nvidia-noca]]
 
 **所属领域**: [[cli]] [[audio]]
 

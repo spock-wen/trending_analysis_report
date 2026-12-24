@@ -34,7 +34,7 @@ In-depth tutorials on LLMs, RAGs and real-world AI agent applications.
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[google-skills]] [[openai-openai-cookbook]] [[mengto-skills]] [[xiaolai-the-craft-of-selfteaching]]
+[[hindsightai-hindsight]] [[anthropics-skills]] [[earendil-works-pi]] [[lyogavin-airllm]] [[stablyai-orca]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

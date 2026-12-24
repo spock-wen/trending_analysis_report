@@ -38,7 +38,7 @@ Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harne
 
 ## 相关项目
 
-[[twbs-bootstrap]] [[1jehuang-jcode]] [[google-skills]] [[hacksider-deep-live-cam]] [[mengto-skills]]
+[[debpalash-voicestudio]] [[earendil-works-pi]] [[anthropics-skills]] [[stablyai-orca]] [[huskerminion-techo5]]
 
 **所属领域**: [[ai-agent]] [[web]] [[cli]] [[audio]]
 

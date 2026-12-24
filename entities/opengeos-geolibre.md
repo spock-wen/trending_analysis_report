@@ -36,7 +36,7 @@ A lightweight, cloud-native GIS platform for visualizing, exploring, and analyzi
 
 ## 相关项目
 
-[[twbs-bootstrap]] [[fastrepl-anarlog]] [[vitejs-vite]] [[alibaba-open-code-review]] [[openhackai-openhack]]
+[[earendil-works-pi]] [[zhulinsen-daily_stock_analysis]] [[stablyai-orca]] [[fastrepl-anarlog]] [[anthropics-sandbox-runtime]]
 
 **所属领域**: [[web]] [[data]]
 

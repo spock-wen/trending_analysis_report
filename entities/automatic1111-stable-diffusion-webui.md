@@ -34,7 +34,7 @@ Stable Diffusion web UI
 
 ## 相关项目
 
-[[twbs-bootstrap]] [[google-skills]] [[vitejs-vite]] [[hacksider-deep-live-cam]] [[mengto-skills]]
+[[anthropics-skills]] [[hiveforensics-ai-knolo-core]] [[mengto-skills]] [[twbs-bootstrap]] [[berriai-litellm]]
 
 **所属领域**: [[web]] [[image-gen]]
 

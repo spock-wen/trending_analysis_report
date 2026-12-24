@@ -37,7 +37,7 @@ web development for the rest of us
 
 ## 相关项目
 
-[[twbs-bootstrap]] [[mengto-skills]] [[openai-plugins]] [[kalil0321-reverse-api-engineer]] [[nvidia-noca]]
+[[hiveforensics-ai-knolo-core]] [[google-gemini-demolab]] [[affaan-m-ecc]] [[mengto-skills]] [[twbs-bootstrap]]
 
 **所属领域**: [[web]]
 

@@ -38,7 +38,7 @@ The open-source app everyone uses to manage agents at work
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[google-skills]] [[vitejs-vite]] [[openhackai-openhack]] [[hacksider-deep-live-cam]]
+[[anthropics-skills]] [[earendil-works-pi]] [[stablyai-orca]] [[google-research-harness2]] [[affaan-m-ecc]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[science]]
 

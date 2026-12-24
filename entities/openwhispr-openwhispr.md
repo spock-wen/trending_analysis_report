@@ -34,7 +34,7 @@ Voice-to-text dictation app with local (Nvidia Parakeet/Whisper) and cloud model
 
 ## 相关项目
 
-[[twbs-bootstrap]] [[1jehuang-jcode]] [[google-skills]] [[0x4m4-hexstrike-ai]] [[openai-plugins]]
+[[0x4m4-hexstrike-ai]] [[debpalash-voicestudio]] [[anthropics-skills]] [[hiveforensics-ai-knolo-core]] [[google-gemini-demolab]]
 
 **所属领域**: [[ai-agent]] [[security]] [[audio]]
 

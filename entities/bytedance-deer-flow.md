@@ -38,7 +38,7 @@ An open-source long-horizon SuperAgent harness that researches, codes, and creat
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[google-skills]] [[hacksider-deep-live-cam]] [[zigzagboi1-v14.00-v14.23-research]] [[affaan-m-ecc]]
+[[earendil-works-pi]] [[anthropics-skills]] [[stablyai-orca]] [[google-research-harness2]] [[affaan-m-ecc]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

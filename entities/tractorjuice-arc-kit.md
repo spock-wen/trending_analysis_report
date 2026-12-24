@@ -34,7 +34,7 @@ Enterprise Architecture Governance & Vendor Procurement Toolkit
 
 ## 相关项目
 
-[[twbs-bootstrap]] [[jakubantalik-transitions.dev]] [[obra-superpowers]] [[elementalsouls-claude-bughunter]] [[mengto-skills]]
+[[shanraisshan-claude-code-best-practice]] [[jakubantalik-transitions.dev]] [[obra-superpowers]] [[mengto-skills]] [[cathrynlavery-diagram-design]]
 
 **所属领域**: [[web]] [[erp]]
 

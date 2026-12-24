@@ -34,7 +34,7 @@ eBPF-based Networking, Security, and Observability
 
 ## 相关项目
 
-[[alibaba-open-code-review]] [[xtool-org-xtool]] [[ruvnet-ruflo]] [[0x4m4-hexstrike-ai]] [[snailsploit-claude-red]]
+[[0x4m4-hexstrike-ai]] [[xtool-org-xtool]] [[f-prompts.chat]] [[huskerminion-techo5]] [[aquasecurity-trivy]]
 
 **所属领域**: [[devops]] [[security]]
 

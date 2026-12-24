@@ -35,5 +35,5 @@ Firebase SDK for Apple App Development
 
 ## 相关项目
 
-[[deepseek-ai-3fs]] [[jesdga95-basalt]] [[zeux-meshoptimizer]] [[qbittorrent-qbittorrent]]
+[[jesdga95-basalt]] [[zeux-meshoptimizer]] [[qbittorrent-qbittorrent]] [[deepseek-ai-3fs]]
 

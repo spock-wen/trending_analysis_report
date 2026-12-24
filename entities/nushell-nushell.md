@@ -34,7 +34,7 @@ A new type of shell
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[fastrepl-anarlog]] [[horizon-rust-horizon]] [[hacksider-deep-live-cam]] [[sickn33-agentic-awesome-skills]]
+[[earendil-works-pi]] [[fastrepl-anarlog]] [[danieldaeschle-rusty-teams]] [[pydantic-monty]] [[kalil0321-reverse-api-engineer]]
 
 **所属领域**: [[cli]]
 

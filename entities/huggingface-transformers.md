@@ -37,7 +37,7 @@ language: "Python"
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[google-skills]] [[hacksider-deep-live-cam]] [[mengto-skills]] [[jamwithai-production-agentic-rag-course]]
+[[hindsightai-hindsight]] [[debpalash-voicestudio]] [[earendil-works-pi]] [[anthropics-skills]] [[stablyai-orca]]
 
 **所属领域**: [[ai-agent]] [[education]] [[audio]]
 

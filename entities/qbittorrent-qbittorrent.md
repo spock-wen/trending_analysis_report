@@ -35,7 +35,7 @@ qBittorrent BitTorrent client
 
 ## 相关项目
 
-[[jesdga95-basalt]] [[hacksider-deep-live-cam]] [[sickn33-agentic-awesome-skills]] [[nvidia-noca]] [[deepseek-ai-3fs]]
+[[jesdga95-basalt]] [[earendil-works-pi]] [[zeux-meshoptimizer]] [[deepseek-ai-3fs]] [[kalil0321-reverse-api-engineer]]
 
 **所属领域**: [[cli]]
 

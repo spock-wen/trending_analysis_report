@@ -34,7 +34,7 @@ Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[google-skills]] [[alibaba-open-code-review]] [[huskerminion-techo5]] [[gofiber-fiber]]
+[[anthropics-skills]] [[earendil-works-pi]] [[stablyai-orca]] [[huskerminion-techo5]] [[aquasecurity-trivy]]
 
 **所属领域**: [[ai-agent]]
 

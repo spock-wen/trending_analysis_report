@@ -35,7 +35,7 @@ The most popular HTML, CSS, and JavaScript framework for developing responsive, 
 
 ## 相关项目
 
-[[mengto-skills]] [[openai-plugins]] [[kalil0321-reverse-api-engineer]] [[nvidia-noca]] [[affaan-m-ecc]]
+[[hiveforensics-ai-knolo-core]] [[google-gemini-demolab]] [[affaan-m-ecc]] [[mengto-skills]] [[kalil0321-reverse-api-engineer]]
 
 **所属领域**: [[web]]
 

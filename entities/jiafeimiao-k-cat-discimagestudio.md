@@ -35,7 +35,7 @@ No description
 
 ## 相关项目
 
-[[vitejs-vite]] [[ntdevlabs-tiny11builder]] [[hacksider-deep-live-cam]] [[hiveforensics-ai-knolo-core]] [[zaneris-passenger]]
+[[sonarr-sonarr]] [[hiveforensics-ai-knolo-core]] [[zaneris-passenger]] [[ntdevlabs-tiny11builder]] [[hacksider-deep-live-cam]]
 
 **所属领域**: [[image-gen]]
 

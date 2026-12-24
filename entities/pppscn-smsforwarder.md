@@ -34,7 +34,7 @@ language: "Kotlin"
 
 ## 相关项目
 
-[[twbs-bootstrap]] [[android-skills]] [[ravindu644-droidspaces-oss]] [[mengto-skills]] [[bannedbook-fanqiang]]
+[[android-skills]] [[bannedbook-fanqiang]] [[mengto-skills]] [[twbs-bootstrap]] [[ravindu644-droidspaces-oss]]
 
 **所属领域**: [[web]]
 

@@ -36,7 +36,7 @@ A high-performance distributed file system designed to address the challenges of
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[google-skills]] [[jesdga95-basalt]] [[qbittorrent-qbittorrent]] [[hkuds-vibe-trading]]
+[[jesdga95-basalt]] [[anthropics-skills]] [[earendil-works-pi]] [[stablyai-orca]] [[qbittorrent-qbittorrent]]
 
 **所属领域**: [[ai-agent]]
 

@@ -38,7 +38,7 @@ Lightpanda: the headless browser designed for AI and automation
 
 ## 相关项目
 
-[[twbs-bootstrap]] [[1jehuang-jcode]] [[google-skills]] [[mengto-skills]] [[ghostty-org-ghostty]]
+[[anthropics-skills]] [[earendil-works-pi]] [[ghostty-org-ghostty]] [[stablyai-orca]] [[nvidia-noca]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

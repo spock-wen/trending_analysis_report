@@ -38,7 +38,7 @@ Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[google-skills]] [[alibaba-open-code-review]] [[0x4m4-hexstrike-ai]] [[snailsploit-claude-red]]
+[[0x4m4-hexstrike-ai]] [[anthropics-skills]] [[earendil-works-pi]] [[stablyai-orca]] [[f-prompts.chat]]
 
 **所属领域**: [[ai-agent]] [[security]]
 

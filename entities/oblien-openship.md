@@ -37,7 +37,7 @@ Self-hosted deployment platform
 
 ## 相关项目
 
-[[vitejs-vite]] [[xtool-org-xtool]] [[ruvnet-ruflo]] [[openhackai-openhack]] [[leonxlnx-cinetic]]
+[[earendil-works-pi]] [[stablyai-orca]] [[xtool-org-xtool]] [[pingdotgg-t3code]] [[koala73-worldmonitor]]
 
 **所属领域**: [[devops]]
 

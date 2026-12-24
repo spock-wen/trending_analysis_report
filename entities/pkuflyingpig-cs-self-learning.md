@@ -34,7 +34,7 @@ language: "HTML"
 
 ## 相关项目
 
-[[twbs-bootstrap]] [[jakubantalik-transitions.dev]] [[mengto-skills]] [[jamwithai-production-agentic-rag-course]] [[kalil0321-reverse-api-engineer]]
+[[shanraisshan-claude-code-best-practice]] [[hindsightai-hindsight]] [[jakubantalik-transitions.dev]] [[xiaomingx-ai-money-maker-handbook]] [[mengto-skills]]
 
 **所属领域**: [[web]] [[education]]
 

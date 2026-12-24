@@ -36,7 +36,7 @@ Open Source AI trading agent that operates autonomously across 1000+ markets - P
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[google-skills]] [[vitejs-vite]] [[obra-superpowers]] [[elementalsouls-claude-bughunter]]
+[[anthropics-skills]] [[earendil-works-pi]] [[stablyai-orca]] [[obra-superpowers]] [[pingdotgg-t3code]]
 
 **所属领域**: [[ai-agent]] [[erp]]
 

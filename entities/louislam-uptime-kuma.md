@@ -35,7 +35,7 @@ A fancy self-hosted monitoring tool
 
 ## 相关项目
 
-[[twbs-bootstrap]] [[xtool-org-xtool]] [[ruvnet-ruflo]] [[openai-plugins]] [[affaan-m-ecc]]
+[[hiveforensics-ai-knolo-core]] [[google-gemini-demolab]] [[xtool-org-xtool]] [[affaan-m-ecc]] [[twbs-bootstrap]]
 
 **所属领域**: [[devops]]
 

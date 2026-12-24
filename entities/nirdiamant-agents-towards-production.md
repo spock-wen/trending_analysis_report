@@ -34,7 +34,7 @@ End-to-end, code-first tutorials for building production-grade GenAI agents. Fro
 
 ## 相关项目
 
-[[openai-openai-cookbook]] [[xtool-org-xtool]] [[ruvnet-ruflo]] [[elementalsouls-claude-bughunter]] [[mengto-skills]]
+[[hindsightai-hindsight]] [[anthropics-skills]] [[earendil-works-pi]] [[mengto-skills]] [[zeux-meshoptimizer]]
 
 **所属领域**: [[ai-agent]] [[devops]] [[education]] [[erp]]
 

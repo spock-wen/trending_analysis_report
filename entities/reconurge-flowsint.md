@@ -37,7 +37,7 @@ A modern platform for visual, flexible, and extensible graph-based investigation
 
 ## 相关项目
 
-[[vitejs-vite]] [[openhackai-openhack]] [[0x4m4-hexstrike-ai]] [[snailsploit-claude-red]] [[affaan-m-ecc]]
+[[0x4m4-hexstrike-ai]] [[earendil-works-pi]] [[stablyai-orca]] [[f-prompts.chat]] [[snailsploit-claude-red]]
 
 **所属领域**: [[security]]
 

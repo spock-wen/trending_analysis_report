@@ -36,7 +36,7 @@ A refined collection of Hypervelocity Engineering components (instructions, prom
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[zhaoxuya520-reverse-skill]] [[google-skills]] [[hacksider-deep-live-cam]] [[actions-runner-images]]
+[[anthropics-skills]] [[earendil-works-pi]] [[stablyai-orca]] [[actions-runner-images]] [[zhaoxuya520-reverse-skill]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

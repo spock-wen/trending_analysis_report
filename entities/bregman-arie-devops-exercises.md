@@ -34,7 +34,7 @@ Linux, Jenkins, AWS, SRE, Prometheus, Docker, Python, Ansible, Git, Kubernetes, 
 
 ## 相关项目
 
-[[google-skills]] [[fastrepl-anarlog]] [[alibaba-open-code-review]] [[xtool-org-xtool]] [[hacksider-deep-live-cam]]
+[[anthropics-skills]] [[zhulinsen-daily_stock_analysis]] [[fastrepl-anarlog]] [[xtool-org-xtool]] [[google-gnm]]
 
 **所属领域**: [[data]] [[devops]]
 

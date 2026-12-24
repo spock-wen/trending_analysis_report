@@ -34,7 +34,7 @@ The world's most flexible commerce platform.
 
 ## 相关项目
 
-[[vitejs-vite]] [[obra-superpowers]] [[elementalsouls-claude-bughunter]] [[openhackai-openhack]] [[leonxlnx-cinetic]]
+[[earendil-works-pi]] [[stablyai-orca]] [[obra-superpowers]] [[pingdotgg-t3code]] [[zeux-meshoptimizer]]
 
 **所属领域**: [[erp]]
 

@@ -35,7 +35,7 @@ language: "Rust"
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[fastrepl-anarlog]] [[google-skills]] [[horizon-rust-horizon]] [[alibaba-open-code-review]]
+[[anthropics-skills]] [[earendil-works-pi]] [[zhulinsen-daily_stock_analysis]] [[fastrepl-anarlog]] [[stablyai-orca]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]]
 

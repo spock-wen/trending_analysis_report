@@ -38,7 +38,7 @@ Multi-platform SDK for integrating GitHub Copilot Agent into apps and services
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[google-skills]] [[unitycatalog-unitycatalog]] [[floci-io-floci]] [[elastic-elasticsearch]]
+[[anthropics-skills]] [[earendil-works-pi]] [[thealgorithms-java]] [[stablyai-orca]] [[floci-io-floci]]
 
 **所属领域**: [[ai-agent]]
 

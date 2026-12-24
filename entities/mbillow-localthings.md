@@ -34,5 +34,5 @@ Control your Samsung appliances from Home Assistant over your home network, with
 
 ## 相关项目
 
-[[hacksider-deep-live-cam]] [[google-gnm]] [[google-skills]] [[hkuds-vibe-trading]]
+[[anthropics-skills]] [[google-skills]] [[hacksider-deep-live-cam]] [[berriai-litellm]]
 

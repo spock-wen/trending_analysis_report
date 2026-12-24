@@ -35,7 +35,7 @@ Apache Superset is a Data Visualization and Data Exploration Platform
 
 ## 相关项目
 
-[[fastrepl-anarlog]] [[vitejs-vite]] [[alibaba-open-code-review]] [[openhackai-openhack]] [[zhulinsen-daily_stock_analysis]]
+[[earendil-works-pi]] [[zhulinsen-daily_stock_analysis]] [[stablyai-orca]] [[fastrepl-anarlog]] [[google-gnm]]
 
 **所属领域**: [[data]]
 

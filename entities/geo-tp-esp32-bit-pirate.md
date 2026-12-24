@@ -34,7 +34,7 @@ A Hardware Hacking Tool with Web-Based CLI That Speaks Every Protocol
 
 ## 相关项目
 
-[[twbs-bootstrap]] [[jesdga95-basalt]] [[hacksider-deep-live-cam]] [[mengto-skills]] [[kalil0321-reverse-api-engineer]]
+[[jesdga95-basalt]] [[earendil-works-pi]] [[qbittorrent-qbittorrent]] [[mengto-skills]] [[zeux-meshoptimizer]]
 
 **所属领域**: [[web]] [[cli]]
 

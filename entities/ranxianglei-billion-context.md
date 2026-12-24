@@ -36,5 +36,5 @@ A context-compression plugin for month-long single sessions (billions of tokens)
 
 ## 相关项目
 
-[[openhackai-openhack]] [[leonxlnx-cinetic]] [[vitejs-vite]] [[earendil-works-pi]]
+[[earendil-works-pi]] [[anthropics-sandbox-runtime]] [[pingdotgg-t3code]] [[stablyai-orca]]
 

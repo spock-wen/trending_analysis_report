@@ -38,7 +38,7 @@ Stealth Chromium that passes every bot detection test. Drop-in Playwright replac
 
 ## 相关项目
 
-[[twbs-bootstrap]] [[google-skills]] [[obra-superpowers]] [[zeux-meshoptimizer]] [[hacksider-deep-live-cam]]
+[[0x4m4-hexstrike-ai]] [[anthropics-skills]] [[f-prompts.chat]] [[snailsploit-claude-red]] [[affaan-m-ecc]]
 
 **所属领域**: [[web]] [[security]] [[erp]]
 

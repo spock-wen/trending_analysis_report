@@ -35,7 +35,7 @@ Open source, privacy-first web analytics. Lightweight, cookie-free Google Analyt
 
 ## 相关项目
 
-[[twbs-bootstrap]] [[fastrepl-anarlog]] [[alibaba-open-code-review]] [[0x4m4-hexstrike-ai]] [[mengto-skills]]
+[[0x4m4-hexstrike-ai]] [[zhulinsen-daily_stock_analysis]] [[agentjido-jido]] [[fastrepl-anarlog]] [[f-prompts.chat]]
 
 **所属领域**: [[web]] [[data]] [[security]]
 

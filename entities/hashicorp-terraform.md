@@ -35,7 +35,7 @@ Terraform enables you to safely and predictably create, change, and improve infr
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[google-skills]] [[alibaba-open-code-review]] [[xtool-org-xtool]] [[ruvnet-ruflo]]
+[[anthropics-skills]] [[earendil-works-pi]] [[stablyai-orca]] [[xtool-org-xtool]] [[huskerminion-techo5]]
 
 **所属领域**: [[ai-agent]] [[devops]]
 

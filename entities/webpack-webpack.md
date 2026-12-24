@@ -34,7 +34,7 @@ A bundler for javascript and friends. Packs many modules into a few bundled asse
 
 ## 相关项目
 
-[[twbs-bootstrap]] [[vitejs-vite]] [[hacksider-deep-live-cam]] [[mengto-skills]] [[openai-plugins]]
+[[hiveforensics-ai-knolo-core]] [[google-gemini-demolab]] [[affaan-m-ecc]] [[mengto-skills]] [[twbs-bootstrap]]
 
 **所属领域**: [[web]] [[image-gen]]
 

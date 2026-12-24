@@ -34,7 +34,7 @@ Painless E2E Automation for Mobile and Web
 
 ## 相关项目
 
-[[twbs-bootstrap]] [[android-skills]] [[1jehuang-jcode]] [[google-skills]] [[ravindu644-droidspaces-oss]]
+[[anthropics-skills]] [[earendil-works-pi]] [[stablyai-orca]] [[bannedbook-fanqiang]] [[nvidia-noca]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

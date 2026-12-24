@@ -34,7 +34,7 @@ language: "HTML"
 
 ## 相关项目
 
-[[twbs-bootstrap]] [[jakubantalik-transitions.dev]] [[mengto-skills]] [[kalil0321-reverse-api-engineer]] [[nvidia-noca]]
+[[shanraisshan-claude-code-best-practice]] [[jakubantalik-transitions.dev]] [[mengto-skills]] [[cathrynlavery-diagram-design]] [[twbs-bootstrap]]
 
 **所属领域**: [[web]]
 

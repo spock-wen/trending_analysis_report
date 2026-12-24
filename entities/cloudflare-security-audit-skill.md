@@ -38,7 +38,7 @@ A coding-agent skill for multi-phase security audits with independently verified
 
 ## 相关项目
 
-[[twbs-bootstrap]] [[1jehuang-jcode]] [[google-skills]] [[0x4m4-hexstrike-ai]] [[openai-plugins]]
+[[0x4m4-hexstrike-ai]] [[anthropics-skills]] [[hiveforensics-ai-knolo-core]] [[google-gemini-demolab]] [[earendil-works-pi]]
 
 **所属领域**: [[ai-agent]] [[security]]
 

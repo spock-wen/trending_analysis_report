@@ -38,7 +38,7 @@ from vibe coding to agentic engineering - practice makes claude perfect
 
 ## 相关项目
 
-[[twbs-bootstrap]] [[1jehuang-jcode]] [[jakubantalik-transitions.dev]] [[google-skills]] [[mengto-skills]]
+[[jakubantalik-transitions.dev]] [[anthropics-skills]] [[earendil-works-pi]] [[stablyai-orca]] [[nvidia-noca]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

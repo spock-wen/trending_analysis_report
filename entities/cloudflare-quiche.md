@@ -35,7 +35,7 @@ language: "Rust"
 
 ## 相关项目
 
-[[twbs-bootstrap]] [[1jehuang-jcode]] [[fastrepl-anarlog]] [[horizon-rust-horizon]] [[mengto-skills]]
+[[fastrepl-anarlog]] [[mengto-skills]] [[danieldaeschle-rusty-teams]] [[twbs-bootstrap]] [[pydantic-monty]]
 
 **所属领域**: [[web]]
 

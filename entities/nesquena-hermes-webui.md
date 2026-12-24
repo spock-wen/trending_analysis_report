@@ -37,7 +37,7 @@ Hermes WebUI: The best way to use Hermes Agent from the web or from your phone!
 
 ## 相关项目
 
-[[twbs-bootstrap]] [[1jehuang-jcode]] [[google-skills]] [[hacksider-deep-live-cam]] [[mengto-skills]]
+[[earendil-works-pi]] [[anthropics-skills]] [[stablyai-orca]] [[nvidia-noca]] [[mengto-skills]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

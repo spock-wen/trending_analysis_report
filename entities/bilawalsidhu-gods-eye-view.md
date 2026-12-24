@@ -38,7 +38,7 @@ A spy satellite simulator in your browser, except the data is real. Live open so
 
 ## 相关项目
 
-[[twbs-bootstrap]] [[fastrepl-anarlog]] [[alibaba-open-code-review]] [[mengto-skills]] [[zhulinsen-daily_stock_analysis]]
+[[hiveforensics-ai-knolo-core]] [[zhulinsen-daily_stock_analysis]] [[google-gemini-demolab]] [[fastrepl-anarlog]] [[google-gnm]]
 
 **所属领域**: [[web]] [[data]]
 

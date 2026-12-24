@@ -38,7 +38,7 @@ language: "HTML"
 
 ## 相关项目
 
-[[twbs-bootstrap]] [[1jehuang-jcode]] [[jakubantalik-transitions.dev]] [[google-skills]] [[fastrepl-anarlog]]
+[[shanraisshan-claude-code-best-practice]] [[jakubantalik-transitions.dev]] [[anthropics-skills]] [[earendil-works-pi]] [[zhulinsen-daily_stock_analysis]]
 
 **所属领域**: [[ai-agent]] [[web]] [[data]]
 

@@ -38,5 +38,5 @@ The only downloader you need. 下载器的集大成者。
 
 ## 相关项目
 
-[[hacksider-deep-live-cam]] [[google-gnm]] [[google-skills]] [[hkuds-vibe-trading]]
+[[anthropics-skills]] [[google-skills]] [[hacksider-deep-live-cam]] [[berriai-litellm]]
 

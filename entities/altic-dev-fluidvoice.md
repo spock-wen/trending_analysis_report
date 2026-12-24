@@ -38,7 +38,7 @@ Fastest and only macOS Dictation app with on-device STT and custom trained AI en
 
 ## 相关项目
 
-[[twbs-bootstrap]] [[seemoo-lab-openhaystack]] [[1jehuang-jcode]] [[google-skills]] [[xtool-org-xtool]]
+[[manaflow-ai-cmux]] [[debpalash-voicestudio]] [[anthropics-skills]] [[earendil-works-pi]] [[stablyai-orca]]
 
 **所属领域**: [[ai-agent]] [[web]] [[audio]]
 

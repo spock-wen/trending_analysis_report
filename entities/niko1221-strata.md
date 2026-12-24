@@ -36,7 +36,7 @@ Big AI models on any consumer hardware: one-click install for Windows / Linux / 
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[google-skills]] [[jesdga95-basalt]] [[hacksider-deep-live-cam]] [[sickn33-agentic-awesome-skills]]
+[[jesdga95-basalt]] [[anthropics-skills]] [[earendil-works-pi]] [[stablyai-orca]] [[qbittorrent-qbittorrent]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

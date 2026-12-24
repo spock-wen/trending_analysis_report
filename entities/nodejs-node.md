@@ -36,5 +36,5 @@ Node.js JavaScript runtime ✨🐢🚀✨
 
 ## 相关项目
 
-[[twbs-bootstrap]] [[affaan-m-ecc]] [[hiveforensics-ai-knolo-core]] [[openai-plugins]]
+[[twbs-bootstrap]] [[affaan-m-ecc]] [[hiveforensics-ai-knolo-core]] [[google-gemini-demolab]]
 

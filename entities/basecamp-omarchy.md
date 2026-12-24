@@ -38,7 +38,7 @@ Beautiful, Modern & Opinionated Linux
 
 ## 相关项目
 
-[[obra-superpowers]] [[hacksider-deep-live-cam]] [[mattpocock-skills]] [[mjmirza-app-store-compliance]] [[sickn33-agentic-awesome-skills]]
+[[nvm-sh-nvm]] [[earendil-works-pi]] [[mjmirza-app-store-compliance]] [[obra-superpowers]] [[nvidia-noca]]
 
 **所属领域**: [[cli]]
 

@@ -37,7 +37,7 @@ Protocol Buffers - Google's data interchange format
 
 ## 相关项目
 
-[[fastrepl-anarlog]] [[jesdga95-basalt]] [[alibaba-open-code-review]] [[zhulinsen-daily_stock_analysis]] [[qbittorrent-qbittorrent]]
+[[jesdga95-basalt]] [[zhulinsen-daily_stock_analysis]] [[fastrepl-anarlog]] [[qbittorrent-qbittorrent]] [[google-gnm]]
 
 **所属领域**: [[data]]
 

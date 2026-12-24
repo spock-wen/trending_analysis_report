@@ -34,7 +34,7 @@ This repository started out as a learning in public project for myself and has n
 
 ## 相关项目
 
-[[obra-superpowers]] [[xtool-org-xtool]] [[ruvnet-ruflo]] [[hacksider-deep-live-cam]] [[mattpocock-skills]]
+[[nvm-sh-nvm]] [[hindsightai-hindsight]] [[earendil-works-pi]] [[mjmirza-app-store-compliance]] [[xtool-org-xtool]]
 
 **所属领域**: [[cli]] [[devops]] [[education]]
 

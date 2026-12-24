@@ -35,7 +35,7 @@ A platform for reproducible world model research and evaluation
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[google-skills]] [[vitejs-vite]] [[hacksider-deep-live-cam]] [[zigzagboi1-v14.00-v14.23-research]]
+[[earendil-works-pi]] [[anthropics-skills]] [[hiveforensics-ai-knolo-core]] [[stablyai-orca]] [[google-research-harness2]]
 
 **所属领域**: [[ai-agent]] [[image-gen]] [[science]]
 

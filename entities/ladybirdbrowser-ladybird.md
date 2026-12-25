@@ -36,7 +36,7 @@ Truly independent web browser
 
 ## 相关项目
 
-[[jesdga95-basalt]] [[qbittorrent-qbittorrent]] [[mengto-skills]] [[zeux-meshoptimizer]] [[twbs-bootstrap]]
+[[jesdga95-basalt]] [[mengto-skills]] [[nvidia-noca]] [[deepseek-ai-3fs]] [[zeux-meshoptimizer]]
 
 **所属领域**: [[web]]
 

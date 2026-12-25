@@ -34,7 +34,7 @@ A practical Douyin downloader for both single-item and profile batch downloads, 
 
 ## 相关项目
 
-[[anthropics-skills]] [[zhulinsen-daily_stock_analysis]] [[fastrepl-anarlog]] [[google-gnm]] [[mengto-skills]]
+[[fastrepl-anarlog]] [[nvidia-noca]] [[google-gnm]] [[berriai-litellm]] [[thysrael-horizon]]
 
 **所属领域**: [[web]] [[data]]
 

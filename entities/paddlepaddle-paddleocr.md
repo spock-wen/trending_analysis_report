@@ -37,7 +37,7 @@ Turn any PDF or image document into structured data for your AI. A powerful, lig
 
 ## 相关项目
 
-[[earendil-works-pi]] [[anthropics-skills]] [[zhulinsen-daily_stock_analysis]] [[stablyai-orca]] [[fastrepl-anarlog]]
+[[fastrepl-anarlog]] [[google-gnm]] [[berriai-litellm]] [[thysrael-horizon]] [[scenario-labs-skills]]
 
 **所属领域**: [[ai-agent]] [[data]] [[image-gen]]
 

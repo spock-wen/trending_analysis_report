@@ -36,7 +36,7 @@ DFlash: Block Diffusion for Flash Speculative Decoding
 
 ## 相关项目
 
-[[anthropics-skills]] [[hiveforensics-ai-knolo-core]] [[berriai-litellm]] [[hacksider-deep-live-cam]] [[google-skills]]
+[[berriai-litellm]] [[thysrael-horizon]] [[scenario-labs-skills]] [[vitejs-vite]] [[nextlevelbuilder-ui-ux-pro-max-skill]]
 
 **所属领域**: [[image-gen]]
 

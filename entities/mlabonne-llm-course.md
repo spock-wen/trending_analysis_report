@@ -34,7 +34,7 @@ Course to get into Large Language Models (LLMs) with roadmaps and Colab notebook
 
 ## 相关项目
 
-[[hindsightai-hindsight]] [[anthropics-skills]] [[earendil-works-pi]] [[stablyai-orca]] [[xiaomingx-ai-money-maker-handbook]]
+[[berriai-litellm]] [[jamwithai-production-agentic-rag-course]] [[thysrael-horizon]] [[xiaomingx-ai-money-maker-handbook]] [[alibaba-open-code-review]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

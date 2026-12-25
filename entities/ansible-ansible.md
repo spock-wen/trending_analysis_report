@@ -37,7 +37,7 @@ Ansible is a radically simple IT automation platform that makes your application
 
 ## 相关项目
 
-[[earendil-works-pi]] [[anthropics-skills]] [[stablyai-orca]] [[xtool-org-xtool]] [[nvidia-noca]]
+[[nvidia-noca]] [[berriai-litellm]] [[nvidia-physicsnemo]] [[thysrael-horizon]] [[0x0funky-agent-sprite-forge]]
 
 **所属领域**: [[ai-agent]] [[web]] [[devops]]
 

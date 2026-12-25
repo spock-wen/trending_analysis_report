@@ -38,7 +38,7 @@ AI 时代的伯克希尔：基于 Claude Code / Codex 的价值投资研究框�
 
 ## 相关项目
 
-[[earendil-works-pi]] [[anthropics-skills]] [[stablyai-orca]] [[google-research-harness2]] [[affaan-m-ecc]]
+[[berriai-litellm]] [[zigzagboi1-v14.00-v14.23-research]] [[nvidia-physicsnemo]] [[thysrael-horizon]] [[affaan-m-ecc]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

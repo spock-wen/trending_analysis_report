@@ -34,7 +34,7 @@ Open, Multi-modal Catalog for Data & AI
 
 ## 相关项目
 
-[[anthropics-skills]] [[earendil-works-pi]] [[thealgorithms-java]] [[stablyai-orca]] [[fastrepl-anarlog]]
+[[fastrepl-anarlog]] [[floci-io-floci]] [[google-gnm]] [[berriai-litellm]] [[pingdotgg-t3code]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

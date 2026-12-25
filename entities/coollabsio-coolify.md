@@ -34,7 +34,7 @@ An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that 
 
 ## 相关项目
 
-[[earendil-works-pi]] [[zhulinsen-daily_stock_analysis]] [[swoole-typephp]] [[fastrepl-anarlog]] [[xtool-org-xtool]]
+[[fastrepl-anarlog]] [[google-gnm]] [[swoole-typephp]] [[grokability-snipe-it]] [[ccch1mneyyy-dsh-tui]]
 
 **所属领域**: [[cli]] [[data]] [[devops]] [[image-gen]]
 

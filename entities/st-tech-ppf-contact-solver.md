@@ -34,7 +34,7 @@ A contact solver for physics-based simulations involving 👚 shells, 🪵 solid
 
 ## 相关项目
 
-[[earendil-works-pi]] [[anthropics-skills]] [[nvidia-noca]] [[berriai-litellm]] [[kalil0321-reverse-api-engineer]]
+[[berriai-litellm]] [[ccch1mneyyy-dsh-tui]] [[thysrael-horizon]] [[earendil-works-pi]] [[nextlevelbuilder-ui-ux-pro-max-skill]]
 
 **所属领域**: [[cli]]
 

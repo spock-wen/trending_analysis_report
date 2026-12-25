@@ -34,7 +34,7 @@ language: "HTML"
 
 ## 相关项目
 
-[[shanraisshan-claude-code-best-practice]] [[jakubantalik-transitions.dev]] [[mengto-skills]] [[cathrynlavery-diagram-design]] [[twbs-bootstrap]]
+[[mengto-skills]] [[nvidia-noca]] [[cathrynlavery-diagram-design]] [[shanraisshan-claude-code-best-practice]] [[0x0funky-agent-sprite-forge]]
 
 **所属领域**: [[web]]
 

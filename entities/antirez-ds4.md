@@ -38,5 +38,5 @@ DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm
 
 ## 相关项目
 
-[[genymobile-scrcpy]] [[nginx-nginx]] [[php-php-src]]
+[[gamer92000-echo-dot-assist]] [[php-php-src]] [[genymobile-scrcpy]]
 

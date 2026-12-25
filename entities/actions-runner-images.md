@@ -34,7 +34,7 @@ GitHub Actions runner images
 
 ## 相关项目
 
-[[earendil-works-pi]] [[hiveforensics-ai-knolo-core]] [[vitejs-vite]] [[zhaoxuya520-reverse-skill]] [[kalil0321-reverse-api-engineer]]
+[[armanlife-arman-vpn-client]] [[ccch1mneyyy-dsh-tui]] [[raphire-win11debloat]] [[scenario-labs-skills]] [[earendil-works-pi]]
 
 **所属领域**: [[cli]] [[image-gen]]
 

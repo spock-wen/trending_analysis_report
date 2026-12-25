@@ -34,7 +34,7 @@ Open source transactional distributed database. Linear scalability and proven fa
 
 ## 相关项目
 
-[[zhulinsen-daily_stock_analysis]] [[thealgorithms-java]] [[fastrepl-anarlog]] [[nvidia-physicsnemo]] [[xtool-org-xtool]]
+[[fastrepl-anarlog]] [[floci-io-floci]] [[unitycatalog-unitycatalog]] [[google-gnm]] [[nvidia-physicsnemo]]
 
 **所属领域**: [[data]] [[devops]]
 

@@ -38,7 +38,7 @@ An open ecosystem of parametric human models and perception stacks, starting wit
 
 ## 相关项目
 
-[[anthropics-skills]] [[zhulinsen-daily_stock_analysis]] [[fastrepl-anarlog]] [[berriai-litellm]] [[hacksider-deep-live-cam]]
+[[fastrepl-anarlog]] [[berriai-litellm]] [[thysrael-horizon]] [[alibaba-open-code-review]] [[nextlevelbuilder-ui-ux-pro-max-skill]]
 
 **所属领域**: [[data]]
 

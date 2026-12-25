@@ -35,7 +35,7 @@ A curated list of Artificial Intelligence (AI) courses, books, video lectures an
 
 ## 相关项目
 
-[[hindsightai-hindsight]] [[anthropics-skills]] [[earendil-works-pi]] [[stablyai-orca]] [[xiaomingx-ai-money-maker-handbook]]
+[[berriai-litellm]] [[zigzagboi1-v14.00-v14.23-research]] [[nvidia-physicsnemo]] [[jamwithai-production-agentic-rag-course]] [[thysrael-horizon]]
 
 **所属领域**: [[ai-agent]] [[education]] [[science]]
 

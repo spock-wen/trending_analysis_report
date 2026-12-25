@@ -36,7 +36,7 @@ A lightweight, cloud-native GIS platform for visualizing, exploring, and analyzi
 
 ## 相关项目
 
-[[earendil-works-pi]] [[zhulinsen-daily_stock_analysis]] [[stablyai-orca]] [[fastrepl-anarlog]] [[anthropics-sandbox-runtime]]
+[[thesysdev-openui]] [[fastrepl-anarlog]] [[nvidia-noca]] [[google-gnm]] [[ccch1mneyyy-dsh-tui]]
 
 **所属领域**: [[web]] [[data]]
 

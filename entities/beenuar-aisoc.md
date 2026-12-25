@@ -34,7 +34,7 @@ Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE
 
 ## 相关项目
 
-[[0x4m4-hexstrike-ai]] [[earendil-works-pi]] [[anthropics-skills]] [[hiveforensics-ai-knolo-core]] [[stablyai-orca]]
+[[berriai-litellm]] [[thysrael-horizon]] [[scenario-labs-skills]] [[affaan-m-ecc]] [[vitejs-vite]]
 
 **所属领域**: [[ai-agent]] [[security]] [[image-gen]]
 

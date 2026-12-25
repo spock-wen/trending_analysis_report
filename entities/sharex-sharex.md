@@ -34,7 +34,7 @@ ShareX is a free and open-source application that enables users to capture or re
 
 ## 相关项目
 
-[[sonarr-sonarr]] [[hiveforensics-ai-knolo-core]] [[zaneris-passenger]] [[ntdevlabs-tiny11builder]] [[hacksider-deep-live-cam]]
+[[scenario-labs-skills]] [[sonarr-sonarr]] [[vitejs-vite]] [[hiveforensics-ai-knolo-core]] [[hacksider-deep-live-cam]]
 
 **所属领域**: [[image-gen]]
 

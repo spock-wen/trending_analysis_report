@@ -38,7 +38,7 @@ Learn AI Engineering! Learn it. Build it. Ship it for others.
 
 ## 相关项目
 
-[[hindsightai-hindsight]] [[earendil-works-pi]] [[anthropics-skills]] [[stablyai-orca]] [[xiaomingx-ai-money-maker-handbook]]
+[[berriai-litellm]] [[jamwithai-production-agentic-rag-course]] [[thysrael-horizon]] [[xiaomingx-ai-money-maker-handbook]] [[alibaba-open-code-review]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

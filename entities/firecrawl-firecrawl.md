@@ -38,7 +38,7 @@ Firecrawl is the knowledge infrastructure to make your agents smarter. It connec
 
 ## 相关项目
 
-[[anthropics-skills]] [[earendil-works-pi]] [[stablyai-orca]] [[xtool-org-xtool]] [[koala73-worldmonitor]]
+[[thesysdev-openui]] [[nvidia-noca]] [[berriai-litellm]] [[nvidia-physicsnemo]] [[ccch1mneyyy-dsh-tui]]
 
 **所属领域**: [[ai-agent]] [[web]] [[devops]]
 

@@ -34,7 +34,7 @@ AI coding assistant skill (Claude Code, Codex, OpenCode, Cursor, Gemini CLI, and
 
 ## 相关项目
 
-[[earendil-works-pi]] [[anthropics-skills]] [[zhulinsen-daily_stock_analysis]] [[hiveforensics-ai-knolo-core]] [[google-gnm]]
+[[google-research-harness2]] [[ccch1mneyyy-dsh-tui]] [[earendil-works-pi]] [[koala73-worldmonitor]] [[kalil0321-reverse-api-engineer]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]] [[devops]] [[image-gen]] [[science]]
 

@@ -38,7 +38,7 @@ language: "HTML"
 
 ## 相关项目
 
-[[shanraisshan-claude-code-best-practice]] [[jakubantalik-transitions.dev]] [[anthropics-skills]] [[earendil-works-pi]] [[zhulinsen-daily_stock_analysis]]
+[[mengto-skills]] [[fastrepl-anarlog]] [[nvidia-noca]] [[google-gnm]] [[berriai-litellm]]
 
 **所属领域**: [[ai-agent]] [[web]] [[data]]
 

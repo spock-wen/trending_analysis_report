@@ -36,7 +36,7 @@ like netcat, but over Tailscale's data plane, without Tailscale's control plane
 
 ## 相关项目
 
-[[anthropics-skills]] [[earendil-works-pi]] [[zhulinsen-daily_stock_analysis]] [[stablyai-orca]] [[fastrepl-anarlog]]
+[[fastrepl-anarlog]] [[google-gnm]] [[berriai-litellm]] [[thysrael-horizon]] [[mlflow-mlflow]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

@@ -35,5 +35,5 @@ A self-hosted travel/trip planner with real-time collaboration, interactive maps
 
 ## 相关项目
 
-[[earendil-works-pi]] [[anthropics-sandbox-runtime]] [[pingdotgg-t3code]] [[stablyai-orca]]
+[[thesysdev-openui]] [[pingdotgg-t3code]] [[ccch1mneyyy-dsh-tui]] [[earendil-works-pi]]
 

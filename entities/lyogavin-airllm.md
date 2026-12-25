@@ -38,7 +38,7 @@ AirLLM 2.8T LLM inference with single 4GB GPU
 
 ## 相关项目
 
-[[anthropics-skills]] [[earendil-works-pi]] [[stablyai-orca]] [[openai-openai-cookbook]] [[xiaolai-the-craft-of-selfteaching]]
+[[xiaolai-the-craft-of-selfteaching]] [[berriai-litellm]] [[openai-openai-cookbook]] [[thysrael-horizon]] [[alibaba-open-code-review]]
 
 **所属领域**: [[ai-agent]]
 

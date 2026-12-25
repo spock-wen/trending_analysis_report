@@ -34,7 +34,7 @@ Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak research. Kernel R/W Is 
 
 ## 相关项目
 
-[[anthropics-skills]] [[earendil-works-pi]] [[stablyai-orca]] [[google-research-harness2]] [[affaan-m-ecc]]
+[[berriai-litellm]] [[nvidia-physicsnemo]] [[thysrael-horizon]] [[chrislgarry-apollo-11]] [[affaan-m-ecc]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

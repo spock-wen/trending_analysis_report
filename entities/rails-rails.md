@@ -34,7 +34,7 @@ Ruby on Rails
 
 ## 相关项目
 
-[[anthropics-skills]] [[earendil-works-pi]] [[stablyai-orca]] [[docusealco-docuseal]] [[we-promise-sure]]
+[[chatwoot-chatwoot]] [[docusealco-docuseal]] [[berriai-litellm]] [[thysrael-horizon]] [[we-promise-sure]]
 
 **所属领域**: [[ai-agent]]
 

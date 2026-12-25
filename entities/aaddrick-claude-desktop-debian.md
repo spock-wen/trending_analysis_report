@@ -34,7 +34,7 @@ Claude Desktop for Debian-based Linux distributions
 
 ## 相关项目
 
-[[nvm-sh-nvm]] [[anthropics-skills]] [[earendil-works-pi]] [[mjmirza-app-store-compliance]] [[stablyai-orca]]
+[[mjmirza-app-store-compliance]] [[berriai-litellm]] [[mattpocock-skills]] [[thysrael-horizon]] [[ccch1mneyyy-dsh-tui]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

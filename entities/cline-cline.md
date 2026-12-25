@@ -36,7 +36,7 @@ Autonomous coding agent as an SDK, IDE extension, or CLI assistant.
 
 ## 相关项目
 
-[[anthropics-skills]] [[earendil-works-pi]] [[stablyai-orca]] [[pingdotgg-t3code]] [[nvidia-noca]]
+[[thesysdev-openui]] [[berriai-litellm]] [[ccch1mneyyy-dsh-tui]] [[thysrael-horizon]] [[earendil-works-pi]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

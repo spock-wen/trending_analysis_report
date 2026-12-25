@@ -34,7 +34,7 @@ language: "Python"
 
 ## 相关项目
 
-[[0x4m4-hexstrike-ai]] [[hindsightai-hindsight]] [[earendil-works-pi]] [[anthropics-skills]] [[stablyai-orca]]
+[[berriai-litellm]] [[zigzagboi1-v14.00-v14.23-research]] [[nvidia-physicsnemo]] [[jamwithai-production-agentic-rag-course]] [[thysrael-horizon]]
 
 **所属领域**: [[ai-agent]] [[security]] [[education]] [[science]]
 

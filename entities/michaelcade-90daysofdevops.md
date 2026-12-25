@@ -34,7 +34,7 @@ This repository started out as a learning in public project for myself and has n
 
 ## 相关项目
 
-[[nvm-sh-nvm]] [[hindsightai-hindsight]] [[earendil-works-pi]] [[mjmirza-app-store-compliance]] [[xtool-org-xtool]]
+[[mjmirza-app-store-compliance]] [[mattpocock-skills]] [[jamwithai-production-agentic-rag-course]] [[ccch1mneyyy-dsh-tui]] [[xtool-org-xtool]]
 
 **所属领域**: [[cli]] [[devops]] [[education]]
 

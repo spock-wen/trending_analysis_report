@@ -36,7 +36,7 @@ A fast, native Microsoft Teams chat client.
 
 ## 相关项目
 
-[[earendil-works-pi]] [[fastrepl-anarlog]] [[pydantic-monty]] [[kalil0321-reverse-api-engineer]] [[hacksider-deep-live-cam]]
+[[fastrepl-anarlog]] [[pydantic-monty]] [[ccch1mneyyy-dsh-tui]] [[1jehuang-jcode]] [[earendil-works-pi]]
 
 **所属领域**: [[cli]]
 

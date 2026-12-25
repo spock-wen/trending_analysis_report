@@ -36,7 +36,7 @@ No description
 
 ## 相关项目
 
-[[anthropics-skills]] [[affaan-m-ecc]] [[zigzagboi1-v14.00-v14.23-research]] [[berriai-litellm]] [[nvidia-physicsnemo]]
+[[berriai-litellm]] [[nvidia-physicsnemo]] [[thysrael-horizon]] [[affaan-m-ecc]] [[nextlevelbuilder-ui-ux-pro-max-skill]]
 
 **所属领域**: [[science]]
 

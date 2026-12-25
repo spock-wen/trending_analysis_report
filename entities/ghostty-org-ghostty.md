@@ -34,7 +34,7 @@ language: "Zig"
 
 ## 相关项目
 
-[[earendil-works-pi]] [[ashhart-tensorfold]] [[kalil0321-reverse-api-engineer]] [[lightpanda-io-browser]] [[hacksider-deep-live-cam]]
+[[lightpanda-io-browser]] [[ccch1mneyyy-dsh-tui]] [[ashhart-tensorfold]] [[earendil-works-pi]] [[kalil0321-reverse-api-engineer]]
 
 **所属领域**: [[cli]]
 

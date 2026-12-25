@@ -38,7 +38,7 @@ Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory
 
 ## 相关项目
 
-[[shanraisshan-claude-code-best-practice]] [[jakubantalik-transitions.dev]] [[anthropics-skills]] [[earendil-works-pi]] [[stablyai-orca]]
+[[mengto-skills]] [[nvidia-noca]] [[berriai-litellm]] [[shanraisshan-claude-code-best-practice]] [[thysrael-horizon]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

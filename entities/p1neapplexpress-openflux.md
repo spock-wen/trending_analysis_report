@@ -35,7 +35,7 @@ Network stack research tool. TCP tunnel with pluggable transports.
 
 ## 相关项目
 
-[[huskerminion-techo5]] [[aquasecurity-trivy]] [[google-research-harness2]] [[affaan-m-ecc]] [[zigzagboi1-v14.00-v14.23-research]]
+[[nvidia-physicsnemo]] [[aquasecurity-trivy]] [[affaan-m-ecc]] [[alibaba-open-code-review]] [[google-research-harness2]]
 
 **所属领域**: [[science]]
 

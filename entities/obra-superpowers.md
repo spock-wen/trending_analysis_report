@@ -38,7 +38,7 @@ An agentic skills framework & software development methodology that works.
 
 ## 相关项目
 
-[[nvm-sh-nvm]] [[earendil-works-pi]] [[anthropics-skills]] [[mjmirza-app-store-compliance]] [[stablyai-orca]]
+[[mjmirza-app-store-compliance]] [[berriai-litellm]] [[mattpocock-skills]] [[php-php-src]] [[thysrael-horizon]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[erp]]
 

@@ -38,7 +38,7 @@ Turn any idea, plan, or codebase into an interactive diagram or one-page answer:
 
 ## 相关项目
 
-[[anthropics-skills]] [[hiveforensics-ai-knolo-core]] [[google-gemini-demolab]] [[earendil-works-pi]] [[stablyai-orca]]
+[[twbs-bootstrap]] [[berriai-litellm]] [[thysrael-horizon]] [[affaan-m-ecc]] [[alibaba-open-code-review]]
 
 **所属领域**: [[ai-agent]]
 

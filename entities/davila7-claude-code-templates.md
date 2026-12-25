@@ -38,7 +38,7 @@ CLI tool for configuring and monitoring Claude Code
 
 ## 相关项目
 
-[[earendil-works-pi]] [[anthropics-skills]] [[stablyai-orca]] [[xtool-org-xtool]] [[nvidia-noca]]
+[[berriai-litellm]] [[nvidia-physicsnemo]] [[thysrael-horizon]] [[ccch1mneyyy-dsh-tui]] [[mlflow-mlflow]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[devops]]
 

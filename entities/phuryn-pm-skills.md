@@ -38,7 +38,7 @@ PM Skills Marketplace: 100+ agentic skills, commands, and plugins — from disco
 
 ## 相关项目
 
-[[anthropics-skills]] [[earendil-works-pi]] [[stablyai-orca]] [[nvidia-noca]] [[kalil0321-reverse-api-engineer]]
+[[berriai-litellm]] [[thysrael-horizon]] [[ccch1mneyyy-dsh-tui]] [[earendil-works-pi]] [[alibaba-open-code-review]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

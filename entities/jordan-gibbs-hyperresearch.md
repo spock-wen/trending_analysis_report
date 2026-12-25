@@ -34,7 +34,7 @@ Agent-driven research knowledge base. Agents collect, search, and synthesize web
 
 ## 相关项目
 
-[[earendil-works-pi]] [[anthropics-skills]] [[stablyai-orca]] [[google-research-harness2]] [[affaan-m-ecc]]
+[[nvidia-noca]] [[berriai-litellm]] [[zigzagboi1-v14.00-v14.23-research]] [[nvidia-physicsnemo]] [[thysrael-horizon]]
 
 **所属领域**: [[ai-agent]] [[web]] [[science]]
 

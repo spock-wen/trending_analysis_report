@@ -34,7 +34,7 @@ One has no future if one couldn't teach themself.
 
 ## 相关项目
 
-[[hindsightai-hindsight]] [[anthropics-skills]] [[earendil-works-pi]] [[lyogavin-airllm]] [[stablyai-orca]]
+[[berriai-litellm]] [[openai-openai-cookbook]] [[jamwithai-production-agentic-rag-course]] [[thysrael-horizon]] [[xiaomingx-ai-money-maker-handbook]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

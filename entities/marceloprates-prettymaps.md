@@ -34,7 +34,7 @@ Draw pretty maps from OpenStreetMap data! Built with osmnx +matplotlib + shapely
 
 ## 相关项目
 
-[[anthropics-skills]] [[zhulinsen-daily_stock_analysis]] [[fastrepl-anarlog]] [[google-gnm]] [[berriai-litellm]]
+[[fastrepl-anarlog]] [[google-gnm]] [[berriai-litellm]] [[thysrael-horizon]] [[alibaba-open-code-review]]
 
 **所属领域**: [[data]]
 

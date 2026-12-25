@@ -37,7 +37,7 @@ No description
 
 ## 相关项目
 
-[[jesdga95-basalt]] [[anthropics-skills]] [[earendil-works-pi]] [[stablyai-orca]] [[qbittorrent-qbittorrent]]
+[[jesdga95-basalt]] [[berriai-litellm]] [[deepseek-ai-3fs]] [[zeux-meshoptimizer]] [[thysrael-horizon]]
 
 **所属领域**: [[ai-agent]]
 

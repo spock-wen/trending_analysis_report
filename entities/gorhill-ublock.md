@@ -34,5 +34,5 @@ uBlock Origin - An efficient blocker for Chromium and Firefox. Fast and lean.
 
 ## 相关项目
 
-[[twbs-bootstrap]] [[affaan-m-ecc]] [[hiveforensics-ai-knolo-core]] [[google-gemini-demolab]]
+[[affaan-m-ecc]] [[twbs-bootstrap]] [[google-gemini-demolab]] [[hiveforensics-ai-knolo-core]]
 

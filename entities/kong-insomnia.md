@@ -36,7 +36,7 @@ The open-source, cross-platform API client for GraphQL, REST, WebSockets, SSE an
 
 ## 相关项目
 
-[[earendil-works-pi]] [[stablyai-orca]] [[anthropics-sandbox-runtime]] [[pingdotgg-t3code]] [[mengto-skills]]
+[[thesysdev-openui]] [[nvidia-noca]] [[ccch1mneyyy-dsh-tui]] [[0x0funky-agent-sprite-forge]] [[earendil-works-pi]]
 
 **所属领域**: [[web]] [[cli]]
 

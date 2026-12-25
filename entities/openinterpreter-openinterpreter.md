@@ -36,7 +36,7 @@ A coding agent for open models like Kimi K3
 
 ## 相关项目
 
-[[anthropics-skills]] [[earendil-works-pi]] [[fastrepl-anarlog]] [[stablyai-orca]] [[php-php-src]]
+[[danieldaeschle-rusty-teams]] [[fastrepl-anarlog]] [[berriai-litellm]] [[pydantic-monty]] [[thysrael-horizon]]
 
 **所属领域**: [[ai-agent]] [[erp]]
 

@@ -35,7 +35,7 @@ Desktop app to generate 3D models from images or prompt using local AI — runs 
 
 ## 相关项目
 
-[[anthropics-skills]] [[earendil-works-pi]] [[hiveforensics-ai-knolo-core]] [[stablyai-orca]] [[pingdotgg-t3code]]
+[[thesysdev-openui]] [[berriai-litellm]] [[ccch1mneyyy-dsh-tui]] [[thysrael-horizon]] [[scenario-labs-skills]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
 

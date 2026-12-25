@@ -37,7 +37,7 @@ SOTA Open Source TTS
 
 ## 相关项目
 
-[[debpalash-voicestudio]] [[anthropics-skills]] [[huskerminion-techo5]] [[berriai-litellm]] [[alishahryar1-free-claude-code]]
+[[berriai-litellm]] [[thysrael-horizon]] [[scenario-labs-skills]] [[gamer92000-echo-dot-assist]] [[nextlevelbuilder-ui-ux-pro-max-skill]]
 
 **所属领域**: [[audio]]
 

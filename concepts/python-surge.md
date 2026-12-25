@@ -1,7 +1,7 @@
 ---
 title: "Python Ecosystem Surge"
 created: 2026-06-07
-updated: 2026-12-25
+updated: 2026-12-26
 type: concept
 tags: [python, surge]
 confidence: medium
@@ -11,19 +11,19 @@ confidence: medium
 
 ## 信号概述
 
-2026-12-25 检测到 Python 领域有 9 个项目同时上榜，表明该语言生态近期活跃度显著上升。
+2026-12-26 检测到 Python 领域有 6 个项目同时上榜，表明该语言生态近期活跃度显著上升。
 
-## 上榜项目（9 个）
+## 上榜项目（6 个）
 
-[[nextlevelbuilder-ui-ux-pro-max-skill]] [[google-skills]] [[nvidia-noca]] [[kalil0321-reverse-api-engineer]] [[hacksider-deep-live-cam]] [[berriai-litellm]] [[anthropics-skills]] [[thysrael-horizon]] [[x119-openihu]]
+[[thysrael-horizon]] [[mlflow-mlflow]] [[nextlevelbuilder-ui-ux-pro-max-skill]] [[kalil0321-reverse-api-engineer]] [[berriai-litellm]] [[0x0funky-agent-sprite-forge]]
 
 ## 语言分布
 
-Python 9个
+Python 6个
 
 ## 趋势分析
 
-Python 领域 9 个项目同时上榜，可能反映：
+Python 领域 6 个项目同时上榜，可能反映：
 - 该语言在特定领域（如 AI、Web、系统编程）的技术突破
 - 社区活跃度提升，新项目涌现
 - 现有项目获得广泛关注

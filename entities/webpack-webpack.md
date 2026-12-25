@@ -34,7 +34,7 @@ A bundler for javascript and friends. Packs many modules into a few bundled asse
 
 ## 相关项目
 
-[[hiveforensics-ai-knolo-core]] [[google-gemini-demolab]] [[affaan-m-ecc]] [[mengto-skills]] [[twbs-bootstrap]]
+[[twbs-bootstrap]] [[nvidia-noca]] [[0x0funky-agent-sprite-forge]] [[scenario-labs-skills]] [[affaan-m-ecc]]
 
 **所属领域**: [[web]] [[image-gen]]
 

@@ -35,7 +35,7 @@ A full-stack AI Red Teaming platform securing AI ecosystems via Agent Scan, Skil
 
 ## 相关项目
 
-[[earendil-works-pi]] [[anthropics-skills]] [[stablyai-orca]] [[xtool-org-xtool]] [[berriai-litellm]]
+[[berriai-litellm]] [[nvidia-physicsnemo]] [[thysrael-horizon]] [[xtool-org-xtool]] [[koala73-worldmonitor]]
 
 **所属领域**: [[ai-agent]] [[devops]]
 

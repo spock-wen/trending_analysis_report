@@ -38,7 +38,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[earendil-works-pi]] [[stablyai-orca]] [[pingdotgg-t3code]] [[nvidia-noca]] [[kalil0321-reverse-api-engineer]]
+[[thesysdev-openui]] [[ccch1mneyyy-dsh-tui]] [[earendil-works-pi]] [[kalil0321-reverse-api-engineer]] [[pingdotgg-t3code]]
 
 **所属领域**: [[cli]]
 

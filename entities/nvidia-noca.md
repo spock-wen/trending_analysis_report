@@ -36,7 +36,7 @@ NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, bro
 
 ## 相关项目
 
-[[earendil-works-pi]] [[anthropics-skills]] [[stablyai-orca]] [[mengto-skills]] [[twbs-bootstrap]]
+[[berriai-litellm]] [[thysrael-horizon]] [[0x0funky-agent-sprite-forge]] [[ccch1mneyyy-dsh-tui]] [[earendil-works-pi]]
 
 **所属领域**: [[ai-agent]] [[web]] [[cli]]
 

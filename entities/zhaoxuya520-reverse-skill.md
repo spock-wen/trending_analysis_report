@@ -38,7 +38,7 @@ Reverse Engineering / Authorized Penetration Testing / Security Research Skill R
 
 ## 相关项目
 
-[[0x4m4-hexstrike-ai]] [[anthropics-skills]] [[earendil-works-pi]] [[stablyai-orca]] [[f-prompts.chat]]
+[[berriai-litellm]] [[actions-runner-images]] [[zigzagboi1-v14.00-v14.23-research]] [[nvidia-physicsnemo]] [[raphire-win11debloat]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[security]] [[science]]
 

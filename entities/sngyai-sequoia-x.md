@@ -34,7 +34,7 @@ A股自动选股系统 — 多种技术形态自动扫描，收盘后自动运�
 
 ## 相关项目
 
-[[earendil-works-pi]] [[anthropics-skills]] [[stablyai-orca]] [[berriai-litellm]] [[hacksider-deep-live-cam]]
+[[berriai-litellm]] [[thysrael-horizon]] [[alibaba-open-code-review]] [[nextlevelbuilder-ui-ux-pro-max-skill]] [[kalil0321-reverse-api-engineer]]
 
 **所属领域**: [[ai-agent]]
 

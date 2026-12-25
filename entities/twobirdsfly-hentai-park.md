@@ -37,7 +37,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[0x4m4-hexstrike-ai]] [[anthropics-skills]] [[earendil-works-pi]] [[hiveforensics-ai-knolo-core]] [[stablyai-orca]]
+[[thesysdev-openui]] [[berriai-litellm]] [[ccch1mneyyy-dsh-tui]] [[thysrael-horizon]] [[scenario-labs-skills]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[security]] [[image-gen]]
 

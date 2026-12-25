@@ -35,7 +35,7 @@ A maintained, feature-rich and performance oriented, neofetch like system inform
 
 ## 相关项目
 
-[[antirez-ds4]] [[anthropics-skills]] [[earendil-works-pi]] [[genymobile-scrcpy]] [[stablyai-orca]]
+[[berriai-litellm]] [[genymobile-scrcpy]] [[php-php-src]] [[thysrael-horizon]] [[ccch1mneyyy-dsh-tui]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

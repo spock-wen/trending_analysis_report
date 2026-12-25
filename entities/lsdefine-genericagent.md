@@ -37,7 +37,7 @@ Self-evolving agent: grows skill tree from 3.3K-line seed, achieving full system
 
 ## 相关项目
 
-[[earendil-works-pi]] [[anthropics-skills]] [[stablyai-orca]] [[berriai-litellm]] [[hacksider-deep-live-cam]]
+[[berriai-litellm]] [[thysrael-horizon]] [[alibaba-open-code-review]] [[nextlevelbuilder-ui-ux-pro-max-skill]] [[kalil0321-reverse-api-engineer]]
 
 **所属领域**: [[ai-agent]]
 

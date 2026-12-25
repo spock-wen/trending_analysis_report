@@ -35,7 +35,7 @@ Turn your PC, Mac, or Linux box into an AI server. LLM inference, chat UI, voice
 
 ## 相关项目
 
-[[debpalash-voicestudio]] [[earendil-works-pi]] [[anthropics-skills]] [[hiveforensics-ai-knolo-core]] [[stablyai-orca]]
+[[berriai-litellm]] [[thysrael-horizon]] [[scenario-labs-skills]] [[gamer92000-echo-dot-assist]] [[vitejs-vite]]
 
 **所属领域**: [[ai-agent]] [[image-gen]] [[audio]]
 

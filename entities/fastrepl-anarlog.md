@@ -38,7 +38,7 @@ Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite
 
 ## 相关项目
 
-[[anthropics-skills]] [[earendil-works-pi]] [[zhulinsen-daily_stock_analysis]] [[stablyai-orca]] [[google-gnm]]
+[[danieldaeschle-rusty-teams]] [[google-gnm]] [[berriai-litellm]] [[pydantic-monty]] [[thysrael-horizon]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

@@ -34,7 +34,7 @@ language: ""
 
 ## 相关项目
 
-[[zhulinsen-daily_stock_analysis]] [[google-gnm]] [[alibaba-open-code-review]] [[fastrepl-anarlog]]
+[[fastrepl-anarlog]] [[google-gnm]] [[alibaba-open-code-review]] [[mlflow-mlflow]]
 
 **所属领域**: [[data]]
 

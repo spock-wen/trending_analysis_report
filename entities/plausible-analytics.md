@@ -35,7 +35,7 @@ Open source, privacy-first web analytics. Lightweight, cookie-free Google Analyt
 
 ## 相关项目
 
-[[0x4m4-hexstrike-ai]] [[zhulinsen-daily_stock_analysis]] [[agentjido-jido]] [[fastrepl-anarlog]] [[f-prompts.chat]]
+[[fastrepl-anarlog]] [[nvidia-noca]] [[google-gnm]] [[teslamate-org-teslamate]] [[armanlife-arman-vpn-client]]
 
 **所属领域**: [[web]] [[data]] [[security]]
 

@@ -34,7 +34,7 @@ Miles is an enterprise-facing reinforcement learning framework for LLM and VLM p
 
 ## 相关项目
 
-[[hindsightai-hindsight]] [[earendil-works-pi]] [[anthropics-skills]] [[stablyai-orca]] [[xiaomingx-ai-money-maker-handbook]]
+[[berriai-litellm]] [[jamwithai-production-agentic-rag-course]] [[php-php-src]] [[thysrael-horizon]] [[xiaomingx-ai-money-maker-handbook]]
 
 **所属领域**: [[ai-agent]] [[education]] [[erp]]
 

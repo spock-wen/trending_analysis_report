@@ -37,7 +37,7 @@ AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent
 
 ## 相关项目
 
-[[earendil-works-pi]] [[anthropics-skills]] [[stablyai-orca]] [[berriai-litellm]] [[hacksider-deep-live-cam]]
+[[berriai-litellm]] [[thysrael-horizon]] [[alibaba-open-code-review]] [[nextlevelbuilder-ui-ux-pro-max-skill]] [[kalil0321-reverse-api-engineer]]
 
 **所属领域**: [[ai-agent]]
 

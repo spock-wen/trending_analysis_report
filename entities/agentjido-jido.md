@@ -34,7 +34,7 @@ language: "Elixir"
 
 ## 相关项目
 
-[[plausible-analytics]] [[earendil-works-pi]] [[anthropics-skills]] [[stablyai-orca]] [[google-skills]]
+[[plausible-analytics]] [[berriai-litellm]] [[teslamate-org-teslamate]] [[thysrael-horizon]] [[alibaba-open-code-review]]
 
 **所属领域**: [[ai-agent]]
 

@@ -34,7 +34,7 @@ End-to-end, code-first tutorials for building production-grade GenAI agents. Fro
 
 ## 相关项目
 
-[[hindsightai-hindsight]] [[anthropics-skills]] [[earendil-works-pi]] [[mengto-skills]] [[zeux-meshoptimizer]]
+[[jamwithai-production-agentic-rag-course]] [[xiaomingx-ai-money-maker-handbook]] [[koala73-worldmonitor]] [[lyogavin-airllm]] [[pingdotgg-t3code]]
 
 **所属领域**: [[ai-agent]] [[devops]] [[education]] [[erp]]
 

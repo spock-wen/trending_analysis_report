@@ -35,7 +35,7 @@ Open Source Introductory Systems Programming Textbook for the University of Illi
 
 ## 相关项目
 
-[[hindsightai-hindsight]] [[xiaomingx-ai-money-maker-handbook]] [[mengto-skills]] [[introduction-to-autonomous-robots-introduction-to-autonomous-robots]] [[jamwithai-production-agentic-rag-course]]
+[[introduction-to-autonomous-robots-introduction-to-autonomous-robots]] [[jamwithai-production-agentic-rag-course]] [[xiaomingx-ai-money-maker-handbook]] [[hindsightai-hindsight]] [[mengto-skills]]
 
 **所属领域**: [[education]]
 

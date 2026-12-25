@@ -38,5 +38,5 @@ A collective list of free APIs
 
 ## 相关项目
 
-[[anthropics-skills]] [[google-skills]] [[hacksider-deep-live-cam]] [[berriai-litellm]]
+[[thysrael-horizon]] [[nextlevelbuilder-ui-ux-pro-max-skill]] [[berriai-litellm]] [[kalil0321-reverse-api-engineer]]
 

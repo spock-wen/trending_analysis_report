@@ -1,10 +1,11 @@
 # GitHub Trending Wiki Index
 
 > 内容目录。所有 wiki 页面按类型分组，每条一行：wikilink + 摘要。
-> 最后更新：2026-12-25 | 总页面：994
+> 最后更新：2026-12-26 | 总页面：1000
 
 ## Entities
 
+- [[0x0funky-agent-sprite-forge|agent-sprite-forge]] — Agent skills that turn a request into 2D game art: character... 🆕
 - [[0x4m4-hexstrike-ai|hexstrike-ai]] — HexStrike AI MCP Agents is an advanced MCP server that lets ...
 - [[0xnyk-council-of-high-intelligence|council-of-high-intelligence]] — 18 AI personas deliberate your hardest decisions across mult...
 - [[1jehuang-jcode|jcode]] — High performance coding agent harness written in Rust, built... 🔥
@@ -85,7 +86,7 @@
 - [[anthropics-cwc-workshops|cwc-workshops]] — No description
 - [[anthropics-financial-services|financial-services]] — No description 🔥
 - [[anthropics-knowledge-work-plugins|knowledge-work-plugins]] — Open source repository of plugins primarily intended for kno... 🆕
-- [[anthropics-sandbox-runtime|sandbox-runtime]] — A lightweight sandboxing tool for enforcing filesystem and n... 🆕
+- [[anthropics-sandbox-runtime|sandbox-runtime]] — A lightweight sandboxing tool for enforcing filesystem and n...
 - [[anthropics-skills|skills]] — Public repository for Agent Skills
 - [[antirez-ds4|ds4]] — DeepSeek 4 Flash and PRO local inference engine for Metal, C... 🆕
 - [[antoinezambelli-forge|forge]] — A Python framework for self-hosted LLM tool-calling and mult...
@@ -102,6 +103,7 @@
 - [[aquasecurity-trivy|trivy]] — Find vulnerabilities, misconfigurations, secrets, SBOM in co... 🔥
 - [[argoproj-argo-cd|argo-cd]] — Declarative Continuous Deployment for Kubernetes
 - [[arindam200-awesome-ai-apps|awesome-ai-apps]] — A collection of projects showcasing RAG, agents, workflows, ...
+- [[armanlife-arman-vpn-client|arman-vpn-client]] — Unofficial Firefox VPN client for Android, Windows, macOS, a... 🆕
 - [[armory3d-armorpaint|armorpaint]] — Graphics Creation Tools 🔥
 - [[arnasdon-wacrm|wacrm]] — Self-hostable CRM template for WhatsApp — shared inbox, cont... 🆕
 - [[arthurbrussee-brush|brush]] — 3D Reconstruction for all
@@ -125,7 +127,7 @@
 - [[basecamp-omarchy|omarchy]] — Beautiful, Modern & Opinionated Linux 🔥
 - [[basedhardware-omi|omi]] — AI that sees your screen, listens to your conversations and ...
 - [[beenuar-aisoc|AiSOC]] — Open-source AI Security Operations Center: alert fusion, LLM...
-- [[berriai-litellm|litellm]] — The fastest, litest AI Gateway. Rust core with Python SDK. C...
+- [[berriai-litellm|litellm]] — The fastest, litest AI Gateway. Rust core with Python SDK. C... 🆕
 - [[bigbodycobain-shadowbroker|Shadowbroker]] — Open-source intelligence for the global theater. Track every... 🆕
 - [[bigskysoftware-htmx|htmx]] — </> htmx - high power tools for HTML
 - [[bikini-exploitarium|exploitarium]] — A single archive of public exploit PoCs and vulnerability re... 🆕
@@ -161,6 +163,8 @@
 - [[canner-wrenai|WrenAI]] — GenBI (Generative BI) for AI agents, an open-source, governe...
 - [[catchorg-catch2|Catch2]] — A modern, C++-native, test framework for unit-tests, TDD and... 🆕
 - [[cathrynlavery-diagram-design|diagram-design]] — Editorial diagram design for Claude Code, Codex, GitHub Copi... 🔥
+- [[ccch1mneyyy-dsh-go|dsh-Go]] — dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agen... 🆕
+- [[ccch1mneyyy-dsh-tui|dsh-TUI]] — DSH's officially top-recommended TUI plugin — high performan... 🆕
 - [[chachamaru127-claude-code-harness|claude-code-harness]] — Claude Code Dedicated Development Harness - Achieving High-Q...
 - [[chaitanyagiri-munder-difflin|munder-difflin]] — local multi-agent harness 🔥
 - [[chatwoot-chatwoot|chatwoot]] — Open-source live-chat, email support, omni-channel desk. An ...
@@ -282,7 +286,7 @@
 - [[everyinc-compound-engineering-plugin|compound-engineering-plugin]] — Official Compound Engineering plugin for Claude Code, Codex,...
 - [[evomap-evolver|evolver]] — The GEP-Powered Self-Evolution Engine for AI Agents. Genome ... 🆕
 - [[expo-skills|skills]] — A collection of AI agent skills for working with Expo projec...
-- [[f-prompts.chat|prompts.chat]] — f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect... 🆕
+- [[f-prompts.chat|prompts.chat]] — f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect...
 - [[facebook-astryx|astryx]] — An open source design system that's fully customizable and a...
 - [[fareedkhan-dev-kimi-k3-in-c|kimi-k3-in-c]] — A 2.78-trillion-parameter Kimi K3 running inference on a sin...
 - [[fareedkhan-dev-train-llm-from-scratch|train-llm-from-scratch]] — A straightforward method for training your LLM, from downloa...
@@ -318,6 +322,7 @@
 - [[fxembed-fxembed|FxEmbed]] — Fix X/Twitter and Bluesky embeds! Use multiple images, video...
 - [[gabime-spdlog|spdlog]] — Fast C++ logging library.
 - [[galilai-group-stable-worldmodel|stable-worldmodel]] — A platform for reproducible world model research and evaluat... 🆕
+- [[gamer92000-echo-dot-assist|echo-dot-assist]] — Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into loca... 🆕
 - [[garrytan-gbrain|gbrain]] — Garry's Opinionated OpenClaw/Hermes Agent Brain
 - [[garrytan-gstack|gstack]] — Use Garry Tan's exact Claude Code setup: 23 opinionated tool... 🆕
 - [[gastownhall-beads|beads]] — Beads - A memory upgrade for your coding agent 🆕
@@ -592,6 +597,7 @@
 - [[mjmirza-app-store-compliance|app-store-compliance]] — Avoid common App Store and Google Play rejections. Open play... 🔥
 - [[mksglu-context-mode|context-mode]] — Free, local plugin that keeps tool output out of your coding... 🔥
 - [[mlabonne-llm-course|llm-course]] — Course to get into Large Language Models (LLMs) with roadmap...
+- [[mlflow-mlflow|mlflow]] — The open source AI engineering platform for agents, LLMs, an... 🆕
 - [[mobile-dev-inc-maestro|Maestro]] — Painless E2E Automation for Mobile and Web
 - [[mobile-next-mobile-mcp|mobile-mcp]] — Model Context Protocol Server for Mobile Automation and Scra...
 - [[modelcontextprotocol-servers|servers]] — Model Context Protocol Servers
@@ -713,7 +719,7 @@
 - [[permissionlesstech-bitchat|bitchat]] — bluetooth mesh chat, IRC vibes
 - [[php-php-src|php-src]] — The PHP Interpreter
 - [[phuryn-pm-skills|pm-skills]] — PM Skills Marketplace: 100+ agentic skills, commands, and pl... 🔥
-- [[pingdotgg-t3code|t3code]] — The best way to control Claude Code, Codex and more from any...
+- [[pingdotgg-t3code|t3code]] — The best way to control Claude Code, Codex and more from any... 🆕
 - [[pkuflyingpig-cs-self-learning|cs-self-learning]] — 计算机自学指南
 - [[plausible-analytics|analytics]] — Open source, privacy-first web analytics. Lightweight, cooki... 🆕
 - [[playcanvas-supersplat|supersplat]] — 3D Gaussian Splat Editor
@@ -863,10 +869,10 @@
 - [[thealgorithms-java|Java]] — All Algorithms implemented in Java
 - [[thecraighewitt-seomachine|seomachine]] — A specialized Claude Code workspace for creating long-form, ... 🔥
 - [[thedotmack-claude-mem|claude-mem]] — Persistent Context Across Sessions for Every Agent – Capture... 🔥
-- [[thesysdev-openui|openui]] — The Open Standard for Generative UI 🔥
+- [[thesysdev-openui|openui]] — The Open Standard for Generative UI
 - [[thu-maic-openmaic|OpenMAIC]] — Open Multi-Agent Interactive Classroom — Get an immersive, m...
 - [[thunderbird-thunderbolt|thunderbolt]] — AI You Control: Choose your models. Own your data. Eliminate...
-- [[thysrael-horizon|Horizon]] — 📡 Your own AI-powered news radar. Generates daily briefings ...
+- [[thysrael-horizon|Horizon]] — 📡 Your own AI-powered news radar. Generates daily briefings ... 🆕
 - [[tile-ai-tilelang|tilelang]] — Domain-specific language designed to streamline the developm...
 - [[tinygrad-tinygrad|tinygrad]] — You like pytorch? You like micrograd? You love tinygrad! ❤️
 - [[tinyhumansai-openhuman|openhuman]] — Your Personal AI super intelligence. A brain that builds a l... 🔥
@@ -946,7 +952,7 @@
 - [[wonderwhy-er-desktopcommandermcp|DesktopCommanderMCP]] — This is MCP server for Claude that gives it terminal control... 🔥
 - [[workweave-router|router]] — Model router for agentic systems. Routes every prompt to the...
 - [[worldflowai-everything-claude-code|everything-claude-code]] — Claude Code toolkit - agents, commands, skills, rules, and h...
-- [[x119-openihu|OpenIHU]] — Take control of your Volvo. 🆕
+- [[x119-openihu|OpenIHU]] — Take control of your Volvo.
 - [[x1xhlol-system-prompts-and-models-of-ai-tools|system-prompts-and-models-of-ai-tools]] — FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cu...
 - [[xbtlin-ai-berkshire|ai-berkshire]] — AI 时代的伯克希尔：基于 Claude Code / Codex 的价值投资研究框架。巴菲特·芒格·段永平·李录四大师... 🔥
 - [[xerj-org-xerj|xerj]] — XERJ is the new way for AI to search data. Its autoindex cap... 🔥

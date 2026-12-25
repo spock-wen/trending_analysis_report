@@ -38,7 +38,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[debpalash-voicestudio]] [[anthropics-skills]] [[earendil-works-pi]] [[stablyai-orca]] [[huskerminion-techo5]]
+[[thesysdev-openui]] [[nvidia-noca]] [[berriai-litellm]] [[ccch1mneyyy-dsh-tui]] [[thysrael-horizon]]
 
 **所属领域**: [[ai-agent]] [[web]] [[audio]]
 

@@ -36,7 +36,7 @@ Next-generation ORM for Node.js & TypeScript | PostgreSQL, MySQL, MariaDB, SQL S
 
 ## 相关项目
 
-[[earendil-works-pi]] [[zhulinsen-daily_stock_analysis]] [[hiveforensics-ai-knolo-core]] [[stablyai-orca]] [[fastrepl-anarlog]]
+[[thesysdev-openui]] [[fastrepl-anarlog]] [[google-gnm]] [[ccch1mneyyy-dsh-tui]] [[scenario-labs-skills]]
 
 **所属领域**: [[data]] [[image-gen]]
 

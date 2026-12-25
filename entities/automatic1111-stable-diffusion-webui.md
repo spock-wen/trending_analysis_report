@@ -34,7 +34,7 @@ Stable Diffusion web UI
 
 ## 相关项目
 
-[[anthropics-skills]] [[hiveforensics-ai-knolo-core]] [[mengto-skills]] [[twbs-bootstrap]] [[berriai-litellm]]
+[[nvidia-noca]] [[berriai-litellm]] [[thysrael-horizon]] [[0x0funky-agent-sprite-forge]] [[scenario-labs-skills]]
 
 **所属领域**: [[web]] [[image-gen]]
 

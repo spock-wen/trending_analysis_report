@@ -38,7 +38,7 @@ language: "Python"
 
 ## 相关项目
 
-[[earendil-works-pi]] [[anthropics-skills]] [[stablyai-orca]] [[nvidia-noca]] [[mengto-skills]]
+[[nvidia-noca]] [[berriai-litellm]] [[thysrael-horizon]] [[0x0funky-agent-sprite-forge]] [[ccch1mneyyy-dsh-tui]]
 
 **所属领域**: [[ai-agent]] [[web]] [[cli]]
 

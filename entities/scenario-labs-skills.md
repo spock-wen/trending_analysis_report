@@ -36,7 +36,7 @@ Get production-ready images, video, audio, and 3D from any AI agent: skills that
 
 ## 相关项目
 
-[[debpalash-voicestudio]] [[earendil-works-pi]] [[anthropics-skills]] [[hiveforensics-ai-knolo-core]] [[stablyai-orca]]
+[[berriai-litellm]] [[thysrael-horizon]] [[gamer92000-echo-dot-assist]] [[vitejs-vite]] [[alibaba-open-code-review]]
 
 **所属领域**: [[ai-agent]] [[image-gen]] [[audio]]
 

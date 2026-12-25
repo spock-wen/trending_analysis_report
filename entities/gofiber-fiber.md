@@ -35,7 +35,7 @@ language: "Go"
 
 ## 相关项目
 
-[[huskerminion-techo5]] [[aquasecurity-trivy]] [[mengto-skills]] [[twbs-bootstrap]] [[kalil0321-reverse-api-engineer]]
+[[mengto-skills]] [[nvidia-noca]] [[0x0funky-agent-sprite-forge]] [[aquasecurity-trivy]] [[alibaba-open-code-review]]
 
 **所属领域**: [[web]]
 

@@ -38,7 +38,7 @@ Secure environments for developers and their agents
 
 ## 相关项目
 
-[[anthropics-skills]] [[earendil-works-pi]] [[stablyai-orca]] [[huskerminion-techo5]] [[aquasecurity-trivy]]
+[[berriai-litellm]] [[thysrael-horizon]] [[aquasecurity-trivy]] [[alibaba-open-code-review]] [[pingdotgg-t3code]]
 
 **所属领域**: [[ai-agent]]
 

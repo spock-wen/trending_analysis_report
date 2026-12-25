@@ -35,7 +35,7 @@ language: "JavaScript"
 
 ## 相关项目
 
-[[debpalash-voicestudio]] [[anthropics-skills]] [[hiveforensics-ai-knolo-core]] [[google-gemini-demolab]] [[earendil-works-pi]]
+[[twbs-bootstrap]] [[berriai-litellm]] [[thysrael-horizon]] [[scenario-labs-skills]] [[affaan-m-ecc]]
 
 **所属领域**: [[ai-agent]] [[image-gen]] [[audio]]
 

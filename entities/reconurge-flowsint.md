@@ -37,7 +37,7 @@ A modern platform for visual, flexible, and extensible graph-based investigation
 
 ## 相关项目
 
-[[0x4m4-hexstrike-ai]] [[earendil-works-pi]] [[stablyai-orca]] [[f-prompts.chat]] [[snailsploit-claude-red]]
+[[thesysdev-openui]] [[ccch1mneyyy-dsh-tui]] [[earendil-works-pi]] [[affaan-m-ecc]] [[pingdotgg-t3code]]
 
 **所属领域**: [[security]]
 

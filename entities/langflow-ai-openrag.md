@@ -36,7 +36,7 @@ OpenRAG is a comprehensive, single package Retrieval-Augmented Generation platfo
 
 ## 相关项目
 
-[[earendil-works-pi]] [[anthropics-skills]] [[hiveforensics-ai-knolo-core]] [[stablyai-orca]] [[nvidia-noca]]
+[[berriai-litellm]] [[thysrael-horizon]] [[ccch1mneyyy-dsh-tui]] [[scenario-labs-skills]] [[earendil-works-pi]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[image-gen]]
 

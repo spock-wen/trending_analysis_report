@@ -35,7 +35,7 @@ The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic T
 
 ## 相关项目
 
-[[earendil-works-pi]] [[anthropics-skills]] [[stablyai-orca]] [[google-research-harness2]] [[obra-superpowers]]
+[[berriai-litellm]] [[zigzagboi1-v14.00-v14.23-research]] [[nvidia-physicsnemo]] [[php-php-src]] [[thysrael-horizon]]
 
 **所属领域**: [[ai-agent]] [[erp]] [[science]]
 

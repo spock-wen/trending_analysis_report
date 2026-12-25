@@ -38,7 +38,7 @@ A curated list of awesome libraries, packages, strategies, books, blogs, tutoria
 
 ## 相关项目
 
-[[hindsightai-hindsight]] [[anthropics-skills]] [[xiaomingx-ai-money-maker-handbook]] [[google-research-harness2]] [[affaan-m-ecc]]
+[[berriai-litellm]] [[nvidia-physicsnemo]] [[jamwithai-production-agentic-rag-course]] [[thysrael-horizon]] [[xiaomingx-ai-money-maker-handbook]]
 
 **所属领域**: [[education]] [[science]]
 

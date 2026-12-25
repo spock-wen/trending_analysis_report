@@ -34,5 +34,5 @@ C++ based gRPC (C++, Python, Ruby, Objective-C, PHP, C#)
 
 ## 相关项目
 
-[[jesdga95-basalt]] [[zeux-meshoptimizer]] [[qbittorrent-qbittorrent]] [[deepseek-ai-3fs]]
+[[jesdga95-basalt]] [[deepseek-ai-3fs]] [[zeux-meshoptimizer]] [[qbittorrent-qbittorrent]]
 

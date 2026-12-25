@@ -34,5 +34,5 @@ Open-source, ad-free Android multimedia recorder with background video recording
 
 ## 相关项目
 
-[[elastic-elasticsearch]] [[floci-io-floci]] [[thealgorithms-java]] [[unitycatalog-unitycatalog]]
+[[thealgorithms-java]] [[elastic-elasticsearch]] [[unitycatalog-unitycatalog]] [[floci-io-floci]]
 

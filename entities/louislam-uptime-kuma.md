@@ -35,7 +35,7 @@ A fancy self-hosted monitoring tool
 
 ## 相关项目
 
-[[hiveforensics-ai-knolo-core]] [[google-gemini-demolab]] [[xtool-org-xtool]] [[affaan-m-ecc]] [[twbs-bootstrap]]
+[[twbs-bootstrap]] [[xtool-org-xtool]] [[affaan-m-ecc]] [[google-gemini-demolab]] [[koala73-worldmonitor]]
 
 **所属领域**: [[devops]]
 

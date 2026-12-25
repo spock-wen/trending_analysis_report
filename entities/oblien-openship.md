@@ -37,7 +37,7 @@ Self-hosted deployment platform
 
 ## 相关项目
 
-[[earendil-works-pi]] [[stablyai-orca]] [[xtool-org-xtool]] [[pingdotgg-t3code]] [[koala73-worldmonitor]]
+[[thesysdev-openui]] [[nvidia-physicsnemo]] [[ccch1mneyyy-dsh-tui]] [[xtool-org-xtool]] [[earendil-works-pi]]
 
 **所属领域**: [[devops]]
 

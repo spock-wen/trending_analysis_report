@@ -37,7 +37,7 @@ A lightweight, lightning-fast, in-process vector database
 
 ## 相关项目
 
-[[jesdga95-basalt]] [[zhulinsen-daily_stock_analysis]] [[fastrepl-anarlog]] [[qbittorrent-qbittorrent]] [[google-gnm]]
+[[jesdga95-basalt]] [[fastrepl-anarlog]] [[google-gnm]] [[deepseek-ai-3fs]] [[zeux-meshoptimizer]]
 
 **所属领域**: [[data]]
 

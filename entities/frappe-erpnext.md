@@ -34,7 +34,7 @@ Free and Open Source Enterprise Resource Planning (ERP)
 
 ## 相关项目
 
-[[anthropics-skills]] [[obra-superpowers]] [[zeux-meshoptimizer]] [[berriai-litellm]] [[elementalsouls-claude-bughunter]]
+[[berriai-litellm]] [[php-php-src]] [[thysrael-horizon]] [[zeux-meshoptimizer]] [[elementalsouls-claude-bughunter]]
 
 **所属领域**: [[erp]]
 

@@ -38,7 +38,7 @@ Free, local plugin that keeps tool output out of your coding agent's context win
 
 ## 相关项目
 
-[[anthropics-skills]] [[hiveforensics-ai-knolo-core]] [[google-gemini-demolab]] [[earendil-works-pi]] [[stablyai-orca]]
+[[twbs-bootstrap]] [[fastrepl-anarlog]] [[google-gnm]] [[berriai-litellm]] [[armanlife-arman-vpn-client]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]]
 

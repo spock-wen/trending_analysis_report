@@ -38,7 +38,7 @@ Beautiful, Modern & Opinionated Linux
 
 ## 相关项目
 
-[[nvm-sh-nvm]] [[earendil-works-pi]] [[mjmirza-app-store-compliance]] [[obra-superpowers]] [[nvidia-noca]]
+[[mjmirza-app-store-compliance]] [[mattpocock-skills]] [[ccch1mneyyy-dsh-tui]] [[nvm-sh-nvm]] [[earendil-works-pi]]
 
 **所属领域**: [[cli]]
 

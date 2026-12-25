@@ -34,7 +34,7 @@ AI You Control: Choose your models. Own your data. Eliminate vendor lock-in.
 
 ## 相关项目
 
-[[anthropics-skills]] [[earendil-works-pi]] [[zhulinsen-daily_stock_analysis]] [[stablyai-orca]] [[fastrepl-anarlog]]
+[[thesysdev-openui]] [[fastrepl-anarlog]] [[google-gnm]] [[berriai-litellm]] [[ccch1mneyyy-dsh-tui]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

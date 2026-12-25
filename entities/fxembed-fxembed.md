@@ -34,7 +34,7 @@ Fix X/Twitter and Bluesky embeds! Use multiple images, videos, polls, translatio
 
 ## 相关项目
 
-[[earendil-works-pi]] [[hiveforensics-ai-knolo-core]] [[stablyai-orca]] [[pingdotgg-t3code]] [[hacksider-deep-live-cam]]
+[[thesysdev-openui]] [[ccch1mneyyy-dsh-tui]] [[scenario-labs-skills]] [[earendil-works-pi]] [[vitejs-vite]]
 
 **所属领域**: [[image-gen]]
 

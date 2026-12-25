@@ -34,7 +34,7 @@ Training neural networks on Apple Neural Engine via reverse-engineered private A
 
 ## 相关项目
 
-[[anthropics-skills]] [[earendil-works-pi]] [[stablyai-orca]] [[pookjw-hermesenabler]] [[google-skills]]
+[[berriai-litellm]] [[thysrael-horizon]] [[alibaba-open-code-review]] [[pookjw-hermesenabler]] [[pingdotgg-t3code]]
 
 **所属领域**: [[ai-agent]]
 

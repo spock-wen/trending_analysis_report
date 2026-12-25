@@ -35,7 +35,7 @@ Fullstack app framework for web, desktop, and mobile.
 
 ## 相关项目
 
-[[fastrepl-anarlog]] [[mengto-skills]] [[danieldaeschle-rusty-teams]] [[twbs-bootstrap]] [[pydantic-monty]]
+[[danieldaeschle-rusty-teams]] [[fastrepl-anarlog]] [[nvidia-noca]] [[pydantic-monty]] [[0x0funky-agent-sprite-forge]]
 
 **所属领域**: [[web]]
 

@@ -34,5 +34,5 @@ Dear ImGui: Bloat-free Graphical User interface for C++ with minimal dependencie
 
 ## 相关项目
 
-[[jesdga95-basalt]] [[zeux-meshoptimizer]] [[qbittorrent-qbittorrent]] [[deepseek-ai-3fs]]
+[[jesdga95-basalt]] [[deepseek-ai-3fs]] [[zeux-meshoptimizer]] [[qbittorrent-qbittorrent]]
 

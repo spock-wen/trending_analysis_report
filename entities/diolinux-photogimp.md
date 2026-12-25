@@ -35,7 +35,7 @@ A Patch for GIMP 3+ for Photoshop Users
 
 ## 相关项目
 
-[[nutlope-hallmark]] [[xiaomingx-ai-money-maker-handbook]] [[obra-superpowers]] [[mengto-skills]] [[twbs-bootstrap]]
+[[nvidia-noca]] [[nutlope-hallmark]] [[php-php-src]] [[0x0funky-agent-sprite-forge]] [[xiaomingx-ai-money-maker-handbook]]
 
 **所属领域**: [[web]] [[erp]]
 

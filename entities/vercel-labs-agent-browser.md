@@ -38,7 +38,7 @@ Browser automation CLI for AI agents
 
 ## 相关项目
 
-[[anthropics-skills]] [[earendil-works-pi]] [[fastrepl-anarlog]] [[stablyai-orca]] [[nvidia-noca]]
+[[danieldaeschle-rusty-teams]] [[fastrepl-anarlog]] [[nvidia-noca]] [[berriai-litellm]] [[pydantic-monty]]
 
 **所属领域**: [[ai-agent]] [[web]] [[cli]]
 

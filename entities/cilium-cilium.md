@@ -34,7 +34,7 @@ eBPF-based Networking, Security, and Observability
 
 ## 相关项目
 
-[[0x4m4-hexstrike-ai]] [[xtool-org-xtool]] [[f-prompts.chat]] [[huskerminion-techo5]] [[aquasecurity-trivy]]
+[[xtool-org-xtool]] [[mlflow-mlflow]] [[aquasecurity-trivy]] [[affaan-m-ecc]] [[koala73-worldmonitor]]
 
 **所属领域**: [[devops]] [[security]]
 

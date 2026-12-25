@@ -35,7 +35,7 @@ A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners,
 
 ## 相关项目
 
-[[earendil-works-pi]] [[mengto-skills]] [[twbs-bootstrap]] [[kalil0321-reverse-api-engineer]] [[hacksider-deep-live-cam]]
+[[nvidia-noca]] [[ccch1mneyyy-dsh-tui]] [[0x0funky-agent-sprite-forge]] [[earendil-works-pi]] [[kalil0321-reverse-api-engineer]]
 
 **所属领域**: [[web]] [[cli]]
 

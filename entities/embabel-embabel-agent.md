@@ -34,7 +34,7 @@ Agent framework for the JVM. Pronounced Em-BAY-bel /ɛmˈbeɪbəl/
 
 ## 相关项目
 
-[[anthropics-skills]] [[earendil-works-pi]] [[stablyai-orca]] [[bannedbook-fanqiang]] [[ravindu644-droidspaces-oss]]
+[[android-skills]] [[berriai-litellm]] [[thysrael-horizon]] [[alibaba-open-code-review]] [[bannedbook-fanqiang]]
 
 **所属领域**: [[ai-agent]]
 

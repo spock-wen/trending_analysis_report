@@ -35,7 +35,7 @@ NVIDIA Cosmos is an open platform of world models, datasets, and tools that enab
 
 ## 相关项目
 
-[[anthropics-skills]] [[earendil-works-pi]] [[zhulinsen-daily_stock_analysis]] [[lyogavin-airllm]] [[stablyai-orca]]
+[[xiaolai-the-craft-of-selfteaching]] [[fastrepl-anarlog]] [[google-gnm]] [[berriai-litellm]] [[nvidia-physicsnemo]]
 
 **所属领域**: [[ai-agent]] [[data]] [[devops]]
 

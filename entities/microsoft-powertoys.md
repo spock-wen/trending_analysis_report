@@ -38,5 +38,5 @@ Microsoft PowerToys is a collection of utilities that supercharge productivity a
 
 ## 相关项目
 
-[[antirez-ds4]] [[nginx-nginx]] [[genymobile-scrcpy]] [[php-php-src]]
+[[gamer92000-echo-dot-assist]] [[antirez-ds4]] [[php-php-src]] [[genymobile-scrcpy]]
 

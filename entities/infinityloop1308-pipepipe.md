@@ -34,7 +34,7 @@ An open-source Android app to let you browse YouTube and other services freely.
 
 ## 相关项目
 
-[[nvm-sh-nvm]] [[earendil-works-pi]] [[mjmirza-app-store-compliance]] [[obra-superpowers]] [[nvidia-noca]]
+[[mjmirza-app-store-compliance]] [[mattpocock-skills]] [[ccch1mneyyy-dsh-tui]] [[nvm-sh-nvm]] [[earendil-works-pi]]
 
 **所属领域**: [[cli]]
 

@@ -34,7 +34,7 @@ The CLI and skills that turn any coding assistant into an expert at creating, ev
 
 ## 相关项目
 
-[[earendil-works-pi]] [[anthropics-skills]] [[stablyai-orca]] [[xtool-org-xtool]] [[nvidia-noca]]
+[[berriai-litellm]] [[nvidia-physicsnemo]] [[thysrael-horizon]] [[ccch1mneyyy-dsh-tui]] [[mlflow-mlflow]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[devops]]
 

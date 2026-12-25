@@ -38,7 +38,7 @@ A complete AI agency at your fingertips - From frontend wizards to Reddit commun
 
 ## 相关项目
 
-[[nvm-sh-nvm]] [[anthropics-skills]] [[earendil-works-pi]] [[mjmirza-app-store-compliance]] [[stablyai-orca]]
+[[mjmirza-app-store-compliance]] [[nvidia-noca]] [[berriai-litellm]] [[mattpocock-skills]] [[thysrael-horizon]]
 
 **所属领域**: [[ai-agent]] [[web]] [[cli]]
 

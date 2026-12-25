@@ -37,7 +37,7 @@ A gallery that showcases on-device ML/GenAI use cases and allows people to try a
 
 ## 相关项目
 
-[[anthropics-skills]] [[earendil-works-pi]] [[stablyai-orca]] [[bannedbook-fanqiang]] [[ravindu644-droidspaces-oss]]
+[[android-skills]] [[berriai-litellm]] [[thysrael-horizon]] [[alibaba-open-code-review]] [[bannedbook-fanqiang]]
 
 **所属领域**: [[ai-agent]]
 

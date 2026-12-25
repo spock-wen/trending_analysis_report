@@ -34,7 +34,7 @@ A Hardware Hacking Tool with Web-Based CLI That Speaks Every Protocol
 
 ## 相关项目
 
-[[jesdga95-basalt]] [[earendil-works-pi]] [[qbittorrent-qbittorrent]] [[mengto-skills]] [[zeux-meshoptimizer]]
+[[jesdga95-basalt]] [[mengto-skills]] [[nvidia-noca]] [[deepseek-ai-3fs]] [[zeux-meshoptimizer]]
 
 **所属领域**: [[web]] [[cli]]
 

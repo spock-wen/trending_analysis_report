@@ -34,7 +34,7 @@ A new type of shell
 
 ## 相关项目
 
-[[earendil-works-pi]] [[fastrepl-anarlog]] [[danieldaeschle-rusty-teams]] [[pydantic-monty]] [[kalil0321-reverse-api-engineer]]
+[[danieldaeschle-rusty-teams]] [[fastrepl-anarlog]] [[pydantic-monty]] [[ccch1mneyyy-dsh-tui]] [[1jehuang-jcode]]
 
 **所属领域**: [[cli]]
 

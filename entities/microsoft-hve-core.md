@@ -36,7 +36,7 @@ A refined collection of Hypervelocity Engineering components (instructions, prom
 
 ## 相关项目
 
-[[anthropics-skills]] [[earendil-works-pi]] [[stablyai-orca]] [[actions-runner-images]] [[zhaoxuya520-reverse-skill]]
+[[berriai-litellm]] [[actions-runner-images]] [[armanlife-arman-vpn-client]] [[raphire-win11debloat]] [[thysrael-horizon]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

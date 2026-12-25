@@ -38,7 +38,7 @@ Hundreds of models & providers. One command to find what runs on your hardware.
 
 ## 相关项目
 
-[[anthropics-skills]] [[earendil-works-pi]] [[fastrepl-anarlog]] [[stablyai-orca]] [[nvidia-noca]]
+[[danieldaeschle-rusty-teams]] [[fastrepl-anarlog]] [[berriai-litellm]] [[pydantic-monty]] [[thysrael-horizon]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

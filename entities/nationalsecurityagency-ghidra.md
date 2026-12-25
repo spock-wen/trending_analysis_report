@@ -38,7 +38,7 @@ Ghidra is a software reverse engineering (SRE) framework
 
 ## 相关项目
 
-[[0x4m4-hexstrike-ai]] [[thealgorithms-java]] [[f-prompts.chat]] [[snailsploit-claude-red]] [[affaan-m-ecc]]
+[[floci-io-floci]] [[unitycatalog-unitycatalog]] [[affaan-m-ecc]] [[thealgorithms-java]] [[f-prompts.chat]]
 
 **所属领域**: [[security]]
 

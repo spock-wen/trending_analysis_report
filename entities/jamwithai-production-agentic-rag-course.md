@@ -37,7 +37,7 @@ No description
 
 ## 相关项目
 
-[[hindsightai-hindsight]] [[earendil-works-pi]] [[anthropics-skills]] [[stablyai-orca]] [[xiaomingx-ai-money-maker-handbook]]
+[[berriai-litellm]] [[thysrael-horizon]] [[xiaomingx-ai-money-maker-handbook]] [[alibaba-open-code-review]] [[nextlevelbuilder-ui-ux-pro-max-skill]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

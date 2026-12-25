@@ -37,7 +37,7 @@ Official Python inference and LoRA trainer package for the LTX-2 audio–video g
 
 ## 相关项目
 
-[[debpalash-voicestudio]] [[earendil-works-pi]] [[anthropics-skills]] [[stablyai-orca]] [[huskerminion-techo5]]
+[[berriai-litellm]] [[thysrael-horizon]] [[scenario-labs-skills]] [[gamer92000-echo-dot-assist]] [[alibaba-open-code-review]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

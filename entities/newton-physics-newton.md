@@ -36,7 +36,7 @@ An open-source, GPU-accelerated physics simulation engine built upon NVIDIA Warp
 
 ## 相关项目
 
-[[anthropics-skills]] [[google-research-harness2]] [[affaan-m-ecc]] [[zigzagboi1-v14.00-v14.23-research]] [[berriai-litellm]]
+[[berriai-litellm]] [[nvidia-physicsnemo]] [[thysrael-horizon]] [[affaan-m-ecc]] [[nextlevelbuilder-ui-ux-pro-max-skill]]
 
 **所属领域**: [[science]]
 

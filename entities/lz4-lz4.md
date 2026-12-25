@@ -34,5 +34,5 @@ Extremely Fast Compression algorithm
 
 ## 相关项目
 
-[[antirez-ds4]] [[nginx-nginx]] [[genymobile-scrcpy]] [[php-php-src]]
+[[gamer92000-echo-dot-assist]] [[antirez-ds4]] [[php-php-src]] [[genymobile-scrcpy]]
 

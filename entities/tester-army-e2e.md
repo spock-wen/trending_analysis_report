@@ -37,7 +37,7 @@ Next generation e2e testing framework for web and mobile apps.
 
 ## 相关项目
 
-[[earendil-works-pi]] [[hiveforensics-ai-knolo-core]] [[stablyai-orca]] [[anthropics-sandbox-runtime]] [[pingdotgg-t3code]]
+[[thesysdev-openui]] [[nvidia-noca]] [[ccch1mneyyy-dsh-tui]] [[0x0funky-agent-sprite-forge]] [[scenario-labs-skills]]
 
 **所属领域**: [[web]] [[image-gen]]
 

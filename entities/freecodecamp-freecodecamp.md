@@ -38,7 +38,7 @@ freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming,
 
 ## 相关项目
 
-[[hindsightai-hindsight]] [[earendil-works-pi]] [[stablyai-orca]] [[xiaomingx-ai-money-maker-handbook]] [[pingdotgg-t3code]]
+[[thesysdev-openui]] [[jamwithai-production-agentic-rag-course]] [[ccch1mneyyy-dsh-tui]] [[xiaomingx-ai-money-maker-handbook]] [[earendil-works-pi]]
 
 **所属领域**: [[education]]
 

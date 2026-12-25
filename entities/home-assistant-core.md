@@ -36,7 +36,7 @@ language: "Python"
 
 ## 相关项目
 
-[[0x4m4-hexstrike-ai]] [[anthropics-skills]] [[f-prompts.chat]] [[snailsploit-claude-red]] [[affaan-m-ecc]]
+[[berriai-litellm]] [[thysrael-horizon]] [[affaan-m-ecc]] [[nextlevelbuilder-ui-ux-pro-max-skill]] [[kalil0321-reverse-api-engineer]]
 
 **所属领域**: [[security]]
 

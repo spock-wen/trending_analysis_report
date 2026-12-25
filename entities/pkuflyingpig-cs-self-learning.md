@@ -34,7 +34,7 @@ language: "HTML"
 
 ## 相关项目
 
-[[shanraisshan-claude-code-best-practice]] [[hindsightai-hindsight]] [[jakubantalik-transitions.dev]] [[xiaomingx-ai-money-maker-handbook]] [[mengto-skills]]
+[[mengto-skills]] [[nvidia-noca]] [[cathrynlavery-diagram-design]] [[jamwithai-production-agentic-rag-course]] [[shanraisshan-claude-code-best-practice]]
 
 **所属领域**: [[web]] [[education]]
 

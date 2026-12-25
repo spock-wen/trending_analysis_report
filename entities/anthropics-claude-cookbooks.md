@@ -38,7 +38,7 @@ A collection of notebooks/recipes showcasing some fun and effective ways of usin
 
 ## 相关项目
 
-[[anthropics-skills]] [[earendil-works-pi]] [[lyogavin-airllm]] [[stablyai-orca]] [[openai-openai-cookbook]]
+[[xiaolai-the-craft-of-selfteaching]] [[berriai-litellm]] [[openai-openai-cookbook]] [[thysrael-horizon]] [[patchy631-ai-engineering-hub]]
 
 **所属领域**: [[ai-agent]]
 

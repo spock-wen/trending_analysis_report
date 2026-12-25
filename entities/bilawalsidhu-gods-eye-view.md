@@ -38,7 +38,7 @@ A spy satellite simulator in your browser, except the data is real. Live open so
 
 ## 相关项目
 
-[[hiveforensics-ai-knolo-core]] [[zhulinsen-daily_stock_analysis]] [[google-gemini-demolab]] [[fastrepl-anarlog]] [[google-gnm]]
+[[twbs-bootstrap]] [[fastrepl-anarlog]] [[nvidia-noca]] [[google-gnm]] [[0x0funky-agent-sprite-forge]]
 
 **所属领域**: [[web]] [[data]]
 

@@ -35,7 +35,7 @@ No description
 
 ## 相关项目
 
-[[earendil-works-pi]] [[stablyai-orca]] [[obra-superpowers]] [[pingdotgg-t3code]] [[zeux-meshoptimizer]]
+[[thesysdev-openui]] [[php-php-src]] [[ccch1mneyyy-dsh-tui]] [[zeux-meshoptimizer]] [[earendil-works-pi]]
 
 **所属领域**: [[erp]]
 

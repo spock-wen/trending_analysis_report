@@ -38,7 +38,7 @@ Avoid common App Store and Google Play rejections. Open playbook and pre-submiss
 
 ## 相关项目
 
-[[nvm-sh-nvm]] [[0x4m4-hexstrike-ai]] [[earendil-works-pi]] [[anthropics-skills]] [[zhulinsen-daily_stock_analysis]]
+[[fastrepl-anarlog]] [[google-gnm]] [[berriai-litellm]] [[snailsploit-claude-red]] [[mattpocock-skills]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]] [[security]]
 

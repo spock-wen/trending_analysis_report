@@ -37,7 +37,7 @@ Open-source framework for the research and development of foundation models.
 
 ## 相关项目
 
-[[anthropics-skills]] [[google-research-harness2]] [[affaan-m-ecc]] [[zigzagboi1-v14.00-v14.23-research]] [[berriai-litellm]]
+[[berriai-litellm]] [[nvidia-physicsnemo]] [[thysrael-horizon]] [[affaan-m-ecc]] [[nextlevelbuilder-ui-ux-pro-max-skill]]
 
 **所属领域**: [[science]]
 

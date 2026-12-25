@@ -38,7 +38,7 @@ language: "Python"
 
 ## 相关项目
 
-[[0x4m4-hexstrike-ai]] [[earendil-works-pi]] [[anthropics-skills]] [[stablyai-orca]] [[f-prompts.chat]]
+[[berriai-litellm]] [[thysrael-horizon]] [[ccch1mneyyy-dsh-tui]] [[earendil-works-pi]] [[affaan-m-ecc]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[security]]
 

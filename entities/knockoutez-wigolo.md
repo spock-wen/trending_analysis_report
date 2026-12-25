@@ -37,7 +37,7 @@ The go-to web for your AI coding agent — local-first search, fetch, crawl & re
 
 ## 相关项目
 
-[[anthropics-skills]] [[earendil-works-pi]] [[stablyai-orca]] [[google-research-harness2]] [[affaan-m-ecc]]
+[[thesysdev-openui]] [[nvidia-noca]] [[berriai-litellm]] [[zigzagboi1-v14.00-v14.23-research]] [[nvidia-physicsnemo]]
 
 **所属领域**: [[ai-agent]] [[web]] [[science]]
 

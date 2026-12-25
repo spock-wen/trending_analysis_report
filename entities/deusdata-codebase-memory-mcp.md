@@ -38,7 +38,7 @@ High-performance code intelligence MCP server. Indexes codebases into a persiste
 
 ## 相关项目
 
-[[antirez-ds4]] [[anthropics-skills]] [[earendil-works-pi]] [[genymobile-scrcpy]] [[stablyai-orca]]
+[[fastrepl-anarlog]] [[google-gnm]] [[berriai-litellm]] [[genymobile-scrcpy]] [[php-php-src]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

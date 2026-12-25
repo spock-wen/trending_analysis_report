@@ -38,7 +38,7 @@ Open-source live-chat, email support, omni-channel desk. An alternative to Inter
 
 ## 相关项目
 
-[[anthropics-skills]] [[earendil-works-pi]] [[stablyai-orca]] [[docusealco-docuseal]] [[rails-rails]]
+[[docusealco-docuseal]] [[berriai-litellm]] [[thysrael-horizon]] [[we-promise-sure]] [[alibaba-open-code-review]]
 
 **所属领域**: [[ai-agent]]
 

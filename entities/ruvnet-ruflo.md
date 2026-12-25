@@ -38,7 +38,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[hindsightai-hindsight]] [[anthropics-skills]] [[earendil-works-pi]] [[stablyai-orca]] [[xtool-org-xtool]]
+[[thesysdev-openui]] [[berriai-litellm]] [[nvidia-physicsnemo]] [[jamwithai-production-agentic-rag-course]] [[ccch1mneyyy-dsh-tui]]
 
 **所属领域**: [[ai-agent]] [[devops]] [[education]]
 

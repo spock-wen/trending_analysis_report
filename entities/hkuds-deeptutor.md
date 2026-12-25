@@ -38,7 +38,7 @@ DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.
 
 ## 相关项目
 
-[[anthropics-skills]] [[mengto-skills]] [[twbs-bootstrap]] [[berriai-litellm]] [[google-skills]]
+[[nvidia-noca]] [[berriai-litellm]] [[thysrael-horizon]] [[0x0funky-agent-sprite-forge]] [[nextlevelbuilder-ui-ux-pro-max-skill]]
 
 **所属领域**: [[web]]
 

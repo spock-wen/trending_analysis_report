@@ -34,7 +34,7 @@ A feature-rich command-line audio/video downloader
 
 ## 相关项目
 
-[[debpalash-voicestudio]] [[earendil-works-pi]] [[anthropics-skills]] [[huskerminion-techo5]] [[nvidia-noca]]
+[[berriai-litellm]] [[ccch1mneyyy-dsh-tui]] [[thysrael-horizon]] [[scenario-labs-skills]] [[earendil-works-pi]]
 
 **所属领域**: [[cli]] [[audio]]
 

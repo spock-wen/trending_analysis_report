@@ -34,7 +34,7 @@ language: "C"
 
 ## 相关项目
 
-[[antirez-ds4]] [[earendil-works-pi]] [[genymobile-scrcpy]] [[nginx-nginx]] [[kalil0321-reverse-api-engineer]]
+[[genymobile-scrcpy]] [[php-php-src]] [[ccch1mneyyy-dsh-tui]] [[gamer92000-echo-dot-assist]] [[earendil-works-pi]]
 
 **所属领域**: [[cli]]
 

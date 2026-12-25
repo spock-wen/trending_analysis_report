@@ -36,7 +36,7 @@ Download videos from almost any website. Lightweight, self-hosted media download
 
 ## 相关项目
 
-[[shanraisshan-claude-code-best-practice]] [[jakubantalik-transitions.dev]] [[earendil-works-pi]] [[mengto-skills]] [[cathrynlavery-diagram-design]]
+[[mengto-skills]] [[nvidia-noca]] [[cathrynlavery-diagram-design]] [[shanraisshan-claude-code-best-practice]] [[0x0funky-agent-sprite-forge]]
 
 **所属领域**: [[web]] [[cli]]
 

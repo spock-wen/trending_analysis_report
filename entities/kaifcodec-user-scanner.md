@@ -35,7 +35,7 @@ language: "Python"
 
 ## 相关项目
 
-[[0x4m4-hexstrike-ai]] [[earendil-works-pi]] [[anthropics-skills]] [[zhulinsen-daily_stock_analysis]] [[stablyai-orca]]
+[[fastrepl-anarlog]] [[google-gnm]] [[berriai-litellm]] [[zigzagboi1-v14.00-v14.23-research]] [[armanlife-arman-vpn-client]]
 
 **所属领域**: [[ai-agent]] [[data]] [[security]] [[science]]
 

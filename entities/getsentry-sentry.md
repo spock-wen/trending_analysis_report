@@ -36,7 +36,7 @@ Developer-first error tracking and performance monitoring
 
 ## 相关项目
 
-[[anthropics-skills]] [[xtool-org-xtool]] [[berriai-litellm]] [[koala73-worldmonitor]] [[nvidia-physicsnemo]]
+[[berriai-litellm]] [[thysrael-horizon]] [[xtool-org-xtool]] [[koala73-worldmonitor]] [[nextlevelbuilder-ui-ux-pro-max-skill]]
 
 **所属领域**: [[devops]]
 

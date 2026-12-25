@@ -34,7 +34,7 @@ This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is
 
 ## 相关项目
 
-[[antirez-ds4]] [[genymobile-scrcpy]] [[mengto-skills]] [[twbs-bootstrap]] [[nginx-nginx]]
+[[nvidia-noca]] [[genymobile-scrcpy]] [[php-php-src]] [[0x0funky-agent-sprite-forge]] [[gamer92000-echo-dot-assist]]
 
 **所属领域**: [[web]]
 

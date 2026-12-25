@@ -37,7 +37,7 @@ language: "Python"
 
 ## 相关项目
 
-[[hindsightai-hindsight]] [[debpalash-voicestudio]] [[earendil-works-pi]] [[anthropics-skills]] [[stablyai-orca]]
+[[berriai-litellm]] [[jamwithai-production-agentic-rag-course]] [[thysrael-horizon]] [[xiaomingx-ai-money-maker-handbook]] [[scenario-labs-skills]]
 
 **所属领域**: [[ai-agent]] [[education]] [[audio]]
 

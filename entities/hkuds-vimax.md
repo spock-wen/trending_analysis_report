@@ -35,7 +35,7 @@ language: "Python"
 
 ## 相关项目
 
-[[earendil-works-pi]] [[anthropics-skills]] [[hiveforensics-ai-knolo-core]] [[stablyai-orca]] [[berriai-litellm]]
+[[berriai-litellm]] [[thysrael-horizon]] [[scenario-labs-skills]] [[vitejs-vite]] [[alibaba-open-code-review]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
 

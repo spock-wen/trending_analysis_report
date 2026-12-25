@@ -37,7 +37,7 @@ The open-source alternative to Webflow, Framer and WordPress. Agentic self-hoste
 
 ## 相关项目
 
-[[anthropics-skills]] [[earendil-works-pi]] [[zhulinsen-daily_stock_analysis]] [[stablyai-orca]] [[fastrepl-anarlog]]
+[[thesysdev-openui]] [[fastrepl-anarlog]] [[nvidia-noca]] [[google-gnm]] [[berriai-litellm]]
 
 **所属领域**: [[ai-agent]] [[web]] [[data]]
 

@@ -38,7 +38,7 @@ The workspace to stay in the loop and on top of agents - shape, decide, plan, an
 
 ## 相关项目
 
-[[anthropics-skills]] [[earendil-works-pi]] [[stablyai-orca]] [[pingdotgg-t3code]] [[nvidia-noca]]
+[[thesysdev-openui]] [[berriai-litellm]] [[ccch1mneyyy-dsh-tui]] [[thysrael-horizon]] [[earendil-works-pi]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

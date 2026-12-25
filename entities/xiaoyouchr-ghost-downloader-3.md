@@ -38,5 +38,5 @@ The only downloader you need. 下载器的集大成者。
 
 ## 相关项目
 
-[[anthropics-skills]] [[google-skills]] [[hacksider-deep-live-cam]] [[berriai-litellm]]
+[[thysrael-horizon]] [[nextlevelbuilder-ui-ux-pro-max-skill]] [[berriai-litellm]] [[kalil0321-reverse-api-engineer]]
 

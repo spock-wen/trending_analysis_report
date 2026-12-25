@@ -34,7 +34,7 @@ PowerShell for every system!
 
 ## 相关项目
 
-[[earendil-works-pi]] [[sonarr-sonarr]] [[zaneris-passenger]] [[nvidia-noca]] [[ntdevlabs-tiny11builder]]
+[[ccch1mneyyy-dsh-tui]] [[sonarr-sonarr]] [[earendil-works-pi]] [[kalil0321-reverse-api-engineer]] [[ntdevlabs-tiny11builder]]
 
 **所属领域**: [[cli]]
 

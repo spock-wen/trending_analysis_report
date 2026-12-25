@@ -35,7 +35,7 @@ language: "Rust"
 
 ## 相关项目
 
-[[earendil-works-pi]] [[fastrepl-anarlog]] [[mengto-skills]] [[danieldaeschle-rusty-teams]] [[twbs-bootstrap]]
+[[danieldaeschle-rusty-teams]] [[fastrepl-anarlog]] [[nvidia-noca]] [[pydantic-monty]] [[ccch1mneyyy-dsh-tui]]
 
 **所属领域**: [[web]] [[cli]]
 

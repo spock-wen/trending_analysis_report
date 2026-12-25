@@ -38,7 +38,7 @@ language: "Python"
 
 ## 相关项目
 
-[[earendil-works-pi]] [[anthropics-skills]] [[zhulinsen-daily_stock_analysis]] [[stablyai-orca]] [[fastrepl-anarlog]]
+[[fastrepl-anarlog]] [[nvidia-noca]] [[google-gnm]] [[berriai-litellm]] [[nvidia-physicsnemo]]
 
 **所属领域**: [[ai-agent]] [[web]] [[data]] [[devops]]
 

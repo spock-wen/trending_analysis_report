@@ -37,7 +37,7 @@ real time face swap and one-click video deepfake with only a single image
 
 ## 相关项目
 
-[[earendil-works-pi]] [[anthropics-skills]] [[hiveforensics-ai-knolo-core]] [[nvidia-noca]] [[kalil0321-reverse-api-engineer]]
+[[berriai-litellm]] [[ccch1mneyyy-dsh-tui]] [[thysrael-horizon]] [[scenario-labs-skills]] [[earendil-works-pi]]
 
 **所属领域**: [[cli]] [[image-gen]]
 

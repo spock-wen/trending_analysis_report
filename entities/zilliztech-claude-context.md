@@ -36,7 +36,7 @@ Code search MCP for Claude Code. Make entire codebase the context for any coding
 
 ## 相关项目
 
-[[anthropics-skills]] [[earendil-works-pi]] [[stablyai-orca]] [[pingdotgg-t3code]] [[google-skills]]
+[[thesysdev-openui]] [[berriai-litellm]] [[ccch1mneyyy-dsh-tui]] [[thysrael-horizon]] [[earendil-works-pi]]
 
 **所属领域**: [[ai-agent]]
 

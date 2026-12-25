@@ -34,5 +34,5 @@ TypeScript-to-Native Compiler
 
 ## 相关项目
 
-[[earendil-works-pi]] [[anthropics-sandbox-runtime]] [[pingdotgg-t3code]] [[stablyai-orca]]
+[[thesysdev-openui]] [[pingdotgg-t3code]] [[ccch1mneyyy-dsh-tui]] [[earendil-works-pi]]
 

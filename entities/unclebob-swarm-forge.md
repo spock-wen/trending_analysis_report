@@ -34,7 +34,7 @@ A simple tool for coordinating several AI agents.
 
 ## 相关项目
 
-[[anthropics-skills]] [[earendil-works-pi]] [[stablyai-orca]] [[penpot-penpot]] [[google-skills]]
+[[berriai-litellm]] [[thysrael-horizon]] [[alibaba-open-code-review]] [[pingdotgg-t3code]] [[penpot-penpot]]
 
 **所属领域**: [[ai-agent]]
 

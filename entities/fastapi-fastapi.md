@@ -34,7 +34,7 @@ FastAPI framework, high performance, easy to learn, fast to code, ready for prod
 
 ## 相关项目
 
-[[hindsightai-hindsight]] [[anthropics-skills]] [[xiaomingx-ai-money-maker-handbook]] [[mengto-skills]] [[berriai-litellm]]
+[[berriai-litellm]] [[jamwithai-production-agentic-rag-course]] [[thysrael-horizon]] [[xiaomingx-ai-money-maker-handbook]] [[nextlevelbuilder-ui-ux-pro-max-skill]]
 
 **所属领域**: [[education]]
 

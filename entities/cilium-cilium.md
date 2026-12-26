@@ -34,7 +34,7 @@ eBPF-based Networking, Security, and Observability
 
 ## 相关项目
 
-[[xtool-org-xtool]] [[mlflow-mlflow]] [[aquasecurity-trivy]] [[affaan-m-ecc]] [[koala73-worldmonitor]]
+[[armanlife-arman-vpn-client]] [[mlflow-mlflow]] [[affaan-m-ecc]] [[nvidia-physicsnemo]] [[aquasecurity-trivy]]
 
 **所属领域**: [[devops]] [[security]]
 

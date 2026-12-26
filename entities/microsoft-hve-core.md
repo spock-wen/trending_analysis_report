@@ -36,7 +36,7 @@ A refined collection of Hypervelocity Engineering components (instructions, prom
 
 ## 相关项目
 
-[[berriai-litellm]] [[actions-runner-images]] [[armanlife-arman-vpn-client]] [[raphire-win11debloat]] [[thysrael-horizon]]
+[[anthropics-claude-code-action]] [[armanlife-arman-vpn-client]] [[opendatalab-mineru]] [[sergebulaev-linkedin-skills]] [[raphire-win11debloat]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

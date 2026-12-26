@@ -36,7 +36,7 @@ A simple, lightweight PowerShell script that allows you to remove pre-installed 
 
 ## 相关项目
 
-[[actions-runner-images]] [[armanlife-arman-vpn-client]] [[ccch1mneyyy-dsh-tui]] [[earendil-works-pi]] [[bwya77-vscode-dark-islands]]
+[[armanlife-arman-vpn-client]] [[sergebulaev-linkedin-skills]] [[kalil0321-reverse-api-engineer]] [[ccch1mneyyy-dsh-tui]] [[zhaoxuya520-reverse-skill]]
 
 **所属领域**: [[cli]]
 

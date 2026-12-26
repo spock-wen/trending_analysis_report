@@ -36,7 +36,7 @@ The open framework AI agents use to share knowledge with one another. Pack knowl
 
 ## 相关项目
 
-[[twbs-bootstrap]] [[berriai-litellm]] [[thysrael-horizon]] [[scenario-labs-skills]] [[affaan-m-ecc]]
+[[anthropics-claude-code-action]] [[rxinnotrstar-rxinns-video-museum]] [[affaan-m-ecc]] [[twbs-bootstrap]] [[opendatalab-mineru]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
 

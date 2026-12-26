@@ -38,7 +38,7 @@ Give your agent CAD superpowers.
 
 ## 相关项目
 
-[[berriai-litellm]] [[php-php-src]] [[thysrael-horizon]] [[zeux-meshoptimizer]] [[elementalsouls-claude-bughunter]]
+[[elementalsouls-claude-bughunter]] [[anthropics-claude-code-action]] [[nextlevelbuilder-ui-ux-pro-max-skill]] [[opendatalab-mineru]] [[kalil0321-reverse-api-engineer]]
 
 **所属领域**: [[ai-agent]] [[erp]]
 

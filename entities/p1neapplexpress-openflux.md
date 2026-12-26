@@ -35,7 +35,7 @@ Network stack research tool. TCP tunnel with pluggable transports.
 
 ## 相关项目
 
-[[nvidia-physicsnemo]] [[aquasecurity-trivy]] [[affaan-m-ecc]] [[alibaba-open-code-review]] [[google-research-harness2]]
+[[armanlife-arman-vpn-client]] [[google-or-tools]] [[zigzagboi1-v14.00-v14.23-research]] [[affaan-m-ecc]] [[aquasecurity-trivy]]
 
 **所属领域**: [[science]]
 

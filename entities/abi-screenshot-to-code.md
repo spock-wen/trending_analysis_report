@@ -35,7 +35,7 @@ Drop in a screenshot and convert it to clean code (HTML/Tailwind/React/Vue)
 
 ## 相关项目
 
-[[nvidia-noca]] [[berriai-litellm]] [[thysrael-horizon]] [[0x0funky-agent-sprite-forge]] [[alibaba-open-code-review]]
+[[anthropics-claude-code-action]] [[nextlevelbuilder-ui-ux-pro-max-skill]] [[opendatalab-mineru]] [[nvidia-noca]] [[kalil0321-reverse-api-engineer]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

@@ -34,7 +34,7 @@ Painless E2E Automation for Mobile and Web
 
 ## 相关项目
 
-[[android-skills]] [[nvidia-noca]] [[berriai-litellm]] [[thysrael-horizon]] [[0x0funky-agent-sprite-forge]]
+[[anthropics-claude-code-action]] [[android-skills]] [[opendatalab-mineru]] [[nvidia-noca]] [[kalil0321-reverse-api-engineer]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

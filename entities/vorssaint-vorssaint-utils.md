@@ -34,7 +34,7 @@ Free and open-source macOS menu bar toolkit.
 
 ## 相关项目
 
-[[manaflow-ai-cmux]] [[berriai-litellm]] [[pingdotgg-t3code]] [[thysrael-horizon]] [[xtool-org-xtool]]
+[[seemoo-lab-openhaystack]] [[anthropics-claude-code-action]] [[opendatalab-mineru]] [[xtool-org-xtool]] [[manaflow-ai-cmux]]
 
 **所属领域**: [[ai-agent]]
 

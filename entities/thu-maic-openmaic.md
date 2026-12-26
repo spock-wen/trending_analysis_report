@@ -38,7 +38,7 @@ Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learnin
 
 ## 相关项目
 
-[[thesysdev-openui]] [[berriai-litellm]] [[jamwithai-production-agentic-rag-course]] [[ccch1mneyyy-dsh-tui]] [[thysrael-horizon]]
+[[anthropics-claude-code-action]] [[armanlife-arman-vpn-client]] [[meta-astryx]] [[opendatalab-mineru]] [[sergebulaev-linkedin-skills]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[education]]
 

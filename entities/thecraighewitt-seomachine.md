@@ -38,7 +38,7 @@ A specialized Claude Code workspace for creating long-form, SEO-optimized blog c
 
 ## 相关项目
 
-[[berriai-litellm]] [[zigzagboi1-v14.00-v14.23-research]] [[nvidia-physicsnemo]] [[php-php-src]] [[thysrael-horizon]]
+[[elementalsouls-claude-bughunter]] [[anthropics-claude-code-action]] [[google-or-tools]] [[zigzagboi1-v14.00-v14.23-research]] [[nextlevelbuilder-ui-ux-pro-max-skill]]
 
 **所属领域**: [[ai-agent]] [[erp]] [[science]]
 

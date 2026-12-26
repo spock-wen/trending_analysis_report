@@ -38,7 +38,7 @@ The most powerful and modular diffusion model GUI, api and backend with a graph/
 
 ## 相关项目
 
-[[berriai-litellm]] [[thysrael-horizon]] [[scenario-labs-skills]] [[vitejs-vite]] [[nextlevelbuilder-ui-ux-pro-max-skill]]
+[[nextlevelbuilder-ui-ux-pro-max-skill]] [[opendatalab-mineru]] [[scenario-labs-skills]] [[kalil0321-reverse-api-engineer]] [[future-agi-future-agi]]
 
 **所属领域**: [[image-gen]]
 

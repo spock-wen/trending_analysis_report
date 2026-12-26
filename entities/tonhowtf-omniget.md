@@ -35,7 +35,7 @@ Download Udemy and Hotmart courses, YouTube videos, music and books — 1,800+ s
 
 ## 相关项目
 
-[[danieldaeschle-rusty-teams]] [[fastrepl-anarlog]] [[jamwithai-production-agentic-rag-course]] [[pydantic-monty]] [[ccch1mneyyy-dsh-tui]]
+[[1jehuang-jcode]] [[armanlife-arman-vpn-client]] [[gamer92000-echo-dot-assist]] [[mengto-skills]] [[jamwithai-production-agentic-rag-course]]
 
 **所属领域**: [[cli]] [[education]] [[audio]]
 

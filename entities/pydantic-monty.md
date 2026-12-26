@@ -35,7 +35,7 @@ A secure Python sandbox, written in Rust, for code written by AI.
 
 ## 相关项目
 
-[[danieldaeschle-rusty-teams]] [[fastrepl-anarlog]] [[berriai-litellm]] [[thysrael-horizon]] [[1jehuang-jcode]]
+[[1jehuang-jcode]] [[anthropics-claude-code-action]] [[opendatalab-mineru]] [[danieldaeschle-rusty-teams]] [[alibaba-open-code-review]]
 
 **所属领域**: [[ai-agent]]
 

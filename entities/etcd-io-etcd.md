@@ -34,7 +34,7 @@ Distributed reliable key-value store for the most critical data of a distributed
 
 ## 相关项目
 
-[[fastrepl-anarlog]] [[google-gnm]] [[mlflow-mlflow]] [[aquasecurity-trivy]] [[alibaba-open-code-review]]
+[[armanlife-arman-vpn-client]] [[mlflow-mlflow]] [[opendatalab-mineru]] [[future-agi-future-agi]] [[aquasecurity-trivy]]
 
 **所属领域**: [[data]]
 

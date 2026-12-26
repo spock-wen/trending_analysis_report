@@ -37,7 +37,7 @@ No description
 
 ## 相关项目
 
-[[berriai-litellm]] [[thysrael-horizon]] [[xiaomingx-ai-money-maker-handbook]] [[alibaba-open-code-review]] [[nextlevelbuilder-ui-ux-pro-max-skill]]
+[[anthropics-claude-code-action]] [[nextlevelbuilder-ui-ux-pro-max-skill]] [[mengto-skills]] [[opendatalab-mineru]] [[kalil0321-reverse-api-engineer]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

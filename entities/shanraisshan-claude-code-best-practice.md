@@ -38,7 +38,7 @@ from vibe coding to agentic engineering - practice makes claude perfect
 
 ## 相关项目
 
-[[mengto-skills]] [[nvidia-noca]] [[berriai-litellm]] [[cathrynlavery-diagram-design]] [[thysrael-horizon]]
+[[cathrynlavery-diagram-design]] [[jakubantalik-transitions.dev]] [[anthropics-claude-code-action]] [[mengto-skills]] [[opendatalab-mineru]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

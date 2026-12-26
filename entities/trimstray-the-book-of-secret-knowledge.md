@@ -35,7 +35,7 @@ A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners,
 
 ## 相关项目
 
-[[nvidia-noca]] [[ccch1mneyyy-dsh-tui]] [[0x0funky-agent-sprite-forge]] [[earendil-works-pi]] [[kalil0321-reverse-api-engineer]]
+[[armanlife-arman-vpn-client]] [[nvidia-noca]] [[sergebulaev-linkedin-skills]] [[kalil0321-reverse-api-engineer]] [[ccch1mneyyy-dsh-tui]]
 
 **所属领域**: [[web]] [[cli]]
 

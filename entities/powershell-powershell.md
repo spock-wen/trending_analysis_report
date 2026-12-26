@@ -34,7 +34,7 @@ PowerShell for every system!
 
 ## 相关项目
 
-[[ccch1mneyyy-dsh-tui]] [[sonarr-sonarr]] [[earendil-works-pi]] [[kalil0321-reverse-api-engineer]] [[ntdevlabs-tiny11builder]]
+[[sonarr-sonarr]] [[armanlife-arman-vpn-client]] [[ntdevlabs-tiny11builder]] [[sergebulaev-linkedin-skills]] [[kalil0321-reverse-api-engineer]]
 
 **所属领域**: [[cli]]
 

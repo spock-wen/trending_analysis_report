@@ -34,7 +34,7 @@ End-to-end, code-first tutorials for building production-grade GenAI agents. Fro
 
 ## 相关项目
 
-[[jamwithai-production-agentic-rag-course]] [[xiaomingx-ai-money-maker-handbook]] [[koala73-worldmonitor]] [[lyogavin-airllm]] [[pingdotgg-t3code]]
+[[elementalsouls-claude-bughunter]] [[jamwithai-production-agentic-rag-course]] [[lyogavin-airllm]] [[xiaolai-the-craft-of-selfteaching]] [[php-php-src]]
 
 **所属领域**: [[ai-agent]] [[devops]] [[education]] [[erp]]
 

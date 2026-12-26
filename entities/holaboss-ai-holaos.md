@@ -35,7 +35,7 @@ Open-source All in One AI agent workspace. Run any agent — Claude Code, Codex 
 
 ## 相关项目
 
-[[thesysdev-openui]] [[nvidia-noca]] [[berriai-litellm]] [[ccch1mneyyy-dsh-tui]] [[thysrael-horizon]]
+[[anthropics-claude-code-action]] [[meta-astryx]] [[opendatalab-mineru]] [[nvidia-noca]] [[kalil0321-reverse-api-engineer]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

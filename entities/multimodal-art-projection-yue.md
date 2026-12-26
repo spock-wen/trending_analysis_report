@@ -37,7 +37,7 @@ YuE2: frontier music generation with symbolic planning, zero-shot covers, and ag
 
 ## 相关项目
 
-[[berriai-litellm]] [[thysrael-horizon]] [[scenario-labs-skills]] [[gamer92000-echo-dot-assist]] [[vitejs-vite]]
+[[anthropics-claude-code-action]] [[gamer92000-echo-dot-assist]] [[nextlevelbuilder-ui-ux-pro-max-skill]] [[opendatalab-mineru]] [[scenario-labs-skills]]
 
 **所属领域**: [[ai-agent]] [[image-gen]] [[audio]]
 

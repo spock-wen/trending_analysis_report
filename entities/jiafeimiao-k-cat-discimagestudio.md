@@ -35,7 +35,7 @@ No description
 
 ## 相关项目
 
-[[scenario-labs-skills]] [[sonarr-sonarr]] [[vitejs-vite]] [[hiveforensics-ai-knolo-core]] [[hacksider-deep-live-cam]]
+[[sonarr-sonarr]] [[ntdevlabs-tiny11builder]] [[scenario-labs-skills]] [[future-agi-future-agi]] [[vitejs-vite]]
 
 **所属领域**: [[image-gen]]
 

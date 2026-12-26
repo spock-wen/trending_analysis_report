@@ -35,7 +35,7 @@ language: "Java"
 
 ## 相关项目
 
-[[fastrepl-anarlog]] [[floci-io-floci]] [[unitycatalog-unitycatalog]] [[google-gnm]] [[berriai-litellm]]
+[[anthropics-claude-code-action]] [[armanlife-arman-vpn-client]] [[elastic-elasticsearch]] [[floci-io-floci]] [[mlflow-mlflow]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]]
 

@@ -35,7 +35,7 @@ Free, open-source web app for learning about ontologies and Microsoft Fabric IQ.
 
 ## 相关项目
 
-[[thesysdev-openui]] [[nvidia-noca]] [[jamwithai-production-agentic-rag-course]] [[ccch1mneyyy-dsh-tui]] [[0x0funky-agent-sprite-forge]]
+[[anthropics-claude-code-action]] [[meta-astryx]] [[nvidia-noca]] [[mengto-skills]] [[jamwithai-production-agentic-rag-course]]
 
 **所属领域**: [[web]] [[education]]
 

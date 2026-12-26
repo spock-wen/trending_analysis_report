@@ -36,7 +36,7 @@ ToolJet is the open-source foundation of ToolJet AI - the enterprise app generat
 
 ## 相关项目
 
-[[twbs-bootstrap]] [[berriai-litellm]] [[php-php-src]] [[thysrael-horizon]] [[zeux-meshoptimizer]]
+[[elementalsouls-claude-bughunter]] [[anthropics-claude-code-action]] [[rxinnotrstar-rxinns-video-museum]] [[affaan-m-ecc]] [[twbs-bootstrap]]
 
 **所属领域**: [[ai-agent]] [[erp]] [[image-gen]]
 

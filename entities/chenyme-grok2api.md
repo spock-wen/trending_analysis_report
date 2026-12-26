@@ -35,7 +35,7 @@ Multi-account API gateway for Grok Build, Grok Web, and Grok Console
 
 ## 相关项目
 
-[[mengto-skills]] [[nvidia-noca]] [[ccch1mneyyy-dsh-tui]] [[0x0funky-agent-sprite-forge]] [[aquasecurity-trivy]]
+[[armanlife-arman-vpn-client]] [[nvidia-noca]] [[sergebulaev-linkedin-skills]] [[kalil0321-reverse-api-engineer]] [[ccch1mneyyy-dsh-tui]]
 
 **所属领域**: [[web]] [[cli]]
 

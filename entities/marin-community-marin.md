@@ -37,7 +37,7 @@ Open-source framework for the research and development of foundation models.
 
 ## 相关项目
 
-[[berriai-litellm]] [[nvidia-physicsnemo]] [[thysrael-horizon]] [[affaan-m-ecc]] [[nextlevelbuilder-ui-ux-pro-max-skill]]
+[[google-or-tools]] [[zigzagboi1-v14.00-v14.23-research]] [[nextlevelbuilder-ui-ux-pro-max-skill]] [[affaan-m-ecc]] [[opendatalab-mineru]]
 
 **所属领域**: [[science]]
 

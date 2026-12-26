@@ -35,7 +35,7 @@ A platform for reproducible world model research and evaluation
 
 ## 相关项目
 
-[[google-research-harness2]] [[berriai-litellm]] [[zigzagboi1-v14.00-v14.23-research]] [[nvidia-physicsnemo]] [[thysrael-horizon]]
+[[anthropics-claude-code-action]] [[google-or-tools]] [[zigzagboi1-v14.00-v14.23-research]] [[nextlevelbuilder-ui-ux-pro-max-skill]] [[affaan-m-ecc]]
 
 **所属领域**: [[ai-agent]] [[image-gen]] [[science]]
 

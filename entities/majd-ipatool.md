@@ -35,7 +35,7 @@ Command-line tool that allows searching and downloading app packages (known as i
 
 ## 相关项目
 
-[[ccch1mneyyy-dsh-tui]] [[aquasecurity-trivy]] [[earendil-works-pi]] [[alibaba-open-code-review]] [[kalil0321-reverse-api-engineer]]
+[[armanlife-arman-vpn-client]] [[sergebulaev-linkedin-skills]] [[kalil0321-reverse-api-engineer]] [[ccch1mneyyy-dsh-tui]] [[aquasecurity-trivy]]
 
 **所属领域**: [[cli]]
 

@@ -35,5 +35,5 @@ Asio C++ Library
 
 ## 相关项目
 
-[[jesdga95-basalt]] [[deepseek-ai-3fs]] [[zeux-meshoptimizer]] [[qbittorrent-qbittorrent]]
+[[deepseek-ai-3fs]] [[qbittorrent-qbittorrent]] [[google-or-tools]] [[zeux-meshoptimizer]]
 

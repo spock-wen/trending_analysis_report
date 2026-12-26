@@ -36,7 +36,7 @@ A high-performance distributed file system designed to address the challenges of
 
 ## 相关项目
 
-[[jesdga95-basalt]] [[berriai-litellm]] [[thysrael-horizon]] [[zeux-meshoptimizer]] [[alibaba-open-code-review]]
+[[anthropics-claude-code-action]] [[google-or-tools]] [[opendatalab-mineru]] [[qbittorrent-qbittorrent]] [[alibaba-open-code-review]]
 
 **所属领域**: [[ai-agent]]
 

@@ -34,7 +34,7 @@ Gradio WebUI for creators and developers, featuring key TTS (Edge-TTS, kokoro) a
 
 ## 相关项目
 
-[[nvidia-noca]] [[berriai-litellm]] [[thysrael-horizon]] [[0x0funky-agent-sprite-forge]] [[scenario-labs-skills]]
+[[anthropics-claude-code-action]] [[gamer92000-echo-dot-assist]] [[nextlevelbuilder-ui-ux-pro-max-skill]] [[opendatalab-mineru]] [[nvidia-noca]]
 
 **所属领域**: [[ai-agent]] [[web]] [[audio]]
 

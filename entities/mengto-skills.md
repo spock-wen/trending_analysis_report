@@ -36,7 +36,7 @@ Agent skills for designers and builders using Codex, Claude, Cursor, and other A
 
 ## 相关项目
 
-[[nvidia-noca]] [[berriai-litellm]] [[cathrynlavery-diagram-design]] [[jamwithai-production-agentic-rag-course]] [[shanraisshan-claude-code-best-practice]]
+[[cathrynlavery-diagram-design]] [[jakubantalik-transitions.dev]] [[anthropics-claude-code-action]] [[jamwithai-production-agentic-rag-course]] [[opendatalab-mineru]]
 
 **所属领域**: [[ai-agent]] [[web]] [[education]]
 

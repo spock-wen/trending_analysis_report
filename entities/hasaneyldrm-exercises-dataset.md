@@ -38,7 +38,7 @@ language: "HTML"
 
 ## 相关项目
 
-[[mengto-skills]] [[fastrepl-anarlog]] [[nvidia-noca]] [[google-gnm]] [[berriai-litellm]]
+[[cathrynlavery-diagram-design]] [[jakubantalik-transitions.dev]] [[anthropics-claude-code-action]] [[mlflow-mlflow]] [[mengto-skills]]
 
 **所属领域**: [[ai-agent]] [[web]] [[data]]
 

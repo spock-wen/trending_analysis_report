@@ -36,7 +36,7 @@ Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanni
 
 ## 相关项目
 
-[[thesysdev-openui]] [[berriai-litellm]] [[nvidia-physicsnemo]] [[ccch1mneyyy-dsh-tui]] [[thysrael-horizon]]
+[[anthropics-claude-code-action]] [[armanlife-arman-vpn-client]] [[mlflow-mlflow]] [[meta-astryx]] [[opendatalab-mineru]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[devops]]
 

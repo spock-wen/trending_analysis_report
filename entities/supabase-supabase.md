@@ -38,7 +38,7 @@ The Postgres development platform. Supabase gives you a dedicated Postgres datab
 
 ## 相关项目
 
-[[thesysdev-openui]] [[fastrepl-anarlog]] [[nvidia-noca]] [[google-gnm]] [[berriai-litellm]]
+[[anthropics-claude-code-action]] [[mlflow-mlflow]] [[meta-astryx]] [[opendatalab-mineru]] [[nvidia-noca]]
 
 **所属领域**: [[ai-agent]] [[web]] [[data]]
 

@@ -35,7 +35,7 @@ A maintained, feature-rich and performance oriented, neofetch like system inform
 
 ## 相关项目
 
-[[berriai-litellm]] [[genymobile-scrcpy]] [[php-php-src]] [[thysrael-horizon]] [[ccch1mneyyy-dsh-tui]]
+[[anthropics-claude-code-action]] [[armanlife-arman-vpn-client]] [[gamer92000-echo-dot-assist]] [[opendatalab-mineru]] [[sergebulaev-linkedin-skills]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

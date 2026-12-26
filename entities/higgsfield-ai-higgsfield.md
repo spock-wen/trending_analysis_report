@@ -35,7 +35,7 @@ Fault-tolerant, highly scalable GPU orchestration, and a machine learning framew
 
 ## 相关项目
 
-[[xiaolai-the-craft-of-selfteaching]] [[berriai-litellm]] [[openai-openai-cookbook]] [[jamwithai-production-agentic-rag-course]] [[thysrael-horizon]]
+[[anthropics-claude-code-action]] [[mengto-skills]] [[opendatalab-mineru]] [[jamwithai-production-agentic-rag-course]] [[lyogavin-airllm]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

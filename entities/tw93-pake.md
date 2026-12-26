@@ -35,7 +35,7 @@ language: "Rust"
 
 ## 相关项目
 
-[[danieldaeschle-rusty-teams]] [[fastrepl-anarlog]] [[nvidia-noca]] [[pydantic-monty]] [[ccch1mneyyy-dsh-tui]]
+[[1jehuang-jcode]] [[armanlife-arman-vpn-client]] [[nvidia-noca]] [[sergebulaev-linkedin-skills]] [[kalil0321-reverse-api-engineer]]
 
 **所属领域**: [[web]] [[cli]]
 

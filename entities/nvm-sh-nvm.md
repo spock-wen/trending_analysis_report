@@ -38,7 +38,7 @@ Node Version Manager - POSIX-compliant bash script to manage multiple active nod
 
 ## 相关项目
 
-[[mjmirza-app-store-compliance]] [[mattpocock-skills]] [[ccch1mneyyy-dsh-tui]] [[earendil-works-pi]] [[kalil0321-reverse-api-engineer]]
+[[mattpocock-skills]] [[armanlife-arman-vpn-client]] [[sergebulaev-linkedin-skills]] [[kalil0321-reverse-api-engineer]] [[ccch1mneyyy-dsh-tui]]
 
 **所属领域**: [[cli]]
 

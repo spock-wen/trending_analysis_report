@@ -38,7 +38,7 @@ TradingAgents: Towards Agentic Finance Research
 
 ## 相关项目
 
-[[thesysdev-openui]] [[berriai-litellm]] [[zigzagboi1-v14.00-v14.23-research]] [[nvidia-physicsnemo]] [[ccch1mneyyy-dsh-tui]]
+[[anthropics-claude-code-action]] [[google-or-tools]] [[zigzagboi1-v14.00-v14.23-research]] [[affaan-m-ecc]] [[meta-astryx]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

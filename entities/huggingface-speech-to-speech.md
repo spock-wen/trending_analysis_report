@@ -37,7 +37,7 @@ Build local voice agents with open-source models
 
 ## 相关项目
 
-[[berriai-litellm]] [[thysrael-horizon]] [[scenario-labs-skills]] [[gamer92000-echo-dot-assist]] [[alibaba-open-code-review]]
+[[anthropics-claude-code-action]] [[gamer92000-echo-dot-assist]] [[nextlevelbuilder-ui-ux-pro-max-skill]] [[opendatalab-mineru]] [[scenario-labs-skills]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

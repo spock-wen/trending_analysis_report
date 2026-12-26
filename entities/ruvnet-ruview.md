@@ -38,7 +38,7 @@ language: "Rust"
 
 ## 相关项目
 
-[[danieldaeschle-rusty-teams]] [[fastrepl-anarlog]] [[pydantic-monty]] [[xtool-org-xtool]] [[1jehuang-jcode]]
+[[1jehuang-jcode]] [[mlflow-mlflow]] [[xtool-org-xtool]] [[pydantic-monty]] [[danieldaeschle-rusty-teams]]
 
 **所属领域**: [[devops]]
 

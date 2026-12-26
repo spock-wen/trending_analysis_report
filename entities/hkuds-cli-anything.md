@@ -38,7 +38,7 @@ language: "Python"
 
 ## 相关项目
 
-[[nvidia-noca]] [[berriai-litellm]] [[thysrael-horizon]] [[0x0funky-agent-sprite-forge]] [[ccch1mneyyy-dsh-tui]]
+[[anthropics-claude-code-action]] [[armanlife-arman-vpn-client]] [[nextlevelbuilder-ui-ux-pro-max-skill]] [[opendatalab-mineru]] [[nvidia-noca]]
 
 **所属领域**: [[ai-agent]] [[web]] [[cli]]
 

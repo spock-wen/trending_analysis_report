@@ -35,7 +35,7 @@ Local voice dictation for mac, windows and linux
 
 ## 相关项目
 
-[[danieldaeschle-rusty-teams]] [[fastrepl-anarlog]] [[pydantic-monty]] [[scenario-labs-skills]] [[1jehuang-jcode]]
+[[1jehuang-jcode]] [[gamer92000-echo-dot-assist]] [[scenario-labs-skills]] [[pydantic-monty]] [[debpalash-voicestudio]]
 
 **所属领域**: [[audio]]
 

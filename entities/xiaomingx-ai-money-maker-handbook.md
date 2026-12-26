@@ -36,7 +36,7 @@ ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更�
 
 ## 相关项目
 
-[[mengto-skills]] [[nvidia-noca]] [[berriai-litellm]] [[nutlope-hallmark]] [[jamwithai-production-agentic-rag-course]]
+[[anthropics-claude-code-action]] [[diolinux-photogimp]] [[mengto-skills]] [[opendatalab-mineru]] [[nvidia-noca]]
 
 **所属领域**: [[ai-agent]] [[web]] [[education]]
 

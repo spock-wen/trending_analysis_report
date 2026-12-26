@@ -36,7 +36,7 @@ ASP.NET Core is a cross-platform .NET framework for building modern cloud-based 
 
 ## 相关项目
 
-[[nvidia-noca]] [[0x0funky-agent-sprite-forge]] [[sonarr-sonarr]] [[kalil0321-reverse-api-engineer]] [[ntdevlabs-tiny11builder]]
+[[sonarr-sonarr]] [[ntdevlabs-tiny11builder]] [[nvidia-noca]] [[kalil0321-reverse-api-engineer]] [[0x0funky-agent-sprite-forge]]
 
 **所属领域**: [[web]]
 

@@ -35,7 +35,7 @@ language: "JavaScript"
 
 ## 相关项目
 
-[[twbs-bootstrap]] [[berriai-litellm]] [[thysrael-horizon]] [[affaan-m-ecc]] [[alibaba-open-code-review]]
+[[anthropics-claude-code-action]] [[rxinnotrstar-rxinns-video-museum]] [[affaan-m-ecc]] [[twbs-bootstrap]] [[opendatalab-mineru]]
 
 **所属领域**: [[ai-agent]]
 

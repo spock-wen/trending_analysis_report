@@ -36,7 +36,7 @@ OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixi
 
 ## 相关项目
 
-[[thesysdev-openui]] [[nvidia-noca]] [[berriai-litellm]] [[ccch1mneyyy-dsh-tui]] [[thysrael-horizon]]
+[[anthropics-claude-code-action]] [[armanlife-arman-vpn-client]] [[affaan-m-ecc]] [[meta-astryx]] [[opendatalab-mineru]]
 
 **所属领域**: [[ai-agent]] [[web]] [[cli]] [[security]]
 

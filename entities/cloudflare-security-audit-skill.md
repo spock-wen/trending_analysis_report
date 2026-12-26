@@ -38,7 +38,7 @@ A coding-agent skill for multi-phase security audits with independently verified
 
 ## 相关项目
 
-[[twbs-bootstrap]] [[berriai-litellm]] [[armanlife-arman-vpn-client]] [[thysrael-horizon]] [[affaan-m-ecc]]
+[[anthropics-claude-code-action]] [[rxinnotrstar-rxinns-video-museum]] [[armanlife-arman-vpn-client]] [[affaan-m-ecc]] [[twbs-bootstrap]]
 
 **所属领域**: [[ai-agent]] [[security]]
 

@@ -36,7 +36,7 @@ Big AI models on any consumer hardware: one-click install for Windows / Linux / 
 
 ## 相关项目
 
-[[jesdga95-basalt]] [[berriai-litellm]] [[deepseek-ai-3fs]] [[zeux-meshoptimizer]] [[thysrael-horizon]]
+[[anthropics-claude-code-action]] [[armanlife-arman-vpn-client]] [[deepseek-ai-3fs]] [[google-or-tools]] [[opendatalab-mineru]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

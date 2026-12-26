@@ -38,7 +38,7 @@ The open alternative to Salesforce, designed for AI.
 
 ## 相关项目
 
-[[thesysdev-openui]] [[berriai-litellm]] [[ccch1mneyyy-dsh-tui]] [[thysrael-horizon]] [[earendil-works-pi]]
+[[anthropics-claude-code-action]] [[meta-astryx]] [[opendatalab-mineru]] [[thesysdev-openui]] [[alibaba-open-code-review]]
 
 **所属领域**: [[ai-agent]]
 

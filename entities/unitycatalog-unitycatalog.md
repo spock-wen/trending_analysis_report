@@ -34,7 +34,7 @@ Open, Multi-modal Catalog for Data & AI
 
 ## 相关项目
 
-[[fastrepl-anarlog]] [[floci-io-floci]] [[google-gnm]] [[berriai-litellm]] [[pingdotgg-t3code]]
+[[anthropics-claude-code-action]] [[floci-io-floci]] [[mlflow-mlflow]] [[thealgorithms-java]] [[opendatalab-mineru]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

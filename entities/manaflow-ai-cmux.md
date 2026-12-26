@@ -37,7 +37,7 @@ Open source Ghostty-based macOS terminal with vertical tabs and notifications fo
 
 ## 相关项目
 
-[[berriai-litellm]] [[pingdotgg-t3code]] [[thysrael-horizon]] [[xtool-org-xtool]] [[ccch1mneyyy-dsh-tui]]
+[[seemoo-lab-openhaystack]] [[anthropics-claude-code-action]] [[armanlife-arman-vpn-client]] [[vorssaint-vorssaint-utils]] [[opendatalab-mineru]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

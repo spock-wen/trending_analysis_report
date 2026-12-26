@@ -37,5 +37,5 @@ Empowering everyone to host fast and efficient Minecraft servers.
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[fastrepl-anarlog]] [[pydantic-monty]] [[danieldaeschle-rusty-teams]]
+[[1jehuang-jcode]] [[pydantic-monty]] [[fastrepl-anarlog]] [[danieldaeschle-rusty-teams]]
 

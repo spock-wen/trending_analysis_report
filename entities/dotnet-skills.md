@@ -38,7 +38,7 @@ Repository for skills to assist AI coding agents with .NET and C#
 
 ## 相关项目
 
-[[berriai-litellm]] [[thysrael-horizon]] [[sonarr-sonarr]] [[alibaba-open-code-review]] [[pingdotgg-t3code]]
+[[sonarr-sonarr]] [[anthropics-claude-code-action]] [[ntdevlabs-tiny11builder]] [[opendatalab-mineru]] [[jiafeimiao-k-cat-discimagestudio]]
 
 **所属领域**: [[ai-agent]]
 

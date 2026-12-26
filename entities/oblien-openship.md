@@ -37,7 +37,7 @@ Self-hosted deployment platform
 
 ## 相关项目
 
-[[thesysdev-openui]] [[nvidia-physicsnemo]] [[ccch1mneyyy-dsh-tui]] [[xtool-org-xtool]] [[earendil-works-pi]]
+[[anthropics-claude-code-action]] [[mlflow-mlflow]] [[meta-astryx]] [[thesysdev-openui]] [[xtool-org-xtool]]
 
 **所属领域**: [[devops]]
 

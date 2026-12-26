@@ -34,7 +34,7 @@ Claude Code toolkit - agents, commands, skills, rules, and hooks for productive 
 
 ## 相关项目
 
-[[twbs-bootstrap]] [[berriai-litellm]] [[armanlife-arman-vpn-client]] [[thysrael-horizon]] [[ccch1mneyyy-dsh-tui]]
+[[anthropics-claude-code-action]] [[rxinnotrstar-rxinns-video-museum]] [[armanlife-arman-vpn-client]] [[affaan-m-ecc]] [[twbs-bootstrap]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

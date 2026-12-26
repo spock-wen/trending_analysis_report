@@ -34,7 +34,7 @@ No description
 
 ## 相关项目
 
-[[thesysdev-openui]] [[php-php-src]] [[ccch1mneyyy-dsh-tui]] [[zeux-meshoptimizer]] [[earendil-works-pi]]
+[[elementalsouls-claude-bughunter]] [[anthropics-claude-code-action]] [[meta-astryx]] [[thesysdev-openui]] [[obra-superpowers]]
 
 **所属领域**: [[erp]]
 

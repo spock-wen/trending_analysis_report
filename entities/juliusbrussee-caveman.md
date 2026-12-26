@@ -38,7 +38,7 @@ language: "Go"
 
 ## 相关项目
 
-[[berriai-litellm]] [[thysrael-horizon]] [[aquasecurity-trivy]] [[alibaba-open-code-review]] [[pingdotgg-t3code]]
+[[anthropics-claude-code-action]] [[armanlife-arman-vpn-client]] [[opendatalab-mineru]] [[aquasecurity-trivy]] [[huskerminion-techo5]]
 
 **所属领域**: [[ai-agent]]
 

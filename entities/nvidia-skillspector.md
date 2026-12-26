@@ -38,7 +38,7 @@ Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns
 
 ## 相关项目
 
-[[fastrepl-anarlog]] [[google-gnm]] [[berriai-litellm]] [[armanlife-arman-vpn-client]] [[thysrael-horizon]]
+[[anthropics-claude-code-action]] [[armanlife-arman-vpn-client]] [[mlflow-mlflow]] [[nextlevelbuilder-ui-ux-pro-max-skill]] [[affaan-m-ecc]]
 
 **所属领域**: [[ai-agent]] [[data]] [[security]]
 

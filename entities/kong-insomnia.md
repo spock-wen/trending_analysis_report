@@ -36,7 +36,7 @@ The open-source, cross-platform API client for GraphQL, REST, WebSockets, SSE an
 
 ## 相关项目
 
-[[thesysdev-openui]] [[nvidia-noca]] [[ccch1mneyyy-dsh-tui]] [[0x0funky-agent-sprite-forge]] [[earendil-works-pi]]
+[[anthropics-claude-code-action]] [[armanlife-arman-vpn-client]] [[meta-astryx]] [[nvidia-noca]] [[sergebulaev-linkedin-skills]]
 
 **所属领域**: [[web]] [[cli]]
 

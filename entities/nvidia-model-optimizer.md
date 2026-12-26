@@ -36,7 +36,7 @@ A unified library of SOTA model optimization techniques like quantization, disti
 
 ## 相关项目
 
-[[berriai-litellm]] [[nvidia-physicsnemo]] [[jamwithai-production-agentic-rag-course]] [[thysrael-horizon]] [[xtool-org-xtool]]
+[[anthropics-claude-code-action]] [[mlflow-mlflow]] [[nextlevelbuilder-ui-ux-pro-max-skill]] [[nvidia-physicsnemo]] [[opendatalab-mineru]]
 
 **所属领域**: [[ai-agent]] [[devops]] [[education]]
 

@@ -34,7 +34,7 @@ The open-source cloud for agents & devs. Including Auth, Databases, Storage, Fun
 
 ## 相关项目
 
-[[thesysdev-openui]] [[fastrepl-anarlog]] [[google-gnm]] [[berriai-litellm]] [[ccch1mneyyy-dsh-tui]]
+[[anthropics-claude-code-action]] [[mlflow-mlflow]] [[meta-astryx]] [[opendatalab-mineru]] [[thesysdev-openui]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

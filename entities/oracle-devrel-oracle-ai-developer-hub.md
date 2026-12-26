@@ -34,7 +34,7 @@ Technical resources for AI developers to build applications, agents, and systems
 
 ## 相关项目
 
-[[xiaolai-the-craft-of-selfteaching]] [[fastrepl-anarlog]] [[google-gnm]] [[berriai-litellm]] [[openai-openai-cookbook]]
+[[anthropics-claude-code-action]] [[mlflow-mlflow]] [[opendatalab-mineru]] [[future-agi-future-agi]] [[lyogavin-airllm]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

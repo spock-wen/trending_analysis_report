@@ -35,7 +35,7 @@ FinceptTerminal is a modern finance application offering advanced market analyti
 
 ## 相关项目
 
-[[fastrepl-anarlog]] [[google-gnm]] [[berriai-litellm]] [[nvidia-physicsnemo]] [[ccch1mneyyy-dsh-tui]]
+[[armanlife-arman-vpn-client]] [[google-or-tools]] [[mlflow-mlflow]] [[nextlevelbuilder-ui-ux-pro-max-skill]] [[affaan-m-ecc]]
 
 **所属领域**: [[cli]] [[data]] [[science]]
 

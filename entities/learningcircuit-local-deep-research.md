@@ -34,7 +34,7 @@ language: "Python"
 
 ## 相关项目
 
-[[berriai-litellm]] [[zigzagboi1-v14.00-v14.23-research]] [[nvidia-physicsnemo]] [[jamwithai-production-agentic-rag-course]] [[thysrael-horizon]]
+[[anthropics-claude-code-action]] [[armanlife-arman-vpn-client]] [[google-or-tools]] [[zigzagboi1-v14.00-v14.23-research]] [[nextlevelbuilder-ui-ux-pro-max-skill]]
 
 **所属领域**: [[ai-agent]] [[security]] [[education]] [[science]]
 

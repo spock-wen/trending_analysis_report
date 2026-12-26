@@ -34,7 +34,7 @@ Open-source Android/Desktop remake of Civ V
 
 ## 相关项目
 
-[[android-skills]] [[berriai-litellm]] [[thysrael-horizon]] [[alibaba-open-code-review]] [[bannedbook-fanqiang]]
+[[anthropics-claude-code-action]] [[android-skills]] [[opendatalab-mineru]] [[ravindu644-droidspaces-oss]] [[mahlernim-google-timeline-visualizer]]
 
 **所属领域**: [[ai-agent]]
 

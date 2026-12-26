@@ -38,7 +38,7 @@ Anti-AI-slop design skill for Claude Code, Cursor, and Codex.
 
 ## 相关项目
 
-[[mengto-skills]] [[nvidia-noca]] [[berriai-litellm]] [[thysrael-horizon]] [[xiaomingx-ai-money-maker-handbook]]
+[[anthropics-claude-code-action]] [[diolinux-photogimp]] [[opendatalab-mineru]] [[nvidia-noca]] [[kalil0321-reverse-api-engineer]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

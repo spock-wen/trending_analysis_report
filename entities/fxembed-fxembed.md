@@ -34,7 +34,7 @@ Fix X/Twitter and Bluesky embeds! Use multiple images, videos, polls, translatio
 
 ## 相关项目
 
-[[thesysdev-openui]] [[ccch1mneyyy-dsh-tui]] [[scenario-labs-skills]] [[earendil-works-pi]] [[vitejs-vite]]
+[[anthropics-claude-code-action]] [[meta-astryx]] [[scenario-labs-skills]] [[thesysdev-openui]] [[future-agi-future-agi]]
 
 **所属领域**: [[image-gen]]
 

@@ -38,7 +38,7 @@ The open, self-hostable alternative to closed AI bots. Production-ready, fully c
 
 ## 相关项目
 
-[[thesysdev-openui]] [[berriai-litellm]] [[ccch1mneyyy-dsh-tui]] [[thysrael-horizon]] [[scenario-labs-skills]]
+[[anthropics-claude-code-action]] [[meta-astryx]] [[opendatalab-mineru]] [[scenario-labs-skills]] [[thesysdev-openui]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
 

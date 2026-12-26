@@ -34,7 +34,7 @@ language: "HTML"
 
 ## 相关项目
 
-[[mengto-skills]] [[nvidia-noca]] [[cathrynlavery-diagram-design]] [[jamwithai-production-agentic-rag-course]] [[shanraisshan-claude-code-best-practice]]
+[[cathrynlavery-diagram-design]] [[jakubantalik-transitions.dev]] [[mengto-skills]] [[nvidia-noca]] [[jamwithai-production-agentic-rag-course]]
 
 **所属领域**: [[web]] [[education]]
 

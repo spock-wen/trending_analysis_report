@@ -35,7 +35,7 @@ language: "JavaScript"
 
 ## 相关项目
 
-[[twbs-bootstrap]] [[berriai-litellm]] [[thysrael-horizon]] [[scenario-labs-skills]] [[affaan-m-ecc]]
+[[anthropics-claude-code-action]] [[rxinnotrstar-rxinns-video-museum]] [[gamer92000-echo-dot-assist]] [[affaan-m-ecc]] [[twbs-bootstrap]]
 
 **所属领域**: [[ai-agent]] [[image-gen]] [[audio]]
 

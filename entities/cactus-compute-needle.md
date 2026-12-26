@@ -38,5 +38,5 @@ Automation foundation model for tiny devices: 2-bit, 8-29 MB, tool calls, struct
 
 ## 相关项目
 
-[[thysrael-horizon]] [[nextlevelbuilder-ui-ux-pro-max-skill]] [[berriai-litellm]] [[kalil0321-reverse-api-engineer]]
+[[opendatalab-mineru]] [[kalil0321-reverse-api-engineer]] [[nextlevelbuilder-ui-ux-pro-max-skill]] [[thysrael-horizon]]
 

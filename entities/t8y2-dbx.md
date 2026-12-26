@@ -35,7 +35,7 @@ language: "Rust"
 
 ## 相关项目
 
-[[danieldaeschle-rusty-teams]] [[fastrepl-anarlog]] [[google-gnm]] [[berriai-litellm]] [[pydantic-monty]]
+[[1jehuang-jcode]] [[anthropics-claude-code-action]] [[armanlife-arman-vpn-client]] [[mlflow-mlflow]] [[opendatalab-mineru]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]]
 

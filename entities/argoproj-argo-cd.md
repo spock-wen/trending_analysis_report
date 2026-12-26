@@ -34,7 +34,7 @@ Declarative Continuous Deployment for Kubernetes
 
 ## 相关项目
 
-[[xtool-org-xtool]] [[mlflow-mlflow]] [[aquasecurity-trivy]] [[koala73-worldmonitor]] [[alibaba-open-code-review]]
+[[armanlife-arman-vpn-client]] [[mlflow-mlflow]] [[nvidia-physicsnemo]] [[aquasecurity-trivy]] [[xtool-org-xtool]]
 
 **所属领域**: [[devops]]
 

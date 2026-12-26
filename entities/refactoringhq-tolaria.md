@@ -38,5 +38,5 @@ Desktop app to manage markdown knowledge bases
 
 ## 相关项目
 
-[[thesysdev-openui]] [[pingdotgg-t3code]] [[ccch1mneyyy-dsh-tui]] [[earendil-works-pi]]
+[[anthropics-claude-code-action]] [[thesysdev-openui]] [[agegr-pi-web]] [[meta-astryx]]
 

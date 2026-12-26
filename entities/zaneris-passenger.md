@@ -35,7 +35,7 @@ A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back d
 
 ## 相关项目
 
-[[fastrepl-anarlog]] [[google-gnm]] [[berriai-litellm]] [[thysrael-horizon]] [[sonarr-sonarr]]
+[[sonarr-sonarr]] [[anthropics-claude-code-action]] [[mlflow-mlflow]] [[ntdevlabs-tiny11builder]] [[opendatalab-mineru]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

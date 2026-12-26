@@ -38,7 +38,7 @@ Learn AI Engineering! Learn it. Build it. Ship it for others.
 
 ## 相关项目
 
-[[berriai-litellm]] [[jamwithai-production-agentic-rag-course]] [[thysrael-horizon]] [[xiaomingx-ai-money-maker-handbook]] [[alibaba-open-code-review]]
+[[anthropics-claude-code-action]] [[nextlevelbuilder-ui-ux-pro-max-skill]] [[mengto-skills]] [[opendatalab-mineru]] [[jamwithai-production-agentic-rag-course]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

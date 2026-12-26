@@ -38,7 +38,7 @@ The open-source AI voice studio. Clone, dictate, create.
 
 ## 相关项目
 
-[[thesysdev-openui]] [[berriai-litellm]] [[ccch1mneyyy-dsh-tui]] [[thysrael-horizon]] [[scenario-labs-skills]]
+[[anthropics-claude-code-action]] [[gamer92000-echo-dot-assist]] [[meta-astryx]] [[opendatalab-mineru]] [[scenario-labs-skills]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

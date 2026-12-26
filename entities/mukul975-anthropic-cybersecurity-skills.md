@@ -38,7 +38,7 @@ language: "Python"
 
 ## 相关项目
 
-[[berriai-litellm]] [[thysrael-horizon]] [[ccch1mneyyy-dsh-tui]] [[earendil-works-pi]] [[affaan-m-ecc]]
+[[anthropics-claude-code-action]] [[armanlife-arman-vpn-client]] [[nextlevelbuilder-ui-ux-pro-max-skill]] [[affaan-m-ecc]] [[opendatalab-mineru]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[security]]
 

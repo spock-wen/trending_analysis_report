@@ -34,7 +34,7 @@ Stable Diffusion web UI
 
 ## 相关项目
 
-[[nvidia-noca]] [[berriai-litellm]] [[thysrael-horizon]] [[0x0funky-agent-sprite-forge]] [[scenario-labs-skills]]
+[[nextlevelbuilder-ui-ux-pro-max-skill]] [[opendatalab-mineru]] [[nvidia-noca]] [[scenario-labs-skills]] [[kalil0321-reverse-api-engineer]]
 
 **所属领域**: [[web]] [[image-gen]]
 

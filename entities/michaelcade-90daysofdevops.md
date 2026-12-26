@@ -34,7 +34,7 @@ This repository started out as a learning in public project for myself and has n
 
 ## 相关项目
 
-[[mjmirza-app-store-compliance]] [[mattpocock-skills]] [[jamwithai-production-agentic-rag-course]] [[ccch1mneyyy-dsh-tui]] [[xtool-org-xtool]]
+[[mattpocock-skills]] [[koala73-worldmonitor]] [[armanlife-arman-vpn-client]] [[mlflow-mlflow]] [[mengto-skills]]
 
 **所属领域**: [[cli]] [[devops]] [[education]]
 

@@ -38,7 +38,7 @@ DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.
 
 ## 相关项目
 
-[[nvidia-noca]] [[berriai-litellm]] [[thysrael-horizon]] [[0x0funky-agent-sprite-forge]] [[nextlevelbuilder-ui-ux-pro-max-skill]]
+[[nextlevelbuilder-ui-ux-pro-max-skill]] [[opendatalab-mineru]] [[nvidia-noca]] [[kalil0321-reverse-api-engineer]] [[0x0funky-agent-sprite-forge]]
 
 **所属领域**: [[web]]
 

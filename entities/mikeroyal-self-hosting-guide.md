@@ -34,7 +34,7 @@ Self-Hosting Guide. Learn all about locally hosting (on premises & private web s
 
 ## 相关项目
 
-[[nvidia-noca]] [[berriai-litellm]] [[jamwithai-production-agentic-rag-course]] [[thysrael-horizon]] [[0x0funky-agent-sprite-forge]]
+[[anthropics-claude-code-action]] [[mengto-skills]] [[opendatalab-mineru]] [[nvidia-noca]] [[jamwithai-production-agentic-rag-course]]
 
 **所属领域**: [[ai-agent]] [[web]] [[education]]
 

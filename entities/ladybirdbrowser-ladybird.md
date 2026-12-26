@@ -36,7 +36,7 @@ Truly independent web browser
 
 ## 相关项目
 
-[[jesdga95-basalt]] [[mengto-skills]] [[nvidia-noca]] [[deepseek-ai-3fs]] [[zeux-meshoptimizer]]
+[[deepseek-ai-3fs]] [[google-or-tools]] [[nvidia-noca]] [[qbittorrent-qbittorrent]] [[kalil0321-reverse-api-engineer]]
 
 **所属领域**: [[web]]
 

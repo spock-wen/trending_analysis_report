@@ -35,7 +35,7 @@ language: "Python"
 
 ## 相关项目
 
-[[fastrepl-anarlog]] [[google-gnm]] [[berriai-litellm]] [[zigzagboi1-v14.00-v14.23-research]] [[armanlife-arman-vpn-client]]
+[[anthropics-claude-code-action]] [[armanlife-arman-vpn-client]] [[google-or-tools]] [[mlflow-mlflow]] [[nextlevelbuilder-ui-ux-pro-max-skill]]
 
 **所属领域**: [[ai-agent]] [[data]] [[security]] [[science]]
 

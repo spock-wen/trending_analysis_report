@@ -34,7 +34,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[thesysdev-openui]] [[fastrepl-anarlog]] [[google-gnm]] [[berriai-litellm]] [[nvidia-physicsnemo]]
+[[anthropics-claude-code-action]] [[mlflow-mlflow]] [[meta-astryx]] [[opendatalab-mineru]] [[nvidia-physicsnemo]]
 
 **所属领域**: [[ai-agent]] [[data]] [[devops]]
 

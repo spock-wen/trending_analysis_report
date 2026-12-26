@@ -34,7 +34,7 @@ DSH's officially top-recommended TUI plugin — high performance, low overhead, 
 
 ## 相关项目
 
-[[thesysdev-openui]] [[earendil-works-pi]] [[kalil0321-reverse-api-engineer]] [[pingdotgg-t3code]] [[armanlife-arman-vpn-client]]
+[[anthropics-claude-code-action]] [[armanlife-arman-vpn-client]] [[meta-astryx]] [[sergebulaev-linkedin-skills]] [[kalil0321-reverse-api-engineer]]
 
 **所属领域**: [[cli]]
 

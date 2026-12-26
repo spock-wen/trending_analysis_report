@@ -38,7 +38,7 @@ Autonomous Hacking Agent for Red Team
 
 ## 相关项目
 
-[[berriai-litellm]] [[thysrael-horizon]] [[affaan-m-ecc]] [[alibaba-open-code-review]] [[nextlevelbuilder-ui-ux-pro-max-skill]]
+[[anthropics-claude-code-action]] [[armanlife-arman-vpn-client]] [[nextlevelbuilder-ui-ux-pro-max-skill]] [[affaan-m-ecc]] [[opendatalab-mineru]]
 
 **所属领域**: [[ai-agent]] [[security]]
 

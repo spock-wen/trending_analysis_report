@@ -34,7 +34,7 @@ Built from the ground up for speed. Flectar Mail delivers native performance, in
 
 ## 相关项目
 
-[[danieldaeschle-rusty-teams]] [[fastrepl-anarlog]] [[berriai-litellm]] [[pydantic-monty]] [[thysrael-horizon]]
+[[1jehuang-jcode]] [[anthropics-claude-code-action]] [[opendatalab-mineru]] [[pydantic-monty]] [[danieldaeschle-rusty-teams]]
 
 **所属领域**: [[ai-agent]]
 

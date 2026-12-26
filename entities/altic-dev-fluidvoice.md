@@ -38,7 +38,7 @@ Fastest and only macOS Dictation app with on-device STT and custom trained AI en
 
 ## 相关项目
 
-[[manaflow-ai-cmux]] [[nvidia-noca]] [[berriai-litellm]] [[pingdotgg-t3code]] [[thysrael-horizon]]
+[[seemoo-lab-openhaystack]] [[anthropics-claude-code-action]] [[vorssaint-vorssaint-utils]] [[gamer92000-echo-dot-assist]] [[opendatalab-mineru]]
 
 **所属领域**: [[ai-agent]] [[web]] [[audio]]
 

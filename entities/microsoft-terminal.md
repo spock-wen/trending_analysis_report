@@ -34,7 +34,7 @@ The new Windows Terminal and the original Windows console host, all in the same 
 
 ## 相关项目
 
-[[jesdga95-basalt]] [[deepseek-ai-3fs]] [[zeux-meshoptimizer]] [[ccch1mneyyy-dsh-tui]] [[earendil-works-pi]]
+[[armanlife-arman-vpn-client]] [[deepseek-ai-3fs]] [[google-or-tools]] [[qbittorrent-qbittorrent]] [[sergebulaev-linkedin-skills]]
 
 **所属领域**: [[cli]]
 

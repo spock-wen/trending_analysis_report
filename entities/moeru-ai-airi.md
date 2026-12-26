@@ -38,7 +38,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[thesysdev-openui]] [[nvidia-noca]] [[berriai-litellm]] [[ccch1mneyyy-dsh-tui]] [[thysrael-horizon]]
+[[anthropics-claude-code-action]] [[gamer92000-echo-dot-assist]] [[meta-astryx]] [[opendatalab-mineru]] [[nvidia-noca]]
 
 **所属领域**: [[ai-agent]] [[web]] [[audio]]
 

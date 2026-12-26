@@ -34,7 +34,7 @@ language: "Elixir"
 
 ## 相关项目
 
-[[plausible-analytics]] [[berriai-litellm]] [[teslamate-org-teslamate]] [[thysrael-horizon]] [[alibaba-open-code-review]]
+[[anthropics-claude-code-action]] [[opendatalab-mineru]] [[alibaba-open-code-review]] [[teslamate-org-teslamate]] [[plausible-analytics]]
 
 **所属领域**: [[ai-agent]]
 

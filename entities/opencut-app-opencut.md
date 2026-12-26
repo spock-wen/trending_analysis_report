@@ -38,5 +38,5 @@ The open-source CapCut alternative
 
 ## 相关项目
 
-[[thesysdev-openui]] [[pingdotgg-t3code]] [[ccch1mneyyy-dsh-tui]] [[earendil-works-pi]]
+[[anthropics-claude-code-action]] [[thesysdev-openui]] [[agegr-pi-web]] [[meta-astryx]]
 

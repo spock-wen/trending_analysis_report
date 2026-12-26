@@ -38,5 +38,5 @@ ALL IN ONE Hacking Tool For Hackers
 
 ## 相关项目
 
-[[thysrael-horizon]] [[nextlevelbuilder-ui-ux-pro-max-skill]] [[berriai-litellm]] [[kalil0321-reverse-api-engineer]]
+[[opendatalab-mineru]] [[kalil0321-reverse-api-engineer]] [[nextlevelbuilder-ui-ux-pro-max-skill]] [[thysrael-horizon]]
 

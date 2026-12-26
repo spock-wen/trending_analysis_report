@@ -34,7 +34,7 @@ A good looking terminal emulator which mimics the old cathode display...
 
 ## 相关项目
 
-[[earendil-works-pi]] [[ccch1mneyyy-dsh-tui]] [[armanlife-arman-vpn-client]] [[kalil0321-reverse-api-engineer]]
+[[sergebulaev-linkedin-skills]] [[armanlife-arman-vpn-client]] [[kalil0321-reverse-api-engineer]] [[ccch1mneyyy-dsh-tui]]
 
 **所属领域**: [[cli]]
 

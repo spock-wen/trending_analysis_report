@@ -36,7 +36,7 @@ Visualize your year in travel using your Google Location History (Timeline) data
 
 ## 相关项目
 
-[[fastrepl-anarlog]] [[android-skills]] [[google-gnm]] [[alibaba-open-code-review]] [[bannedbook-fanqiang]]
+[[android-skills]] [[mlflow-mlflow]] [[opendatalab-mineru]] [[ravindu644-droidspaces-oss]] [[future-agi-future-agi]]
 
 **所属领域**: [[data]]
 

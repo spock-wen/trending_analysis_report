@@ -38,7 +38,7 @@ An agentic skills framework & software development methodology that works.
 
 ## 相关项目
 
-[[mjmirza-app-store-compliance]] [[berriai-litellm]] [[mattpocock-skills]] [[php-php-src]] [[thysrael-horizon]]
+[[mattpocock-skills]] [[anthropics-claude-code-action]] [[armanlife-arman-vpn-client]] [[elementalsouls-claude-bughunter]] [[opendatalab-mineru]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[erp]]
 

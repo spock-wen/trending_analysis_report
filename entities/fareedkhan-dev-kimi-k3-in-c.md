@@ -34,5 +34,5 @@ A 2.78-trillion-parameter Kimi K3 running inference on a single CPU in 8.24 GB o
 
 ## 相关项目
 
-[[gamer92000-echo-dot-assist]] [[antirez-ds4]] [[php-php-src]] [[genymobile-scrcpy]]
+[[gamer92000-echo-dot-assist]] [[genymobile-scrcpy]] [[antirez-ds4]] [[php-php-src]]
 

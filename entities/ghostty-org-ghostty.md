@@ -34,7 +34,7 @@ language: "Zig"
 
 ## 相关项目
 
-[[lightpanda-io-browser]] [[ccch1mneyyy-dsh-tui]] [[ashhart-tensorfold]] [[earendil-works-pi]] [[kalil0321-reverse-api-engineer]]
+[[armanlife-arman-vpn-client]] [[lightpanda-io-browser]] [[sergebulaev-linkedin-skills]] [[kalil0321-reverse-api-engineer]] [[ccch1mneyyy-dsh-tui]]
 
 **所属领域**: [[cli]]
 

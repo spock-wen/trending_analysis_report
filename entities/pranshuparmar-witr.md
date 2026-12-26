@@ -35,7 +35,7 @@ Why is this running? Trace any process, port, container, or file back to what st
 
 ## 相关项目
 
-[[berriai-litellm]] [[thysrael-horizon]] [[ccch1mneyyy-dsh-tui]] [[aquasecurity-trivy]] [[earendil-works-pi]]
+[[anthropics-claude-code-action]] [[armanlife-arman-vpn-client]] [[opendatalab-mineru]] [[sergebulaev-linkedin-skills]] [[kalil0321-reverse-api-engineer]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

@@ -38,7 +38,7 @@ Scale computer-use 2.0 with open-source drivers, cross-OS fleets, and benchmarks
 
 ## 相关项目
 
-[[danieldaeschle-rusty-teams]] [[fastrepl-anarlog]] [[google-gnm]] [[berriai-litellm]] [[pydantic-monty]]
+[[1jehuang-jcode]] [[anthropics-claude-code-action]] [[mlflow-mlflow]] [[opendatalab-mineru]] [[scenario-labs-skills]]
 
 **所属领域**: [[ai-agent]] [[data]] [[image-gen]]
 

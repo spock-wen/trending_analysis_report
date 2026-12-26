@@ -35,7 +35,7 @@ Deliver web apps with confidence 🚀
 
 ## 相关项目
 
-[[thesysdev-openui]] [[nvidia-noca]] [[ccch1mneyyy-dsh-tui]] [[0x0funky-agent-sprite-forge]] [[earendil-works-pi]]
+[[anthropics-claude-code-action]] [[meta-astryx]] [[nvidia-noca]] [[kalil0321-reverse-api-engineer]] [[thesysdev-openui]]
 
 **所属领域**: [[web]]
 

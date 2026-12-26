@@ -38,7 +38,7 @@ Beautiful, Modern & Opinionated Linux
 
 ## 相关项目
 
-[[mjmirza-app-store-compliance]] [[mattpocock-skills]] [[ccch1mneyyy-dsh-tui]] [[nvm-sh-nvm]] [[earendil-works-pi]]
+[[mattpocock-skills]] [[armanlife-arman-vpn-client]] [[sergebulaev-linkedin-skills]] [[kalil0321-reverse-api-engineer]] [[nvm-sh-nvm]]
 
 **所属领域**: [[cli]]
 

@@ -34,7 +34,7 @@ language: "HTML"
 
 ## 相关项目
 
-[[mengto-skills]] [[nvidia-noca]] [[cathrynlavery-diagram-design]] [[shanraisshan-claude-code-best-practice]] [[0x0funky-agent-sprite-forge]]
+[[cathrynlavery-diagram-design]] [[jakubantalik-transitions.dev]] [[mengto-skills]] [[nvidia-noca]] [[scenario-labs-skills]]
 
 **所属领域**: [[web]] [[image-gen]]
 

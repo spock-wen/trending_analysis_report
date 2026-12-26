@@ -34,7 +34,7 @@ language: "Kotlin"
 
 ## 相关项目
 
-[[android-skills]] [[nvidia-noca]] [[0x0funky-agent-sprite-forge]] [[bannedbook-fanqiang]] [[mahlernim-google-timeline-visualizer]]
+[[android-skills]] [[nvidia-noca]] [[kalil0321-reverse-api-engineer]] [[ravindu644-droidspaces-oss]] [[mahlernim-google-timeline-visualizer]]
 
 **所属领域**: [[web]]
 

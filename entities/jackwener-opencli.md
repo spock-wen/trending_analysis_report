@@ -35,7 +35,7 @@ Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude
 
 ## 相关项目
 
-[[twbs-bootstrap]] [[nvidia-noca]] [[berriai-litellm]] [[armanlife-arman-vpn-client]] [[thysrael-horizon]]
+[[anthropics-claude-code-action]] [[rxinnotrstar-rxinns-video-museum]] [[armanlife-arman-vpn-client]] [[affaan-m-ecc]] [[twbs-bootstrap]]
 
 **所属领域**: [[ai-agent]] [[web]] [[cli]]
 

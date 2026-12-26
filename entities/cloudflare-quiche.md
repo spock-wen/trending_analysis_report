@@ -35,7 +35,7 @@ language: "Rust"
 
 ## 相关项目
 
-[[danieldaeschle-rusty-teams]] [[fastrepl-anarlog]] [[nvidia-noca]] [[pydantic-monty]] [[0x0funky-agent-sprite-forge]]
+[[1jehuang-jcode]] [[nvidia-noca]] [[kalil0321-reverse-api-engineer]] [[0x0funky-agent-sprite-forge]] [[pydantic-monty]]
 
 **所属领域**: [[web]]
 

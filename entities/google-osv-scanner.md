@@ -34,7 +34,7 @@ Vulnerability scanner written in Go which uses the data provided by https://osv.
 
 ## 相关项目
 
-[[mengto-skills]] [[fastrepl-anarlog]] [[nvidia-noca]] [[google-gnm]] [[0x0funky-agent-sprite-forge]]
+[[armanlife-arman-vpn-client]] [[mlflow-mlflow]] [[nvidia-noca]] [[opendatalab-mineru]] [[kalil0321-reverse-api-engineer]]
 
 **所属领域**: [[web]] [[data]]
 

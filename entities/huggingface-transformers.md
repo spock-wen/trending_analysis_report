@@ -37,7 +37,7 @@ language: "Python"
 
 ## 相关项目
 
-[[berriai-litellm]] [[jamwithai-production-agentic-rag-course]] [[thysrael-horizon]] [[xiaomingx-ai-money-maker-handbook]] [[scenario-labs-skills]]
+[[anthropics-claude-code-action]] [[gamer92000-echo-dot-assist]] [[nextlevelbuilder-ui-ux-pro-max-skill]] [[mengto-skills]] [[opendatalab-mineru]]
 
 **所属领域**: [[ai-agent]] [[education]] [[audio]]
 

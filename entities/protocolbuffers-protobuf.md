@@ -37,7 +37,7 @@ Protocol Buffers - Google's data interchange format
 
 ## 相关项目
 
-[[jesdga95-basalt]] [[fastrepl-anarlog]] [[google-gnm]] [[deepseek-ai-3fs]] [[zeux-meshoptimizer]]
+[[deepseek-ai-3fs]] [[google-or-tools]] [[mlflow-mlflow]] [[opendatalab-mineru]] [[qbittorrent-qbittorrent]]
 
 **所属领域**: [[data]]
 

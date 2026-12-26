@@ -36,7 +36,7 @@ No description
 
 ## 相关项目
 
-[[berriai-litellm]] [[thysrael-horizon]] [[alibaba-open-code-review]] [[bannedbook-fanqiang]] [[mahlernim-google-timeline-visualizer]]
+[[anthropics-claude-code-action]] [[opendatalab-mineru]] [[ravindu644-droidspaces-oss]] [[mahlernim-google-timeline-visualizer]] [[bannedbook-fanqiang]]
 
 **所属领域**: [[ai-agent]]
 

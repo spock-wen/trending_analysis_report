@@ -34,7 +34,7 @@ Examples and guides for using the OpenAI API
 
 ## 相关项目
 
-[[xiaolai-the-craft-of-selfteaching]] [[berriai-litellm]] [[thysrael-horizon]] [[alibaba-open-code-review]] [[patchy631-ai-engineering-hub]]
+[[anthropics-claude-code-action]] [[opendatalab-mineru]] [[lyogavin-airllm]] [[xiaolai-the-craft-of-selfteaching]] [[alibaba-open-code-review]]
 
 **所属领域**: [[ai-agent]]
 

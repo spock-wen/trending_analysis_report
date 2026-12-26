@@ -35,7 +35,7 @@ Agent framework and applications built upon Qwen>=3.0, featuring Function Callin
 
 ## 相关项目
 
-[[nvidia-noca]] [[berriai-litellm]] [[php-php-src]] [[thysrael-horizon]] [[0x0funky-agent-sprite-forge]]
+[[elementalsouls-claude-bughunter]] [[anthropics-claude-code-action]] [[nextlevelbuilder-ui-ux-pro-max-skill]] [[opendatalab-mineru]] [[nvidia-noca]]
 
 **所属领域**: [[ai-agent]] [[web]] [[erp]]
 

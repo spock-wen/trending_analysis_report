@@ -34,7 +34,7 @@ AI that sees your screen, listens to your conversations and tells you what to do
 
 ## 相关项目
 
-[[ccch1mneyyy-dsh-go]] [[berriai-litellm]] [[chen08209-flclash]] [[flutter-flutter]] [[thysrael-horizon]]
+[[anthropics-claude-code-action]] [[opendatalab-mineru]] [[alibaba-open-code-review]] [[agegr-pi-web]] [[ccch1mneyyy-dsh-go]]
 
 **所属领域**: [[ai-agent]]
 

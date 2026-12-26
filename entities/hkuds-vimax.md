@@ -35,7 +35,7 @@ language: "Python"
 
 ## 相关项目
 
-[[berriai-litellm]] [[thysrael-horizon]] [[scenario-labs-skills]] [[vitejs-vite]] [[alibaba-open-code-review]]
+[[anthropics-claude-code-action]] [[nextlevelbuilder-ui-ux-pro-max-skill]] [[opendatalab-mineru]] [[scenario-labs-skills]] [[kalil0321-reverse-api-engineer]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
 

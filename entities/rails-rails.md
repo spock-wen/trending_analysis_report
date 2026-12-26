@@ -34,7 +34,7 @@ Ruby on Rails
 
 ## 相关项目
 
-[[chatwoot-chatwoot]] [[docusealco-docuseal]] [[berriai-litellm]] [[thysrael-horizon]] [[we-promise-sure]]
+[[anthropics-claude-code-action]] [[docusealco-docuseal]] [[opendatalab-mineru]] [[chatwoot-chatwoot]] [[we-promise-sure]]
 
 **所属领域**: [[ai-agent]]
 

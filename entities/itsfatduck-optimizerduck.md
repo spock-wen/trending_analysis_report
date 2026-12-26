@@ -34,7 +34,7 @@ Free, open-source Windows optimization tool for performance, privacy, and simpli
 
 ## 相关项目
 
-[[f-prompts.chat]] [[snailsploit-claude-red]] [[sonarr-sonarr]] [[affaan-m-ecc]] [[ntdevlabs-tiny11builder]]
+[[sonarr-sonarr]] [[armanlife-arman-vpn-client]] [[affaan-m-ecc]] [[ntdevlabs-tiny11builder]] [[jiafeimiao-k-cat-discimagestudio]]
 
 **所属领域**: [[security]]
 

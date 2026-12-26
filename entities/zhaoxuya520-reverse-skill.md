@@ -38,7 +38,7 @@ Reverse Engineering / Authorized Penetration Testing / Security Research Skill R
 
 ## 相关项目
 
-[[berriai-litellm]] [[actions-runner-images]] [[zigzagboi1-v14.00-v14.23-research]] [[nvidia-physicsnemo]] [[raphire-win11debloat]]
+[[anthropics-claude-code-action]] [[armanlife-arman-vpn-client]] [[google-or-tools]] [[zigzagboi1-v14.00-v14.23-research]] [[affaan-m-ecc]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[security]] [[science]]
 

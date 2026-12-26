@@ -34,7 +34,7 @@ Tensor library for machine learning
 
 ## 相关项目
 
-[[jesdga95-basalt]] [[jamwithai-production-agentic-rag-course]] [[deepseek-ai-3fs]] [[zeux-meshoptimizer]] [[xiaomingx-ai-money-maker-handbook]]
+[[deepseek-ai-3fs]] [[google-or-tools]] [[mengto-skills]] [[jamwithai-production-agentic-rag-course]] [[qbittorrent-qbittorrent]]
 
 **所属领域**: [[education]]
 

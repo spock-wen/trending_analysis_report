@@ -34,7 +34,7 @@ SwiftUI agent skill for Claude Code, Codex, and other AI tools.
 
 ## 相关项目
 
-[[thysrael-horizon]] [[pingdotgg-t3code]] [[alibaba-open-code-review]] [[berriai-litellm]]
+[[opendatalab-mineru]] [[alibaba-open-code-review]] [[anthropics-claude-code-action]] [[agegr-pi-web]]
 
 **所属领域**: [[ai-agent]]
 

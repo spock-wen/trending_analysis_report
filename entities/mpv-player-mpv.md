@@ -34,7 +34,7 @@ language: "C"
 
 ## 相关项目
 
-[[genymobile-scrcpy]] [[php-php-src]] [[ccch1mneyyy-dsh-tui]] [[gamer92000-echo-dot-assist]] [[earendil-works-pi]]
+[[armanlife-arman-vpn-client]] [[gamer92000-echo-dot-assist]] [[sergebulaev-linkedin-skills]] [[kalil0321-reverse-api-engineer]] [[antirez-ds4]]
 
 **所属领域**: [[cli]]
 

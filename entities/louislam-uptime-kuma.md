@@ -35,7 +35,7 @@ A fancy self-hosted monitoring tool
 
 ## 相关项目
 
-[[twbs-bootstrap]] [[xtool-org-xtool]] [[affaan-m-ecc]] [[google-gemini-demolab]] [[koala73-worldmonitor]]
+[[rxinnotrstar-rxinns-video-museum]] [[mlflow-mlflow]] [[affaan-m-ecc]] [[twbs-bootstrap]] [[nvidia-physicsnemo]]
 
 **所属领域**: [[devops]]
 

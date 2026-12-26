@@ -36,7 +36,7 @@ Open Source AI trading agent that operates autonomously across 1000+ markets - P
 
 ## 相关项目
 
-[[thesysdev-openui]] [[berriai-litellm]] [[php-php-src]] [[ccch1mneyyy-dsh-tui]] [[thysrael-horizon]]
+[[elementalsouls-claude-bughunter]] [[anthropics-claude-code-action]] [[meta-astryx]] [[opendatalab-mineru]] [[thesysdev-openui]]
 
 **所属领域**: [[ai-agent]] [[erp]]
 

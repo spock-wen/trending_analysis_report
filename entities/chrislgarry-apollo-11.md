@@ -38,7 +38,7 @@ Original Apollo 11 Guidance Computer (AGC) source code for the command and lunar
 
 ## 相关项目
 
-[[ccch1mneyyy-dsh-tui]] [[earendil-works-pi]] [[kalil0321-reverse-api-engineer]] [[zigzagboi1-v14.00-v14.23-research]] [[armanlife-arman-vpn-client]]
+[[armanlife-arman-vpn-client]] [[zigzagboi1-v14.00-v14.23-research]] [[sergebulaev-linkedin-skills]] [[kalil0321-reverse-api-engineer]] [[ccch1mneyyy-dsh-tui]]
 
 **所属领域**: [[cli]]
 

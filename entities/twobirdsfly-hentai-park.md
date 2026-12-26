@@ -37,7 +37,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[thesysdev-openui]] [[berriai-litellm]] [[ccch1mneyyy-dsh-tui]] [[thysrael-horizon]] [[scenario-labs-skills]]
+[[anthropics-claude-code-action]] [[armanlife-arman-vpn-client]] [[affaan-m-ecc]] [[meta-astryx]] [[opendatalab-mineru]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[security]] [[image-gen]]
 

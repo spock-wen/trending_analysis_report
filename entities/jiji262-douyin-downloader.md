@@ -34,7 +34,7 @@ A practical Douyin downloader for both single-item and profile batch downloads, 
 
 ## 相关项目
 
-[[fastrepl-anarlog]] [[nvidia-noca]] [[google-gnm]] [[berriai-litellm]] [[thysrael-horizon]]
+[[mlflow-mlflow]] [[nextlevelbuilder-ui-ux-pro-max-skill]] [[opendatalab-mineru]] [[nvidia-noca]] [[kalil0321-reverse-api-engineer]]
 
 **所属领域**: [[web]] [[data]]
 

@@ -36,5 +36,5 @@ A Tiny biped duck robot 🦆
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[fastrepl-anarlog]] [[pydantic-monty]] [[danieldaeschle-rusty-teams]]
+[[1jehuang-jcode]] [[pydantic-monty]] [[fastrepl-anarlog]] [[danieldaeschle-rusty-teams]]
 

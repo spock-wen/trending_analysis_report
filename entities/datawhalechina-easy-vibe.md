@@ -36,7 +36,7 @@ language: "JavaScript"
 
 ## 相关项目
 
-[[twbs-bootstrap]] [[fastrepl-anarlog]] [[google-gnm]] [[jamwithai-production-agentic-rag-course]] [[xiaomingx-ai-money-maker-handbook]]
+[[rxinnotrstar-rxinns-video-museum]] [[mlflow-mlflow]] [[affaan-m-ecc]] [[twbs-bootstrap]] [[opendatalab-mineru]]
 
 **所属领域**: [[data]] [[education]]
 

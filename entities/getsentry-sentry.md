@@ -36,7 +36,7 @@ Developer-first error tracking and performance monitoring
 
 ## 相关项目
 
-[[berriai-litellm]] [[thysrael-horizon]] [[xtool-org-xtool]] [[koala73-worldmonitor]] [[nextlevelbuilder-ui-ux-pro-max-skill]]
+[[mlflow-mlflow]] [[nextlevelbuilder-ui-ux-pro-max-skill]] [[opendatalab-mineru]] [[kalil0321-reverse-api-engineer]] [[xtool-org-xtool]]
 
 **所属领域**: [[devops]]
 

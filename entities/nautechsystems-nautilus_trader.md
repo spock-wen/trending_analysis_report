@@ -34,5 +34,5 @@ A high-performance algorithmic trading platform and event-driven backtester
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[fastrepl-anarlog]] [[pydantic-monty]] [[danieldaeschle-rusty-teams]]
+[[1jehuang-jcode]] [[pydantic-monty]] [[fastrepl-anarlog]] [[danieldaeschle-rusty-teams]]
 

@@ -37,7 +37,7 @@ language: "Python"
 
 ## 相关项目
 
-[[berriai-litellm]] [[zigzagboi1-v14.00-v14.23-research]] [[nvidia-physicsnemo]] [[php-php-src]] [[thysrael-horizon]]
+[[elementalsouls-claude-bughunter]] [[anthropics-claude-code-action]] [[armanlife-arman-vpn-client]] [[google-or-tools]] [[zigzagboi1-v14.00-v14.23-research]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[erp]] [[science]]
 

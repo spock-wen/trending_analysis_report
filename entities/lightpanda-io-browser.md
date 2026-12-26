@@ -38,7 +38,7 @@ Lightpanda: the headless browser designed for AI and automation
 
 ## 相关项目
 
-[[nvidia-noca]] [[berriai-litellm]] [[ashhart-tensorfold]] [[thysrael-horizon]] [[0x0funky-agent-sprite-forge]]
+[[anthropics-claude-code-action]] [[opendatalab-mineru]] [[nvidia-noca]] [[kalil0321-reverse-api-engineer]] [[alibaba-open-code-review]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

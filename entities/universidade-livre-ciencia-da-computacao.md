@@ -34,7 +34,7 @@ language: ""
 
 ## 相关项目
 
-[[fastrepl-anarlog]] [[google-gnm]] [[alibaba-open-code-review]] [[mlflow-mlflow]]
+[[opendatalab-mineru]] [[alibaba-open-code-review]] [[mlflow-mlflow]] [[future-agi-future-agi]]
 
 **所属领域**: [[data]]
 

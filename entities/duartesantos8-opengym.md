@@ -36,7 +36,7 @@ Self-hosted gym & body-weight tracker — plan routines, log workouts (supersets
 
 ## 相关项目
 
-[[twbs-bootstrap]] [[fastrepl-anarlog]] [[google-gnm]] [[berriai-litellm]] [[thysrael-horizon]]
+[[anthropics-claude-code-action]] [[rxinnotrstar-rxinns-video-museum]] [[mlflow-mlflow]] [[affaan-m-ecc]] [[twbs-bootstrap]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

@@ -34,7 +34,7 @@ Free, open-source Sidecar/Duet alternative — use your iPhone or iPad as a true
 
 ## 相关项目
 
-[[manaflow-ai-cmux]] [[nvidia-physicsnemo]] [[xtool-org-xtool]] [[koala73-worldmonitor]] [[vorssaint-vorssaint-utils]]
+[[seemoo-lab-openhaystack]] [[vorssaint-vorssaint-utils]] [[mlflow-mlflow]] [[xtool-org-xtool]] [[manaflow-ai-cmux]]
 
 **所属领域**: [[devops]]
 

@@ -38,7 +38,7 @@ Free, local plugin that keeps tool output out of your coding agent's context win
 
 ## 相关项目
 
-[[twbs-bootstrap]] [[fastrepl-anarlog]] [[google-gnm]] [[berriai-litellm]] [[armanlife-arman-vpn-client]]
+[[anthropics-claude-code-action]] [[rxinnotrstar-rxinns-video-museum]] [[armanlife-arman-vpn-client]] [[mlflow-mlflow]] [[affaan-m-ecc]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]]
 

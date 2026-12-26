@@ -36,7 +36,7 @@ A coding agent for open models like Kimi K3
 
 ## 相关项目
 
-[[danieldaeschle-rusty-teams]] [[fastrepl-anarlog]] [[berriai-litellm]] [[pydantic-monty]] [[thysrael-horizon]]
+[[elementalsouls-claude-bughunter]] [[1jehuang-jcode]] [[anthropics-claude-code-action]] [[opendatalab-mineru]] [[pydantic-monty]]
 
 **所属领域**: [[ai-agent]] [[erp]]
 

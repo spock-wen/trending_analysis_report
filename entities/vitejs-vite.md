@@ -36,7 +36,7 @@ Next generation frontend tooling. It's fast!
 
 ## 相关项目
 
-[[thesysdev-openui]] [[nvidia-noca]] [[ccch1mneyyy-dsh-tui]] [[0x0funky-agent-sprite-forge]] [[scenario-labs-skills]]
+[[anthropics-claude-code-action]] [[meta-astryx]] [[nvidia-noca]] [[scenario-labs-skills]] [[kalil0321-reverse-api-engineer]]
 
 **所属领域**: [[web]] [[image-gen]]
 

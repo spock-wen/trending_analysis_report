@@ -35,7 +35,7 @@ A collection of AI agent skills for working with Expo projects and Expo Applicat
 
 ## 相关项目
 
-[[mjmirza-app-store-compliance]] [[berriai-litellm]] [[mattpocock-skills]] [[thysrael-horizon]] [[ccch1mneyyy-dsh-tui]]
+[[mattpocock-skills]] [[anthropics-claude-code-action]] [[armanlife-arman-vpn-client]] [[opendatalab-mineru]] [[sergebulaev-linkedin-skills]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

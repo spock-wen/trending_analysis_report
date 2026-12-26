@@ -38,7 +38,7 @@ A meta-skill that designs domain-specific agent teams, defines specialized agent
 
 ## 相关项目
 
-[[mengto-skills]] [[nvidia-noca]] [[berriai-litellm]] [[cathrynlavery-diagram-design]] [[shanraisshan-claude-code-best-practice]]
+[[cathrynlavery-diagram-design]] [[jakubantalik-transitions.dev]] [[anthropics-claude-code-action]] [[mengto-skills]] [[opendatalab-mineru]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

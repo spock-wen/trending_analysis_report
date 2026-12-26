@@ -37,7 +37,7 @@ A modern platform for visual, flexible, and extensible graph-based investigation
 
 ## 相关项目
 
-[[thesysdev-openui]] [[ccch1mneyyy-dsh-tui]] [[earendil-works-pi]] [[affaan-m-ecc]] [[pingdotgg-t3code]]
+[[anthropics-claude-code-action]] [[armanlife-arman-vpn-client]] [[affaan-m-ecc]] [[meta-astryx]] [[thesysdev-openui]]
 
 **所属领域**: [[security]]
 

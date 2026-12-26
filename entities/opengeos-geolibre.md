@@ -36,7 +36,7 @@ A lightweight, cloud-native GIS platform for visualizing, exploring, and analyzi
 
 ## 相关项目
 
-[[thesysdev-openui]] [[fastrepl-anarlog]] [[nvidia-noca]] [[google-gnm]] [[ccch1mneyyy-dsh-tui]]
+[[anthropics-claude-code-action]] [[mlflow-mlflow]] [[meta-astryx]] [[nvidia-noca]] [[opendatalab-mineru]]
 
 **所属领域**: [[web]] [[data]]
 

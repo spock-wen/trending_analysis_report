@@ -35,7 +35,7 @@ qBittorrent BitTorrent client
 
 ## 相关项目
 
-[[jesdga95-basalt]] [[ccch1mneyyy-dsh-tui]] [[deepseek-ai-3fs]] [[zeux-meshoptimizer]] [[earendil-works-pi]]
+[[armanlife-arman-vpn-client]] [[deepseek-ai-3fs]] [[google-or-tools]] [[sergebulaev-linkedin-skills]] [[kalil0321-reverse-api-engineer]]
 
 **所属领域**: [[cli]]
 

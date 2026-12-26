@@ -35,7 +35,7 @@ Agent skills for Obsidian. Teach your agent to use Obsidian CLI and open formats
 
 ## 相关项目
 
-[[berriai-litellm]] [[jamwithai-production-agentic-rag-course]] [[thysrael-horizon]] [[ccch1mneyyy-dsh-tui]] [[xiaomingx-ai-money-maker-handbook]]
+[[anthropics-claude-code-action]] [[armanlife-arman-vpn-client]] [[mengto-skills]] [[opendatalab-mineru]] [[sergebulaev-linkedin-skills]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[education]]
 

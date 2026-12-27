@@ -36,7 +36,7 @@ Advanced DNS tunneling VPN for censorship bypass, optimized beyond DNSTT and Sli
 
 ## 相关项目
 
-[[armanlife-arman-vpn-client]] [[affaan-m-ecc]] [[aquasecurity-trivy]] [[huskerminion-techo5]] [[f-prompts.chat]]
+[[aquasecurity-trivy]] [[affaan-m-ecc]] [[huskerminion-techo5]] [[armanlife-arman-vpn-client]] [[f-prompts.chat]]
 
 **所属领域**: [[security]]
 

@@ -35,7 +35,7 @@ Create Reddit Videos with just✨ one command ✨
 
 ## 相关项目
 
-[[armanlife-arman-vpn-client]] [[nextlevelbuilder-ui-ux-pro-max-skill]] [[opendatalab-mineru]] [[sergebulaev-linkedin-skills]] [[kalil0321-reverse-api-engineer]]
+[[kalil0321-reverse-api-engineer]] [[thysrael-horizon]] [[opendatalab-mineru]] [[sergebulaev-linkedin-skills]] [[panniantong-agent-reach]]
 
 **所属领域**: [[cli]]
 

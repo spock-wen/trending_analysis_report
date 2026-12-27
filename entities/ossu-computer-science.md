@@ -34,7 +34,7 @@ language: "HTML"
 
 ## 相关项目
 
-[[cathrynlavery-diagram-design]] [[jakubantalik-transitions.dev]] [[mengto-skills]] [[nvidia-noca]] [[kalil0321-reverse-api-engineer]]
+[[shanraisshan-claude-code-best-practice]] [[kalil0321-reverse-api-engineer]] [[mengto-skills]] [[cathrynlavery-diagram-design]] [[0x0funky-agent-sprite-forge]]
 
 **所属领域**: [[web]]
 

@@ -37,7 +37,7 @@ A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, 
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[meta-astryx]] [[opendatalab-mineru]] [[nvidia-noca]] [[kalil0321-reverse-api-engineer]]
+[[meta-astryx]] [[lusor-ai-lusor]] [[kalil0321-reverse-api-engineer]] [[thysrael-horizon]] [[opendatalab-mineru]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

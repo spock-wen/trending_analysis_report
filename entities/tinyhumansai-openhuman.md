@@ -38,7 +38,7 @@ Your Personal AI super intelligence. A brain that builds a local-first memory of
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[anthropics-claude-code-action]] [[google-or-tools]] [[zigzagboi1-v14.00-v14.23-research]] [[affaan-m-ecc]]
+[[fastrepl-anarlog]] [[thysrael-horizon]] [[opendatalab-mineru]] [[1jehuang-jcode]] [[pydantic-monty]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

@@ -34,7 +34,7 @@ Ruby on Rails
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[docusealco-docuseal]] [[opendatalab-mineru]] [[chatwoot-chatwoot]] [[we-promise-sure]]
+[[we-promise-sure]] [[agegr-pi-web]] [[opendatalab-mineru]] [[thysrael-horizon]] [[panniantong-agent-reach]]
 
 **所属领域**: [[ai-agent]]
 

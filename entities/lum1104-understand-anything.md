@@ -38,7 +38,7 @@ Graphs that teach > graphs that impress. Turn any code into an interactive knowl
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[armanlife-arman-vpn-client]] [[meta-astryx]] [[opendatalab-mineru]] [[sergebulaev-linkedin-skills]]
+[[hindsightai-hindsight]] [[meta-astryx]] [[lusor-ai-lusor]] [[kalil0321-reverse-api-engineer]] [[thysrael-horizon]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[education]]
 

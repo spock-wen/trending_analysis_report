@@ -34,7 +34,7 @@ Claude Code Dedicated Development Harness - Achieving High-Quality Development T
 
 ## 相关项目
 
-[[mattpocock-skills]] [[anthropics-claude-code-action]] [[armanlife-arman-vpn-client]] [[opendatalab-mineru]] [[sergebulaev-linkedin-skills]]
+[[mattpocock-skills]] [[nvm-sh-nvm]] [[kalil0321-reverse-api-engineer]] [[thysrael-horizon]] [[opendatalab-mineru]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

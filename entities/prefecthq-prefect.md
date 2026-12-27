@@ -34,7 +34,7 @@ Prefect is a workflow orchestration framework for building resilient data pipeli
 
 ## 相关项目
 
-[[mlflow-mlflow]] [[nextlevelbuilder-ui-ux-pro-max-skill]] [[opendatalab-mineru]] [[kalil0321-reverse-api-engineer]] [[future-agi-future-agi]]
+[[future-agi-future-agi]] [[thysrael-horizon]] [[opendatalab-mineru]] [[panniantong-agent-reach]] [[mlflow-mlflow]]
 
 **所属领域**: [[data]]
 

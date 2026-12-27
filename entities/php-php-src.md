@@ -36,7 +36,7 @@ The PHP Interpreter
 
 ## 相关项目
 
-[[elementalsouls-claude-bughunter]] [[gamer92000-echo-dot-assist]] [[antirez-ds4]] [[genymobile-scrcpy]] [[obra-superpowers]]
+[[zeux-meshoptimizer]] [[genymobile-scrcpy]] [[gamer92000-echo-dot-assist]] [[antirez-ds4]] [[obra-superpowers]]
 
 **所属领域**: [[erp]]
 

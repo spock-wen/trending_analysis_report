@@ -35,7 +35,7 @@ Introduction to Autonomous Robots
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[opendatalab-mineru]] [[cs341-illinois-coursebook]] [[alibaba-open-code-review]] [[agegr-pi-web]]
+[[cs341-illinois-coursebook]] [[thysrael-horizon]] [[opendatalab-mineru]] [[panniantong-agent-reach]] [[agegr-pi-web]]
 
 **所属领域**: [[ai-agent]]
 

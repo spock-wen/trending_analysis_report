@@ -35,7 +35,7 @@ A fancy self-hosted monitoring tool
 
 ## 相关项目
 
-[[rxinnotrstar-rxinns-video-museum]] [[mlflow-mlflow]] [[affaan-m-ecc]] [[twbs-bootstrap]] [[nvidia-physicsnemo]]
+[[lusor-ai-lusor]] [[koala73-worldmonitor]] [[rxinnotrstar-rxinns-video-museum]] [[twbs-bootstrap]] [[heyputer-everything]]
 
 **所属领域**: [[devops]]
 

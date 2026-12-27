@@ -34,7 +34,7 @@ The open-source cloud for agents & devs. Including Auth, Databases, Storage, Fun
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[mlflow-mlflow]] [[meta-astryx]] [[opendatalab-mineru]] [[thesysdev-openui]]
+[[meta-astryx]] [[lusor-ai-lusor]] [[future-agi-future-agi]] [[thysrael-horizon]] [[opendatalab-mineru]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

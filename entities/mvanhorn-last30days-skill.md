@@ -38,7 +38,7 @@ The #1 agentic social search engine. AI agent skill that researches any topic ac
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[google-or-tools]] [[zigzagboi1-v14.00-v14.23-research]] [[nextlevelbuilder-ui-ux-pro-max-skill]] [[affaan-m-ecc]]
+[[thysrael-horizon]] [[opendatalab-mineru]] [[agegr-pi-web]] [[google-or-tools]] [[panniantong-agent-reach]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

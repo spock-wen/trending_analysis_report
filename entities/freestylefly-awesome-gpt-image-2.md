@@ -38,7 +38,7 @@ Prompt as Code | GPT Image 2 / 2.5 提示词与案例库，530+ 个案例、20+ 
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[rxinnotrstar-rxinns-video-museum]] [[affaan-m-ecc]] [[twbs-bootstrap]] [[opendatalab-mineru]]
+[[vitejs-vite]] [[scenario-labs-skills]] [[future-agi-future-agi]] [[thysrael-horizon]] [[opendatalab-mineru]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
 

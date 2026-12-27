@@ -38,7 +38,7 @@ The fastest browser for AI agents to run browser automation, built for sharing y
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[rxinnotrstar-rxinns-video-museum]] [[affaan-m-ecc]] [[twbs-bootstrap]] [[opendatalab-mineru]]
+[[kalil0321-reverse-api-engineer]] [[thysrael-horizon]] [[opendatalab-mineru]] [[rxinnotrstar-rxinns-video-museum]] [[twbs-bootstrap]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

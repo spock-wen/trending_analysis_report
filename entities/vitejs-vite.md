@@ -36,7 +36,7 @@ Next generation frontend tooling. It's fast!
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[meta-astryx]] [[nvidia-noca]] [[scenario-labs-skills]] [[kalil0321-reverse-api-engineer]]
+[[scenario-labs-skills]] [[meta-astryx]] [[lusor-ai-lusor]] [[future-agi-future-agi]] [[kalil0321-reverse-api-engineer]]
 
 **所属领域**: [[web]] [[image-gen]]
 

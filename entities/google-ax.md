@@ -37,7 +37,7 @@ Google's open agentic orchestration runtime
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[armanlife-arman-vpn-client]] [[opendatalab-mineru]] [[aquasecurity-trivy]] [[huskerminion-techo5]]
+[[aquasecurity-trivy]] [[huskerminion-techo5]] [[thysrael-horizon]] [[opendatalab-mineru]] [[panniantong-agent-reach]]
 
 **所属领域**: [[ai-agent]]
 

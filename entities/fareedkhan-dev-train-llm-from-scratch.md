@@ -37,7 +37,7 @@ A straightforward method for training your LLM, from downloading data to generat
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[mlflow-mlflow]] [[nextlevelbuilder-ui-ux-pro-max-skill]] [[opendatalab-mineru]] [[kalil0321-reverse-api-engineer]]
+[[future-agi-future-agi]] [[thysrael-horizon]] [[opendatalab-mineru]] [[agegr-pi-web]] [[panniantong-agent-reach]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

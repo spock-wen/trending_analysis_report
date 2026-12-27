@@ -35,7 +35,7 @@ Unofficial Python API and agentic skill for Google NotebookLM. Full programmatic
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[armanlife-arman-vpn-client]] [[nextlevelbuilder-ui-ux-pro-max-skill]] [[opendatalab-mineru]] [[nvidia-noca]]
+[[kalil0321-reverse-api-engineer]] [[thysrael-horizon]] [[opendatalab-mineru]] [[agegr-pi-web]] [[sergebulaev-linkedin-skills]]
 
 **所属领域**: [[ai-agent]] [[web]] [[cli]]
 

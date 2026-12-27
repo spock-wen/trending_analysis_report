@@ -38,7 +38,7 @@ language: "Rust"
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[mlflow-mlflow]] [[xtool-org-xtool]] [[pydantic-monty]] [[danieldaeschle-rusty-teams]]
+[[lusor-ai-lusor]] [[fastrepl-anarlog]] [[koala73-worldmonitor]] [[1jehuang-jcode]] [[pydantic-monty]]
 
 **所属领域**: [[devops]]
 

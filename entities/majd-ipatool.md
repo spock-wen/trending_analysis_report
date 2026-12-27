@@ -35,7 +35,7 @@ Command-line tool that allows searching and downloading app packages (known as i
 
 ## 相关项目
 
-[[armanlife-arman-vpn-client]] [[sergebulaev-linkedin-skills]] [[kalil0321-reverse-api-engineer]] [[ccch1mneyyy-dsh-tui]] [[aquasecurity-trivy]]
+[[aquasecurity-trivy]] [[huskerminion-techo5]] [[kalil0321-reverse-api-engineer]] [[sergebulaev-linkedin-skills]] [[panniantong-agent-reach]]
 
 **所属领域**: [[cli]]
 

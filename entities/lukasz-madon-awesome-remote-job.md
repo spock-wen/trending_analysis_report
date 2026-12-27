@@ -34,7 +34,7 @@ A curated list of awesome remote jobs and resources. Inspired by https://github.
 
 ## 相关项目
 
-[[0x0funky-agent-sprite-forge]] [[kalil0321-reverse-api-engineer]] [[agegr-pi-web]] [[nvidia-noca]]
+[[0x0funky-agent-sprite-forge]] [[yushui2022-moltskin-browser]] [[agegr-pi-web]] [[kalil0321-reverse-api-engineer]]
 
 **所属领域**: [[web]]
 

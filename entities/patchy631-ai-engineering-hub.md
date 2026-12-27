@@ -34,7 +34,7 @@ In-depth tutorials on LLMs, RAGs and real-world AI agent applications.
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[mengto-skills]] [[opendatalab-mineru]] [[jamwithai-production-agentic-rag-course]] [[lyogavin-airllm]]
+[[hindsightai-hindsight]] [[lyogavin-airllm]] [[thysrael-horizon]] [[opendatalab-mineru]] [[jamwithai-production-agentic-rag-course]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

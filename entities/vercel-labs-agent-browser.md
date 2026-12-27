@@ -38,7 +38,7 @@ Browser automation CLI for AI agents
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[anthropics-claude-code-action]] [[armanlife-arman-vpn-client]] [[opendatalab-mineru]] [[nvidia-noca]]
+[[fastrepl-anarlog]] [[kalil0321-reverse-api-engineer]] [[thysrael-horizon]] [[opendatalab-mineru]] [[1jehuang-jcode]]
 
 **所属领域**: [[ai-agent]] [[web]] [[cli]]
 

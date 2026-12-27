@@ -38,7 +38,7 @@ The open-source app everyone uses to manage agents at work
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[armanlife-arman-vpn-client]] [[google-or-tools]] [[zigzagboi1-v14.00-v14.23-research]] [[affaan-m-ecc]]
+[[affaan-m-ecc]] [[meta-astryx]] [[lusor-ai-lusor]] [[kalil0321-reverse-api-engineer]] [[thysrael-horizon]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[science]]
 

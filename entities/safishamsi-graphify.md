@@ -34,7 +34,7 @@ AI coding assistant skill (Claude Code, Codex, OpenCode, Cursor, Gemini CLI, and
 
 ## 相关项目
 
-[[google-or-tools]] [[sergebulaev-linkedin-skills]] [[kalil0321-reverse-api-engineer]] [[armanlife-arman-vpn-client]] [[zigzagboi1-v14.00-v14.23-research]]
+[[lusor-ai-lusor]] [[thysrael-horizon]] [[sergebulaev-linkedin-skills]] [[affaan-m-ecc]] [[agegr-pi-web]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]] [[devops]] [[image-gen]] [[science]]
 

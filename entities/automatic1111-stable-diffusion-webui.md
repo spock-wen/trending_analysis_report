@@ -34,7 +34,7 @@ Stable Diffusion web UI
 
 ## 相关项目
 
-[[nextlevelbuilder-ui-ux-pro-max-skill]] [[opendatalab-mineru]] [[nvidia-noca]] [[scenario-labs-skills]] [[kalil0321-reverse-api-engineer]]
+[[vitejs-vite]] [[scenario-labs-skills]] [[future-agi-future-agi]] [[kalil0321-reverse-api-engineer]] [[thysrael-horizon]]
 
 **所属领域**: [[web]] [[image-gen]]
 

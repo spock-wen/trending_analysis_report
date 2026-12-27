@@ -34,7 +34,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[mlflow-mlflow]] [[meta-astryx]] [[opendatalab-mineru]] [[nvidia-physicsnemo]]
+[[meta-astryx]] [[lusor-ai-lusor]] [[future-agi-future-agi]] [[thysrael-horizon]] [[opendatalab-mineru]]
 
 **所属领域**: [[ai-agent]] [[data]] [[devops]]
 

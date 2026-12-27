@@ -34,5 +34,5 @@ A set of beautifully-designed, accessible components and a code distribution pla
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[thesysdev-openui]] [[agegr-pi-web]] [[meta-astryx]]
+[[meta-astryx]] [[agegr-pi-web]] [[anthropics-claude-code-action]] [[lusor-ai-lusor]]
 

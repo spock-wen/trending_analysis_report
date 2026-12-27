@@ -35,7 +35,7 @@ UI motion agent, a library of 43+ crafted transitions, a skill that fits your wo
 
 ## 相关项目
 
-[[cathrynlavery-diagram-design]] [[anthropics-claude-code-action]] [[mengto-skills]] [[opendatalab-mineru]] [[nvidia-noca]]
+[[shanraisshan-claude-code-best-practice]] [[kalil0321-reverse-api-engineer]] [[thysrael-horizon]] [[opendatalab-mineru]] [[mengto-skills]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

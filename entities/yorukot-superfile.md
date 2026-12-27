@@ -36,7 +36,7 @@ Pretty fancy and modern terminal file manager
 
 ## 相关项目
 
-[[armanlife-arman-vpn-client]] [[sergebulaev-linkedin-skills]] [[kalil0321-reverse-api-engineer]] [[ccch1mneyyy-dsh-tui]] [[aquasecurity-trivy]]
+[[aquasecurity-trivy]] [[huskerminion-techo5]] [[kalil0321-reverse-api-engineer]] [[sergebulaev-linkedin-skills]] [[panniantong-agent-reach]]
 
 **所属领域**: [[cli]]
 

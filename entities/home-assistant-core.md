@@ -36,7 +36,7 @@ language: "Python"
 
 ## 相关项目
 
-[[armanlife-arman-vpn-client]] [[nextlevelbuilder-ui-ux-pro-max-skill]] [[affaan-m-ecc]] [[opendatalab-mineru]] [[kalil0321-reverse-api-engineer]]
+[[affaan-m-ecc]] [[thysrael-horizon]] [[opendatalab-mineru]] [[panniantong-agent-reach]] [[armanlife-arman-vpn-client]]
 
 **所属领域**: [[security]]
 

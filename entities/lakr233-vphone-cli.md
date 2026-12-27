@@ -35,7 +35,7 @@ No description
 
 ## 相关项目
 
-[[seemoo-lab-openhaystack]] [[armanlife-arman-vpn-client]] [[vorssaint-vorssaint-utils]] [[sergebulaev-linkedin-skills]] [[kalil0321-reverse-api-engineer]]
+[[seemoo-lab-openhaystack]] [[manaflow-ai-cmux]] [[kalil0321-reverse-api-engineer]] [[vorssaint-vorssaint-utils]] [[xtool-org-xtool]]
 
 **所属领域**: [[cli]]
 

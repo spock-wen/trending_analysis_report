@@ -34,7 +34,7 @@ The fastest and the most accurate file search toolkit for AI agents, Neovim, Rus
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[anthropics-claude-code-action]] [[opendatalab-mineru]] [[pydantic-monty]] [[danieldaeschle-rusty-teams]]
+[[fastrepl-anarlog]] [[thysrael-horizon]] [[opendatalab-mineru]] [[1jehuang-jcode]] [[pydantic-monty]]
 
 **所属领域**: [[ai-agent]]
 

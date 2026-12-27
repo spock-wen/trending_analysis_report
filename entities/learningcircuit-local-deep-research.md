@@ -34,7 +34,7 @@ language: "Python"
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[armanlife-arman-vpn-client]] [[google-or-tools]] [[zigzagboi1-v14.00-v14.23-research]] [[nextlevelbuilder-ui-ux-pro-max-skill]]
+[[hindsightai-hindsight]] [[affaan-m-ecc]] [[thysrael-horizon]] [[opendatalab-mineru]] [[agegr-pi-web]]
 
 **所属领域**: [[ai-agent]] [[security]] [[education]] [[science]]
 

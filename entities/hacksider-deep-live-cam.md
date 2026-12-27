@@ -37,7 +37,7 @@ real time face swap and one-click video deepfake with only a single image
 
 ## 相关项目
 
-[[armanlife-arman-vpn-client]] [[nextlevelbuilder-ui-ux-pro-max-skill]] [[opendatalab-mineru]] [[sergebulaev-linkedin-skills]] [[scenario-labs-skills]]
+[[vitejs-vite]] [[scenario-labs-skills]] [[future-agi-future-agi]] [[kalil0321-reverse-api-engineer]] [[thysrael-horizon]]
 
 **所属领域**: [[cli]] [[image-gen]]
 

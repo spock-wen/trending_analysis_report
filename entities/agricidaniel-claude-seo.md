@@ -34,7 +34,7 @@ Universal SEO skill for Claude Code. 26 sub-skills + 19 sub-agents covering tech
 
 ## 相关项目
 
-[[elementalsouls-claude-bughunter]] [[anthropics-claude-code-action]] [[mlflow-mlflow]] [[nextlevelbuilder-ui-ux-pro-max-skill]] [[opendatalab-mineru]]
+[[php-php-src]] [[future-agi-future-agi]] [[zeux-meshoptimizer]] [[kalil0321-reverse-api-engineer]] [[thysrael-horizon]]
 
 **所属领域**: [[ai-agent]] [[web]] [[data]] [[erp]]
 

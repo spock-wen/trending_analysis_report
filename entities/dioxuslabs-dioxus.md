@@ -35,7 +35,7 @@ Fullstack app framework for web, desktop, and mobile.
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[nvidia-noca]] [[kalil0321-reverse-api-engineer]] [[0x0funky-agent-sprite-forge]] [[pydantic-monty]]
+[[fastrepl-anarlog]] [[kalil0321-reverse-api-engineer]] [[1jehuang-jcode]] [[pydantic-monty]] [[0x0funky-agent-sprite-forge]]
 
 **所属领域**: [[web]]
 

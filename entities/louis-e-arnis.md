@@ -35,7 +35,7 @@ Generate any location from the real world in Minecraft with a high level of deta
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[anthropics-claude-code-action]] [[opendatalab-mineru]] [[pydantic-monty]] [[danieldaeschle-rusty-teams]]
+[[fastrepl-anarlog]] [[thysrael-horizon]] [[opendatalab-mineru]] [[1jehuang-jcode]] [[pydantic-monty]]
 
 **所属领域**: [[ai-agent]]
 

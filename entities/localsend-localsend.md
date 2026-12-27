@@ -35,7 +35,7 @@ An open-source cross-platform alternative to AirDrop
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[flutter-flutter]] [[opendatalab-mineru]] [[alibaba-open-code-review]] [[ccch1mneyyy-dsh-go]]
+[[ccch1mneyyy-dsh-go]] [[thysrael-horizon]] [[opendatalab-mineru]] [[panniantong-agent-reach]] [[flutter-flutter]]
 
 **所属领域**: [[ai-agent]]
 

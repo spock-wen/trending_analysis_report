@@ -38,7 +38,7 @@ A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devo
 
 ## 相关项目
 
-[[cathrynlavery-diagram-design]] [[jakubantalik-transitions.dev]] [[mlflow-mlflow]] [[mengto-skills]] [[nvidia-noca]]
+[[shanraisshan-claude-code-best-practice]] [[lusor-ai-lusor]] [[kalil0321-reverse-api-engineer]] [[koala73-worldmonitor]] [[mengto-skills]]
 
 **所属领域**: [[web]] [[devops]]
 

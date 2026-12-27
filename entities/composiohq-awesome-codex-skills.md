@@ -37,7 +37,7 @@ A curated list of practical Codex skills for automating workflows across the Cod
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[armanlife-arman-vpn-client]] [[nextlevelbuilder-ui-ux-pro-max-skill]] [[opendatalab-mineru]] [[sergebulaev-linkedin-skills]]
+[[kalil0321-reverse-api-engineer]] [[thysrael-horizon]] [[opendatalab-mineru]] [[agegr-pi-web]] [[sergebulaev-linkedin-skills]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

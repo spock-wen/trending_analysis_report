@@ -34,7 +34,7 @@ The CLI and skills that turn any coding assistant into an expert at creating, ev
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[armanlife-arman-vpn-client]] [[mlflow-mlflow]] [[nextlevelbuilder-ui-ux-pro-max-skill]] [[nvidia-physicsnemo]]
+[[lusor-ai-lusor]] [[kalil0321-reverse-api-engineer]] [[thysrael-horizon]] [[opendatalab-mineru]] [[agegr-pi-web]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[devops]]
 

@@ -38,7 +38,7 @@ An autonomous agent for deep financial research
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[google-or-tools]] [[zigzagboi1-v14.00-v14.23-research]] [[affaan-m-ecc]] [[meta-astryx]]
+[[meta-astryx]] [[lusor-ai-lusor]] [[thysrael-horizon]] [[opendatalab-mineru]] [[anthropics-claude-code-action]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

@@ -35,5 +35,5 @@ Deepfakes Software For All
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[kalil0321-reverse-api-engineer]] [[nextlevelbuilder-ui-ux-pro-max-skill]] [[thysrael-horizon]]
+[[panniantong-agent-reach]] [[0x0funky-agent-sprite-forge]] [[thysrael-horizon]] [[opendatalab-mineru]]
 

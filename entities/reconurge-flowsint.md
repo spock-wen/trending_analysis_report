@@ -37,7 +37,7 @@ A modern platform for visual, flexible, and extensible graph-based investigation
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[armanlife-arman-vpn-client]] [[affaan-m-ecc]] [[meta-astryx]] [[thesysdev-openui]]
+[[affaan-m-ecc]] [[meta-astryx]] [[lusor-ai-lusor]] [[anthropics-claude-code-action]] [[armanlife-arman-vpn-client]]
 
 **所属领域**: [[security]]
 

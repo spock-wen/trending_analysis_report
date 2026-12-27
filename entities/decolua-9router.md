@@ -38,7 +38,7 @@ Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor, Cline, Copilot, An
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[rxinnotrstar-rxinns-video-museum]] [[armanlife-arman-vpn-client]] [[affaan-m-ecc]] [[twbs-bootstrap]]
+[[kalil0321-reverse-api-engineer]] [[thysrael-horizon]] [[opendatalab-mineru]] [[sergebulaev-linkedin-skills]] [[rxinnotrstar-rxinns-video-museum]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

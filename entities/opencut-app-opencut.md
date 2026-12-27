@@ -38,5 +38,5 @@ The open-source CapCut alternative
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[thesysdev-openui]] [[agegr-pi-web]] [[meta-astryx]]
+[[meta-astryx]] [[agegr-pi-web]] [[anthropics-claude-code-action]] [[lusor-ai-lusor]]
 

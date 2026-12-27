@@ -1,11 +1,11 @@
 # GitHub Trending Wiki Index
 
 > 内容目录。所有 wiki 页面按类型分组，每条一行：wikilink + 摘要。
-> 最后更新：2026-12-27 | 总页面：1004
+> 最后更新：2026-12-28 | 总页面：1009
 
 ## Entities
 
-- [[0x0funky-agent-sprite-forge|agent-sprite-forge]] — Agent skills that turn a request into 2D game art: character... 🆕
+- [[0x0funky-agent-sprite-forge|agent-sprite-forge]] — Agent skills that turn a request into 2D game art: character... 🔥
 - [[0x4m4-hexstrike-ai|hexstrike-ai]] — HexStrike AI MCP Agents is an advanced MCP server that lets ...
 - [[0xnyk-council-of-high-intelligence|council-of-high-intelligence]] — 18 AI personas deliberate your hardest decisions across mult...
 - [[1jehuang-jcode|jcode]] — High performance coding agent harness written in Rust, built... 🔥
@@ -29,7 +29,7 @@
 - [[ag-ui-protocol-ag-ui|ag-ui]] — AG-UI: the Agent-User Interaction Protocol. Bring Agents int...
 - [[agalwood-motrix|Motrix]] — A full-featured download manager. 🆕
 - [[agavra-tuicr|tuicr]] — a code review TUI with vim keybindings 🆕
-- [[agegr-pi-web|pi-web]] — Web UI for the pi coding agent
+- [[agegr-pi-web|pi-web]] — Web UI for the pi coding agent 🆕
 - [[agent-substrate-substrate|substrate]] — Agent Substrate: the core system 🆕
 - [[agentjido-jido|jido]] — 🤖 Autonomous agent framework for Elixir. Built for distribut...
 - [[agentscope-ai-agentscope|agentscope]] — Build and run agents you can see, understand and trust.
@@ -319,7 +319,7 @@
 - [[friedrich-m-unimate|UniMate]] — [SIGGRAPH Asia 2026] UniMate: One Unified Model to Animate D...
 - [[fspecii-ace-step-ui|ace-step-ui]] — 🎵 The Ultimate Open Source Suno Alternative - Professional U...
 - [[fujiwarachoki-moneyprinterv2|MoneyPrinterV2]] — Automate the process of making money online.
-- [[future-agi-future-agi|future-agi]] — Open-source, end-to-end platform for evaluating, observing, ... 🆕
+- [[future-agi-future-agi|future-agi]] — Open-source, end-to-end platform for evaluating, observing, ...
 - [[fxembed-fxembed|FxEmbed]] — Fix X/Twitter and Bluesky embeds! Use multiple images, video...
 - [[gabime-spdlog|spdlog]] — Fast C++ logging library.
 - [[galilai-group-stable-worldmodel|stable-worldmodel]] — A platform for reproducible world model research and evaluat... 🆕
@@ -394,6 +394,7 @@
 - [[hesreallyhim-awesome-claude-code|awesome-claude-code]] — A hand-picked collection of the finest of resources for the ...
 - [[hexo-ai-sia|sia]] — SIA is a Self Improving AI framework to autonomously improve...
 - [[heygen-com-hyperframes|hyperframes]] — Open-source AI video editor: edit your own footage, or creat... 🔥
+- [[heyputer-everything|everything]] — We're rebuilding and open-sourcing the world’s software from... 🆕
 - [[higgsfield-ai-higgsfield|higgsfield]] — Fault-tolerant, highly scalable GPU orchestration, and a mac... 🆕
 - [[hindsightai-hindsight|hindsight]] — Hindsight: Agent Memory That Learns 🔥
 - [[hiveforensics-ai-knolo-core|knolo-core]] — The open framework AI agents use to share knowledge with one... 🔥
@@ -535,6 +536,7 @@
 - [[lukilabs-craft-agents-oss|craft-agents-oss]] — No description 🆕
 - [[lum1104-understand-anything|Understand-Anything]] — Graphs that teach > graphs that impress. Turn any code into ... 🔥
 - [[luongnv89-claude-howto|claude-howto]] — A visual, example-driven guide to Claude Code — from basic c...
+- [[lusor-ai-lusor|lusor]] — Bring agents to mobile. Deploy real iPhones and Android devi... 🆕
 - [[lyogavin-airllm|airllm]] — AirLLM 2.8T LLM inference with single 4GB GPU 🔥
 - [[lz4-lz4|lz4]] — Extremely Fast Compression algorithm
 - [[m-abozaid-esp32-c3-adblock|esp32-c3-adblock]] — Pi-hole-class DNS ad-blocker on a $2 ESP32-C3 (no PSRAM): 53...
@@ -654,6 +656,7 @@
 - [[nvidia-physicsnemo|physicsnemo]] — PhysicsNeMo is an open-source framework for researching, imp... 🆕
 - [[nvidia-skillevaluator|SkillEvaluator]] — Multi-tier framework for evaluating AI agent skills and plug...
 - [[nvidia-skillspector|SkillSpector]] — Security scanner for AI agent skills. Detect vulnerabilities...
+- [[nvidia-warp|warp]] — A Python framework for GPU-accelerated simulation, robotics,... 🆕
 - [[nvlabs-sana|Sana]] — SANA: Efficient High-Resolution Image Synthesis with Linear ...
 - [[nvm-sh-nvm|nvm]] — Node Version Manager - POSIX-compliant bash script to manage...
 - [[oblien-openship|openship]] — Self-hosted deployment platform
@@ -675,6 +678,7 @@
 - [[openai-openai-cookbook|openai-cookbook]] — Examples and guides for using the OpenAI API
 - [[openai-plugins|plugins]] — OpenAI Plugins 🔥
 - [[openai-skills|skills]] — Skills Catalog for Codex
+- [[openai-whisper|whisper]] — Robust Speech Recognition via Large-Scale Weak Supervision 🆕
 - [[openbao-openbao|openbao]] — OpenBao is a software solution to manage, store, and distrib... 🆕
 - [[openbmb-chatdev|ChatDev]] — ChatDev 2.0: Dev All through LLM-powered Multi-Agent Collabo...
 - [[openbmb-voxcpm|VoxCPM]] — VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generati...
@@ -682,7 +686,7 @@
 - [[openclaw-openclaw|openclaw]] — The AI that really does things. Any OS. Any Platform. The lo...
 - [[opencut-app-opencut|OpenCut]] — The open-source CapCut alternative 🆕
 - [[opencv-opencv|opencv]] — Open Source Computer Vision Library
-- [[opendatalab-mineru|MinerU]] — Transforms complex documents like PDFs and Office docs into ...
+- [[opendatalab-mineru|MinerU]] — Transforms complex documents like PDFs and Office docs into ... 🆕
 - [[opendataloader-project-opendataloader-pdf|opendataloader-pdf]] — PDF Parser for AI-ready data. Automate PDF accessibility. Op...
 - [[opengeos-geolibre|GeoLibre]] — A lightweight, cloud-native GIS platform for visualizing, ex... 🔥
 - [[openhackai-openhack|OpenHack]] — The #1 Open Source Pentest Harness 🔥
@@ -786,7 +790,7 @@
 - [[rustfs-rustfs|rustfs]] — RustFS is an open-source, S3-compatible high-performance obj...
 - [[ruvnet-ruflo|ruflo]] — 🌊 The original agent harness. Deploy intelligent multi-playe... 🆕
 - [[ruvnet-ruview|RuView]] — π RuView turns commodity WiFi signals into real-time spatial...
-- [[rxinnotrstar-rxinns-video-museum|Rxinns-video-museum]] — 收录某些奇怪的视频。 🆕
+- [[rxinnotrstar-rxinns-video-museum|Rxinns-video-museum]] — 收录某些奇怪的视频。
 - [[ryancodrai-turbovec|turbovec]] — A vector index built on TurboQuant, written in Rust with Pyt...
 - [[ryanmcdermott-clean-code-javascript|clean-code-javascript]] — Clean Code concepts adapted for JavaScript
 - [[safishamsi-graphify|graphify]] — AI coding assistant skill (Claude Code, Codex, OpenCode, Cur...
@@ -973,6 +977,7 @@
 - [[yorukot-superfile|superfile]] — Pretty fancy and modern terminal file manager 🆕
 - [[yt-dlp-yt-dlp|yt-dlp]] — A feature-rich command-line audio/video downloader
 - [[yuliskov-smarttube|SmartTube]] — Browse media content with your own rules on Android TV 🆕
+- [[yushui2022-moltskin-browser|Moltskin-Browser]] — Open-source anti-detect fingerprint browser built on patched... 🆕
 - [[yynxxxxx-codex-x|Codex-X]] — OpenAI Codex 桌面端/CLI 的可视化管理工具，具有Provider/API 切换、会话同步、提示词注入、S...
 - [[z-lab-dflash|dflash]] — DFlash: Block Diffusion for Flash Speculative Decoding 🆕
 - [[z4nzu-hackingtool|hackingtool]] — ALL IN ONE Hacking Tool For Hackers 🔥

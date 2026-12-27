@@ -37,7 +37,7 @@ Self-hosted deployment platform
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[mlflow-mlflow]] [[meta-astryx]] [[thesysdev-openui]] [[xtool-org-xtool]]
+[[meta-astryx]] [[lusor-ai-lusor]] [[koala73-worldmonitor]] [[anthropics-claude-code-action]] [[mlflow-mlflow]]
 
 **所属领域**: [[devops]]
 

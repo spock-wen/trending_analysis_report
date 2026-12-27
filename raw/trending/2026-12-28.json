@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-28",
+  "scraped_at": "2026-12-28T07:00:12.590808",
+  "period": "daily",
+  "count": 13,
+  "projects": [
+    {
+      "rank": 1,
+      "repo": "Thysrael/Horizon",
+      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "language": "Python",
+      "stars_today": 1578,
+      "total_stars": 20962,
+      "url": "https://github.com/Thysrael/Horizon"
+    },
+    {
+      "rank": 2,
+      "repo": "0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "language": "Python",
+      "stars_today": 770,
+      "total_stars": 8907,
+      "url": "https://github.com/0x0funky/agent-sprite-forge"
+    },
+    {
+      "rank": 3,
+      "repo": "Panniantong/Agent-Reach",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "language": "Python",
+      "stars_today": 1925,
+      "total_stars": 126582,
+      "url": "https://github.com/Panniantong/Agent-Reach"
+    },
+    {
+      "rank": 4,
+      "repo": "sergebulaev/linkedin-skills",
+      "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "language": "Python",
+      "stars_today": 679,
+      "total_stars": 7997,
+      "url": "https://github.com/sergebulaev/linkedin-skills"
+    },
+    {
+      "rank": 5,
+      "repo": "google/or-tools",
+      "description": "Google's Operations Research tools:",
+      "language": "C++",
+      "stars_today": 645,
+      "total_stars": 15922,
+      "url": "https://github.com/google/or-tools"
+    },
+    {
+      "rank": 6,
+      "repo": "opendatalab/MinerU",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "language": "Python",
+      "stars_today": 962,
+      "total_stars": 87111,
+      "url": "https://github.com/opendatalab/MinerU"
+    },
+    {
+      "rank": 7,
+      "repo": "google-gemini/demolab",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "language": "JavaScript",
+      "stars_today": 505,
+      "total_stars": 11269,
+      "url": "https://github.com/google-gemini/demolab"
+    },
+    {
+      "rank": 8,
+      "repo": "openai/whisper",
+      "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
+      "language": "Python",
+      "stars_today": 249,
+      "total_stars": 116256,
+      "url": "https://github.com/openai/whisper"
+    },
+    {
+      "rank": 9,
+      "repo": "yushui2022/Moltskin-Browser",
+      "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+      "language": "Python",
+      "stars_today": 227,
+      "total_stars": 1116,
+      "url": "https://github.com/yushui2022/Moltskin-Browser"
+    },
+    {
+      "rank": 10,
+      "repo": "HeyPuter/everything",
+      "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
+      "language": "JavaScript",
+      "stars_today": 1465,
+      "total_stars": 14326,
+      "url": "https://github.com/HeyPuter/everything"
+    },
+    {
+      "rank": 11,
+      "repo": "agegr/pi-web",
+      "description": "Web UI for the pi coding agent",
+      "language": "TypeScript",
+      "stars_today": 196,
+      "total_stars": 9501,
+      "url": "https://github.com/agegr/pi-web"
+    },
+    {
+      "rank": 12,
+      "repo": "lusor-ai/lusor",
+      "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+      "language": "TypeScript",
+      "stars_today": 46,
+      "total_stars": 1679,
+      "url": "https://github.com/lusor-ai/lusor"
+    },
+    {
+      "rank": 13,
+      "repo": "NVIDIA/warp",
+      "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+      "language": "Python",
+      "stars_today": 208,
+      "total_stars": 8046,
+      "url": "https://github.com/NVIDIA/warp"
+    }
+  ]
+}

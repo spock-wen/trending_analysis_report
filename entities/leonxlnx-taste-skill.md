@@ -38,7 +38,7 @@ Taste-Skill - gives your AI good taste. stops the AI from generating boring, gen
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[rxinnotrstar-rxinns-video-museum]] [[affaan-m-ecc]] [[twbs-bootstrap]] [[opendatalab-mineru]]
+[[thysrael-horizon]] [[opendatalab-mineru]] [[rxinnotrstar-rxinns-video-museum]] [[twbs-bootstrap]] [[panniantong-agent-reach]]
 
 **所属领域**: [[ai-agent]]
 

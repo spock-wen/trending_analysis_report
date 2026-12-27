@@ -38,7 +38,7 @@ Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science,
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[google-or-tools]] [[mlflow-mlflow]] [[nextlevelbuilder-ui-ux-pro-max-skill]] [[affaan-m-ecc]]
+[[future-agi-future-agi]] [[thysrael-horizon]] [[opendatalab-mineru]] [[agegr-pi-web]] [[google-or-tools]]
 
 **所属领域**: [[ai-agent]] [[data]] [[science]]
 

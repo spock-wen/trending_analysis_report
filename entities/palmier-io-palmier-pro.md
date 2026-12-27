@@ -38,7 +38,7 @@ macOS video editor built for AI
 
 ## 相关项目
 
-[[seemoo-lab-openhaystack]] [[anthropics-claude-code-action]] [[vorssaint-vorssaint-utils]] [[opendatalab-mineru]] [[xtool-org-xtool]]
+[[seemoo-lab-openhaystack]] [[manaflow-ai-cmux]] [[vorssaint-vorssaint-utils]] [[xtool-org-xtool]] [[opendatalab-mineru]]
 
 **所属领域**: [[ai-agent]]
 

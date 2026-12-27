@@ -37,7 +37,7 @@ Next generation e2e testing framework for web and mobile apps.
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[meta-astryx]] [[nvidia-noca]] [[scenario-labs-skills]] [[kalil0321-reverse-api-engineer]]
+[[vitejs-vite]] [[scenario-labs-skills]] [[meta-astryx]] [[lusor-ai-lusor]] [[future-agi-future-agi]]
 
 **所属领域**: [[web]] [[image-gen]]
 

@@ -35,7 +35,7 @@ The all-in-one local AI studio for your desktop: chat, image and video generatio
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[armanlife-arman-vpn-client]] [[meta-astryx]] [[opendatalab-mineru]] [[sergebulaev-linkedin-skills]]
+[[vitejs-vite]] [[scenario-labs-skills]] [[meta-astryx]] [[lusor-ai-lusor]] [[future-agi-future-agi]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[image-gen]]
 

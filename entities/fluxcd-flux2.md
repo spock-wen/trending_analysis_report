@@ -34,5 +34,5 @@ Open and extensible continuous delivery solution for Kubernetes. Powered by GitO
 
 ## 相关项目
 
-[[aquasecurity-trivy]] [[alibaba-open-code-review]] [[armanlife-arman-vpn-client]] [[huskerminion-techo5]]
+[[aquasecurity-trivy]] [[huskerminion-techo5]] [[alibaba-open-code-review]] [[armanlife-arman-vpn-client]]
 

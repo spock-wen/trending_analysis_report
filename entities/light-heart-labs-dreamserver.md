@@ -34,7 +34,7 @@ Local AI anywhere, for everyone — LLM inference, chat UI, voice, agents, workf
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[gamer92000-echo-dot-assist]] [[nextlevelbuilder-ui-ux-pro-max-skill]] [[opendatalab-mineru]] [[scenario-labs-skills]]
+[[vitejs-vite]] [[scenario-labs-skills]] [[openai-whisper]] [[debpalash-voicestudio]] [[future-agi-future-agi]]
 
 **所属领域**: [[ai-agent]] [[image-gen]] [[audio]]
 

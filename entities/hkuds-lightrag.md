@@ -34,7 +34,7 @@ language: "Python"
 
 ## 相关项目
 
-[[nextlevelbuilder-ui-ux-pro-max-skill]] [[opendatalab-mineru]] [[scenario-labs-skills]] [[kalil0321-reverse-api-engineer]] [[future-agi-future-agi]]
+[[vitejs-vite]] [[scenario-labs-skills]] [[future-agi-future-agi]] [[thysrael-horizon]] [[opendatalab-mineru]]
 
 **所属领域**: [[image-gen]]
 

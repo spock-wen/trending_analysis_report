@@ -35,7 +35,7 @@ mini cli search engine for your docs, knowledge bases, meeting notes, whatever. 
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[armanlife-arman-vpn-client]] [[meta-astryx]] [[sergebulaev-linkedin-skills]] [[kalil0321-reverse-api-engineer]]
+[[meta-astryx]] [[lusor-ai-lusor]] [[kalil0321-reverse-api-engineer]] [[sergebulaev-linkedin-skills]] [[anthropics-claude-code-action]]
 
 **所属领域**: [[cli]]
 

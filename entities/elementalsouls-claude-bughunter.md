@@ -38,7 +38,7 @@ A Claude Code skill bundle for bug hunting and external red-team work - 85 skill
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[armanlife-arman-vpn-client]] [[mlflow-mlflow]] [[nextlevelbuilder-ui-ux-pro-max-skill]] [[nvidia-physicsnemo]]
+[[php-php-src]] [[lusor-ai-lusor]] [[zeux-meshoptimizer]] [[kalil0321-reverse-api-engineer]] [[thysrael-horizon]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[devops]] [[erp]]
 

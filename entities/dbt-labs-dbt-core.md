@@ -34,7 +34,7 @@ dbt enables data analysts and engineers to transform their data using the same p
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[mlflow-mlflow]] [[opendatalab-mineru]] [[future-agi-future-agi]] [[pydantic-monty]]
+[[fastrepl-anarlog]] [[future-agi-future-agi]] [[opendatalab-mineru]] [[1jehuang-jcode]] [[pydantic-monty]]
 
 **所属领域**: [[data]]
 

@@ -36,7 +36,7 @@ The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[nextlevelbuilder-ui-ux-pro-max-skill]] [[opendatalab-mineru]] [[kalil0321-reverse-api-engineer]] [[thysrael-horizon]]
+[[thysrael-horizon]] [[opendatalab-mineru]] [[agegr-pi-web]] [[panniantong-agent-reach]] [[0x0funky-agent-sprite-forge]]
 
 **所属领域**: [[ai-agent]]
 

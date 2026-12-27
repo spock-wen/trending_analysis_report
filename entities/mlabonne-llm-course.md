@@ -34,7 +34,7 @@ Course to get into Large Language Models (LLMs) with roadmaps and Colab notebook
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[mengto-skills]] [[opendatalab-mineru]] [[jamwithai-production-agentic-rag-course]] [[hindsightai-hindsight]]
+[[hindsightai-hindsight]] [[thysrael-horizon]] [[opendatalab-mineru]] [[jamwithai-production-agentic-rag-course]] [[mengto-skills]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

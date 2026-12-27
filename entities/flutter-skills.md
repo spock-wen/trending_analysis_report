@@ -34,7 +34,7 @@ No description
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[opendatalab-mineru]] [[alibaba-open-code-review]] [[agegr-pi-web]] [[ccch1mneyyy-dsh-go]]
+[[ccch1mneyyy-dsh-go]] [[thysrael-horizon]] [[opendatalab-mineru]] [[localsend-localsend]] [[panniantong-agent-reach]]
 
 **所属领域**: [[ai-agent]]
 

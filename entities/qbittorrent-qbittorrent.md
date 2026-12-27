@@ -35,7 +35,7 @@ qBittorrent BitTorrent client
 
 ## 相关项目
 
-[[armanlife-arman-vpn-client]] [[deepseek-ai-3fs]] [[google-or-tools]] [[sergebulaev-linkedin-skills]] [[kalil0321-reverse-api-engineer]]
+[[deepseek-ai-3fs]] [[zeux-meshoptimizer]] [[kalil0321-reverse-api-engineer]] [[sergebulaev-linkedin-skills]] [[google-or-tools]]
 
 **所属领域**: [[cli]]
 

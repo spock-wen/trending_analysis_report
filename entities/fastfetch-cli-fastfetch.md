@@ -35,7 +35,7 @@ A maintained, feature-rich and performance oriented, neofetch like system inform
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[armanlife-arman-vpn-client]] [[gamer92000-echo-dot-assist]] [[opendatalab-mineru]] [[sergebulaev-linkedin-skills]]
+[[php-php-src]] [[kalil0321-reverse-api-engineer]] [[thysrael-horizon]] [[genymobile-scrcpy]] [[opendatalab-mineru]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

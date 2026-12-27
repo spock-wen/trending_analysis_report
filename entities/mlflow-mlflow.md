@@ -34,7 +34,7 @@ The open source AI engineering platform for agents, LLMs, and ML models. MLflow 
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[nextlevelbuilder-ui-ux-pro-max-skill]] [[nvidia-physicsnemo]] [[opendatalab-mineru]] [[kalil0321-reverse-api-engineer]]
+[[lusor-ai-lusor]] [[future-agi-future-agi]] [[thysrael-horizon]] [[opendatalab-mineru]] [[agegr-pi-web]]
 
 **所属领域**: [[ai-agent]] [[data]] [[devops]]
 

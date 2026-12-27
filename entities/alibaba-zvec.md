@@ -37,7 +37,7 @@ A lightweight, lightning-fast, in-process vector database
 
 ## 相关项目
 
-[[deepseek-ai-3fs]] [[google-or-tools]] [[mlflow-mlflow]] [[opendatalab-mineru]] [[qbittorrent-qbittorrent]]
+[[deepseek-ai-3fs]] [[zeux-meshoptimizer]] [[future-agi-future-agi]] [[opendatalab-mineru]] [[google-or-tools]]
 
 **所属领域**: [[data]]
 

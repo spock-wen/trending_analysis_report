@@ -38,5 +38,5 @@ Open source inference engine that spreads models across your GPU, RAM, and SSD s
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[pydantic-monty]] [[fastrepl-anarlog]] [[danieldaeschle-rusty-teams]]
+[[pydantic-monty]] [[danieldaeschle-rusty-teams]] [[1jehuang-jcode]] [[fastrepl-anarlog]]
 

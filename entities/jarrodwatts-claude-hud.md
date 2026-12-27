@@ -37,7 +37,7 @@ A Claude Code plugin that shows what's happening - context usage, active tools, 
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[rxinnotrstar-rxinns-video-museum]] [[gamer92000-echo-dot-assist]] [[affaan-m-ecc]] [[twbs-bootstrap]]
+[[scenario-labs-skills]] [[openai-whisper]] [[debpalash-voicestudio]] [[thysrael-horizon]] [[opendatalab-mineru]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

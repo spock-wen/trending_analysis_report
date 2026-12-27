@@ -36,7 +36,7 @@ Get production-ready images, video, audio, and 3D from any AI agent: skills that
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[gamer92000-echo-dot-assist]] [[nextlevelbuilder-ui-ux-pro-max-skill]] [[opendatalab-mineru]] [[kalil0321-reverse-api-engineer]]
+[[vitejs-vite]] [[openai-whisper]] [[debpalash-voicestudio]] [[future-agi-future-agi]] [[thysrael-horizon]]
 
 **所属领域**: [[ai-agent]] [[image-gen]] [[audio]]
 

@@ -34,7 +34,7 @@ GenBI (Generative BI) for AI agents, an open-source, governed text-to-SQL throug
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[armanlife-arman-vpn-client]] [[mlflow-mlflow]] [[nextlevelbuilder-ui-ux-pro-max-skill]] [[opendatalab-mineru]]
+[[future-agi-future-agi]] [[kalil0321-reverse-api-engineer]] [[thysrael-horizon]] [[opendatalab-mineru]] [[agegr-pi-web]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]]
 

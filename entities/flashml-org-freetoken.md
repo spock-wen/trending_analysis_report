@@ -35,7 +35,7 @@ FreeToken brings datacenter-scale model serving to your desktop. Run massive mod
 
 ## 相关项目
 
-[[mlflow-mlflow]] [[nextlevelbuilder-ui-ux-pro-max-skill]] [[opendatalab-mineru]] [[kalil0321-reverse-api-engineer]] [[future-agi-future-agi]]
+[[future-agi-future-agi]] [[thysrael-horizon]] [[opendatalab-mineru]] [[panniantong-agent-reach]] [[mlflow-mlflow]]
 
 **所属领域**: [[data]]
 

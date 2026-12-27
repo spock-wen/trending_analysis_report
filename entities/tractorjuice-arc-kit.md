@@ -34,7 +34,7 @@ Enterprise Architecture Governance & Vendor Procurement Toolkit
 
 ## 相关项目
 
-[[cathrynlavery-diagram-design]] [[jakubantalik-transitions.dev]] [[elementalsouls-claude-bughunter]] [[mengto-skills]] [[nvidia-noca]]
+[[php-php-src]] [[shanraisshan-claude-code-best-practice]] [[zeux-meshoptimizer]] [[kalil0321-reverse-api-engineer]] [[mengto-skills]]
 
 **所属领域**: [[web]] [[erp]]
 

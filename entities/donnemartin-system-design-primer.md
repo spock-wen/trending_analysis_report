@@ -36,7 +36,7 @@ Learn how to design large-scale systems. Prep for the system design interview. I
 
 ## 相关项目
 
-[[nextlevelbuilder-ui-ux-pro-max-skill]] [[mengto-skills]] [[opendatalab-mineru]] [[jamwithai-production-agentic-rag-course]] [[kalil0321-reverse-api-engineer]]
+[[hindsightai-hindsight]] [[thysrael-horizon]] [[opendatalab-mineru]] [[jamwithai-production-agentic-rag-course]] [[mengto-skills]]
 
 **所属领域**: [[education]]
 

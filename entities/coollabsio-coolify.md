@@ -34,7 +34,7 @@ An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that 
 
 ## 相关项目
 
-[[armanlife-arman-vpn-client]] [[mlflow-mlflow]] [[nvidia-physicsnemo]] [[opendatalab-mineru]] [[sergebulaev-linkedin-skills]]
+[[grokability-snipe-it]] [[vitejs-vite]] [[scenario-labs-skills]] [[lusor-ai-lusor]] [[future-agi-future-agi]]
 
 **所属领域**: [[cli]] [[data]] [[devops]] [[image-gen]]
 

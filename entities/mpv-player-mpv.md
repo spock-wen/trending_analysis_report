@@ -34,7 +34,7 @@ language: "C"
 
 ## 相关项目
 
-[[armanlife-arman-vpn-client]] [[gamer92000-echo-dot-assist]] [[sergebulaev-linkedin-skills]] [[kalil0321-reverse-api-engineer]] [[antirez-ds4]]
+[[php-php-src]] [[kalil0321-reverse-api-engineer]] [[genymobile-scrcpy]] [[sergebulaev-linkedin-skills]] [[gamer92000-echo-dot-assist]]
 
 **所属领域**: [[cli]]
 

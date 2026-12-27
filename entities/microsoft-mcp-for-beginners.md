@@ -34,7 +34,7 @@ This open-source curriculum introduces the fundamentals of Model Context Protoco
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[mengto-skills]] [[opendatalab-mineru]] [[jamwithai-production-agentic-rag-course]] [[lyogavin-airllm]]
+[[hindsightai-hindsight]] [[patchy631-ai-engineering-hub]] [[lyogavin-airllm]] [[thysrael-horizon]] [[opendatalab-mineru]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

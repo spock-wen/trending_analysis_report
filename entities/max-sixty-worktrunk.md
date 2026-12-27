@@ -38,7 +38,7 @@ Worktrunk is a CLI for Git worktree management, designed for parallel AI agent w
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[anthropics-claude-code-action]] [[armanlife-arman-vpn-client]] [[opendatalab-mineru]] [[sergebulaev-linkedin-skills]]
+[[fastrepl-anarlog]] [[kalil0321-reverse-api-engineer]] [[thysrael-horizon]] [[opendatalab-mineru]] [[1jehuang-jcode]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

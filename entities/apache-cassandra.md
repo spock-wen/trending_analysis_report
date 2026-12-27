@@ -34,7 +34,7 @@ Open source transactional distributed database. Linear scalability and proven fa
 
 ## 相关项目
 
-[[koala73-worldmonitor]] [[elastic-elasticsearch]] [[floci-io-floci]] [[mlflow-mlflow]] [[thealgorithms-java]]
+[[thealgorithms-java]] [[lusor-ai-lusor]] [[future-agi-future-agi]] [[nvidia-physicsnemo]] [[opendatalab-mineru]]
 
 **所属领域**: [[data]] [[devops]]
 

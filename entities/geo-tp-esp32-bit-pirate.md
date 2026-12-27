@@ -34,7 +34,7 @@ A Hardware Hacking Tool with Web-Based CLI That Speaks Every Protocol
 
 ## 相关项目
 
-[[armanlife-arman-vpn-client]] [[deepseek-ai-3fs]] [[google-or-tools]] [[nvidia-noca]] [[qbittorrent-qbittorrent]]
+[[deepseek-ai-3fs]] [[zeux-meshoptimizer]] [[kalil0321-reverse-api-engineer]] [[sergebulaev-linkedin-skills]] [[google-or-tools]]
 
 **所属领域**: [[web]] [[cli]]
 

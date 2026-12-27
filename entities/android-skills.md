@@ -36,7 +36,7 @@ No description
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[opendatalab-mineru]] [[ravindu644-droidspaces-oss]] [[mahlernim-google-timeline-visualizer]] [[bannedbook-fanqiang]]
+[[mahlernim-google-timeline-visualizer]] [[thysrael-horizon]] [[opendatalab-mineru]] [[panniantong-agent-reach]] [[ravindu644-droidspaces-oss]]
 
 **所属领域**: [[ai-agent]]
 

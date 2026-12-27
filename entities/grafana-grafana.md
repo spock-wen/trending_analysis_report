@@ -34,7 +34,7 @@ The open and composable observability and data visualization platform. Visualize
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[mlflow-mlflow]] [[meta-astryx]] [[opendatalab-mineru]] [[nvidia-physicsnemo]]
+[[meta-astryx]] [[lusor-ai-lusor]] [[future-agi-future-agi]] [[opendatalab-mineru]] [[anthropics-claude-code-action]]
 
 **所属领域**: [[data]] [[devops]]
 

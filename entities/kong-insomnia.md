@@ -36,7 +36,7 @@ The open-source, cross-platform API client for GraphQL, REST, WebSockets, SSE an
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[armanlife-arman-vpn-client]] [[meta-astryx]] [[nvidia-noca]] [[sergebulaev-linkedin-skills]]
+[[meta-astryx]] [[lusor-ai-lusor]] [[kalil0321-reverse-api-engineer]] [[agegr-pi-web]] [[sergebulaev-linkedin-skills]]
 
 **所属领域**: [[web]] [[cli]]
 

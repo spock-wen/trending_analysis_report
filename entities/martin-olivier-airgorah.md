@@ -34,7 +34,7 @@ A WiFi security auditing software
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[anthropics-claude-code-action]] [[armanlife-arman-vpn-client]] [[affaan-m-ecc]] [[opendatalab-mineru]]
+[[affaan-m-ecc]] [[fastrepl-anarlog]] [[thysrael-horizon]] [[opendatalab-mineru]] [[1jehuang-jcode]]
 
 **所属领域**: [[ai-agent]] [[security]]
 

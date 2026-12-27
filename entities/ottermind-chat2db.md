@@ -35,7 +35,7 @@ language: "Java"
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[armanlife-arman-vpn-client]] [[elastic-elasticsearch]] [[floci-io-floci]] [[mlflow-mlflow]]
+[[thealgorithms-java]] [[future-agi-future-agi]] [[kalil0321-reverse-api-engineer]] [[thysrael-horizon]] [[elastic-elasticsearch]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]]
 

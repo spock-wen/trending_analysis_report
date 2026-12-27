@@ -35,7 +35,7 @@ No description
 
 ## 相关项目
 
-[[elementalsouls-claude-bughunter]] [[anthropics-claude-code-action]] [[meta-astryx]] [[thesysdev-openui]] [[obra-superpowers]]
+[[php-php-src]] [[meta-astryx]] [[lusor-ai-lusor]] [[zeux-meshoptimizer]] [[anthropics-claude-code-action]]
 
 **所属领域**: [[erp]]
 

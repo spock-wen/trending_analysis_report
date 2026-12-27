@@ -34,7 +34,7 @@ This repository started out as a learning in public project for myself and has n
 
 ## 相关项目
 
-[[mattpocock-skills]] [[koala73-worldmonitor]] [[armanlife-arman-vpn-client]] [[mlflow-mlflow]] [[mengto-skills]]
+[[hindsightai-hindsight]] [[lusor-ai-lusor]] [[mattpocock-skills]] [[nvm-sh-nvm]] [[kalil0321-reverse-api-engineer]]
 
 **所属领域**: [[cli]] [[devops]] [[education]]
 

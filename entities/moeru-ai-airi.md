@@ -38,7 +38,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[gamer92000-echo-dot-assist]] [[meta-astryx]] [[opendatalab-mineru]] [[nvidia-noca]]
+[[scenario-labs-skills]] [[meta-astryx]] [[lusor-ai-lusor]] [[openai-whisper]] [[debpalash-voicestudio]]
 
 **所属领域**: [[ai-agent]] [[web]] [[audio]]
 

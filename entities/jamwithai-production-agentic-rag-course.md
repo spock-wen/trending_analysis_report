@@ -37,7 +37,7 @@ No description
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[nextlevelbuilder-ui-ux-pro-max-skill]] [[mengto-skills]] [[opendatalab-mineru]] [[kalil0321-reverse-api-engineer]]
+[[hindsightai-hindsight]] [[thysrael-horizon]] [[opendatalab-mineru]] [[agegr-pi-web]] [[mengto-skills]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

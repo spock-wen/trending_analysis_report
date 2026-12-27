@@ -38,7 +38,7 @@ Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[rxinnotrstar-rxinns-video-museum]] [[mlflow-mlflow]] [[affaan-m-ecc]] [[twbs-bootstrap]]
+[[future-agi-future-agi]] [[thysrael-horizon]] [[opendatalab-mineru]] [[rxinnotrstar-rxinns-video-museum]] [[twbs-bootstrap]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

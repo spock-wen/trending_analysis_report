@@ -37,7 +37,7 @@ No description
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[deepseek-ai-3fs]] [[google-or-tools]] [[opendatalab-mineru]] [[qbittorrent-qbittorrent]]
+[[deepseek-ai-3fs]] [[zeux-meshoptimizer]] [[thysrael-horizon]] [[opendatalab-mineru]] [[google-or-tools]]
 
 **所属领域**: [[ai-agent]]
 

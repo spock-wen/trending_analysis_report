@@ -34,7 +34,7 @@ FlashKDA: high-performance Kimi Delta Attention kernels
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[deepseek-ai-deepep]] [[opendatalab-mineru]] [[deepseek-ai-deepgemm]] [[alibaba-open-code-review]]
+[[deepseek-ai-deepgemm]] [[deepseek-ai-deepep]] [[thysrael-horizon]] [[opendatalab-mineru]] [[panniantong-agent-reach]]
 
 **所属领域**: [[ai-agent]]
 

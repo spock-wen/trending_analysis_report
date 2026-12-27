@@ -37,7 +37,7 @@ DigitalPlat FreeDomain: Free Domain For Everyone
 
 ## 相关项目
 
-[[cathrynlavery-diagram-design]] [[jakubantalik-transitions.dev]] [[anthropics-claude-code-action]] [[mengto-skills]] [[opendatalab-mineru]]
+[[shanraisshan-claude-code-best-practice]] [[kalil0321-reverse-api-engineer]] [[thysrael-horizon]] [[opendatalab-mineru]] [[mengto-skills]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

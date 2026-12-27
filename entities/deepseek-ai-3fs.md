@@ -36,7 +36,7 @@ A high-performance distributed file system designed to address the challenges of
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[google-or-tools]] [[opendatalab-mineru]] [[qbittorrent-qbittorrent]] [[alibaba-open-code-review]]
+[[zeux-meshoptimizer]] [[thysrael-horizon]] [[opendatalab-mineru]] [[google-or-tools]] [[panniantong-agent-reach]]
 
 **所属领域**: [[ai-agent]]
 

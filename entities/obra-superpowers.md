@@ -38,7 +38,7 @@ An agentic skills framework & software development methodology that works.
 
 ## 相关项目
 
-[[mattpocock-skills]] [[anthropics-claude-code-action]] [[armanlife-arman-vpn-client]] [[elementalsouls-claude-bughunter]] [[opendatalab-mineru]]
+[[php-php-src]] [[mattpocock-skills]] [[nvm-sh-nvm]] [[zeux-meshoptimizer]] [[kalil0321-reverse-api-engineer]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[erp]]
 

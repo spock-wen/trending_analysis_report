@@ -34,7 +34,7 @@ Technical resources for AI developers to build applications, agents, and systems
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[mlflow-mlflow]] [[opendatalab-mineru]] [[future-agi-future-agi]] [[lyogavin-airllm]]
+[[patchy631-ai-engineering-hub]] [[future-agi-future-agi]] [[lyogavin-airllm]] [[thysrael-horizon]] [[opendatalab-mineru]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

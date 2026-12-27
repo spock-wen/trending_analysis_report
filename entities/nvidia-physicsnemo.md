@@ -35,7 +35,7 @@ PhysicsNeMo is an open-source framework for researching, implementing, training,
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[google-or-tools]] [[mlflow-mlflow]] [[nextlevelbuilder-ui-ux-pro-max-skill]] [[affaan-m-ecc]]
+[[lusor-ai-lusor]] [[thysrael-horizon]] [[opendatalab-mineru]] [[agegr-pi-web]] [[koala73-worldmonitor]]
 
 **所属领域**: [[ai-agent]] [[devops]] [[science]]
 

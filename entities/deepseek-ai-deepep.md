@@ -35,7 +35,7 @@ DeepEP: an efficient expert-parallel communication library
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[opendatalab-mineru]] [[deepseek-ai-deepgemm]] [[moonshotai-flashkda]] [[alibaba-open-code-review]]
+[[moonshotai-flashkda]] [[deepseek-ai-deepgemm]] [[thysrael-horizon]] [[opendatalab-mineru]] [[panniantong-agent-reach]]
 
 **所属领域**: [[ai-agent]]
 

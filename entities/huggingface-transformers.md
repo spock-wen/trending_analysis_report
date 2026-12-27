@@ -37,7 +37,7 @@ language: "Python"
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[gamer92000-echo-dot-assist]] [[nextlevelbuilder-ui-ux-pro-max-skill]] [[mengto-skills]] [[opendatalab-mineru]]
+[[hindsightai-hindsight]] [[scenario-labs-skills]] [[openai-whisper]] [[debpalash-voicestudio]] [[thysrael-horizon]]
 
 **所属领域**: [[ai-agent]] [[education]] [[audio]]
 

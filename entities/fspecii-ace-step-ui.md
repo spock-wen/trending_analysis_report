@@ -35,7 +35,7 @@ language: "JavaScript"
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[rxinnotrstar-rxinns-video-museum]] [[gamer92000-echo-dot-assist]] [[affaan-m-ecc]] [[twbs-bootstrap]]
+[[vitejs-vite]] [[scenario-labs-skills]] [[openai-whisper]] [[debpalash-voicestudio]] [[future-agi-future-agi]]
 
 **所属领域**: [[ai-agent]] [[image-gen]] [[audio]]
 

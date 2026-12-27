@@ -36,7 +36,7 @@ A lightweight, cloud-native GIS platform for visualizing, exploring, and analyzi
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[mlflow-mlflow]] [[meta-astryx]] [[nvidia-noca]] [[opendatalab-mineru]]
+[[meta-astryx]] [[lusor-ai-lusor]] [[future-agi-future-agi]] [[kalil0321-reverse-api-engineer]] [[agegr-pi-web]]
 
 **所属领域**: [[web]] [[data]]
 

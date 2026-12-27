@@ -38,7 +38,7 @@ Avoid common App Store and Google Play rejections. Open playbook and pre-submiss
 
 ## 相关项目
 
-[[mattpocock-skills]] [[anthropics-claude-code-action]] [[armanlife-arman-vpn-client]] [[mlflow-mlflow]] [[affaan-m-ecc]]
+[[affaan-m-ecc]] [[mattpocock-skills]] [[nvm-sh-nvm]] [[future-agi-future-agi]] [[kalil0321-reverse-api-engineer]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]] [[security]]
 

@@ -34,7 +34,7 @@ Open, Multi-modal Catalog for Data & AI
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[floci-io-floci]] [[mlflow-mlflow]] [[thealgorithms-java]] [[opendatalab-mineru]]
+[[thealgorithms-java]] [[future-agi-future-agi]] [[thysrael-horizon]] [[opendatalab-mineru]] [[elastic-elasticsearch]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

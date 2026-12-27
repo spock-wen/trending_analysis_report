@@ -36,7 +36,7 @@ Truly independent web browser
 
 ## 相关项目
 
-[[deepseek-ai-3fs]] [[google-or-tools]] [[nvidia-noca]] [[qbittorrent-qbittorrent]] [[kalil0321-reverse-api-engineer]]
+[[deepseek-ai-3fs]] [[zeux-meshoptimizer]] [[kalil0321-reverse-api-engineer]] [[google-or-tools]] [[0x0funky-agent-sprite-forge]]
 
 **所属领域**: [[web]]
 

@@ -38,7 +38,7 @@ A collection of notebooks/recipes showcasing some fun and effective ways of usin
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[opendatalab-mineru]] [[lyogavin-airllm]] [[xiaolai-the-craft-of-selfteaching]] [[alibaba-open-code-review]]
+[[patchy631-ai-engineering-hub]] [[lyogavin-airllm]] [[thysrael-horizon]] [[opendatalab-mineru]] [[panniantong-agent-reach]]
 
 **所属领域**: [[ai-agent]]
 

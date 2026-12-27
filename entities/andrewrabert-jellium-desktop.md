@@ -34,7 +34,7 @@ An unofficial desktop client for Jellyfin
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[armanlife-arman-vpn-client]] [[sergebulaev-linkedin-skills]] [[kalil0321-reverse-api-engineer]] [[ccch1mneyyy-dsh-tui]]
+[[fastrepl-anarlog]] [[kalil0321-reverse-api-engineer]] [[sergebulaev-linkedin-skills]] [[1jehuang-jcode]] [[pydantic-monty]]
 
 **所属领域**: [[cli]]
 

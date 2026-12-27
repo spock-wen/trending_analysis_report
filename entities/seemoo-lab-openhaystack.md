@@ -34,7 +34,7 @@ Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth d
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[vorssaint-vorssaint-utils]] [[opendatalab-mineru]] [[xtool-org-xtool]] [[manaflow-ai-cmux]]
+[[manaflow-ai-cmux]] [[vorssaint-vorssaint-utils]] [[xtool-org-xtool]] [[opendatalab-mineru]] [[thysrael-horizon]]
 
 **所属领域**: [[ai-agent]]
 

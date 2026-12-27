@@ -38,7 +38,7 @@ The open, self-hostable alternative to closed AI bots. Production-ready, fully c
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[meta-astryx]] [[opendatalab-mineru]] [[scenario-labs-skills]] [[thesysdev-openui]]
+[[vitejs-vite]] [[scenario-labs-skills]] [[meta-astryx]] [[lusor-ai-lusor]] [[future-agi-future-agi]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
 

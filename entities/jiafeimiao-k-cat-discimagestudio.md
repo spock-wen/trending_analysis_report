@@ -35,7 +35,7 @@ No description
 
 ## 相关项目
 
-[[sonarr-sonarr]] [[ntdevlabs-tiny11builder]] [[scenario-labs-skills]] [[future-agi-future-agi]] [[vitejs-vite]]
+[[zaneris-passenger]] [[vitejs-vite]] [[scenario-labs-skills]] [[future-agi-future-agi]] [[ntdevlabs-tiny11builder]]
 
 **所属领域**: [[image-gen]]
 

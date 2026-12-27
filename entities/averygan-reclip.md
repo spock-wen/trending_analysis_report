@@ -36,7 +36,7 @@ Download videos from almost any website. Lightweight, self-hosted media download
 
 ## 相关项目
 
-[[cathrynlavery-diagram-design]] [[jakubantalik-transitions.dev]] [[armanlife-arman-vpn-client]] [[mengto-skills]] [[nvidia-noca]]
+[[shanraisshan-claude-code-best-practice]] [[kalil0321-reverse-api-engineer]] [[sergebulaev-linkedin-skills]] [[mengto-skills]] [[cathrynlavery-diagram-design]]
 
 **所属领域**: [[web]] [[cli]]
 

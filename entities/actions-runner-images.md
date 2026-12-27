@@ -34,7 +34,7 @@ GitHub Actions runner images
 
 ## 相关项目
 
-[[armanlife-arman-vpn-client]] [[sergebulaev-linkedin-skills]] [[scenario-labs-skills]] [[raphire-win11debloat]] [[kalil0321-reverse-api-engineer]]
+[[vitejs-vite]] [[scenario-labs-skills]] [[zhaoxuya520-reverse-skill]] [[raphire-win11debloat]] [[future-agi-future-agi]]
 
 **所属领域**: [[cli]] [[image-gen]]
 

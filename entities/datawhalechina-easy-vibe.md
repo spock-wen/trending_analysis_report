@@ -36,7 +36,7 @@ language: "JavaScript"
 
 ## 相关项目
 
-[[rxinnotrstar-rxinns-video-museum]] [[mlflow-mlflow]] [[affaan-m-ecc]] [[twbs-bootstrap]] [[opendatalab-mineru]]
+[[hindsightai-hindsight]] [[future-agi-future-agi]] [[opendatalab-mineru]] [[jamwithai-production-agentic-rag-course]] [[mengto-skills]]
 
 **所属领域**: [[data]] [[education]]
 

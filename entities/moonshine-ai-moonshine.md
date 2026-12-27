@@ -34,7 +34,7 @@ Very low latency speech to text, intent recognition, and text to speech, for bui
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[deepseek-ai-3fs]] [[google-or-tools]] [[gamer92000-echo-dot-assist]] [[opendatalab-mineru]]
+[[scenario-labs-skills]] [[deepseek-ai-3fs]] [[openai-whisper]] [[debpalash-voicestudio]] [[zeux-meshoptimizer]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

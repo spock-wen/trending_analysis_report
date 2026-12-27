@@ -34,7 +34,7 @@ End-to-end, code-first tutorials for building production-grade GenAI agents. Fro
 
 ## 相关项目
 
-[[elementalsouls-claude-bughunter]] [[jamwithai-production-agentic-rag-course]] [[lyogavin-airllm]] [[xiaolai-the-craft-of-selfteaching]] [[php-php-src]]
+[[lusor-ai-lusor]] [[lyogavin-airllm]] [[thysrael-horizon]] [[openai-openai-cookbook]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]] [[devops]] [[education]] [[erp]]
 

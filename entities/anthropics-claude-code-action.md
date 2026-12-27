@@ -35,7 +35,7 @@ No description
 
 ## 相关项目
 
-[[meta-astryx]] [[opendatalab-mineru]] [[thesysdev-openui]] [[alibaba-open-code-review]] [[agegr-pi-web]]
+[[meta-astryx]] [[lusor-ai-lusor]] [[thysrael-horizon]] [[opendatalab-mineru]] [[panniantong-agent-reach]]
 
 **所属领域**: [[ai-agent]]
 

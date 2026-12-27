@@ -34,7 +34,7 @@ DevOps Interview Guide
 
 ## 相关项目
 
-[[nvidia-physicsnemo]] [[koala73-worldmonitor]] [[xtool-org-xtool]] [[mlflow-mlflow]]
+[[nvidia-physicsnemo]] [[koala73-worldmonitor]] [[mlflow-mlflow]] [[lusor-ai-lusor]]
 
 **所属领域**: [[devops]]
 

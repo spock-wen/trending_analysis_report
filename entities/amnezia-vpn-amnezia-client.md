@@ -34,7 +34,7 @@ Amnezia VPN Client (Desktop+Mobile)
 
 ## 相关项目
 
-[[armanlife-arman-vpn-client]] [[deepseek-ai-3fs]] [[google-or-tools]] [[affaan-m-ecc]] [[qbittorrent-qbittorrent]]
+[[deepseek-ai-3fs]] [[affaan-m-ecc]] [[zeux-meshoptimizer]] [[kalil0321-reverse-api-engineer]] [[sergebulaev-linkedin-skills]]
 
 **所属领域**: [[cli]] [[security]]
 

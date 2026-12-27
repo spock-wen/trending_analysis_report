@@ -38,7 +38,7 @@ Learn AI Engineering! Learn it. Build it. Ship it for others.
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[nextlevelbuilder-ui-ux-pro-max-skill]] [[mengto-skills]] [[opendatalab-mineru]] [[jamwithai-production-agentic-rag-course]]
+[[hindsightai-hindsight]] [[thysrael-horizon]] [[opendatalab-mineru]] [[agegr-pi-web]] [[mengto-skills]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

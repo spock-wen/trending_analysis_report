@@ -34,7 +34,7 @@ Open-source, end-to-end platform for evaluating, observing, and improving LLM an
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[mlflow-mlflow]] [[nextlevelbuilder-ui-ux-pro-max-skill]] [[opendatalab-mineru]] [[scenario-labs-skills]]
+[[vitejs-vite]] [[scenario-labs-skills]] [[thysrael-horizon]] [[opendatalab-mineru]] [[agegr-pi-web]]
 
 **所属领域**: [[ai-agent]] [[data]] [[image-gen]]
 

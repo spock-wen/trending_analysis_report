@@ -38,7 +38,7 @@ High performance coding agent harness written in Rust, built for heavy multi-age
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[opendatalab-mineru]] [[pydantic-monty]] [[danieldaeschle-rusty-teams]] [[alibaba-open-code-review]]
+[[fastrepl-anarlog]] [[thysrael-horizon]] [[opendatalab-mineru]] [[pydantic-monty]] [[panniantong-agent-reach]]
 
 **所属领域**: [[ai-agent]]
 

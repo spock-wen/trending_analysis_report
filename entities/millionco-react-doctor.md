@@ -36,7 +36,7 @@ Your agent writes bad React. This catches it
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[meta-astryx]] [[opendatalab-mineru]] [[thesysdev-openui]] [[alibaba-open-code-review]]
+[[meta-astryx]] [[lusor-ai-lusor]] [[thysrael-horizon]] [[opendatalab-mineru]] [[anthropics-claude-code-action]]
 
 **所属领域**: [[ai-agent]]
 

@@ -38,7 +38,7 @@ PDF Parser for AI-ready data. Automate PDF accessibility. Open-source.
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[elastic-elasticsearch]] [[floci-io-floci]] [[mlflow-mlflow]] [[thealgorithms-java]]
+[[thealgorithms-java]] [[future-agi-future-agi]] [[thysrael-horizon]] [[elastic-elasticsearch]] [[opendatalab-mineru]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

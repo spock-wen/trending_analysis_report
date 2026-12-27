@@ -1,20 +1,20 @@
 ---
 title: "agegr/pi-web"
 created: 2026-07-22
-updated: 2026-12-27
-last_active: 2026-12-27
+updated: 2026-12-28
+last_active: 2026-12-28
 type: tool
 tags: [typescript, ai-agent, web]
-sources: [raw/trending/2026-12-27.json]
+sources: [raw/trending/2026-12-28.json]
 confidence: high
-trending_count_daily: 4
+trending_count_daily: 5
 trending_count_weekly: 1
 trending_count_monthly: 0
-consecutive_days: 1
+consecutive_days: 2
 first_trending: 2026-07-22
-last_trending: 2026-12-27
+last_trending: 2026-12-28
 peak_rank: 10
-total_stars: 9291
+total_stars: 9501
 language: "TypeScript"
 ---
 
@@ -23,13 +23,14 @@ language: "TypeScript"
 Web UI for the pi coding agent
 
 - 语言: TypeScript
-- 上榜次数: 4 次
-- 连续上榜: 1 天
+- 上榜次数: 5 次
+- 连续上榜: 2 天
 - 最高排名: #10
 - 链接: [agegr/pi-web](https://github.com/agegr/pi-web)
 
 ## 上榜历史
 
+  - 2026-12-28: #11, +196⭐
   - 2026-12-27: #15, +126⭐
   - 2026-07-24: #10, +315⭐
   - 2026-07-23: #12, +314⭐
@@ -37,7 +38,7 @@ Web UI for the pi coding agent
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[meta-astryx]] [[opendatalab-mineru]] [[nvidia-noca]] [[kalil0321-reverse-api-engineer]]
+[[meta-astryx]] [[lusor-ai-lusor]] [[kalil0321-reverse-api-engineer]] [[thysrael-horizon]] [[opendatalab-mineru]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

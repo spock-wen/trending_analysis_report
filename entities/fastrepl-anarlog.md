@@ -38,7 +38,7 @@ Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[anthropics-claude-code-action]] [[mlflow-mlflow]] [[opendatalab-mineru]] [[future-agi-future-agi]]
+[[future-agi-future-agi]] [[thysrael-horizon]] [[opendatalab-mineru]] [[1jehuang-jcode]] [[pydantic-monty]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

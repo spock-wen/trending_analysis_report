@@ -35,7 +35,7 @@ Open source, privacy-first web analytics. Lightweight, cookie-free Google Analyt
 
 ## 相关项目
 
-[[armanlife-arman-vpn-client]] [[agentjido-jido]] [[mlflow-mlflow]] [[affaan-m-ecc]] [[nvidia-noca]]
+[[agentjido-jido]] [[affaan-m-ecc]] [[future-agi-future-agi]] [[kalil0321-reverse-api-engineer]] [[opendatalab-mineru]]
 
 **所属领域**: [[web]] [[data]] [[security]]
 

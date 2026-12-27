@@ -36,7 +36,7 @@ A list of tools that are open-source, in-browser, and require no-signups!
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[meta-astryx]] [[nvidia-noca]] [[kalil0321-reverse-api-engineer]] [[thesysdev-openui]]
+[[meta-astryx]] [[lusor-ai-lusor]] [[kalil0321-reverse-api-engineer]] [[agegr-pi-web]] [[anthropics-claude-code-action]]
 
 **所属领域**: [[web]]
 

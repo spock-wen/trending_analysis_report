@@ -35,5 +35,5 @@ Anki is a smart spaced repetition flashcard program
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[pydantic-monty]] [[fastrepl-anarlog]] [[danieldaeschle-rusty-teams]]
+[[pydantic-monty]] [[danieldaeschle-rusty-teams]] [[1jehuang-jcode]] [[fastrepl-anarlog]]
 

@@ -34,7 +34,7 @@ A simple tool for coordinating several AI agents.
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[opendatalab-mineru]] [[penpot-penpot]] [[alibaba-open-code-review]] [[agegr-pi-web]]
+[[thysrael-horizon]] [[opendatalab-mineru]] [[penpot-penpot]] [[panniantong-agent-reach]] [[agegr-pi-web]]
 
 **所属领域**: [[ai-agent]]
 

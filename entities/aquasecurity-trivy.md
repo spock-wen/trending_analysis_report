@@ -38,7 +38,7 @@ Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes
 
 ## 相关项目
 
-[[affaan-m-ecc]] [[huskerminion-techo5]] [[thysrael-horizon]] [[opendatalab-mineru]] [[panniantong-agent-reach]]
+[[thysrael-horizon]] [[affaan-m-ecc]] [[armanlife-arman-vpn-client]] [[alibaba-open-code-review]] [[bittersecurity-decepticon]]
 
 **所属领域**: [[ai-agent]] [[security]]
 

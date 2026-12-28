@@ -38,7 +38,7 @@ Your Personal AI super intelligence. A brain that builds a local-first memory of
 
 ## 相关项目
 
-[[fastrepl-anarlog]] [[thysrael-horizon]] [[opendatalab-mineru]] [[1jehuang-jcode]] [[pydantic-monty]]
+[[thysrael-horizon]] [[affaan-m-ecc]] [[1jehuang-jcode]] [[google-or-tools]] [[thisnick-agent-wechat]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

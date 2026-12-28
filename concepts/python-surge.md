@@ -1,7 +1,7 @@
 ---
 title: "Python Ecosystem Surge"
 created: 2026-06-07
-updated: 2026-12-28
+updated: 2026-12-29
 type: concept
 tags: [python, surge]
 confidence: medium
@@ -11,11 +11,11 @@ confidence: medium
 
 ## 信号概述
 
-2026-12-28 检测到 Python 领域有 8 个项目同时上榜，表明该语言生态近期活跃度显著上升。
+2026-12-29 检测到 Python 领域有 8 个项目同时上榜，表明该语言生态近期活跃度显著上升。
 
 ## 上榜项目（8 个）
 
-[[thysrael-horizon]] [[0x0funky-agent-sprite-forge]] [[panniantong-agent-reach]] [[sergebulaev-linkedin-skills]] [[opendatalab-mineru]] [[openai-whisper]] [[yushui2022-moltskin-browser]] [[nvidia-warp]]
+[[0x0funky-agent-sprite-forge]] [[thysrael-horizon]] [[bittersecurity-decepticon]] [[nvidia-warp]] [[yushui2022-moltskin-browser]] [[panniantong-agent-reach]] [[opendatalab-mineru]] [[sergebulaev-linkedin-skills]]
 
 ## 语言分布
 

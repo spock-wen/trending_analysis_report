@@ -34,7 +34,7 @@ language: "Elixir"
 
 ## 相关项目
 
-[[thysrael-horizon]] [[opendatalab-mineru]] [[plausible-analytics]] [[panniantong-agent-reach]] [[teslamate-org-teslamate]]
+[[thysrael-horizon]] [[bittersecurity-decepticon]] [[plausible-analytics]] [[opendatalab-mineru]] [[panniantong-agent-reach]]
 
 **所属领域**: [[ai-agent]]
 

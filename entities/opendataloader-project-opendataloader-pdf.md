@@ -38,7 +38,7 @@ PDF Parser for AI-ready data. Automate PDF accessibility. Open-source.
 
 ## 相关项目
 
-[[thealgorithms-java]] [[future-agi-future-agi]] [[thysrael-horizon]] [[elastic-elasticsearch]] [[opendatalab-mineru]]
+[[thysrael-horizon]] [[elastic-elasticsearch]] [[mlflow-mlflow]] [[bittersecurity-decepticon]] [[alibaba-open-code-review]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

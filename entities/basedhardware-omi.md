@@ -34,7 +34,7 @@ AI that sees your screen, listens to your conversations and tells you what to do
 
 ## 相关项目
 
-[[ccch1mneyyy-dsh-go]] [[thysrael-horizon]] [[opendatalab-mineru]] [[localsend-localsend]] [[panniantong-agent-reach]]
+[[thysrael-horizon]] [[localsend-localsend]] [[bittersecurity-decepticon]] [[ccch1mneyyy-dsh-go]] [[flutter-flutter]]
 
 **所属领域**: [[ai-agent]]
 

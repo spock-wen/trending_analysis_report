@@ -35,7 +35,7 @@ Generate any location from the real world in Minecraft with a high level of deta
 
 ## 相关项目
 
-[[fastrepl-anarlog]] [[thysrael-horizon]] [[opendatalab-mineru]] [[1jehuang-jcode]] [[pydantic-monty]]
+[[thysrael-horizon]] [[1jehuang-jcode]] [[thisnick-agent-wechat]] [[bittersecurity-decepticon]] [[fastrepl-anarlog]]
 
 **所属领域**: [[ai-agent]]
 

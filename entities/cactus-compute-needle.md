@@ -38,5 +38,5 @@ Automation foundation model for tiny devices: 2-bit, 8-29 MB, tool calls, struct
 
 ## 相关项目
 
-[[panniantong-agent-reach]] [[0x0funky-agent-sprite-forge]] [[thysrael-horizon]] [[opendatalab-mineru]]
+[[panniantong-agent-reach]] [[thysrael-horizon]] [[bittersecurity-decepticon]] [[opendatalab-mineru]]
 

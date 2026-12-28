@@ -34,7 +34,7 @@ A new type of shell
 
 ## 相关项目
 
-[[fastrepl-anarlog]] [[kalil0321-reverse-api-engineer]] [[sergebulaev-linkedin-skills]] [[1jehuang-jcode]] [[pydantic-monty]]
+[[1jehuang-jcode]] [[thisnick-agent-wechat]] [[fastrepl-anarlog]] [[sergebulaev-linkedin-skills]] [[kalil0321-reverse-api-engineer]]
 
 **所属领域**: [[cli]]
 

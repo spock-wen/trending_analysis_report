@@ -35,7 +35,7 @@ Create Reddit Videos with just✨ one command ✨
 
 ## 相关项目
 
-[[kalil0321-reverse-api-engineer]] [[thysrael-horizon]] [[opendatalab-mineru]] [[sergebulaev-linkedin-skills]] [[panniantong-agent-reach]]
+[[thysrael-horizon]] [[thisnick-agent-wechat]] [[bittersecurity-decepticon]] [[sergebulaev-linkedin-skills]] [[kalil0321-reverse-api-engineer]]
 
 **所属领域**: [[cli]]
 

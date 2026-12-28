@@ -34,7 +34,7 @@ Fine-tune LLMs from one YAML. Layer streaming trains an 8B model on a 4 GB lapto
 
 ## 相关项目
 
-[[thysrael-horizon]] [[opendatalab-mineru]] [[agegr-pi-web]] [[panniantong-agent-reach]] [[0x0funky-agent-sprite-forge]]
+[[panniantong-agent-reach]] [[thysrael-horizon]] [[bittersecurity-decepticon]] [[opendatalab-mineru]]
 
 **所属领域**: [[ai-agent]]
 

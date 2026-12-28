@@ -36,7 +36,7 @@ Sample code and notebooks for Generative AI on Google Cloud, with Gemini on Vert
 
 ## 相关项目
 
-[[patchy631-ai-engineering-hub]] [[lyogavin-airllm]] [[thysrael-horizon]] [[opendatalab-mineru]] [[panniantong-agent-reach]]
+[[thysrael-horizon]] [[xiaolai-the-craft-of-selfteaching]] [[bittersecurity-decepticon]] [[lyogavin-airllm]] [[patchy631-ai-engineering-hub]]
 
 **所属领域**: [[ai-agent]]
 

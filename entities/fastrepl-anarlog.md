@@ -38,7 +38,7 @@ Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite
 
 ## 相关项目
 
-[[future-agi-future-agi]] [[thysrael-horizon]] [[opendatalab-mineru]] [[1jehuang-jcode]] [[pydantic-monty]]
+[[thysrael-horizon]] [[1jehuang-jcode]] [[mlflow-mlflow]] [[thisnick-agent-wechat]] [[bittersecurity-decepticon]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

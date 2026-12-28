@@ -36,7 +36,7 @@ No description
 
 ## 相关项目
 
-[[thysrael-horizon]] [[opendatalab-mineru]] [[google-or-tools]] [[panniantong-agent-reach]] [[zigzagboi1-v14.00-v14.23-research]]
+[[thysrael-horizon]] [[affaan-m-ecc]] [[google-or-tools]] [[bittersecurity-decepticon]] [[opendatalab-mineru]]
 
 **所属领域**: [[science]]
 

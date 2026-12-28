@@ -38,7 +38,7 @@ A specialized Claude Code workspace for creating long-form, SEO-optimized blog c
 
 ## 相关项目
 
-[[php-php-src]] [[affaan-m-ecc]] [[zeux-meshoptimizer]] [[thysrael-horizon]] [[opendatalab-mineru]]
+[[thysrael-horizon]] [[affaan-m-ecc]] [[php-php-src]] [[google-or-tools]] [[bittersecurity-decepticon]]
 
 **所属领域**: [[ai-agent]] [[erp]] [[science]]
 

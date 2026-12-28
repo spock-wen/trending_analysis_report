@@ -38,7 +38,7 @@ language: "HTML"
 
 ## 相关项目
 
-[[shanraisshan-claude-code-best-practice]] [[future-agi-future-agi]] [[kalil0321-reverse-api-engineer]] [[thysrael-horizon]] [[opendatalab-mineru]]
+[[thysrael-horizon]] [[mlflow-mlflow]] [[bittersecurity-decepticon]] [[alibaba-open-code-review]] [[cathrynlavery-diagram-design]]
 
 **所属领域**: [[ai-agent]] [[web]] [[data]]
 

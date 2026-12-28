@@ -34,7 +34,7 @@ language: "HTML"
 
 ## 相关项目
 
-[[hindsightai-hindsight]] [[shanraisshan-claude-code-best-practice]] [[kalil0321-reverse-api-engineer]] [[jamwithai-production-agentic-rag-course]] [[mengto-skills]]
+[[cathrynlavery-diagram-design]] [[yushui2022-moltskin-browser]] [[nvidia-warp]] [[mengto-skills]] [[0x0funky-agent-sprite-forge]]
 
 **所属领域**: [[web]] [[education]]
 

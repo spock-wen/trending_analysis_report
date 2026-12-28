@@ -38,7 +38,7 @@ Firecrawl is the knowledge infrastructure to make your agents smarter. It connec
 
 ## 相关项目
 
-[[meta-astryx]] [[lusor-ai-lusor]] [[kalil0321-reverse-api-engineer]] [[thysrael-horizon]] [[opendatalab-mineru]]
+[[thysrael-horizon]] [[anthropics-claude-code-action]] [[mlflow-mlflow]] [[bittersecurity-decepticon]] [[yushui2022-moltskin-browser]]
 
 **所属领域**: [[ai-agent]] [[web]] [[devops]]
 

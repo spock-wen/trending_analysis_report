@@ -38,7 +38,7 @@ A tool for creating and running Linux containers using lightweight virtual machi
 
 ## 相关项目
 
-[[seemoo-lab-openhaystack]] [[manaflow-ai-cmux]] [[vorssaint-vorssaint-utils]] [[xtool-org-xtool]] [[opendatalab-mineru]]
+[[thysrael-horizon]] [[seemoo-lab-openhaystack]] [[xtool-org-xtool]] [[bittersecurity-decepticon]] [[vorssaint-vorssaint-utils]]
 
 **所属领域**: [[ai-agent]]
 

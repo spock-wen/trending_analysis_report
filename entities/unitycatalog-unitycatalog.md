@@ -34,7 +34,7 @@ Open, Multi-modal Catalog for Data & AI
 
 ## 相关项目
 
-[[thealgorithms-java]] [[future-agi-future-agi]] [[thysrael-horizon]] [[opendatalab-mineru]] [[elastic-elasticsearch]]
+[[thysrael-horizon]] [[elastic-elasticsearch]] [[mlflow-mlflow]] [[bittersecurity-decepticon]] [[alibaba-open-code-review]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

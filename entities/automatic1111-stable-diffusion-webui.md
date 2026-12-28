@@ -34,7 +34,7 @@ Stable Diffusion web UI
 
 ## 相关项目
 
-[[vitejs-vite]] [[scenario-labs-skills]] [[future-agi-future-agi]] [[kalil0321-reverse-api-engineer]] [[thysrael-horizon]]
+[[thysrael-horizon]] [[scenario-labs-skills]] [[vitejs-vite]] [[bittersecurity-decepticon]] [[future-agi-future-agi]]
 
 **所属领域**: [[web]] [[image-gen]]
 

@@ -34,7 +34,7 @@ GitHub Actions runner images
 
 ## 相关项目
 
-[[vitejs-vite]] [[scenario-labs-skills]] [[zhaoxuya520-reverse-skill]] [[raphire-win11debloat]] [[future-agi-future-agi]]
+[[raphire-win11debloat]] [[scenario-labs-skills]] [[zhaoxuya520-reverse-skill]] [[vitejs-vite]] [[thisnick-agent-wechat]]
 
 **所属领域**: [[cli]] [[image-gen]]
 

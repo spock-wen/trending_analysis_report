@@ -34,7 +34,7 @@ No description
 
 ## 相关项目
 
-[[php-php-src]] [[meta-astryx]] [[lusor-ai-lusor]] [[zeux-meshoptimizer]] [[anthropics-claude-code-action]]
+[[anthropics-claude-code-action]] [[php-php-src]] [[yushui2022-moltskin-browser]] [[lusor-ai-lusor]] [[meta-astryx]]
 
 **所属领域**: [[erp]]
 

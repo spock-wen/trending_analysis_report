@@ -37,7 +37,7 @@ Fast, easy and reliable testing for anything that runs in a browser.
 
 ## 相关项目
 
-[[meta-astryx]] [[lusor-ai-lusor]] [[kalil0321-reverse-api-engineer]] [[agegr-pi-web]] [[anthropics-claude-code-action]]
+[[anthropics-claude-code-action]] [[yushui2022-moltskin-browser]] [[0x0funky-agent-sprite-forge]] [[kalil0321-reverse-api-engineer]] [[lusor-ai-lusor]]
 
 **所属领域**: [[web]]
 

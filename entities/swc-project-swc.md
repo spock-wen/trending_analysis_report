@@ -36,7 +36,7 @@ Rust-based platform for the Web
 
 ## 相关项目
 
-[[fastrepl-anarlog]] [[kalil0321-reverse-api-engineer]] [[1jehuang-jcode]] [[pydantic-monty]] [[0x0funky-agent-sprite-forge]]
+[[1jehuang-jcode]] [[thisnick-agent-wechat]] [[fastrepl-anarlog]] [[yushui2022-moltskin-browser]] [[0x0funky-agent-sprite-forge]]
 
 **所属领域**: [[web]]
 

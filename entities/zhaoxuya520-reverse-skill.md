@@ -38,7 +38,7 @@ Reverse Engineering / Authorized Penetration Testing / Security Research Skill R
 
 ## 相关项目
 
-[[affaan-m-ecc]] [[actions-runner-images]] [[raphire-win11debloat]] [[kalil0321-reverse-api-engineer]] [[thysrael-horizon]]
+[[raphire-win11debloat]] [[thysrael-horizon]] [[affaan-m-ecc]] [[google-or-tools]] [[thisnick-agent-wechat]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[security]] [[science]]
 

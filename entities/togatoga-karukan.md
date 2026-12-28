@@ -34,5 +34,5 @@ Japanese Input Method System for Linux, macOS, Neural Kana-Kanji Conversion Engi
 
 ## 相关项目
 
-[[pydantic-monty]] [[danieldaeschle-rusty-teams]] [[1jehuang-jcode]] [[fastrepl-anarlog]]
+[[fastrepl-anarlog]] [[1jehuang-jcode]] [[pydantic-monty]] [[thisnick-agent-wechat]]
 

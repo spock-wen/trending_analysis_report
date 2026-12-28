@@ -35,7 +35,7 @@ No description
 
 ## 相关项目
 
-[[zaneris-passenger]] [[vitejs-vite]] [[scenario-labs-skills]] [[future-agi-future-agi]] [[ntdevlabs-tiny11builder]]
+[[scenario-labs-skills]] [[vitejs-vite]] [[future-agi-future-agi]] [[hacksider-deep-live-cam]] [[ntdevlabs-tiny11builder]]
 
 **所属领域**: [[image-gen]]
 

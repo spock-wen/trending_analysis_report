@@ -34,7 +34,7 @@ language: ""
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[mlflow-mlflow]] [[alibaba-open-code-review]] [[future-agi-future-agi]]
+[[alibaba-open-code-review]] [[future-agi-future-agi]] [[mlflow-mlflow]] [[opendatalab-mineru]]
 
 **所属领域**: [[data]]
 

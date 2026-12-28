@@ -35,7 +35,7 @@ A self-hosted data logger for your Tesla 🚘 [main maintainer=@JakobLichterfeld
 
 ## 相关项目
 
-[[agentjido-jido]] [[future-agi-future-agi]] [[thysrael-horizon]] [[opendatalab-mineru]] [[panniantong-agent-reach]]
+[[thysrael-horizon]] [[mlflow-mlflow]] [[agentjido-jido]] [[bittersecurity-decepticon]] [[alibaba-open-code-review]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

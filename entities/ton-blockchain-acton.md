@@ -34,7 +34,7 @@ Toolchain for TON smart contract development and beyond
 
 ## 相关项目
 
-[[fastrepl-anarlog]] [[thysrael-horizon]] [[opendatalab-mineru]] [[1jehuang-jcode]] [[pydantic-monty]]
+[[thysrael-horizon]] [[1jehuang-jcode]] [[thisnick-agent-wechat]] [[bittersecurity-decepticon]] [[fastrepl-anarlog]]
 
 **所属领域**: [[ai-agent]]
 

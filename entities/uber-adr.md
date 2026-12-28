@@ -35,7 +35,7 @@ ADR secures enterprise AI agents through observability, security benchmarking, a
 
 ## 相关项目
 
-[[php-php-src]] [[affaan-m-ecc]] [[lusor-ai-lusor]] [[zeux-meshoptimizer]] [[thysrael-horizon]]
+[[thysrael-horizon]] [[affaan-m-ecc]] [[php-php-src]] [[mlflow-mlflow]] [[armanlife-arman-vpn-client]]
 
 **所属领域**: [[ai-agent]] [[devops]] [[security]] [[erp]]
 

@@ -34,7 +34,7 @@ Free, open-source Sidecar/Duet alternative — use your iPhone or iPad as a true
 
 ## 相关项目
 
-[[seemoo-lab-openhaystack]] [[lusor-ai-lusor]] [[manaflow-ai-cmux]] [[vorssaint-vorssaint-utils]] [[xtool-org-xtool]]
+[[seemoo-lab-openhaystack]] [[mlflow-mlflow]] [[xtool-org-xtool]] [[vorssaint-vorssaint-utils]] [[lusor-ai-lusor]]
 
 **所属领域**: [[devops]]
 

@@ -35,7 +35,7 @@ A maintained, feature-rich and performance oriented, neofetch like system inform
 
 ## 相关项目
 
-[[php-php-src]] [[kalil0321-reverse-api-engineer]] [[thysrael-horizon]] [[genymobile-scrcpy]] [[opendatalab-mineru]]
+[[thysrael-horizon]] [[php-php-src]] [[thisnick-agent-wechat]] [[bittersecurity-decepticon]] [[gamer92000-echo-dot-assist]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

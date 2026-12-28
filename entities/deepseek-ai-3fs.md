@@ -36,7 +36,7 @@ A high-performance distributed file system designed to address the challenges of
 
 ## 相关项目
 
-[[zeux-meshoptimizer]] [[thysrael-horizon]] [[opendatalab-mineru]] [[google-or-tools]] [[panniantong-agent-reach]]
+[[thysrael-horizon]] [[google-or-tools]] [[qbittorrent-qbittorrent]] [[bittersecurity-decepticon]] [[opendatalab-mineru]]
 
 **所属领域**: [[ai-agent]]
 

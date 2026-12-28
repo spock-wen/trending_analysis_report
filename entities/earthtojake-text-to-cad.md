@@ -38,7 +38,7 @@ Give your agent CAD superpowers.
 
 ## 相关项目
 
-[[php-php-src]] [[zeux-meshoptimizer]] [[thysrael-horizon]] [[opendatalab-mineru]] [[agegr-pi-web]]
+[[thysrael-horizon]] [[php-php-src]] [[bittersecurity-decepticon]] [[yushui2022-moltskin-browser]] [[opendatalab-mineru]]
 
 **所属领域**: [[ai-agent]] [[erp]]
 

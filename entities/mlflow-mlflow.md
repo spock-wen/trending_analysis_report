@@ -34,7 +34,7 @@ The open source AI engineering platform for agents, LLMs, and ML models. MLflow 
 
 ## 相关项目
 
-[[lusor-ai-lusor]] [[future-agi-future-agi]] [[thysrael-horizon]] [[opendatalab-mineru]] [[agegr-pi-web]]
+[[thysrael-horizon]] [[bittersecurity-decepticon]] [[alibaba-open-code-review]] [[future-agi-future-agi]] [[lusor-ai-lusor]]
 
 **所属领域**: [[ai-agent]] [[data]] [[devops]]
 

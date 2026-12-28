@@ -34,7 +34,7 @@ This repository started out as a learning in public project for myself and has n
 
 ## 相关项目
 
-[[hindsightai-hindsight]] [[lusor-ai-lusor]] [[mattpocock-skills]] [[nvm-sh-nvm]] [[kalil0321-reverse-api-engineer]]
+[[nvm-sh-nvm]] [[mlflow-mlflow]] [[thisnick-agent-wechat]] [[mjmirza-app-store-compliance]] [[nvidia-warp]]
 
 **所属领域**: [[cli]] [[devops]] [[education]]
 

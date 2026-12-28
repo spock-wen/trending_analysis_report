@@ -38,7 +38,7 @@ The open-source app everyone uses to manage agents at work
 
 ## 相关项目
 
-[[affaan-m-ecc]] [[meta-astryx]] [[lusor-ai-lusor]] [[kalil0321-reverse-api-engineer]] [[thysrael-horizon]]
+[[thysrael-horizon]] [[anthropics-claude-code-action]] [[affaan-m-ecc]] [[google-or-tools]] [[thisnick-agent-wechat]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[science]]
 

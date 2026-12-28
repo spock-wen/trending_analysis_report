@@ -35,7 +35,7 @@ language: "Rust"
 
 ## 相关项目
 
-[[fastrepl-anarlog]] [[kalil0321-reverse-api-engineer]] [[sergebulaev-linkedin-skills]] [[1jehuang-jcode]] [[pydantic-monty]]
+[[1jehuang-jcode]] [[thisnick-agent-wechat]] [[fastrepl-anarlog]] [[yushui2022-moltskin-browser]] [[0x0funky-agent-sprite-forge]]
 
 **所属领域**: [[web]] [[cli]]
 

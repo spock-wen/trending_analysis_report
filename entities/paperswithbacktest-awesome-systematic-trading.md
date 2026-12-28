@@ -38,7 +38,7 @@ A curated list of awesome libraries, packages, strategies, books, blogs, tutoria
 
 ## 相关项目
 
-[[hindsightai-hindsight]] [[thysrael-horizon]] [[opendatalab-mineru]] [[jamwithai-production-agentic-rag-course]] [[mengto-skills]]
+[[thysrael-horizon]] [[affaan-m-ecc]] [[google-or-tools]] [[bittersecurity-decepticon]] [[google-research-harness2]]
 
 **所属领域**: [[education]] [[science]]
 

@@ -38,7 +38,7 @@ Free, local plugin that keeps tool output out of your coding agent's context win
 
 ## 相关项目
 
-[[future-agi-future-agi]] [[kalil0321-reverse-api-engineer]] [[thysrael-horizon]] [[opendatalab-mineru]] [[sergebulaev-linkedin-skills]]
+[[thysrael-horizon]] [[opendatalab-mineru]] [[mlflow-mlflow]] [[thisnick-agent-wechat]] [[bittersecurity-decepticon]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]]
 

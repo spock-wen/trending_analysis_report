@@ -35,7 +35,7 @@ Turn your PC, Mac, or Linux box into an AI server. LLM inference, chat UI, voice
 
 ## 相关项目
 
-[[vitejs-vite]] [[scenario-labs-skills]] [[openai-whisper]] [[debpalash-voicestudio]] [[future-agi-future-agi]]
+[[thysrael-horizon]] [[scenario-labs-skills]] [[vitejs-vite]] [[bittersecurity-decepticon]] [[future-agi-future-agi]]
 
 **所属领域**: [[ai-agent]] [[image-gen]] [[audio]]
 

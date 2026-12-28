@@ -35,7 +35,7 @@ language: "Rust"
 
 ## 相关项目
 
-[[fastrepl-anarlog]] [[future-agi-future-agi]] [[kalil0321-reverse-api-engineer]] [[thysrael-horizon]] [[opendatalab-mineru]]
+[[thysrael-horizon]] [[1jehuang-jcode]] [[mlflow-mlflow]] [[thisnick-agent-wechat]] [[bittersecurity-decepticon]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]]
 

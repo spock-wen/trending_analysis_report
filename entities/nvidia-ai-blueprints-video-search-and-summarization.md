@@ -36,7 +36,7 @@ Suite of reference architectures for building GPU-accelerated vision agents and 
 
 ## 相关项目
 
-[[future-agi-future-agi]] [[thysrael-horizon]] [[opendatalab-mineru]] [[agegr-pi-web]] [[panniantong-agent-reach]]
+[[thysrael-horizon]] [[mlflow-mlflow]] [[bittersecurity-decepticon]] [[alibaba-open-code-review]] [[future-agi-future-agi]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

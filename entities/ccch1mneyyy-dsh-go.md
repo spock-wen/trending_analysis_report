@@ -34,7 +34,7 @@ dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：
 
 ## 相关项目
 
-[[thysrael-horizon]] [[opendatalab-mineru]] [[localsend-localsend]] [[panniantong-agent-reach]] [[flutter-flutter]]
+[[thysrael-horizon]] [[localsend-localsend]] [[bittersecurity-decepticon]] [[flutter-flutter]] [[opendatalab-mineru]]
 
 **所属领域**: [[ai-agent]]
 

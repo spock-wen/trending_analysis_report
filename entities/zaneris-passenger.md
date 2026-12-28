@@ -35,7 +35,7 @@ A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back d
 
 ## 相关项目
 
-[[future-agi-future-agi]] [[jiafeimiao-k-cat-discimagestudio]] [[ntdevlabs-tiny11builder]] [[opendatalab-mineru]] [[thysrael-horizon]]
+[[thysrael-horizon]] [[mlflow-mlflow]] [[bittersecurity-decepticon]] [[alibaba-open-code-review]] [[jiafeimiao-k-cat-discimagestudio]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

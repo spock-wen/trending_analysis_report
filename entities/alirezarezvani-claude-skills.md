@@ -37,7 +37,7 @@ language: "Python"
 
 ## 相关项目
 
-[[php-php-src]] [[affaan-m-ecc]] [[zeux-meshoptimizer]] [[kalil0321-reverse-api-engineer]] [[thysrael-horizon]]
+[[thysrael-horizon]] [[affaan-m-ecc]] [[php-php-src]] [[google-or-tools]] [[thisnick-agent-wechat]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[erp]] [[science]]
 

@@ -36,7 +36,7 @@ A collection of projects designed to help developers quickly get started with bu
 
 ## 相关项目
 
-[[lusor-ai-lusor]] [[thysrael-horizon]] [[opendatalab-mineru]] [[agegr-pi-web]] [[koala73-worldmonitor]]
+[[thysrael-horizon]] [[mlflow-mlflow]] [[bittersecurity-decepticon]] [[lusor-ai-lusor]] [[opendatalab-mineru]]
 
 **所属领域**: [[ai-agent]] [[devops]]
 

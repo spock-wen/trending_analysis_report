@@ -36,7 +36,7 @@ Apache Maka (Incubating) is a local-first AI agent workspace. Model messages, to
 
 ## 相关项目
 
-[[meta-astryx]] [[lusor-ai-lusor]] [[thysrael-horizon]] [[opendatalab-mineru]] [[anthropics-claude-code-action]]
+[[thysrael-horizon]] [[anthropics-claude-code-action]] [[bittersecurity-decepticon]] [[lusor-ai-lusor]] [[opendatalab-mineru]]
 
 **所属领域**: [[ai-agent]]
 

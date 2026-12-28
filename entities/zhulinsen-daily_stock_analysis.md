@@ -38,7 +38,7 @@ LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、�
 
 ## 相关项目
 
-[[future-agi-future-agi]] [[thysrael-horizon]] [[opendatalab-mineru]] [[agegr-pi-web]] [[panniantong-agent-reach]]
+[[thysrael-horizon]] [[mlflow-mlflow]] [[bittersecurity-decepticon]] [[alibaba-open-code-review]] [[future-agi-future-agi]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

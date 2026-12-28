@@ -38,7 +38,7 @@ language: "Rust"
 
 ## 相关项目
 
-[[lusor-ai-lusor]] [[fastrepl-anarlog]] [[koala73-worldmonitor]] [[1jehuang-jcode]] [[pydantic-monty]]
+[[1jehuang-jcode]] [[mlflow-mlflow]] [[thisnick-agent-wechat]] [[fastrepl-anarlog]] [[lusor-ai-lusor]]
 
 **所属领域**: [[devops]]
 

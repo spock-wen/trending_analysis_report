@@ -36,7 +36,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[affaan-m-ecc]] [[meta-astryx]] [[lusor-ai-lusor]] [[thysrael-horizon]] [[opendatalab-mineru]]
+[[thysrael-horizon]] [[anthropics-claude-code-action]] [[affaan-m-ecc]] [[armanlife-arman-vpn-client]] [[bittersecurity-decepticon]]
 
 **所属领域**: [[ai-agent]] [[security]]
 

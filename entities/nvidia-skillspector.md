@@ -38,7 +38,7 @@ Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns
 
 ## 相关项目
 
-[[affaan-m-ecc]] [[future-agi-future-agi]] [[thysrael-horizon]] [[opendatalab-mineru]] [[agegr-pi-web]]
+[[thysrael-horizon]] [[affaan-m-ecc]] [[mlflow-mlflow]] [[armanlife-arman-vpn-client]] [[bittersecurity-decepticon]]
 
 **所属领域**: [[ai-agent]] [[data]] [[security]]
 

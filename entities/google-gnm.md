@@ -38,7 +38,7 @@ An open ecosystem of parametric human models and perception stacks, starting wit
 
 ## 相关项目
 
-[[future-agi-future-agi]] [[thysrael-horizon]] [[opendatalab-mineru]] [[panniantong-agent-reach]] [[mlflow-mlflow]]
+[[thysrael-horizon]] [[mlflow-mlflow]] [[bittersecurity-decepticon]] [[alibaba-open-code-review]] [[future-agi-future-agi]]
 
 **所属领域**: [[data]]
 

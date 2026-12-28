@@ -38,7 +38,7 @@ An open source design system that's fully customizable and agent ready
 
 ## 相关项目
 
-[[lusor-ai-lusor]] [[thysrael-horizon]] [[opendatalab-mineru]] [[anthropics-claude-code-action]] [[panniantong-agent-reach]]
+[[thysrael-horizon]] [[anthropics-claude-code-action]] [[bittersecurity-decepticon]] [[lusor-ai-lusor]] [[opendatalab-mineru]]
 
 **所属领域**: [[ai-agent]]
 

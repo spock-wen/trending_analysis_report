@@ -35,7 +35,7 @@ A Patch for GIMP 3+ for Photoshop Users
 
 ## 相关项目
 
-[[php-php-src]] [[zeux-meshoptimizer]] [[kalil0321-reverse-api-engineer]] [[agegr-pi-web]] [[obra-superpowers]]
+[[php-php-src]] [[nutlope-hallmark]] [[yushui2022-moltskin-browser]] [[xiaomingx-ai-money-maker-handbook]] [[0x0funky-agent-sprite-forge]]
 
 **所属领域**: [[web]] [[erp]]
 

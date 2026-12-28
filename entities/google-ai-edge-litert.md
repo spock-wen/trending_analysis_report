@@ -35,7 +35,7 @@ LiteRT, successor to TensorFlow Lite. is Google's On-device framework for high-p
 
 ## 相关项目
 
-[[deepseek-ai-3fs]] [[lusor-ai-lusor]] [[zeux-meshoptimizer]] [[thysrael-horizon]] [[opendatalab-mineru]]
+[[thysrael-horizon]] [[google-or-tools]] [[mlflow-mlflow]] [[qbittorrent-qbittorrent]] [[bittersecurity-decepticon]]
 
 **所属领域**: [[ai-agent]] [[devops]]
 

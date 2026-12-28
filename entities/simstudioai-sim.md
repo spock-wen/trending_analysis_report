@@ -34,7 +34,7 @@ Build, deploy, and orchestrate AI agents. Sim is the central intelligence layer 
 
 ## 相关项目
 
-[[meta-astryx]] [[lusor-ai-lusor]] [[thysrael-horizon]] [[opendatalab-mineru]] [[anthropics-claude-code-action]]
+[[thysrael-horizon]] [[anthropics-claude-code-action]] [[mlflow-mlflow]] [[bittersecurity-decepticon]] [[lusor-ai-lusor]]
 
 **所属领域**: [[ai-agent]] [[devops]]
 

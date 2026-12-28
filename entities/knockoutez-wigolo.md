@@ -37,7 +37,7 @@ The go-to web for your AI coding agent — local-first search, fetch, crawl & re
 
 ## 相关项目
 
-[[meta-astryx]] [[lusor-ai-lusor]] [[kalil0321-reverse-api-engineer]] [[thysrael-horizon]] [[opendatalab-mineru]]
+[[thysrael-horizon]] [[anthropics-claude-code-action]] [[affaan-m-ecc]] [[google-or-tools]] [[bittersecurity-decepticon]]
 
 **所属领域**: [[ai-agent]] [[web]] [[science]]
 

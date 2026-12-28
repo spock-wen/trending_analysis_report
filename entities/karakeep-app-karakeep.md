@@ -34,7 +34,7 @@ A self-hostable bookmark-everything app (links, notes and images) with AI-based 
 
 ## 相关项目
 
-[[vitejs-vite]] [[scenario-labs-skills]] [[meta-astryx]] [[lusor-ai-lusor]] [[future-agi-future-agi]]
+[[thysrael-horizon]] [[anthropics-claude-code-action]] [[scenario-labs-skills]] [[vitejs-vite]] [[bittersecurity-decepticon]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
 

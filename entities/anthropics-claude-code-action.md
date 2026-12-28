@@ -35,7 +35,7 @@ No description
 
 ## 相关项目
 
-[[meta-astryx]] [[lusor-ai-lusor]] [[thysrael-horizon]] [[opendatalab-mineru]] [[panniantong-agent-reach]]
+[[thysrael-horizon]] [[bittersecurity-decepticon]] [[lusor-ai-lusor]] [[opendatalab-mineru]] [[meta-astryx]]
 
 **所属领域**: [[ai-agent]]
 

@@ -38,7 +38,7 @@ Open-source AI job search: scan job portals, evaluate listings with a structured
 
 ## 相关项目
 
-[[kalil0321-reverse-api-engineer]] [[thysrael-horizon]] [[opendatalab-mineru]] [[sergebulaev-linkedin-skills]] [[rxinnotrstar-rxinns-video-museum]]
+[[thysrael-horizon]] [[opendatalab-mineru]] [[thisnick-agent-wechat]] [[bittersecurity-decepticon]] [[rxinnotrstar-rxinns-video-museum]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

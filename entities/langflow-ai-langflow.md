@@ -34,7 +34,7 @@ Langflow is a powerful tool for building and deploying AI-powered agents and wor
 
 ## 相关项目
 
-[[lusor-ai-lusor]] [[thysrael-horizon]] [[opendatalab-mineru]] [[agegr-pi-web]] [[koala73-worldmonitor]]
+[[thysrael-horizon]] [[mlflow-mlflow]] [[bittersecurity-decepticon]] [[lusor-ai-lusor]] [[opendatalab-mineru]]
 
 **所属领域**: [[ai-agent]] [[devops]]
 

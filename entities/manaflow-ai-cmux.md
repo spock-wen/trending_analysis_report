@@ -37,7 +37,7 @@ Open source Ghostty-based macOS terminal with vertical tabs and notifications fo
 
 ## 相关项目
 
-[[seemoo-lab-openhaystack]] [[kalil0321-reverse-api-engineer]] [[vorssaint-vorssaint-utils]] [[xtool-org-xtool]] [[opendatalab-mineru]]
+[[thysrael-horizon]] [[seemoo-lab-openhaystack]] [[xtool-org-xtool]] [[bittersecurity-decepticon]] [[thisnick-agent-wechat]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

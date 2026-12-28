@@ -34,7 +34,7 @@ Minecraft 启动器 Plain Craft Launcher（PCL）。
 
 ## 相关项目
 
-[[panniantong-agent-reach]] [[agegr-pi-web]] [[thysrael-horizon]] [[opendatalab-mineru]]
+[[panniantong-agent-reach]] [[thysrael-horizon]] [[bittersecurity-decepticon]] [[opendatalab-mineru]]
 
 **所属领域**: [[ai-agent]]
 

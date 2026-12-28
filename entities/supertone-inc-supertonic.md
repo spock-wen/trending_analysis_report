@@ -38,7 +38,7 @@ Lightning-Fast, On-Device, Multilingual TTS running natively via ONNX.
 
 ## 相关项目
 
-[[scenario-labs-skills]] [[seemoo-lab-openhaystack]] [[openai-whisper]] [[debpalash-voicestudio]] [[manaflow-ai-cmux]]
+[[scenario-labs-skills]] [[seemoo-lab-openhaystack]] [[xtool-org-xtool]] [[vorssaint-vorssaint-utils]] [[gamer92000-echo-dot-assist]]
 
 **所属领域**: [[audio]]
 

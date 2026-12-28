@@ -38,7 +38,7 @@ A spy satellite simulator in your browser, except the data is real. Live open so
 
 ## 相关项目
 
-[[future-agi-future-agi]] [[kalil0321-reverse-api-engineer]] [[opendatalab-mineru]] [[rxinnotrstar-rxinns-video-museum]] [[twbs-bootstrap]]
+[[opendatalab-mineru]] [[mlflow-mlflow]] [[alibaba-open-code-review]] [[future-agi-future-agi]] [[rxinnotrstar-rxinns-video-museum]]
 
 **所属领域**: [[web]] [[data]]
 

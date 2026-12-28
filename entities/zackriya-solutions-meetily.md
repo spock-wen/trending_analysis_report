@@ -37,7 +37,7 @@ Privacy first, AI meeting assistant with 4x faster Parakeet/Whisper live transcr
 
 ## 相关项目
 
-[[affaan-m-ecc]] [[fastrepl-anarlog]] [[future-agi-future-agi]] [[kalil0321-reverse-api-engineer]] [[thysrael-horizon]]
+[[thysrael-horizon]] [[affaan-m-ecc]] [[1jehuang-jcode]] [[mlflow-mlflow]] [[thisnick-agent-wechat]]
 
 **所属领域**: [[ai-agent]] [[web]] [[data]] [[security]]
 

@@ -36,7 +36,7 @@ Get production-ready images, video, audio, and 3D from any AI agent: skills that
 
 ## 相关项目
 
-[[vitejs-vite]] [[openai-whisper]] [[debpalash-voicestudio]] [[future-agi-future-agi]] [[thysrael-horizon]]
+[[thysrael-horizon]] [[vitejs-vite]] [[bittersecurity-decepticon]] [[future-agi-future-agi]] [[hacksider-deep-live-cam]]
 
 **所属领域**: [[ai-agent]] [[image-gen]] [[audio]]
 

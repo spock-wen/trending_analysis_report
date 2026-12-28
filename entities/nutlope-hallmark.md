@@ -38,7 +38,7 @@ Anti-AI-slop design skill for Claude Code, Cursor, and Codex.
 
 ## 相关项目
 
-[[kalil0321-reverse-api-engineer]] [[thysrael-horizon]] [[opendatalab-mineru]] [[0x0funky-agent-sprite-forge]] [[panniantong-agent-reach]]
+[[thysrael-horizon]] [[bittersecurity-decepticon]] [[yushui2022-moltskin-browser]] [[xiaomingx-ai-money-maker-handbook]] [[0x0funky-agent-sprite-forge]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

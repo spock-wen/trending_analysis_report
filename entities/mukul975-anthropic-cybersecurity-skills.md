@@ -38,7 +38,7 @@ language: "Python"
 
 ## 相关项目
 
-[[affaan-m-ecc]] [[kalil0321-reverse-api-engineer]] [[thysrael-horizon]] [[opendatalab-mineru]] [[agegr-pi-web]]
+[[thysrael-horizon]] [[affaan-m-ecc]] [[thisnick-agent-wechat]] [[bittersecurity-decepticon]] [[armanlife-arman-vpn-client]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[security]]
 

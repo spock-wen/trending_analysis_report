@@ -38,7 +38,7 @@ Cinematic launch films and motion design from code, directed by your coding agen
 
 ## 相关项目
 
-[[meta-astryx]] [[lusor-ai-lusor]] [[thysrael-horizon]] [[opendatalab-mineru]] [[anthropics-claude-code-action]]
+[[thysrael-horizon]] [[anthropics-claude-code-action]] [[bittersecurity-decepticon]] [[lusor-ai-lusor]] [[opendatalab-mineru]]
 
 **所属领域**: [[ai-agent]]
 

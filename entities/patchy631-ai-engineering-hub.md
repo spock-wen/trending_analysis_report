@@ -34,7 +34,7 @@ In-depth tutorials on LLMs, RAGs and real-world AI agent applications.
 
 ## 相关项目
 
-[[hindsightai-hindsight]] [[lyogavin-airllm]] [[thysrael-horizon]] [[opendatalab-mineru]] [[jamwithai-production-agentic-rag-course]]
+[[thysrael-horizon]] [[xiaolai-the-craft-of-selfteaching]] [[bittersecurity-decepticon]] [[lyogavin-airllm]] [[mengto-skills]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

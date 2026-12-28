@@ -36,7 +36,7 @@ Developer-first error tracking and performance monitoring
 
 ## 相关项目
 
-[[lusor-ai-lusor]] [[thysrael-horizon]] [[opendatalab-mineru]] [[koala73-worldmonitor]] [[panniantong-agent-reach]]
+[[thysrael-horizon]] [[mlflow-mlflow]] [[bittersecurity-decepticon]] [[lusor-ai-lusor]] [[opendatalab-mineru]]
 
 **所属领域**: [[devops]]
 

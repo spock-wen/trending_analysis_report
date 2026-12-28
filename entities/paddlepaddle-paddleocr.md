@@ -37,7 +37,7 @@ Turn any PDF or image document into structured data for your AI. A powerful, lig
 
 ## 相关项目
 
-[[vitejs-vite]] [[scenario-labs-skills]] [[future-agi-future-agi]] [[thysrael-horizon]] [[opendatalab-mineru]]
+[[thysrael-horizon]] [[scenario-labs-skills]] [[mlflow-mlflow]] [[vitejs-vite]] [[bittersecurity-decepticon]]
 
 **所属领域**: [[ai-agent]] [[data]] [[image-gen]]
 

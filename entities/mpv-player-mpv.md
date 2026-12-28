@@ -34,7 +34,7 @@ language: "C"
 
 ## 相关项目
 
-[[php-php-src]] [[kalil0321-reverse-api-engineer]] [[genymobile-scrcpy]] [[sergebulaev-linkedin-skills]] [[gamer92000-echo-dot-assist]]
+[[php-php-src]] [[thisnick-agent-wechat]] [[gamer92000-echo-dot-assist]] [[genymobile-scrcpy]] [[antirez-ds4]]
 
 **所属领域**: [[cli]]
 

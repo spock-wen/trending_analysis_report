@@ -34,5 +34,5 @@ Fast C++ logging library.
 
 ## 相关项目
 
-[[google-or-tools]] [[qbittorrent-qbittorrent]] [[deepseek-ai-3fs]] [[zeux-meshoptimizer]]
+[[zeux-meshoptimizer]] [[google-or-tools]] [[deepseek-ai-3fs]] [[qbittorrent-qbittorrent]]
 

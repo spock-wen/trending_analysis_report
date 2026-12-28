@@ -34,7 +34,7 @@ An advanced Web Panel • Built for SagerNet/Sing-Box
 
 ## 相关项目
 
-[[aquasecurity-trivy]] [[huskerminion-techo5]] [[kalil0321-reverse-api-engineer]] [[0x0funky-agent-sprite-forge]] [[armanlife-arman-vpn-client]]
+[[armanlife-arman-vpn-client]] [[alibaba-open-code-review]] [[aquasecurity-trivy]] [[yushui2022-moltskin-browser]] [[0x0funky-agent-sprite-forge]]
 
 **所属领域**: [[web]]
 

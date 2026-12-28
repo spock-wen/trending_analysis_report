@@ -34,7 +34,7 @@ A WiFi security auditing software
 
 ## 相关项目
 
-[[affaan-m-ecc]] [[fastrepl-anarlog]] [[thysrael-horizon]] [[opendatalab-mineru]] [[1jehuang-jcode]]
+[[thysrael-horizon]] [[affaan-m-ecc]] [[1jehuang-jcode]] [[thisnick-agent-wechat]] [[bittersecurity-decepticon]]
 
 **所属领域**: [[ai-agent]] [[security]]
 

@@ -36,7 +36,7 @@ Download videos from almost any website. Lightweight, self-hosted media download
 
 ## 相关项目
 
-[[shanraisshan-claude-code-best-practice]] [[kalil0321-reverse-api-engineer]] [[sergebulaev-linkedin-skills]] [[mengto-skills]] [[cathrynlavery-diagram-design]]
+[[thisnick-agent-wechat]] [[cathrynlavery-diagram-design]] [[yushui2022-moltskin-browser]] [[mengto-skills]] [[0x0funky-agent-sprite-forge]]
 
 **所属领域**: [[web]] [[cli]]
 

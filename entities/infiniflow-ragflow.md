@@ -36,7 +36,7 @@ RAGFlow is a leading open-source Retrieval-Augmented Generation (RAG) engine tha
 
 ## 相关项目
 
-[[aquasecurity-trivy]] [[vitejs-vite]] [[scenario-labs-skills]] [[huskerminion-techo5]] [[future-agi-future-agi]]
+[[thysrael-horizon]] [[scenario-labs-skills]] [[vitejs-vite]] [[armanlife-arman-vpn-client]] [[alibaba-open-code-review]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
 

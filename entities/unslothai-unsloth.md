@@ -38,7 +38,7 @@ Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, 
 
 ## 相关项目
 
-[[vitejs-vite]] [[scenario-labs-skills]] [[future-agi-future-agi]] [[thysrael-horizon]] [[opendatalab-mineru]]
+[[thysrael-horizon]] [[scenario-labs-skills]] [[vitejs-vite]] [[bittersecurity-decepticon]] [[future-agi-future-agi]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
 

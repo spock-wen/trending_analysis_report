@@ -38,7 +38,7 @@ The open-source AI voice studio. Clone, dictate, create.
 
 ## 相关项目
 
-[[scenario-labs-skills]] [[meta-astryx]] [[lusor-ai-lusor]] [[openai-whisper]] [[debpalash-voicestudio]]
+[[thysrael-horizon]] [[anthropics-claude-code-action]] [[scenario-labs-skills]] [[bittersecurity-decepticon]] [[debpalash-voicestudio]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

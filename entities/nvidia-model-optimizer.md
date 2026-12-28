@@ -36,7 +36,7 @@ A unified library of SOTA model optimization techniques like quantization, disti
 
 ## 相关项目
 
-[[hindsightai-hindsight]] [[lusor-ai-lusor]] [[thysrael-horizon]] [[opendatalab-mineru]] [[agegr-pi-web]]
+[[thysrael-horizon]] [[mlflow-mlflow]] [[bittersecurity-decepticon]] [[jamwithai-production-agentic-rag-course]] [[mengto-skills]]
 
 **所属领域**: [[ai-agent]] [[devops]] [[education]]
 

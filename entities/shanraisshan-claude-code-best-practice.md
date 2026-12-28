@@ -38,7 +38,7 @@ from vibe coding to agentic engineering - practice makes claude perfect
 
 ## 相关项目
 
-[[kalil0321-reverse-api-engineer]] [[thysrael-horizon]] [[opendatalab-mineru]] [[mengto-skills]] [[cathrynlavery-diagram-design]]
+[[thysrael-horizon]] [[bittersecurity-decepticon]] [[cathrynlavery-diagram-design]] [[yushui2022-moltskin-browser]] [[mengto-skills]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

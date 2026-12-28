@@ -34,7 +34,7 @@ Painless E2E Automation for Mobile and Web
 
 ## 相关项目
 
-[[mahlernim-google-timeline-visualizer]] [[android-skills]] [[kalil0321-reverse-api-engineer]] [[thysrael-horizon]] [[opendatalab-mineru]]
+[[thysrael-horizon]] [[opendatalab-mineru]] [[bittersecurity-decepticon]] [[bannedbook-fanqiang]] [[yushui2022-moltskin-browser]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

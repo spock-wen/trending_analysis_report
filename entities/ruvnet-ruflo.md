@@ -38,7 +38,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[hindsightai-hindsight]] [[meta-astryx]] [[lusor-ai-lusor]] [[thysrael-horizon]] [[opendatalab-mineru]]
+[[thysrael-horizon]] [[anthropics-claude-code-action]] [[mlflow-mlflow]] [[bittersecurity-decepticon]] [[hindsightai-hindsight]]
 
 **所属领域**: [[ai-agent]] [[devops]] [[education]]
 

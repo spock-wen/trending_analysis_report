@@ -35,7 +35,7 @@ A TTS that fits in your CPU (and pocket)
 
 ## 相关项目
 
-[[scenario-labs-skills]] [[openai-whisper]] [[debpalash-voicestudio]] [[thysrael-horizon]] [[opendatalab-mineru]]
+[[thysrael-horizon]] [[scenario-labs-skills]] [[bittersecurity-decepticon]] [[debpalash-voicestudio]] [[gamer92000-echo-dot-assist]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

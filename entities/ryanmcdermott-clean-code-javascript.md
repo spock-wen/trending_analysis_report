@@ -34,5 +34,5 @@ Clean Code concepts adapted for JavaScript
 
 ## 相关项目
 
-[[rxinnotrstar-rxinns-video-museum]] [[twbs-bootstrap]] [[google-gemini-demolab]] [[heyputer-everything]]
+[[twbs-bootstrap]] [[rxinnotrstar-rxinns-video-museum]] [[google-gemini-demolab]] [[heyputer-everything]]
 

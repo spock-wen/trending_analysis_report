@@ -34,7 +34,7 @@ language: "HTML"
 
 ## 相关项目
 
-[[shanraisshan-claude-code-best-practice]] [[vitejs-vite]] [[scenario-labs-skills]] [[future-agi-future-agi]] [[kalil0321-reverse-api-engineer]]
+[[scenario-labs-skills]] [[vitejs-vite]] [[cathrynlavery-diagram-design]] [[future-agi-future-agi]] [[hacksider-deep-live-cam]]
 
 **所属领域**: [[web]] [[image-gen]]
 

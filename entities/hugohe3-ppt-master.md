@@ -36,7 +36,7 @@ AI turns documents or topics into real, native PowerPoint decks—with native sh
 
 ## 相关项目
 
-[[php-php-src]] [[scenario-labs-skills]] [[openai-whisper]] [[debpalash-voicestudio]] [[future-agi-future-agi]]
+[[thysrael-horizon]] [[php-php-src]] [[mlflow-mlflow]] [[scenario-labs-skills]] [[bittersecurity-decepticon]]
 
 **所属领域**: [[ai-agent]] [[data]] [[erp]] [[audio]]
 

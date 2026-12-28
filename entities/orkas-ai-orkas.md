@@ -34,7 +34,7 @@ Orkas is an open-source (MIT), local-first AI team for your desktop: a Commander
 
 ## 相关项目
 
-[[kalil0321-reverse-api-engineer]] [[thysrael-horizon]] [[opendatalab-mineru]] [[sergebulaev-linkedin-skills]] [[rxinnotrstar-rxinns-video-museum]]
+[[thysrael-horizon]] [[opendatalab-mineru]] [[thisnick-agent-wechat]] [[bittersecurity-decepticon]] [[rxinnotrstar-rxinns-video-museum]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

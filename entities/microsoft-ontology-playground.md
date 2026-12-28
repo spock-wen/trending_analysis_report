@@ -35,7 +35,7 @@ Free, open-source web app for learning about ontologies and Microsoft Fabric IQ.
 
 ## 相关项目
 
-[[hindsightai-hindsight]] [[meta-astryx]] [[lusor-ai-lusor]] [[kalil0321-reverse-api-engineer]] [[agegr-pi-web]]
+[[anthropics-claude-code-action]] [[yushui2022-moltskin-browser]] [[0x0funky-agent-sprite-forge]] [[mengto-skills]] [[kalil0321-reverse-api-engineer]]
 
 **所属领域**: [[web]] [[education]]
 

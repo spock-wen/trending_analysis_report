@@ -37,7 +37,7 @@ A Claude Code plugin that shows what's happening - context usage, active tools, 
 
 ## 相关项目
 
-[[scenario-labs-skills]] [[openai-whisper]] [[debpalash-voicestudio]] [[thysrael-horizon]] [[opendatalab-mineru]]
+[[thysrael-horizon]] [[opendatalab-mineru]] [[scenario-labs-skills]] [[bittersecurity-decepticon]] [[rxinnotrstar-rxinns-video-museum]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

@@ -35,7 +35,7 @@ A fancy self-hosted monitoring tool
 
 ## 相关项目
 
-[[lusor-ai-lusor]] [[koala73-worldmonitor]] [[rxinnotrstar-rxinns-video-museum]] [[twbs-bootstrap]] [[heyputer-everything]]
+[[mlflow-mlflow]] [[rxinnotrstar-rxinns-video-museum]] [[google-gemini-demolab]] [[twbs-bootstrap]] [[lusor-ai-lusor]]
 
 **所属领域**: [[devops]]
 

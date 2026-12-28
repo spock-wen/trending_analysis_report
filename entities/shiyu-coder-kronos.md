@@ -38,5 +38,5 @@ Kronos: A Foundation Model for the Language of Financial Markets
 
 ## 相关项目
 
-[[panniantong-agent-reach]] [[0x0funky-agent-sprite-forge]] [[thysrael-horizon]] [[opendatalab-mineru]]
+[[panniantong-agent-reach]] [[thysrael-horizon]] [[bittersecurity-decepticon]] [[opendatalab-mineru]]
 

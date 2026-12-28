@@ -34,7 +34,7 @@ Technical resources for AI developers to build applications, agents, and systems
 
 ## 相关项目
 
-[[patchy631-ai-engineering-hub]] [[future-agi-future-agi]] [[lyogavin-airllm]] [[thysrael-horizon]] [[opendatalab-mineru]]
+[[thysrael-horizon]] [[mlflow-mlflow]] [[xiaolai-the-craft-of-selfteaching]] [[bittersecurity-decepticon]] [[alibaba-open-code-review]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

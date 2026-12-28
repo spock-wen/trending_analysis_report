@@ -37,7 +37,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[vitejs-vite]] [[scenario-labs-skills]] [[affaan-m-ecc]] [[meta-astryx]] [[lusor-ai-lusor]]
+[[thysrael-horizon]] [[anthropics-claude-code-action]] [[affaan-m-ecc]] [[scenario-labs-skills]] [[vitejs-vite]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[security]] [[image-gen]]
 

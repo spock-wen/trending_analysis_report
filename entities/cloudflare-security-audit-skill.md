@@ -38,7 +38,7 @@ A coding-agent skill for multi-phase security audits with independently verified
 
 ## 相关项目
 
-[[affaan-m-ecc]] [[thysrael-horizon]] [[opendatalab-mineru]] [[rxinnotrstar-rxinns-video-museum]] [[twbs-bootstrap]]
+[[thysrael-horizon]] [[opendatalab-mineru]] [[affaan-m-ecc]] [[armanlife-arman-vpn-client]] [[bittersecurity-decepticon]]
 
 **所属领域**: [[ai-agent]] [[security]]
 

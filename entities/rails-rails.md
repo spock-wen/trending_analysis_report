@@ -34,7 +34,7 @@ Ruby on Rails
 
 ## 相关项目
 
-[[we-promise-sure]] [[agegr-pi-web]] [[opendatalab-mineru]] [[thysrael-horizon]] [[panniantong-agent-reach]]
+[[docusealco-docuseal]] [[thysrael-horizon]] [[chatwoot-chatwoot]] [[bittersecurity-decepticon]] [[we-promise-sure]]
 
 **所属领域**: [[ai-agent]]
 

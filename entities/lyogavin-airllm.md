@@ -38,7 +38,7 @@ AirLLM 2.8T LLM inference with single 4GB GPU
 
 ## 相关项目
 
-[[patchy631-ai-engineering-hub]] [[thysrael-horizon]] [[opendatalab-mineru]] [[panniantong-agent-reach]] [[xiaolai-the-craft-of-selfteaching]]
+[[thysrael-horizon]] [[xiaolai-the-craft-of-selfteaching]] [[bittersecurity-decepticon]] [[patchy631-ai-engineering-hub]] [[openai-openai-cookbook]]
 
 **所属领域**: [[ai-agent]]
 

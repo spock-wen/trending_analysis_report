@@ -34,7 +34,7 @@ eBPF-based Networking, Security, and Observability
 
 ## 相关项目
 
-[[aquasecurity-trivy]] [[affaan-m-ecc]] [[huskerminion-techo5]] [[lusor-ai-lusor]] [[koala73-worldmonitor]]
+[[affaan-m-ecc]] [[mlflow-mlflow]] [[armanlife-arman-vpn-client]] [[alibaba-open-code-review]] [[bittersecurity-decepticon]]
 
 **所属领域**: [[devops]] [[security]]
 

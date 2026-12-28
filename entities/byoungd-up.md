@@ -35,7 +35,7 @@ An advanced guide which might benefit you a lot 🎉 . 韩先凯的人生进阶�
 
 ## 相关项目
 
-[[thysrael-horizon]] [[opendatalab-mineru]] [[rxinnotrstar-rxinns-video-museum]] [[twbs-bootstrap]] [[panniantong-agent-reach]]
+[[thysrael-horizon]] [[opendatalab-mineru]] [[bittersecurity-decepticon]] [[rxinnotrstar-rxinns-video-museum]] [[google-gemini-demolab]]
 
 **所属领域**: [[ai-agent]]
 

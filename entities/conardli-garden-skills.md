@@ -36,7 +36,7 @@ ConardLi's open-source Skills collection, featuring web design, knowledge retrie
 
 ## 相关项目
 
-[[vitejs-vite]] [[scenario-labs-skills]] [[future-agi-future-agi]] [[kalil0321-reverse-api-engineer]] [[thysrael-horizon]]
+[[thysrael-horizon]] [[opendatalab-mineru]] [[scenario-labs-skills]] [[vitejs-vite]] [[bittersecurity-decepticon]]
 
 **所属领域**: [[ai-agent]] [[web]] [[image-gen]]
 

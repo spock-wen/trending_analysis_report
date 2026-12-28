@@ -37,7 +37,7 @@ language: "Python"
 
 ## 相关项目
 
-[[hindsightai-hindsight]] [[scenario-labs-skills]] [[openai-whisper]] [[debpalash-voicestudio]] [[thysrael-horizon]]
+[[thysrael-horizon]] [[scenario-labs-skills]] [[bittersecurity-decepticon]] [[mengto-skills]] [[debpalash-voicestudio]]
 
 **所属领域**: [[ai-agent]] [[education]] [[audio]]
 

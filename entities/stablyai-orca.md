@@ -16,7 +16,6 @@ last_trending: 2026-12-25
 peak_rank: 3
 total_stars: 210662
 language: "TypeScript"
-contested: true
 ---
 
 # stablyai/orca
@@ -39,17 +38,7 @@ Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, 
 
 ## 相关项目
 
-[[meta-astryx]] [[lusor-ai-lusor]] [[thysrael-horizon]] [[opendatalab-mineru]] [[anthropics-claude-code-action]]
+[[thysrael-horizon]] [[anthropics-claude-code-action]] [[bittersecurity-decepticon]] [[lusor-ai-lusor]] [[opendatalab-mineru]]
 
 **所属领域**: [[ai-agent]]
-
-
-## ⚠️ 描述变更（2026-12-25）
-
-该项目描述近期发生过重大变化，可能存在定位调整：
-
-- **旧描述**: Orca is the place for working with a fleet of agents (e.g. Grok Bot, Claude Code). Run any coding agent with your own subscription. Available on desktop, mobile and remote runtime.
-- **新描述**: Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
-
-> 此标记由 P1 Contradiction Detection 自动生成，需人工审核。
 

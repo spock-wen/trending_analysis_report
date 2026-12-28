@@ -34,7 +34,7 @@ Open source transactional distributed database. Linear scalability and proven fa
 
 ## 相关项目
 
-[[thealgorithms-java]] [[lusor-ai-lusor]] [[future-agi-future-agi]] [[nvidia-physicsnemo]] [[opendatalab-mineru]]
+[[elastic-elasticsearch]] [[mlflow-mlflow]] [[alibaba-open-code-review]] [[thealgorithms-java]] [[floci-io-floci]]
 
 **所属领域**: [[data]] [[devops]]
 

@@ -34,7 +34,7 @@ Training neural networks on Apple Neural Engine via reverse-engineered private A
 
 ## 相关项目
 
-[[thysrael-horizon]] [[opendatalab-mineru]] [[pookjw-hermesenabler]] [[panniantong-agent-reach]] [[agegr-pi-web]]
+[[thysrael-horizon]] [[bittersecurity-decepticon]] [[pookjw-hermesenabler]] [[opendatalab-mineru]] [[panniantong-agent-reach]]
 
 **所属领域**: [[ai-agent]]
 

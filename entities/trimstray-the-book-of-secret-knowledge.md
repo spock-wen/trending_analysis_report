@@ -35,7 +35,7 @@ A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners,
 
 ## 相关项目
 
-[[kalil0321-reverse-api-engineer]] [[agegr-pi-web]] [[sergebulaev-linkedin-skills]] [[panniantong-agent-reach]] [[ccch1mneyyy-dsh-tui]]
+[[thisnick-agent-wechat]] [[yushui2022-moltskin-browser]] [[0x0funky-agent-sprite-forge]] [[sergebulaev-linkedin-skills]] [[kalil0321-reverse-api-engineer]]
 
 **所属领域**: [[web]] [[cli]]
 

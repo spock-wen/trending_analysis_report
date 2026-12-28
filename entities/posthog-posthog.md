@@ -38,7 +38,7 @@ language: "Python"
 
 ## 相关项目
 
-[[lusor-ai-lusor]] [[future-agi-future-agi]] [[kalil0321-reverse-api-engineer]] [[thysrael-horizon]] [[opendatalab-mineru]]
+[[thysrael-horizon]] [[mlflow-mlflow]] [[bittersecurity-decepticon]] [[alibaba-open-code-review]] [[future-agi-future-agi]]
 
 **所属领域**: [[ai-agent]] [[web]] [[data]] [[devops]]
 

@@ -35,7 +35,7 @@ An open-source cross-platform alternative to AirDrop
 
 ## 相关项目
 
-[[ccch1mneyyy-dsh-go]] [[thysrael-horizon]] [[opendatalab-mineru]] [[panniantong-agent-reach]] [[flutter-flutter]]
+[[thysrael-horizon]] [[bittersecurity-decepticon]] [[ccch1mneyyy-dsh-go]] [[flutter-flutter]] [[opendatalab-mineru]]
 
 **所属领域**: [[ai-agent]]
 

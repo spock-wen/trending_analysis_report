@@ -36,7 +36,7 @@ Learn how to design large-scale systems. Prep for the system design interview. I
 
 ## 相关项目
 
-[[hindsightai-hindsight]] [[thysrael-horizon]] [[opendatalab-mineru]] [[jamwithai-production-agentic-rag-course]] [[mengto-skills]]
+[[thysrael-horizon]] [[bittersecurity-decepticon]] [[mengto-skills]] [[opendatalab-mineru]] [[panniantong-agent-reach]]
 
 **所属领域**: [[education]]
 

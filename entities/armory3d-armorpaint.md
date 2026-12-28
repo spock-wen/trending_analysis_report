@@ -36,7 +36,7 @@ Graphics Creation Tools
 
 ## 相关项目
 
-[[php-php-src]] [[thysrael-horizon]] [[genymobile-scrcpy]] [[opendatalab-mineru]] [[gamer92000-echo-dot-assist]]
+[[thysrael-horizon]] [[php-php-src]] [[bittersecurity-decepticon]] [[gamer92000-echo-dot-assist]] [[genymobile-scrcpy]]
 
 **所属领域**: [[ai-agent]]
 

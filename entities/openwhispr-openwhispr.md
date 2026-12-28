@@ -34,7 +34,7 @@ Voice-to-text dictation app with local (Nvidia Parakeet/Whisper) and cloud model
 
 ## 相关项目
 
-[[scenario-labs-skills]] [[affaan-m-ecc]] [[openai-whisper]] [[debpalash-voicestudio]] [[thysrael-horizon]]
+[[thysrael-horizon]] [[opendatalab-mineru]] [[affaan-m-ecc]] [[scenario-labs-skills]] [[armanlife-arman-vpn-client]]
 
 **所属领域**: [[ai-agent]] [[security]] [[audio]]
 

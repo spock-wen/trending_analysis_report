@@ -34,7 +34,7 @@ A feature-rich command-line audio/video downloader
 
 ## 相关项目
 
-[[scenario-labs-skills]] [[openai-whisper]] [[debpalash-voicestudio]] [[kalil0321-reverse-api-engineer]] [[thysrael-horizon]]
+[[thysrael-horizon]] [[scenario-labs-skills]] [[thisnick-agent-wechat]] [[bittersecurity-decepticon]] [[debpalash-voicestudio]]
 
 **所属领域**: [[cli]] [[audio]]
 

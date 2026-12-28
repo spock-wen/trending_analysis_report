@@ -35,7 +35,7 @@ Stealth headless browser for AI agents — bypass Cloudflare, bot detection, and
 
 ## 相关项目
 
-[[kalil0321-reverse-api-engineer]] [[thysrael-horizon]] [[opendatalab-mineru]] [[rxinnotrstar-rxinns-video-museum]] [[twbs-bootstrap]]
+[[thysrael-horizon]] [[opendatalab-mineru]] [[bittersecurity-decepticon]] [[rxinnotrstar-rxinns-video-museum]] [[google-gemini-demolab]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

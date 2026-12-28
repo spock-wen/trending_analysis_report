@@ -34,7 +34,7 @@ Enterprise Architecture Governance & Vendor Procurement Toolkit
 
 ## 相关项目
 
-[[php-php-src]] [[shanraisshan-claude-code-best-practice]] [[zeux-meshoptimizer]] [[kalil0321-reverse-api-engineer]] [[mengto-skills]]
+[[php-php-src]] [[zeux-meshoptimizer]] [[cathrynlavery-diagram-design]] [[yushui2022-moltskin-browser]] [[mengto-skills]]
 
 **所属领域**: [[web]] [[erp]]
 

@@ -36,7 +36,7 @@ language: "JavaScript"
 
 ## 相关项目
 
-[[hindsightai-hindsight]] [[future-agi-future-agi]] [[opendatalab-mineru]] [[jamwithai-production-agentic-rag-course]] [[mengto-skills]]
+[[mlflow-mlflow]] [[alibaba-open-code-review]] [[future-agi-future-agi]] [[rxinnotrstar-rxinns-video-museum]] [[google-gemini-demolab]]
 
 **所属领域**: [[data]] [[education]]
 

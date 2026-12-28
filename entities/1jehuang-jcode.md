@@ -38,7 +38,7 @@ High performance coding agent harness written in Rust, built for heavy multi-age
 
 ## 相关项目
 
-[[fastrepl-anarlog]] [[thysrael-horizon]] [[opendatalab-mineru]] [[pydantic-monty]] [[panniantong-agent-reach]]
+[[thysrael-horizon]] [[thisnick-agent-wechat]] [[bittersecurity-decepticon]] [[fastrepl-anarlog]] [[opendatalab-mineru]]
 
 **所属领域**: [[ai-agent]]
 

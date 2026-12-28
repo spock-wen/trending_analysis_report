@@ -35,7 +35,7 @@ No description
 
 ## 相关项目
 
-[[seemoo-lab-openhaystack]] [[manaflow-ai-cmux]] [[kalil0321-reverse-api-engineer]] [[vorssaint-vorssaint-utils]] [[xtool-org-xtool]]
+[[seemoo-lab-openhaystack]] [[xtool-org-xtool]] [[thisnick-agent-wechat]] [[vorssaint-vorssaint-utils]] [[sergebulaev-linkedin-skills]]
 
 **所属领域**: [[cli]]
 

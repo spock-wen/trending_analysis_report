@@ -34,7 +34,7 @@ Tensor library for machine learning
 
 ## 相关项目
 
-[[hindsightai-hindsight]] [[deepseek-ai-3fs]] [[zeux-meshoptimizer]] [[jamwithai-production-agentic-rag-course]] [[mengto-skills]]
+[[google-or-tools]] [[qbittorrent-qbittorrent]] [[nvidia-warp]] [[mengto-skills]] [[jamwithai-production-agentic-rag-course]]
 
 **所属领域**: [[education]]
 

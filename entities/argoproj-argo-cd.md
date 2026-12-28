@@ -34,7 +34,7 @@ Declarative Continuous Deployment for Kubernetes
 
 ## 相关项目
 
-[[aquasecurity-trivy]] [[huskerminion-techo5]] [[lusor-ai-lusor]] [[koala73-worldmonitor]] [[mlflow-mlflow]]
+[[mlflow-mlflow]] [[armanlife-arman-vpn-client]] [[alibaba-open-code-review]] [[aquasecurity-trivy]] [[lusor-ai-lusor]]
 
 **所属领域**: [[devops]]
 

@@ -1,7 +1,7 @@
 # GitHub Trending Wiki Index
 
 > 内容目录。所有 wiki 页面按类型分组，每条一行：wikilink + 摘要。
-> 最后更新：2026-12-28 | 总页面：1009
+> 最后更新：2026-12-29 | 总页面：1010
 
 ## Entities
 
@@ -134,7 +134,7 @@
 - [[bilawalsidhu-gods-eye-view|gods-eye-view]] — A spy satellite simulator in your browser, except the data i... 🔥
 - [[biohub-esm|esm]] — No description
 - [[bitcoin-bitcoin|bitcoin]] — Bitcoin Core integration/staging tree 🔥
-- [[bittersecurity-decepticon|Decepticon]] — Autonomous Hacking Agent for Red Team 🔥
+- [[bittersecurity-decepticon|Decepticon]] — Autonomous Hacking Agent for Red Team
 - [[blader-humanizer|humanizer]] — Agent skill that removes signs of AI-generated writing from ... 🔥
 - [[blaizzy-mlx-vlm|mlx-vlm]] — MLX-VLM is a package for inference and fine-tuning of Vision...
 - [[blakeblackshear-frigate|frigate]] — NVR with realtime local object detection for IP cameras 🆕
@@ -362,7 +362,7 @@
 - [[google-guava|guava]] — Google core libraries for Java 🔥
 - [[google-labs-code-stitch-skills|stitch-skills]] — A library of Agent Skills designed to work with the Stitch M... 🔥
 - [[google-magika|magika]] — Fast and accurate AI powered file content types detection 🔥
-- [[google-or-tools|or-tools]] — Google's Operations Research tools: 🆕
+- [[google-or-tools|or-tools]] — Google's Operations Research tools: 🔥
 - [[google-osv-scanner|osv-scanner]] — Vulnerability scanner written in Go which uses the data prov...
 - [[google-research-harness2|harness2]] — No description 🆕
 - [[google-research-paper-orchestra|paper-orchestra]] — PaperOrchestra is a multi-agent framework for automated AI r... 🔥
@@ -394,7 +394,7 @@
 - [[hesreallyhim-awesome-claude-code|awesome-claude-code]] — A hand-picked collection of the finest of resources for the ...
 - [[hexo-ai-sia|sia]] — SIA is a Self Improving AI framework to autonomously improve...
 - [[heygen-com-hyperframes|hyperframes]] — Open-source AI video editor: edit your own footage, or creat... 🔥
-- [[heyputer-everything|everything]] — We're rebuilding and open-sourcing the world’s software from... 🆕
+- [[heyputer-everything|everything]] — We're rebuilding and open-sourcing the world’s software from...
 - [[higgsfield-ai-higgsfield|higgsfield]] — Fault-tolerant, highly scalable GPU orchestration, and a mac... 🆕
 - [[hindsightai-hindsight|hindsight]] — Hindsight: Agent Memory That Learns 🔥
 - [[hiveforensics-ai-knolo-core|knolo-core]] — The open framework AI agents use to share knowledge with one... 🔥
@@ -678,7 +678,7 @@
 - [[openai-openai-cookbook|openai-cookbook]] — Examples and guides for using the OpenAI API
 - [[openai-plugins|plugins]] — OpenAI Plugins 🔥
 - [[openai-skills|skills]] — Skills Catalog for Codex
-- [[openai-whisper|whisper]] — Robust Speech Recognition via Large-Scale Weak Supervision 🆕
+- [[openai-whisper|whisper]] — Robust Speech Recognition via Large-Scale Weak Supervision
 - [[openbao-openbao|openbao]] — OpenBao is a software solution to manage, store, and distrib... 🆕
 - [[openbmb-chatdev|ChatDev]] — ChatDev 2.0: Dev All through LLM-powered Multi-Agent Collabo...
 - [[openbmb-voxcpm|VoxCPM]] — VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generati...
@@ -686,7 +686,7 @@
 - [[openclaw-openclaw|openclaw]] — The AI that really does things. Any OS. Any Platform. The lo...
 - [[opencut-app-opencut|OpenCut]] — The open-source CapCut alternative 🆕
 - [[opencv-opencv|opencv]] — Open Source Computer Vision Library
-- [[opendatalab-mineru|MinerU]] — Transforms complex documents like PDFs and Office docs into ... 🆕
+- [[opendatalab-mineru|MinerU]] — Transforms complex documents like PDFs and Office docs into ... 🔥
 - [[opendataloader-project-opendataloader-pdf|opendataloader-pdf]] — PDF Parser for AI-ready data. Automate PDF accessibility. Op...
 - [[opengeos-geolibre|GeoLibre]] — A lightweight, cloud-native GIS platform for visualizing, ex... 🔥
 - [[openhackai-openhack|OpenHack]] — The #1 Open Source Pentest Harness 🔥
@@ -711,7 +711,7 @@
 - [[pacifio-atlas|atlas]] — Source control for agents. Use multiple coding agents, track...
 - [[paddlepaddle-paddleocr|PaddleOCR]] — Turn any PDF or image document into structured data for your... 🔥
 - [[palmier-io-palmier-pro|palmier-pro]] — macOS video editor built for AI
-- [[panniantong-agent-reach|Agent-Reach]] — Give your AI agent eyes to see the entire internet. Read & s...
+- [[panniantong-agent-reach|Agent-Reach]] — Give your AI agent eyes to see the entire internet. Read & s... 🆕
 - [[paperclipai-paperclip|paperclip]] — The open-source app everyone uses to manage agents at work
 - [[paperless-ngx-paperless-ngx|paperless-ngx]] — A community-supported supercharged document management syste...
 - [[paperswithbacktest-awesome-systematic-trading|awesome-systematic-trading]] — A curated list of awesome libraries, packages, strategies, b... 🔥
@@ -802,7 +802,7 @@
 - [[seemoo-lab-openhaystack|openhaystack]] — Build your own 'AirTags' 🏷 today! Framework for tracking per...
 - [[semantica-agi-semantica|semantica]] — Graph-Native Infrastructure for Context and Accountable AI S... 🔥
 - [[sepinf-inc-iped|IPED]] — IPED Digital Forensic Tool. It is an open source software th...
-- [[sergebulaev-linkedin-skills|linkedin-skills]] — Claude skills for LinkedIn. 12 Claude Code and Codex skills ... 🆕
+- [[sergebulaev-linkedin-skills|linkedin-skills]] — Claude skills for LinkedIn. 12 Claude Code and Codex skills ... 🔥
 - [[shadcn-improve|improve]] — Use your most capable model to audit your codebase and write...
 - [[shadcn-ui-ui|ui]] — A set of beautifully-designed, accessible components and a c...
 - [[shadps4-emu-shadps4|shadPS4]] — PlayStation 4 emulator for Windows, Linux and macOS written ...
@@ -878,9 +878,10 @@
 - [[thecraighewitt-seomachine|seomachine]] — A specialized Claude Code workspace for creating long-form, ... 🔥
 - [[thedotmack-claude-mem|claude-mem]] — Persistent Context Across Sessions for Every Agent – Capture... 🔥
 - [[thesysdev-openui|openui]] — The Open Standard for Generative UI 🆕
+- [[thisnick-agent-wechat|agent-wechat]] — Open source WeChat client alternative for desktop, CLI, API ... 🆕
 - [[thu-maic-openmaic|OpenMAIC]] — Open Multi-Agent Interactive Classroom — Get an immersive, m...
 - [[thunderbird-thunderbolt|thunderbolt]] — AI You Control: Choose your models. Own your data. Eliminate...
-- [[thysrael-horizon|Horizon]] — 📡 Your own AI-powered news radar. Generates daily briefings ... 🔥
+- [[thysrael-horizon|Horizon]] — 📡 Your personal AI news radar. Less noise, more signal. | 用 ... 🔥
 - [[tile-ai-tilelang|tilelang]] — Domain-specific language designed to streamline the developm...
 - [[tinygrad-tinygrad|tinygrad]] — You like pytorch? You like micrograd? You love tinygrad! ❤️
 - [[tinyhumansai-openhuman|openhuman]] — Your Personal AI super intelligence. A brain that builds a l... 🔥

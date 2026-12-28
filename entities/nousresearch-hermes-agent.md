@@ -38,7 +38,7 @@ The agent that grows with you
 
 ## 相关项目
 
-[[thysrael-horizon]] [[opendatalab-mineru]] [[agegr-pi-web]] [[google-or-tools]] [[panniantong-agent-reach]]
+[[thysrael-horizon]] [[affaan-m-ecc]] [[google-or-tools]] [[bittersecurity-decepticon]] [[google-research-harness2]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

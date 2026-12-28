@@ -34,7 +34,7 @@ MLX-VLM is a package for inference and fine-tuning of Vision Language Models (VL
 
 ## 相关项目
 
-[[thysrael-horizon]] [[opendatalab-mineru]] [[agegr-pi-web]] [[panniantong-agent-reach]] [[0x0funky-agent-sprite-forge]]
+[[panniantong-agent-reach]] [[thysrael-horizon]] [[bittersecurity-decepticon]] [[opendatalab-mineru]]
 
 **所属领域**: [[ai-agent]]
 

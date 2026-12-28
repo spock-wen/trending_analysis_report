@@ -35,7 +35,7 @@ Robust Speech Recognition via Large-Scale Weak Supervision
 
 ## 相关项目
 
-[[scenario-labs-skills]] [[debpalash-voicestudio]] [[thysrael-horizon]] [[opendatalab-mineru]] [[agegr-pi-web]]
+[[thysrael-horizon]] [[scenario-labs-skills]] [[bittersecurity-decepticon]] [[debpalash-voicestudio]] [[gamer92000-echo-dot-assist]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

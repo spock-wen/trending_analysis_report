@@ -36,5 +36,5 @@ Modern Docker Management, Designed for Everyone
 
 ## 相关项目
 
-[[aquasecurity-trivy]] [[huskerminion-techo5]] [[alibaba-open-code-review]] [[armanlife-arman-vpn-client]]
+[[alibaba-open-code-review]] [[huskerminion-techo5]] [[aquasecurity-trivy]] [[armanlife-arman-vpn-client]]
 

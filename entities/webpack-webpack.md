@@ -34,7 +34,7 @@ A bundler for javascript and friends. Packs many modules into a few bundled asse
 
 ## 相关项目
 
-[[vitejs-vite]] [[scenario-labs-skills]] [[future-agi-future-agi]] [[kalil0321-reverse-api-engineer]] [[rxinnotrstar-rxinns-video-museum]]
+[[scenario-labs-skills]] [[vitejs-vite]] [[future-agi-future-agi]] [[rxinnotrstar-rxinns-video-museum]] [[hacksider-deep-live-cam]]
 
 **所属领域**: [[web]] [[image-gen]]
 

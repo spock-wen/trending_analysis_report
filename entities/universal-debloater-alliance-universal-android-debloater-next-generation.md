@@ -36,7 +36,7 @@ Cross-platform GUI written in Rust using ADB to debloat non-rooted Android devic
 
 ## 相关项目
 
-[[vitejs-vite]] [[scenario-labs-skills]] [[affaan-m-ecc]] [[fastrepl-anarlog]] [[future-agi-future-agi]]
+[[affaan-m-ecc]] [[scenario-labs-skills]] [[1jehuang-jcode]] [[vitejs-vite]] [[thisnick-agent-wechat]]
 
 **所属领域**: [[security]] [[image-gen]]
 

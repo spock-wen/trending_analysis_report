@@ -37,7 +37,7 @@ Self-hosted deployment platform
 
 ## 相关项目
 
-[[meta-astryx]] [[lusor-ai-lusor]] [[koala73-worldmonitor]] [[anthropics-claude-code-action]] [[mlflow-mlflow]]
+[[anthropics-claude-code-action]] [[mlflow-mlflow]] [[lusor-ai-lusor]] [[nvidia-physicsnemo]] [[meta-astryx]]
 
 **所属领域**: [[devops]]
 

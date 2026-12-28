@@ -34,7 +34,7 @@ language: "Zig"
 
 ## 相关项目
 
-[[ashhart-tensorfold]] [[kalil0321-reverse-api-engineer]] [[lightpanda-io-browser]] [[sergebulaev-linkedin-skills]] [[panniantong-agent-reach]]
+[[thisnick-agent-wechat]] [[lightpanda-io-browser]] [[sergebulaev-linkedin-skills]] [[kalil0321-reverse-api-engineer]] [[panniantong-agent-reach]]
 
 **所属领域**: [[cli]]
 

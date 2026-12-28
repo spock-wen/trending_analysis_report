@@ -36,7 +36,7 @@ ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更�
 
 ## 相关项目
 
-[[hindsightai-hindsight]] [[kalil0321-reverse-api-engineer]] [[agegr-pi-web]] [[opendatalab-mineru]] [[thysrael-horizon]]
+[[thysrael-horizon]] [[bittersecurity-decepticon]] [[nutlope-hallmark]] [[yushui2022-moltskin-browser]] [[0x0funky-agent-sprite-forge]]
 
 **所属领域**: [[ai-agent]] [[web]] [[education]]
 

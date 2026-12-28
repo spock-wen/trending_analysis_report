@@ -36,5 +36,5 @@ Unofficial Bitwarden compatible server written in Rust, formerly known as bitwar
 
 ## 相关项目
 
-[[pydantic-monty]] [[danieldaeschle-rusty-teams]] [[1jehuang-jcode]] [[fastrepl-anarlog]]
+[[fastrepl-anarlog]] [[1jehuang-jcode]] [[pydantic-monty]] [[thisnick-agent-wechat]]
 

@@ -35,7 +35,7 @@ language: "Java"
 
 ## 相关项目
 
-[[thealgorithms-java]] [[future-agi-future-agi]] [[kalil0321-reverse-api-engineer]] [[thysrael-horizon]] [[elastic-elasticsearch]]
+[[thysrael-horizon]] [[elastic-elasticsearch]] [[mlflow-mlflow]] [[thisnick-agent-wechat]] [[bittersecurity-decepticon]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]]
 

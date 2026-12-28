@@ -35,7 +35,7 @@ A platform for reproducible world model research and evaluation
 
 ## 相关项目
 
-[[vitejs-vite]] [[scenario-labs-skills]] [[future-agi-future-agi]] [[thysrael-horizon]] [[opendatalab-mineru]]
+[[thysrael-horizon]] [[affaan-m-ecc]] [[scenario-labs-skills]] [[google-or-tools]] [[vitejs-vite]]
 
 **所属领域**: [[ai-agent]] [[image-gen]] [[science]]
 

@@ -34,7 +34,7 @@ DSH's officially top-recommended TUI plugin — high performance, low overhead, 
 
 ## 相关项目
 
-[[meta-astryx]] [[lusor-ai-lusor]] [[kalil0321-reverse-api-engineer]] [[sergebulaev-linkedin-skills]] [[anthropics-claude-code-action]]
+[[anthropics-claude-code-action]] [[thisnick-agent-wechat]] [[sergebulaev-linkedin-skills]] [[kalil0321-reverse-api-engineer]] [[lusor-ai-lusor]]
 
 **所属领域**: [[cli]]
 

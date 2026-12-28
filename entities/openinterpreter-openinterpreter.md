@@ -36,7 +36,7 @@ A coding agent for open models like Kimi K3
 
 ## 相关项目
 
-[[php-php-src]] [[fastrepl-anarlog]] [[zeux-meshoptimizer]] [[thysrael-horizon]] [[opendatalab-mineru]]
+[[thysrael-horizon]] [[php-php-src]] [[1jehuang-jcode]] [[zeux-meshoptimizer]] [[thisnick-agent-wechat]]
 
 **所属领域**: [[ai-agent]] [[erp]]
 

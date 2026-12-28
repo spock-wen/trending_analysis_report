@@ -35,5 +35,5 @@ bluetooth mesh chat, IRC vibes
 
 ## 相关项目
 
-[[manaflow-ai-cmux]] [[seemoo-lab-openhaystack]] [[xtool-org-xtool]] [[vorssaint-vorssaint-utils]]
+[[seemoo-lab-openhaystack]] [[vorssaint-vorssaint-utils]] [[manaflow-ai-cmux]] [[xtool-org-xtool]]
 

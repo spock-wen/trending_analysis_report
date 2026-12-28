@@ -37,7 +37,7 @@ Unrestricted Open-source alternative to AI video platforms — Free AI image & v
 
 ## 相关项目
 
-[[vitejs-vite]] [[scenario-labs-skills]] [[future-agi-future-agi]] [[thysrael-horizon]] [[opendatalab-mineru]]
+[[thysrael-horizon]] [[opendatalab-mineru]] [[scenario-labs-skills]] [[vitejs-vite]] [[bittersecurity-decepticon]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
 

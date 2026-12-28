@@ -34,7 +34,7 @@ Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with
 
 ## 相关项目
 
-[[aquasecurity-trivy]] [[affaan-m-ecc]] [[huskerminion-techo5]] [[kalil0321-reverse-api-engineer]] [[sergebulaev-linkedin-skills]]
+[[affaan-m-ecc]] [[thisnick-agent-wechat]] [[alibaba-open-code-review]] [[bittersecurity-decepticon]] [[aquasecurity-trivy]]
 
 **所属领域**: [[cli]] [[security]]
 

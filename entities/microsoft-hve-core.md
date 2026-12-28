@@ -36,7 +36,7 @@ A refined collection of Hypervelocity Engineering components (instructions, prom
 
 ## 相关项目
 
-[[actions-runner-images]] [[zhaoxuya520-reverse-skill]] [[raphire-win11debloat]] [[kalil0321-reverse-api-engineer]] [[thysrael-horizon]]
+[[raphire-win11debloat]] [[thysrael-horizon]] [[zhaoxuya520-reverse-skill]] [[thisnick-agent-wechat]] [[bwya77-vscode-dark-islands]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

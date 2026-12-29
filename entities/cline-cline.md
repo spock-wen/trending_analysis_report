@@ -36,7 +36,7 @@ Autonomous coding agent as an SDK, IDE extension, or CLI assistant.
 
 ## 相关项目
 
-[[thysrael-horizon]] [[anthropics-claude-code-action]] [[thisnick-agent-wechat]] [[bittersecurity-decepticon]] [[sergebulaev-linkedin-skills]]
+[[mattpocock-skills]] [[anthropics-claude-code-action]] [[shinyobjectz-raea]] [[lusor-ai-lusor]] [[panniantong-agent-reach]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

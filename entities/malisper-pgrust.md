@@ -35,5 +35,5 @@ Postgres rewritten in Rust, now passing 100% of the Postgres regression tests
 
 ## 相关项目
 
-[[fastrepl-anarlog]] [[1jehuang-jcode]] [[pydantic-monty]] [[thisnick-agent-wechat]]
+[[pydantic-monty]] [[thisnick-agent-wechat]] [[pbakaus-impeccable]] [[fastrepl-anarlog]]
 

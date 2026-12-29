@@ -35,7 +35,7 @@ An Open Source Machine Learning Framework for Everyone
 
 ## 相关项目
 
-[[google-or-tools]] [[qbittorrent-qbittorrent]] [[nvidia-warp]] [[mengto-skills]] [[jamwithai-production-agentic-rag-course]]
+[[deepseek-ai-3fs]] [[zeux-meshoptimizer]] [[jamwithai-production-agentic-rag-course]] [[hindsightai-hindsight]] [[nvidia-warp]]
 
 **所属领域**: [[education]]
 

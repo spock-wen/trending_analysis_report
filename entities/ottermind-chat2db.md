@@ -35,7 +35,7 @@ language: "Java"
 
 ## 相关项目
 
-[[thysrael-horizon]] [[elastic-elasticsearch]] [[mlflow-mlflow]] [[thisnick-agent-wechat]] [[bittersecurity-decepticon]]
+[[mattpocock-skills]] [[floci-io-floci]] [[elastic-elasticsearch]] [[opendatalab-mineru]] [[panniantong-agent-reach]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]]
 

@@ -35,7 +35,7 @@ Claude Code skill to support Android app's reverse engineering
 
 ## 相关项目
 
-[[thysrael-horizon]] [[nvm-sh-nvm]] [[thisnick-agent-wechat]] [[bittersecurity-decepticon]] [[mjmirza-app-store-compliance]]
+[[mattpocock-skills]] [[obra-superpowers]] [[panniantong-agent-reach]] [[thisnick-agent-wechat]] [[nousresearch-hermes-agent]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

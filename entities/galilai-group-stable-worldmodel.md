@@ -35,7 +35,7 @@ A platform for reproducible world model research and evaluation
 
 ## 相关项目
 
-[[thysrael-horizon]] [[affaan-m-ecc]] [[scenario-labs-skills]] [[google-or-tools]] [[vitejs-vite]]
+[[mattpocock-skills]] [[bittersecurity-decepticon]] [[hacksider-deep-live-cam]] [[thysrael-horizon]] [[affaan-m-ecc]]
 
 **所属领域**: [[ai-agent]] [[image-gen]] [[science]]
 

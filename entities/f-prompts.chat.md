@@ -34,7 +34,7 @@ f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the co
 
 ## 相关项目
 
-[[thysrael-horizon]] [[affaan-m-ecc]] [[armanlife-arman-vpn-client]] [[bittersecurity-decepticon]] [[opendatalab-mineru]]
+[[mattpocock-skills]] [[armanlife-arman-vpn-client]] [[bittersecurity-decepticon]] [[affaan-m-ecc]] [[panniantong-agent-reach]]
 
 **所属领域**: [[ai-agent]] [[security]]
 

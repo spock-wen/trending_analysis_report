@@ -38,7 +38,7 @@ language: "HTML"
 
 ## 相关项目
 
-[[thysrael-horizon]] [[mlflow-mlflow]] [[bittersecurity-decepticon]] [[alibaba-open-code-review]] [[cathrynlavery-diagram-design]]
+[[cathrynlavery-diagram-design]] [[mattpocock-skills]] [[yushui2022-moltskin-browser]] [[kalil0321-reverse-api-engineer]] [[jakubantalik-transitions.dev]]
 
 **所属领域**: [[ai-agent]] [[web]] [[data]]
 

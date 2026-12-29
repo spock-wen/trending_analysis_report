@@ -37,5 +37,5 @@ language: "Rust"
 
 ## 相关项目
 
-[[fastrepl-anarlog]] [[1jehuang-jcode]] [[pydantic-monty]] [[thisnick-agent-wechat]]
+[[pydantic-monty]] [[thisnick-agent-wechat]] [[pbakaus-impeccable]] [[fastrepl-anarlog]]
 

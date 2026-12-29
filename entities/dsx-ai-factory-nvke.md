@@ -35,7 +35,7 @@ NVIDIA Kubernetes Engine (NVKE). A management plane for GPU Kubernetes on bare m
 
 ## 相关项目
 
-[[thysrael-horizon]] [[armanlife-arman-vpn-client]] [[alibaba-open-code-review]] [[bittersecurity-decepticon]] [[aquasecurity-trivy]]
+[[mattpocock-skills]] [[armanlife-arman-vpn-client]] [[panniantong-agent-reach]] [[nousresearch-hermes-agent]] [[infiniflow-ragflow]]
 
 **所属领域**: [[ai-agent]]
 

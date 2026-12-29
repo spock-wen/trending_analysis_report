@@ -38,7 +38,7 @@ Learn AI Engineering! Learn it. Build it. Ship it for others.
 
 ## 相关项目
 
-[[thysrael-horizon]] [[bittersecurity-decepticon]] [[mengto-skills]] [[opendatalab-mineru]] [[panniantong-agent-reach]]
+[[mattpocock-skills]] [[bittersecurity-decepticon]] [[thysrael-horizon]] [[mengto-skills]] [[panniantong-agent-reach]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

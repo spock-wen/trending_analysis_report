@@ -34,7 +34,7 @@ One has no future if one couldn't teach themself.
 
 ## 相关项目
 
-[[thysrael-horizon]] [[bittersecurity-decepticon]] [[lyogavin-airllm]] [[patchy631-ai-engineering-hub]] [[mengto-skills]]
+[[mattpocock-skills]] [[lyogavin-airllm]] [[mengto-skills]] [[panniantong-agent-reach]] [[openai-openai-cookbook]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

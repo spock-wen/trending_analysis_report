@@ -36,7 +36,7 @@ Offline, privacy-first grammar checker. Fast, open-source, Rust-powered
 
 ## 相关项目
 
-[[affaan-m-ecc]] [[1jehuang-jcode]] [[thisnick-agent-wechat]] [[bittersecurity-decepticon]] [[fastrepl-anarlog]]
+[[armanlife-arman-vpn-client]] [[bittersecurity-decepticon]] [[affaan-m-ecc]] [[f-prompts.chat]] [[pydantic-monty]]
 
 **所属领域**: [[security]]
 

@@ -36,7 +36,7 @@ Graphics Creation Tools
 
 ## 相关项目
 
-[[thysrael-horizon]] [[php-php-src]] [[bittersecurity-decepticon]] [[gamer92000-echo-dot-assist]] [[genymobile-scrcpy]]
+[[mattpocock-skills]] [[genymobile-scrcpy]] [[php-php-src]] [[antirez-ds4]] [[panniantong-agent-reach]]
 
 **所属领域**: [[ai-agent]]
 

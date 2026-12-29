@@ -34,7 +34,7 @@ Painless E2E Automation for Mobile and Web
 
 ## 相关项目
 
-[[thysrael-horizon]] [[opendatalab-mineru]] [[bittersecurity-decepticon]] [[bannedbook-fanqiang]] [[yushui2022-moltskin-browser]]
+[[mattpocock-skills]] [[bannedbook-fanqiang]] [[yushui2022-moltskin-browser]] [[kalil0321-reverse-api-engineer]] [[0x0funky-agent-sprite-forge]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

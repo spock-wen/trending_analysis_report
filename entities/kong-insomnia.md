@@ -36,7 +36,7 @@ The open-source, cross-platform API client for GraphQL, REST, WebSockets, SSE an
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[thisnick-agent-wechat]] [[yushui2022-moltskin-browser]] [[0x0funky-agent-sprite-forge]] [[sergebulaev-linkedin-skills]]
+[[mattpocock-skills]] [[yushui2022-moltskin-browser]] [[kalil0321-reverse-api-engineer]] [[anthropics-claude-code-action]] [[shinyobjectz-raea]]
 
 **所属领域**: [[web]] [[cli]]
 

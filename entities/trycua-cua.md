@@ -38,7 +38,7 @@ Scale computer-use 2.0 with open-source drivers, cross-OS fleets, and benchmarks
 
 ## 相关项目
 
-[[thysrael-horizon]] [[scenario-labs-skills]] [[1jehuang-jcode]] [[mlflow-mlflow]] [[vitejs-vite]]
+[[mattpocock-skills]] [[hacksider-deep-live-cam]] [[opendatalab-mineru]] [[panniantong-agent-reach]] [[pydantic-monty]]
 
 **所属领域**: [[ai-agent]] [[data]] [[image-gen]]
 

@@ -38,5 +38,5 @@ Open-source Grok Bot alternative with a virtual machine that bots can use
 
 ## 相关项目
 
-[[meta-astryx]] [[anthropics-claude-code-action]] [[agegr-pi-web]] [[lusor-ai-lusor]]
+[[lusor-ai-lusor]] [[anthropics-claude-code-action]] [[shinyobjectz-raea]] [[agegr-pi-web]]
 

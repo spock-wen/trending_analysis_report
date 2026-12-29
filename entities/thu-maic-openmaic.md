@@ -38,7 +38,7 @@ Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learnin
 
 ## 相关项目
 
-[[thysrael-horizon]] [[anthropics-claude-code-action]] [[thisnick-agent-wechat]] [[bittersecurity-decepticon]] [[hindsightai-hindsight]]
+[[mattpocock-skills]] [[anthropics-claude-code-action]] [[shinyobjectz-raea]] [[mengto-skills]] [[lusor-ai-lusor]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[education]]
 

@@ -38,5 +38,5 @@ The only downloader you need. 下载器的集大成者。
 
 ## 相关项目
 
-[[panniantong-agent-reach]] [[thysrael-horizon]] [[bittersecurity-decepticon]] [[opendatalab-mineru]]
+[[panniantong-agent-reach]] [[bittersecurity-decepticon]] [[nousresearch-hermes-agent]] [[thysrael-horizon]]
 

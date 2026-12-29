@@ -35,7 +35,7 @@ language: "JavaScript"
 
 ## 相关项目
 
-[[thysrael-horizon]] [[opendatalab-mineru]] [[scenario-labs-skills]] [[vitejs-vite]] [[bittersecurity-decepticon]]
+[[mattpocock-skills]] [[hacksider-deep-live-cam]] [[openai-whisper]] [[scenario-labs-skills]] [[google-gemini-demolab]]
 
 **所属领域**: [[ai-agent]] [[image-gen]] [[audio]]
 

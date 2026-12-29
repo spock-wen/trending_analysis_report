@@ -36,7 +36,7 @@ Multi-tier framework for evaluating AI agent skills and plugins with quality gat
 
 ## 相关项目
 
-[[thysrael-horizon]] [[scenario-labs-skills]] [[mlflow-mlflow]] [[vitejs-vite]] [[bittersecurity-decepticon]]
+[[mattpocock-skills]] [[bittersecurity-decepticon]] [[hacksider-deep-live-cam]] [[thysrael-horizon]] [[opendatalab-mineru]]
 
 **所属领域**: [[ai-agent]] [[data]] [[image-gen]]
 

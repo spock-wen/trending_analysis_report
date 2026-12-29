@@ -35,7 +35,7 @@ Agent harness built with LangChain and LangGraph. Equipped with a planning tool,
 
 ## 相关项目
 
-[[panniantong-agent-reach]] [[thysrael-horizon]] [[bittersecurity-decepticon]] [[opendatalab-mineru]]
+[[mattpocock-skills]] [[bittersecurity-decepticon]] [[thysrael-horizon]] [[panniantong-agent-reach]] [[nousresearch-hermes-agent]]
 
 **所属领域**: [[ai-agent]]
 

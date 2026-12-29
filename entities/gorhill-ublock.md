@@ -34,5 +34,5 @@ uBlock Origin - An efficient blocker for Chromium and Firefox. Fast and lean.
 
 ## 相关项目
 
-[[twbs-bootstrap]] [[rxinnotrstar-rxinns-video-museum]] [[google-gemini-demolab]] [[heyputer-everything]]
+[[heyputer-everything]] [[google-gemini-demolab]] [[twbs-bootstrap]] [[rxinnotrstar-rxinns-video-museum]]
 

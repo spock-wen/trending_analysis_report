@@ -35,7 +35,7 @@ OpenSandbox is a general-purpose sandbox platform for AI applications, offering 
 
 ## 相关项目
 
-[[panniantong-agent-reach]] [[thysrael-horizon]] [[bittersecurity-decepticon]] [[opendatalab-mineru]]
+[[mattpocock-skills]] [[bittersecurity-decepticon]] [[thysrael-horizon]] [[panniantong-agent-reach]] [[nousresearch-hermes-agent]]
 
 **所属领域**: [[ai-agent]]
 

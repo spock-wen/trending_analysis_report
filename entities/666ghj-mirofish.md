@@ -38,5 +38,5 @@ A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通
 
 ## 相关项目
 
-[[panniantong-agent-reach]] [[thysrael-horizon]] [[bittersecurity-decepticon]] [[opendatalab-mineru]]
+[[panniantong-agent-reach]] [[bittersecurity-decepticon]] [[nousresearch-hermes-agent]] [[thysrael-horizon]]
 

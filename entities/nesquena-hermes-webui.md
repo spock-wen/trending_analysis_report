@@ -37,7 +37,7 @@ Hermes WebUI: The best way to use Hermes Agent from the web or from your phone!
 
 ## 相关项目
 
-[[thysrael-horizon]] [[bittersecurity-decepticon]] [[yushui2022-moltskin-browser]] [[0x0funky-agent-sprite-forge]] [[kalil0321-reverse-api-engineer]]
+[[mattpocock-skills]] [[yushui2022-moltskin-browser]] [[bittersecurity-decepticon]] [[kalil0321-reverse-api-engineer]] [[thysrael-horizon]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

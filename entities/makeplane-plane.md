@@ -38,7 +38,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[thisnick-agent-wechat]] [[sergebulaev-linkedin-skills]] [[kalil0321-reverse-api-engineer]] [[lusor-ai-lusor]]
+[[mattpocock-skills]] [[anthropics-claude-code-action]] [[shinyobjectz-raea]] [[lusor-ai-lusor]] [[panniantong-agent-reach]]
 
 **所属领域**: [[cli]]
 

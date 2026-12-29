@@ -34,7 +34,7 @@ End-to-end, code-first tutorials for building production-grade GenAI agents. Fro
 
 ## 相关项目
 
-[[thysrael-horizon]] [[mlflow-mlflow]] [[openai-openai-cookbook]] [[nvidia-physicsnemo]] [[nvidia-warp]]
+[[mattpocock-skills]] [[lyogavin-airllm]] [[nvidia-physicsnemo]] [[xiaolai-the-craft-of-selfteaching]] [[mlflow-mlflow]]
 
 **所属领域**: [[ai-agent]] [[devops]] [[education]] [[erp]]
 

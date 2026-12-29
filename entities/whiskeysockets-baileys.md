@@ -34,7 +34,7 @@ Socket-based TS/JavaScript API for WhatsApp Web
 
 ## 相关项目
 
-[[thysrael-horizon]] [[opendatalab-mineru]] [[bittersecurity-decepticon]] [[rxinnotrstar-rxinns-video-museum]] [[google-gemini-demolab]]
+[[mattpocock-skills]] [[yushui2022-moltskin-browser]] [[kalil0321-reverse-api-engineer]] [[google-gemini-demolab]] [[0x0funky-agent-sprite-forge]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

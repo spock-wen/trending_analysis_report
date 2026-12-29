@@ -35,7 +35,7 @@ OpenAI Codex 桌面端/CLI 的可视化管理工具，具有Provider/API 切换�
 
 ## 相关项目
 
-[[thysrael-horizon]] [[1jehuang-jcode]] [[thisnick-agent-wechat]] [[bittersecurity-decepticon]] [[fastrepl-anarlog]]
+[[mattpocock-skills]] [[panniantong-agent-reach]] [[pydantic-monty]] [[thisnick-agent-wechat]] [[nousresearch-hermes-agent]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

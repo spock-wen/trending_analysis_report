@@ -36,7 +36,7 @@ like netcat, but over Tailscale's data plane, without Tailscale's control plane
 
 ## 相关项目
 
-[[thysrael-horizon]] [[mlflow-mlflow]] [[armanlife-arman-vpn-client]] [[alibaba-open-code-review]] [[bittersecurity-decepticon]]
+[[mattpocock-skills]] [[armanlife-arman-vpn-client]] [[opendatalab-mineru]] [[panniantong-agent-reach]] [[future-agi-future-agi]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

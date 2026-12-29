@@ -35,7 +35,7 @@ Open Source Introductory Systems Programming Textbook for the University of Illi
 
 ## 相关项目
 
-[[introduction-to-autonomous-robots-introduction-to-autonomous-robots]] [[mengto-skills]] [[jamwithai-production-agentic-rag-course]] [[nvidia-warp]] [[hindsightai-hindsight]]
+[[hindsightai-hindsight]] [[nvidia-warp]] [[introduction-to-autonomous-robots-introduction-to-autonomous-robots]] [[mengto-skills]] [[jamwithai-production-agentic-rag-course]]
 
 **所属领域**: [[education]]
 

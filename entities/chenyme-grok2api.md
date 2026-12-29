@@ -35,7 +35,7 @@ Multi-account API gateway for Grok Build, Grok Web, and Grok Console
 
 ## 相关项目
 
-[[armanlife-arman-vpn-client]] [[alibaba-open-code-review]] [[thisnick-agent-wechat]] [[aquasecurity-trivy]] [[yushui2022-moltskin-browser]]
+[[mattpocock-skills]] [[armanlife-arman-vpn-client]] [[yushui2022-moltskin-browser]] [[kalil0321-reverse-api-engineer]] [[0x0funky-agent-sprite-forge]]
 
 **所属领域**: [[web]] [[cli]]
 

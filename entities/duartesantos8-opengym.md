@@ -36,7 +36,7 @@ Self-hosted gym & body-weight tracker — plan routines, log workouts (supersets
 
 ## 相关项目
 
-[[thysrael-horizon]] [[opendatalab-mineru]] [[mlflow-mlflow]] [[bittersecurity-decepticon]] [[alibaba-open-code-review]]
+[[mattpocock-skills]] [[google-gemini-demolab]] [[rxinnotrstar-rxinns-video-museum]] [[opendatalab-mineru]] [[panniantong-agent-reach]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

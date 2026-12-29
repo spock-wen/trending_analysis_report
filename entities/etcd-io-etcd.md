@@ -34,7 +34,7 @@ Distributed reliable key-value store for the most critical data of a distributed
 
 ## 相关项目
 
-[[mlflow-mlflow]] [[armanlife-arman-vpn-client]] [[alibaba-open-code-review]] [[future-agi-future-agi]] [[aquasecurity-trivy]]
+[[armanlife-arman-vpn-client]] [[opendatalab-mineru]] [[future-agi-future-agi]] [[infiniflow-ragflow]] [[huskerminion-techo5]]
 
 **所属领域**: [[data]]
 

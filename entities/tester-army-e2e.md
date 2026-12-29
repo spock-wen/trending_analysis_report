@@ -37,7 +37,7 @@ Next generation e2e testing framework for web and mobile apps.
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[scenario-labs-skills]] [[vitejs-vite]] [[future-agi-future-agi]] [[hacksider-deep-live-cam]]
+[[yushui2022-moltskin-browser]] [[kalil0321-reverse-api-engineer]] [[anthropics-claude-code-action]] [[hacksider-deep-live-cam]] [[shinyobjectz-raea]]
 
 **所属领域**: [[web]] [[image-gen]]
 

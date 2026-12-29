@@ -34,7 +34,7 @@ AI Agent Governance Toolkit — Policy enforcement, zero-trust identity, executi
 
 ## 相关项目
 
-[[panniantong-agent-reach]] [[thysrael-horizon]] [[bittersecurity-decepticon]] [[opendatalab-mineru]]
+[[mattpocock-skills]] [[bittersecurity-decepticon]] [[thysrael-horizon]] [[panniantong-agent-reach]] [[nousresearch-hermes-agent]]
 
 **所属领域**: [[ai-agent]]
 

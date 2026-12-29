@@ -36,7 +36,7 @@ Advanced DNS tunneling VPN for censorship bypass, optimized beyond DNSTT and Sli
 
 ## 相关项目
 
-[[affaan-m-ecc]] [[armanlife-arman-vpn-client]] [[alibaba-open-code-review]] [[bittersecurity-decepticon]] [[aquasecurity-trivy]]
+[[armanlife-arman-vpn-client]] [[bittersecurity-decepticon]] [[affaan-m-ecc]] [[f-prompts.chat]] [[infiniflow-ragflow]]
 
 **所属领域**: [[security]]
 

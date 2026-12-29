@@ -35,7 +35,7 @@ The all-in-one local AI studio for your desktop: chat, image and video generatio
 
 ## 相关项目
 
-[[thysrael-horizon]] [[anthropics-claude-code-action]] [[scenario-labs-skills]] [[vitejs-vite]] [[thisnick-agent-wechat]]
+[[mattpocock-skills]] [[hacksider-deep-live-cam]] [[anthropics-claude-code-action]] [[shinyobjectz-raea]] [[lusor-ai-lusor]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[image-gen]]
 

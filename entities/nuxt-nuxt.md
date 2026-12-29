@@ -34,5 +34,5 @@ the full-stack Vue framework
 
 ## 相关项目
 
-[[meta-astryx]] [[anthropics-claude-code-action]] [[agegr-pi-web]] [[lusor-ai-lusor]]
+[[lusor-ai-lusor]] [[anthropics-claude-code-action]] [[shinyobjectz-raea]] [[agegr-pi-web]]
 

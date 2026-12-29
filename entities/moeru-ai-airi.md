@@ -38,7 +38,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[thysrael-horizon]] [[anthropics-claude-code-action]] [[scenario-labs-skills]] [[bittersecurity-decepticon]] [[yushui2022-moltskin-browser]]
+[[mattpocock-skills]] [[yushui2022-moltskin-browser]] [[kalil0321-reverse-api-engineer]] [[anthropics-claude-code-action]] [[openai-whisper]]
 
 **所属领域**: [[ai-agent]] [[web]] [[audio]]
 

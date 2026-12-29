@@ -37,7 +37,7 @@ Self-hosted deployment platform
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[mlflow-mlflow]] [[lusor-ai-lusor]] [[nvidia-physicsnemo]] [[meta-astryx]]
+[[nvidia-physicsnemo]] [[anthropics-claude-code-action]] [[shinyobjectz-raea]] [[mlflow-mlflow]] [[lusor-ai-lusor]]
 
 **所属领域**: [[devops]]
 

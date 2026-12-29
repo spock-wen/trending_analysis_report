@@ -34,7 +34,7 @@ A free, open source, and extensible speech-to-text application that works comple
 
 ## 相关项目
 
-[[thysrael-horizon]] [[scenario-labs-skills]] [[1jehuang-jcode]] [[thisnick-agent-wechat]] [[bittersecurity-decepticon]]
+[[mattpocock-skills]] [[openai-whisper]] [[scenario-labs-skills]] [[panniantong-agent-reach]] [[pydantic-monty]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

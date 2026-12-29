@@ -38,7 +38,7 @@ Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture c
 
 ## 相关项目
 
-[[thysrael-horizon]] [[mlflow-mlflow]] [[armanlife-arman-vpn-client]] [[bittersecurity-decepticon]] [[future-agi-future-agi]]
+[[mattpocock-skills]] [[armanlife-arman-vpn-client]] [[opendatalab-mineru]] [[panniantong-agent-reach]] [[future-agi-future-agi]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

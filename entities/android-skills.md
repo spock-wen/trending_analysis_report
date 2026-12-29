@@ -36,7 +36,7 @@ No description
 
 ## 相关项目
 
-[[thysrael-horizon]] [[bittersecurity-decepticon]] [[bannedbook-fanqiang]] [[ravindu644-droidspaces-oss]] [[mahlernim-google-timeline-visualizer]]
+[[mattpocock-skills]] [[bannedbook-fanqiang]] [[mahlernim-google-timeline-visualizer]] [[panniantong-agent-reach]] [[nousresearch-hermes-agent]]
 
 **所属领域**: [[ai-agent]]
 

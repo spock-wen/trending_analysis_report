@@ -35,7 +35,7 @@ Deliver web apps with confidence 🚀
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[yushui2022-moltskin-browser]] [[0x0funky-agent-sprite-forge]] [[kalil0321-reverse-api-engineer]] [[lusor-ai-lusor]]
+[[yushui2022-moltskin-browser]] [[kalil0321-reverse-api-engineer]] [[anthropics-claude-code-action]] [[shinyobjectz-raea]] [[0x0funky-agent-sprite-forge]]
 
 **所属领域**: [[web]]
 

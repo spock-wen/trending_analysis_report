@@ -36,7 +36,7 @@ A collection of projects designed to help developers quickly get started with bu
 
 ## 相关项目
 
-[[thysrael-horizon]] [[mlflow-mlflow]] [[bittersecurity-decepticon]] [[lusor-ai-lusor]] [[opendatalab-mineru]]
+[[mattpocock-skills]] [[nvidia-physicsnemo]] [[bittersecurity-decepticon]] [[thysrael-horizon]] [[mlflow-mlflow]]
 
 **所属领域**: [[ai-agent]] [[devops]]
 

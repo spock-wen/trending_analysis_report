@@ -34,7 +34,7 @@ Claude Code Dedicated Development Harness - Achieving High-Quality Development T
 
 ## 相关项目
 
-[[thysrael-horizon]] [[nvm-sh-nvm]] [[thisnick-agent-wechat]] [[bittersecurity-decepticon]] [[mjmirza-app-store-compliance]]
+[[mattpocock-skills]] [[obra-superpowers]] [[panniantong-agent-reach]] [[thisnick-agent-wechat]] [[nousresearch-hermes-agent]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

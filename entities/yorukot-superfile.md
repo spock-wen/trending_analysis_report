@@ -36,7 +36,7 @@ Pretty fancy and modern terminal file manager
 
 ## 相关项目
 
-[[armanlife-arman-vpn-client]] [[alibaba-open-code-review]] [[thisnick-agent-wechat]] [[aquasecurity-trivy]] [[sergebulaev-linkedin-skills]]
+[[mattpocock-skills]] [[armanlife-arman-vpn-client]] [[panniantong-agent-reach]] [[thisnick-agent-wechat]] [[infiniflow-ragflow]]
 
 **所属领域**: [[cli]]
 

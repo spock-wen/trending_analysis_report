@@ -37,7 +37,7 @@ Unrestricted Open-source alternative to AI video platforms — Free AI image & v
 
 ## 相关项目
 
-[[thysrael-horizon]] [[opendatalab-mineru]] [[scenario-labs-skills]] [[vitejs-vite]] [[bittersecurity-decepticon]]
+[[mattpocock-skills]] [[hacksider-deep-live-cam]] [[google-gemini-demolab]] [[rxinnotrstar-rxinns-video-museum]] [[panniantong-agent-reach]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
 

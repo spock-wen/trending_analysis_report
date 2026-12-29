@@ -34,7 +34,7 @@ A WiFi security auditing software
 
 ## 相关项目
 
-[[thysrael-horizon]] [[affaan-m-ecc]] [[1jehuang-jcode]] [[thisnick-agent-wechat]] [[bittersecurity-decepticon]]
+[[mattpocock-skills]] [[armanlife-arman-vpn-client]] [[bittersecurity-decepticon]] [[affaan-m-ecc]] [[f-prompts.chat]]
 
 **所属领域**: [[ai-agent]] [[security]]
 

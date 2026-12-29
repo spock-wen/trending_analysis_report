@@ -38,7 +38,7 @@ language: "Rust"
 
 ## 相关项目
 
-[[1jehuang-jcode]] [[mlflow-mlflow]] [[thisnick-agent-wechat]] [[fastrepl-anarlog]] [[lusor-ai-lusor]]
+[[nvidia-physicsnemo]] [[mlflow-mlflow]] [[lusor-ai-lusor]] [[pydantic-monty]] [[thisnick-agent-wechat]]
 
 **所属领域**: [[devops]]
 

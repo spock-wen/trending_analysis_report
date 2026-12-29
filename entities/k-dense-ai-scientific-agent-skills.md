@@ -38,7 +38,7 @@ Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science,
 
 ## 相关项目
 
-[[thysrael-horizon]] [[affaan-m-ecc]] [[mlflow-mlflow]] [[google-or-tools]] [[bittersecurity-decepticon]]
+[[mattpocock-skills]] [[bittersecurity-decepticon]] [[thysrael-horizon]] [[affaan-m-ecc]] [[opendatalab-mineru]]
 
 **所属领域**: [[ai-agent]] [[data]] [[science]]
 

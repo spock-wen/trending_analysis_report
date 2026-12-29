@@ -34,7 +34,7 @@ Linux, Jenkins, AWS, SRE, Prometheus, Docker, Python, Ansible, Git, Kubernetes, 
 
 ## 相关项目
 
-[[thysrael-horizon]] [[mlflow-mlflow]] [[bittersecurity-decepticon]] [[alibaba-open-code-review]] [[future-agi-future-agi]]
+[[nvidia-physicsnemo]] [[bittersecurity-decepticon]] [[thysrael-horizon]] [[mlflow-mlflow]] [[opendatalab-mineru]]
 
 **所属领域**: [[data]] [[devops]]
 

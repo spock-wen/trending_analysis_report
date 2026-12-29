@@ -34,7 +34,7 @@ language: "HTML"
 
 ## 相关项目
 
-[[scenario-labs-skills]] [[vitejs-vite]] [[cathrynlavery-diagram-design]] [[future-agi-future-agi]] [[hacksider-deep-live-cam]]
+[[cathrynlavery-diagram-design]] [[yushui2022-moltskin-browser]] [[kalil0321-reverse-api-engineer]] [[hacksider-deep-live-cam]] [[jakubantalik-transitions.dev]]
 
 **所属领域**: [[web]] [[image-gen]]
 

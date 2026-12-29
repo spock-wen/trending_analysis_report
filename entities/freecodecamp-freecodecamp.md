@@ -38,7 +38,7 @@ freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming,
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[mengto-skills]] [[lusor-ai-lusor]] [[meta-astryx]] [[jamwithai-production-agentic-rag-course]]
+[[anthropics-claude-code-action]] [[shinyobjectz-raea]] [[lusor-ai-lusor]] [[agegr-pi-web]] [[hindsightai-hindsight]]
 
 **所属领域**: [[education]]
 

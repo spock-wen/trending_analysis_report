@@ -37,7 +37,7 @@ Ansible is a radically simple IT automation platform that makes your application
 
 ## 相关项目
 
-[[thysrael-horizon]] [[mlflow-mlflow]] [[bittersecurity-decepticon]] [[yushui2022-moltskin-browser]] [[0x0funky-agent-sprite-forge]]
+[[mattpocock-skills]] [[yushui2022-moltskin-browser]] [[nvidia-physicsnemo]] [[bittersecurity-decepticon]] [[kalil0321-reverse-api-engineer]]
 
 **所属领域**: [[ai-agent]] [[web]] [[devops]]
 

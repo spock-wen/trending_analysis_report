@@ -35,7 +35,7 @@ Let AI agents use your real, logged-in browser without interrupting your work. C
 
 ## 相关项目
 
-[[thysrael-horizon]] [[anthropics-claude-code-action]] [[thisnick-agent-wechat]] [[bittersecurity-decepticon]] [[yushui2022-moltskin-browser]]
+[[mattpocock-skills]] [[yushui2022-moltskin-browser]] [[kalil0321-reverse-api-engineer]] [[anthropics-claude-code-action]] [[shinyobjectz-raea]]
 
 **所属领域**: [[ai-agent]] [[web]] [[cli]]
 

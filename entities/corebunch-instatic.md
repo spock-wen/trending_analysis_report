@@ -37,7 +37,7 @@ The open-source alternative to Webflow, Framer and WordPress. Agentic self-hoste
 
 ## 相关项目
 
-[[thysrael-horizon]] [[anthropics-claude-code-action]] [[mlflow-mlflow]] [[bittersecurity-decepticon]] [[alibaba-open-code-review]]
+[[mattpocock-skills]] [[yushui2022-moltskin-browser]] [[kalil0321-reverse-api-engineer]] [[anthropics-claude-code-action]] [[shinyobjectz-raea]]
 
 **所属领域**: [[ai-agent]] [[web]] [[data]]
 

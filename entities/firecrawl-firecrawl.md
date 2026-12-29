@@ -38,7 +38,7 @@ Firecrawl is the knowledge infrastructure to make your agents smarter. It connec
 
 ## 相关项目
 
-[[thysrael-horizon]] [[anthropics-claude-code-action]] [[mlflow-mlflow]] [[bittersecurity-decepticon]] [[yushui2022-moltskin-browser]]
+[[mattpocock-skills]] [[yushui2022-moltskin-browser]] [[nvidia-physicsnemo]] [[kalil0321-reverse-api-engineer]] [[anthropics-claude-code-action]]
 
 **所属领域**: [[ai-agent]] [[web]] [[devops]]
 

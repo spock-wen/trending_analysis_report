@@ -38,7 +38,7 @@ The most powerful and modular diffusion model GUI, api and backend with a graph/
 
 ## 相关项目
 
-[[thysrael-horizon]] [[scenario-labs-skills]] [[vitejs-vite]] [[bittersecurity-decepticon]] [[future-agi-future-agi]]
+[[bittersecurity-decepticon]] [[hacksider-deep-live-cam]] [[thysrael-horizon]] [[panniantong-agent-reach]] [[future-agi-future-agi]]
 
 **所属领域**: [[image-gen]]
 

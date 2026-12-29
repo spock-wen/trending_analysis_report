@@ -35,7 +35,7 @@ UI motion agent, a library of 43+ crafted transitions, a skill that fits your wo
 
 ## 相关项目
 
-[[thysrael-horizon]] [[bittersecurity-decepticon]] [[cathrynlavery-diagram-design]] [[yushui2022-moltskin-browser]] [[mengto-skills]]
+[[cathrynlavery-diagram-design]] [[mattpocock-skills]] [[yushui2022-moltskin-browser]] [[kalil0321-reverse-api-engineer]] [[0x0funky-agent-sprite-forge]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

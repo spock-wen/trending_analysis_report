@@ -34,7 +34,7 @@ A simple tool for coordinating several AI agents.
 
 ## 相关项目
 
-[[thysrael-horizon]] [[bittersecurity-decepticon]] [[penpot-penpot]] [[opendatalab-mineru]] [[panniantong-agent-reach]]
+[[mattpocock-skills]] [[panniantong-agent-reach]] [[nousresearch-hermes-agent]] [[penpot-penpot]] [[pbakaus-impeccable]]
 
 **所属领域**: [[ai-agent]]
 

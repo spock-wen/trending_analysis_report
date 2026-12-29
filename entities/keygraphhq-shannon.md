@@ -38,7 +38,7 @@ Shannon is an AI pentester for web applications and APIs. It analyzes your sourc
 
 ## 相关项目
 
-[[thysrael-horizon]] [[anthropics-claude-code-action]] [[bittersecurity-decepticon]] [[yushui2022-moltskin-browser]] [[0x0funky-agent-sprite-forge]]
+[[mattpocock-skills]] [[yushui2022-moltskin-browser]] [[kalil0321-reverse-api-engineer]] [[anthropics-claude-code-action]] [[shinyobjectz-raea]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

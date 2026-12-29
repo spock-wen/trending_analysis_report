@@ -35,7 +35,7 @@ Explain complex systems using visuals and simple terms. Help you prepare for sys
 
 ## 相关项目
 
-[[panniantong-agent-reach]] [[thysrael-horizon]] [[bittersecurity-decepticon]] [[opendatalab-mineru]]
+[[mattpocock-skills]] [[panniantong-agent-reach]] [[pbakaus-impeccable]] [[nousresearch-hermes-agent]]
 
 **所属领域**: [[ai-agent]]
 

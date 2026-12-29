@@ -38,7 +38,7 @@ An agentic skills framework & software development methodology that works.
 
 ## 相关项目
 
-[[thysrael-horizon]] [[nvm-sh-nvm]] [[php-php-src]] [[thisnick-agent-wechat]] [[bittersecurity-decepticon]]
+[[mattpocock-skills]] [[yushui2022-moltskin-browser]] [[php-php-src]] [[zeux-meshoptimizer]] [[panniantong-agent-reach]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[erp]]
 

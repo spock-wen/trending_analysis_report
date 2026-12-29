@@ -37,7 +37,7 @@ A gallery that showcases on-device ML/GenAI use cases and allows people to try a
 
 ## 相关项目
 
-[[thysrael-horizon]] [[opendatalab-mineru]] [[bittersecurity-decepticon]] [[bannedbook-fanqiang]] [[ravindu644-droidspaces-oss]]
+[[mattpocock-skills]] [[bannedbook-fanqiang]] [[mahlernim-google-timeline-visualizer]] [[panniantong-agent-reach]] [[nousresearch-hermes-agent]]
 
 **所属领域**: [[ai-agent]]
 

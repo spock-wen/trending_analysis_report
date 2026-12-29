@@ -34,7 +34,7 @@ A good looking terminal emulator which mimics the old cathode display...
 
 ## 相关项目
 
-[[panniantong-agent-reach]] [[sergebulaev-linkedin-skills]] [[kalil0321-reverse-api-engineer]] [[thisnick-agent-wechat]]
+[[mattpocock-skills]] [[panniantong-agent-reach]] [[sergebulaev-linkedin-skills]] [[thisnick-agent-wechat]]
 
 **所属领域**: [[cli]]
 

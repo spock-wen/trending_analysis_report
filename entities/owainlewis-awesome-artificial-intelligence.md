@@ -35,7 +35,7 @@ A curated list of Artificial Intelligence (AI) courses, books, video lectures an
 
 ## 相关项目
 
-[[thysrael-horizon]] [[affaan-m-ecc]] [[google-or-tools]] [[bittersecurity-decepticon]] [[google-research-harness2]]
+[[mattpocock-skills]] [[affaan-m-ecc]] [[mengto-skills]] [[panniantong-agent-reach]] [[hindsightai-hindsight]]
 
 **所属领域**: [[ai-agent]] [[education]] [[science]]
 

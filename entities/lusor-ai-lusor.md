@@ -35,7 +35,7 @@ Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at 
 
 ## 相关项目
 
-[[thysrael-horizon]] [[anthropics-claude-code-action]] [[mlflow-mlflow]] [[bittersecurity-decepticon]] [[nvidia-physicsnemo]]
+[[mattpocock-skills]] [[nvidia-physicsnemo]] [[anthropics-claude-code-action]] [[shinyobjectz-raea]] [[mlflow-mlflow]]
 
 **所属领域**: [[ai-agent]] [[devops]]
 

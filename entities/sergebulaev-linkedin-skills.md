@@ -36,7 +36,7 @@ Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sou
 
 ## 相关项目
 
-[[thysrael-horizon]] [[thisnick-agent-wechat]] [[bittersecurity-decepticon]] [[kalil0321-reverse-api-engineer]] [[opendatalab-mineru]]
+[[mattpocock-skills]] [[bittersecurity-decepticon]] [[thysrael-horizon]] [[panniantong-agent-reach]] [[thisnick-agent-wechat]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

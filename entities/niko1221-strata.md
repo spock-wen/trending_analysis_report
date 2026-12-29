@@ -36,7 +36,7 @@ Big AI models on any consumer hardware: one-click install for Windows / Linux / 
 
 ## 相关项目
 
-[[thysrael-horizon]] [[google-or-tools]] [[qbittorrent-qbittorrent]] [[bittersecurity-decepticon]] [[thisnick-agent-wechat]]
+[[mattpocock-skills]] [[deepseek-ai-3fs]] [[zeux-meshoptimizer]] [[panniantong-agent-reach]] [[thisnick-agent-wechat]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

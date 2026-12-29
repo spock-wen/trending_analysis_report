@@ -38,7 +38,7 @@ Beautiful, Modern & Opinionated Linux
 
 ## 相关项目
 
-[[nvm-sh-nvm]] [[thisnick-agent-wechat]] [[mjmirza-app-store-compliance]] [[sergebulaev-linkedin-skills]] [[kalil0321-reverse-api-engineer]]
+[[mattpocock-skills]] [[obra-superpowers]] [[panniantong-agent-reach]] [[thisnick-agent-wechat]] [[sergebulaev-linkedin-skills]]
 
 **所属领域**: [[cli]]
 

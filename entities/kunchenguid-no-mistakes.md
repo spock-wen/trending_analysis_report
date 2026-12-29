@@ -35,5 +35,5 @@ git push no-mistakes
 
 ## 相关项目
 
-[[alibaba-open-code-review]] [[huskerminion-techo5]] [[aquasecurity-trivy]] [[armanlife-arman-vpn-client]]
+[[armanlife-arman-vpn-client]] [[alibaba-open-code-review]] [[huskerminion-techo5]] [[infiniflow-ragflow]]
 

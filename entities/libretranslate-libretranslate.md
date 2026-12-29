@@ -34,5 +34,5 @@ Free and Open Source Machine Translation API. Self-hosted, offline capable and e
 
 ## 相关项目
 
-[[panniantong-agent-reach]] [[thysrael-horizon]] [[bittersecurity-decepticon]] [[opendatalab-mineru]]
+[[panniantong-agent-reach]] [[bittersecurity-decepticon]] [[nousresearch-hermes-agent]] [[thysrael-horizon]]
 

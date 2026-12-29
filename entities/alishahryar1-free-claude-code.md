@@ -38,7 +38,7 @@ Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harne
 
 ## 相关项目
 
-[[thysrael-horizon]] [[scenario-labs-skills]] [[thisnick-agent-wechat]] [[bittersecurity-decepticon]] [[yushui2022-moltskin-browser]]
+[[mattpocock-skills]] [[yushui2022-moltskin-browser]] [[bittersecurity-decepticon]] [[kalil0321-reverse-api-engineer]] [[thysrael-horizon]]
 
 **所属领域**: [[ai-agent]] [[web]] [[cli]] [[audio]]
 

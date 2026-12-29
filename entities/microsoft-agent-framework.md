@@ -34,7 +34,7 @@ A framework for building, orchestrating and deploying AI agents and multi-agent 
 
 ## 相关项目
 
-[[thysrael-horizon]] [[mlflow-mlflow]] [[bittersecurity-decepticon]] [[lusor-ai-lusor]] [[opendatalab-mineru]]
+[[mattpocock-skills]] [[nvidia-physicsnemo]] [[bittersecurity-decepticon]] [[thysrael-horizon]] [[mlflow-mlflow]]
 
 **所属领域**: [[ai-agent]] [[devops]]
 

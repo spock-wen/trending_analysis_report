@@ -35,5 +35,5 @@ Display and control your Android device
 
 ## 相关项目
 
-[[php-php-src]] [[gamer92000-echo-dot-assist]] [[antirez-ds4]]
+[[antirez-ds4]] [[php-php-src]] [[gamer92000-echo-dot-assist]]
 

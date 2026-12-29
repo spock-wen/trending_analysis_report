@@ -38,7 +38,7 @@ PM Skills Marketplace: 100+ agentic skills, commands, and plugins — from disco
 
 ## 相关项目
 
-[[thysrael-horizon]] [[thisnick-agent-wechat]] [[bittersecurity-decepticon]] [[sergebulaev-linkedin-skills]] [[kalil0321-reverse-api-engineer]]
+[[mattpocock-skills]] [[panniantong-agent-reach]] [[thisnick-agent-wechat]] [[nousresearch-hermes-agent]] [[sergebulaev-linkedin-skills]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

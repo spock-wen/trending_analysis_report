@@ -37,7 +37,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[thysrael-horizon]] [[anthropics-claude-code-action]] [[affaan-m-ecc]] [[scenario-labs-skills]] [[vitejs-vite]]
+[[mattpocock-skills]] [[armanlife-arman-vpn-client]] [[bittersecurity-decepticon]] [[anthropics-claude-code-action]] [[hacksider-deep-live-cam]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[security]] [[image-gen]]
 

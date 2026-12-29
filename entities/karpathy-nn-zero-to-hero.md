@@ -34,5 +34,5 @@ Neural Networks: Zero to Hero
 
 ## 相关项目
 
-[[patchy631-ai-engineering-hub]] [[xiaolai-the-craft-of-selfteaching]] [[openai-openai-cookbook]] [[lyogavin-airllm]]
+[[xiaolai-the-craft-of-selfteaching]] [[lyogavin-airllm]] [[openai-openai-cookbook]] [[patchy631-ai-engineering-hub]]
 

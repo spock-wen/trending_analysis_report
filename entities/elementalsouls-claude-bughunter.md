@@ -38,7 +38,7 @@ A Claude Code skill bundle for bug hunting and external red-team work - 85 skill
 
 ## 相关项目
 
-[[thysrael-horizon]] [[php-php-src]] [[mlflow-mlflow]] [[thisnick-agent-wechat]] [[bittersecurity-decepticon]]
+[[mattpocock-skills]] [[nvidia-physicsnemo]] [[yushui2022-moltskin-browser]] [[bittersecurity-decepticon]] [[thysrael-horizon]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[devops]] [[erp]]
 

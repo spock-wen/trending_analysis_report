@@ -38,7 +38,7 @@ language: "Python"
 
 ## 相关项目
 
-[[thysrael-horizon]] [[mlflow-mlflow]] [[bittersecurity-decepticon]] [[alibaba-open-code-review]] [[future-agi-future-agi]]
+[[mattpocock-skills]] [[yushui2022-moltskin-browser]] [[nvidia-physicsnemo]] [[bittersecurity-decepticon]] [[kalil0321-reverse-api-engineer]]
 
 **所属领域**: [[ai-agent]] [[web]] [[data]] [[devops]]
 

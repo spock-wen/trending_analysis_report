@@ -35,7 +35,7 @@ qBittorrent BitTorrent client
 
 ## 相关项目
 
-[[google-or-tools]] [[thisnick-agent-wechat]] [[sergebulaev-linkedin-skills]] [[kalil0321-reverse-api-engineer]] [[panniantong-agent-reach]]
+[[mattpocock-skills]] [[deepseek-ai-3fs]] [[zeux-meshoptimizer]] [[panniantong-agent-reach]] [[thisnick-agent-wechat]]
 
 **所属领域**: [[cli]]
 

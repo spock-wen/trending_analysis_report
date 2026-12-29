@@ -35,7 +35,7 @@ No description
 
 ## 相关项目
 
-[[thysrael-horizon]] [[bittersecurity-decepticon]] [[lusor-ai-lusor]] [[opendatalab-mineru]] [[meta-astryx]]
+[[mattpocock-skills]] [[shinyobjectz-raea]] [[lusor-ai-lusor]] [[panniantong-agent-reach]] [[agegr-pi-web]]
 
 **所属领域**: [[ai-agent]]
 

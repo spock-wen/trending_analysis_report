@@ -34,7 +34,7 @@ Technical resources for AI developers to build applications, agents, and systems
 
 ## 相关项目
 
-[[thysrael-horizon]] [[mlflow-mlflow]] [[xiaolai-the-craft-of-selfteaching]] [[bittersecurity-decepticon]] [[alibaba-open-code-review]]
+[[mattpocock-skills]] [[xiaolai-the-craft-of-selfteaching]] [[lyogavin-airllm]] [[opendatalab-mineru]] [[panniantong-agent-reach]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

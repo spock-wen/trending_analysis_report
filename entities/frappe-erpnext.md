@@ -34,7 +34,7 @@ Free and Open Source Enterprise Resource Planning (ERP)
 
 ## 相关项目
 
-[[thysrael-horizon]] [[php-php-src]] [[bittersecurity-decepticon]] [[yushui2022-moltskin-browser]] [[opendatalab-mineru]]
+[[yushui2022-moltskin-browser]] [[bittersecurity-decepticon]] [[thysrael-horizon]] [[php-php-src]] [[zeux-meshoptimizer]]
 
 **所属领域**: [[erp]]
 

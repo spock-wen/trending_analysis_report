@@ -36,7 +36,7 @@ Mesh optimization library that makes meshes smaller and faster to render
 
 ## 相关项目
 
-[[php-php-src]] [[google-or-tools]] [[qbittorrent-qbittorrent]] [[yushui2022-moltskin-browser]] [[obra-superpowers]]
+[[yushui2022-moltskin-browser]] [[deepseek-ai-3fs]] [[php-php-src]] [[google-or-tools]] [[qbittorrent-qbittorrent]]
 
 **所属领域**: [[erp]]
 

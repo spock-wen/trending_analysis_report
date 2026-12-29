@@ -38,7 +38,7 @@ Fastest and only macOS Dictation app with on-device STT and custom trained AI en
 
 ## 相关项目
 
-[[thysrael-horizon]] [[scenario-labs-skills]] [[seemoo-lab-openhaystack]] [[xtool-org-xtool]] [[bittersecurity-decepticon]]
+[[mattpocock-skills]] [[manaflow-ai-cmux]] [[yushui2022-moltskin-browser]] [[kalil0321-reverse-api-engineer]] [[openai-whisper]]
 
 **所属领域**: [[ai-agent]] [[web]] [[audio]]
 

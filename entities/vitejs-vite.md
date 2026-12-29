@@ -36,7 +36,7 @@ Next generation frontend tooling. It's fast!
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[scenario-labs-skills]] [[future-agi-future-agi]] [[hacksider-deep-live-cam]] [[yushui2022-moltskin-browser]]
+[[yushui2022-moltskin-browser]] [[kalil0321-reverse-api-engineer]] [[anthropics-claude-code-action]] [[hacksider-deep-live-cam]] [[shinyobjectz-raea]]
 
 **所属领域**: [[web]] [[image-gen]]
 

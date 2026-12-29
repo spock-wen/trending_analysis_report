@@ -35,7 +35,7 @@ language: "Python"
 
 ## 相关项目
 
-[[thysrael-horizon]] [[scenario-labs-skills]] [[vitejs-vite]] [[bittersecurity-decepticon]] [[future-agi-future-agi]]
+[[mattpocock-skills]] [[bittersecurity-decepticon]] [[hacksider-deep-live-cam]] [[thysrael-horizon]] [[panniantong-agent-reach]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
 

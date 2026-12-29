@@ -36,7 +36,7 @@ ConardLi's open-source Skills collection, featuring web design, knowledge retrie
 
 ## 相关项目
 
-[[thysrael-horizon]] [[opendatalab-mineru]] [[scenario-labs-skills]] [[vitejs-vite]] [[bittersecurity-decepticon]]
+[[mattpocock-skills]] [[yushui2022-moltskin-browser]] [[kalil0321-reverse-api-engineer]] [[hacksider-deep-live-cam]] [[google-gemini-demolab]]
 
 **所属领域**: [[ai-agent]] [[web]] [[image-gen]]
 

@@ -38,7 +38,7 @@ Turn Claude Code into a full game dev studio — 49 AI agents, 72 workflow skill
 
 ## 相关项目
 
-[[thysrael-horizon]] [[nvm-sh-nvm]] [[thisnick-agent-wechat]] [[bittersecurity-decepticon]] [[mjmirza-app-store-compliance]]
+[[mattpocock-skills]] [[obra-superpowers]] [[panniantong-agent-reach]] [[thisnick-agent-wechat]] [[nousresearch-hermes-agent]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

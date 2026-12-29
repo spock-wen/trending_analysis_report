@@ -36,7 +36,7 @@ language: "Python"
 
 ## 相关项目
 
-[[thysrael-horizon]] [[mlflow-mlflow]] [[bittersecurity-decepticon]] [[alibaba-open-code-review]] [[future-agi-future-agi]]
+[[bittersecurity-decepticon]] [[thysrael-horizon]] [[opendatalab-mineru]] [[panniantong-agent-reach]] [[future-agi-future-agi]]
 
 **所属领域**: [[data]]
 

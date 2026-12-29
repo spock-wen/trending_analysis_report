@@ -37,7 +37,7 @@ FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Juni
 
 ## 相关项目
 
-[[thysrael-horizon]] [[php-php-src]] [[bittersecurity-decepticon]] [[yushui2022-moltskin-browser]] [[opendatalab-mineru]]
+[[mattpocock-skills]] [[yushui2022-moltskin-browser]] [[php-php-src]] [[zeux-meshoptimizer]] [[panniantong-agent-reach]]
 
 **所属领域**: [[ai-agent]] [[erp]]
 

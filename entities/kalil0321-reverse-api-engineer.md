@@ -38,7 +38,7 @@ Reverse engineer any website into a typed API client. Works with Claude Code, Co
 
 ## 相关项目
 
-[[thysrael-horizon]] [[thisnick-agent-wechat]] [[bittersecurity-decepticon]] [[yushui2022-moltskin-browser]] [[0x0funky-agent-sprite-forge]]
+[[mattpocock-skills]] [[yushui2022-moltskin-browser]] [[bittersecurity-decepticon]] [[thysrael-horizon]] [[0x0funky-agent-sprite-forge]]
 
 **所属领域**: [[ai-agent]] [[web]] [[cli]]
 

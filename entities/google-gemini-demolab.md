@@ -37,7 +37,7 @@ Skills, prompts, and scripts used to build and reproduce Gemini model demos
 
 ## 相关项目
 
-[[thysrael-horizon]] [[bittersecurity-decepticon]] [[rxinnotrstar-rxinns-video-museum]] [[twbs-bootstrap]] [[opendatalab-mineru]]
+[[mattpocock-skills]] [[rxinnotrstar-rxinns-video-museum]] [[panniantong-agent-reach]] [[twbs-bootstrap]] [[nousresearch-hermes-agent]]
 
 **所属领域**: [[ai-agent]]
 

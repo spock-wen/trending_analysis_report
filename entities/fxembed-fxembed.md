@@ -34,7 +34,7 @@ Fix X/Twitter and Bluesky embeds! Use multiple images, videos, polls, translatio
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[scenario-labs-skills]] [[vitejs-vite]] [[future-agi-future-agi]] [[hacksider-deep-live-cam]]
+[[hacksider-deep-live-cam]] [[anthropics-claude-code-action]] [[shinyobjectz-raea]] [[lusor-ai-lusor]] [[future-agi-future-agi]]
 
 **所属领域**: [[image-gen]]
 

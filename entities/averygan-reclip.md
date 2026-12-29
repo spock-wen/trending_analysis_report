@@ -36,7 +36,7 @@ Download videos from almost any website. Lightweight, self-hosted media download
 
 ## 相关项目
 
-[[thisnick-agent-wechat]] [[cathrynlavery-diagram-design]] [[yushui2022-moltskin-browser]] [[mengto-skills]] [[0x0funky-agent-sprite-forge]]
+[[cathrynlavery-diagram-design]] [[mattpocock-skills]] [[yushui2022-moltskin-browser]] [[kalil0321-reverse-api-engineer]] [[jakubantalik-transitions.dev]]
 
 **所属领域**: [[web]] [[cli]]
 

@@ -1,7 +1,7 @@
 # GitHub Trending Wiki Index
 
 > 内容目录。所有 wiki 页面按类型分组，每条一行：wikilink + 摘要。
-> 最后更新：2026-12-29 | 总页面：1010
+> 最后更新：2026-12-30 | 总页面：1011
 
 ## Entities
 
@@ -134,7 +134,7 @@
 - [[bilawalsidhu-gods-eye-view|gods-eye-view]] — A spy satellite simulator in your browser, except the data i... 🔥
 - [[biohub-esm|esm]] — No description
 - [[bitcoin-bitcoin|bitcoin]] — Bitcoin Core integration/staging tree 🔥
-- [[bittersecurity-decepticon|Decepticon]] — Autonomous Hacking Agent for Red Team
+- [[bittersecurity-decepticon|Decepticon]] — Autonomous Hacking Agent for Red Team 🆕
 - [[blader-humanizer|humanizer]] — Agent skill that removes signs of AI-generated writing from ... 🔥
 - [[blaizzy-mlx-vlm|mlx-vlm]] — MLX-VLM is a package for inference and fine-tuning of Vision...
 - [[blakeblackshear-frigate|frigate]] — NVR with realtime local object detection for IP cameras 🆕
@@ -432,7 +432,7 @@
 - [[immich-app-immich|immich]] — High performance self-hosted photo and video management solu... 🆕
 - [[imthenachoman-how-to-secure-a-linux-server|How-To-Secure-A-Linux-Server]] — An evolving how-to guide for securing a Linux server.
 - [[inclusionai-areal|AReaL]] — Lightning-Fast RL for LLM Reasoning and Agents. Made Simple ... 🆕
-- [[infiniflow-ragflow|ragflow]] — RAGFlow is a leading open-source Retrieval-Augmented Generat... 🔥
+- [[infiniflow-ragflow|ragflow]] — RAGFlow is an agent-native database: a Retrieval-Augmented G...
 - [[infinityloop1308-pipepipe|PipePipe]] — An open-source Android app to let you browse YouTube and oth...
 - [[infisical-infisical|infisical]] — Infisical is the open-source platform for securing secrets, ... 🔥
 - [[influxdata-telegraf|telegraf]] — Agent for collecting, processing, aggregating, and writing m... 🔥
@@ -556,7 +556,7 @@
 - [[martin-olivier-airgorah|airgorah]] — A WiFi security auditing software
 - [[masterking32-masterdnsvpn|MasterDnsVPN]] — Advanced DNS tunneling VPN for censorship bypass, optimized ... 🔥
 - [[mattermost-mattermost|mattermost]] — Mattermost is an open source platform for secure collaborati... 🆕
-- [[mattpocock-skills|skills]] — Skills for Real Engineers. Straight from my .agents director... 🔥
+- [[mattpocock-skills|skills]] — Skills for Real Engineers. Straight from my .agents director...
 - [[mauriceboe-trek|TREK]] — A self-hosted travel/trip planner with real-time collaborati... 🆕
 - [[max-sixty-worktrunk|worktrunk]] — Worktrunk is a CLI for Git worktree management, designed for... 🔥
 - [[maziyarpanahi-openmed|openmed]] — open-source healthcare ai 🔥
@@ -639,7 +639,7 @@
 - [[nirdiamant-agents-towards-production|agents-towards-production]] — End-to-end, code-first tutorials for building production-gra...
 - [[nodejs-node|node]] — Node.js JavaScript runtime ✨🐢🚀✨
 - [[nomadamas-k-skill|k-skill]] — 한국인을 위한 스킬 모음집 - 에이전트를 한국인으로 🆕
-- [[nousresearch-hermes-agent|hermes-agent]] — The agent that grows with you 🔥
+- [[nousresearch-hermes-agent|hermes-agent]] — The agent that grows with you
 - [[ntdevlabs-tiny11builder|tiny11builder]] — WinUI app for building smaller, customized Windows 11 images...
 - [[nushell-nushell|nushell]] — A new type of shell
 - [[nutlope-hallmark|hallmark]] — Anti-AI-slop design skill for Claude Code, Cursor, and Codex... 🔥
@@ -711,7 +711,7 @@
 - [[pacifio-atlas|atlas]] — Source control for agents. Use multiple coding agents, track...
 - [[paddlepaddle-paddleocr|PaddleOCR]] — Turn any PDF or image document into structured data for your... 🔥
 - [[palmier-io-palmier-pro|palmier-pro]] — macOS video editor built for AI
-- [[panniantong-agent-reach|Agent-Reach]] — Give your AI agent eyes to see the entire internet. Read & s... 🆕
+- [[panniantong-agent-reach|Agent-Reach]] — Give your AI agent eyes to see the entire internet. Read & s... 🔥
 - [[paperclipai-paperclip|paperclip]] — The open-source app everyone uses to manage agents at work
 - [[paperless-ngx-paperless-ngx|paperless-ngx]] — A community-supported supercharged document management syste...
 - [[paperswithbacktest-awesome-systematic-trading|awesome-systematic-trading]] — A curated list of awesome libraries, packages, strategies, b... 🔥
@@ -719,7 +719,7 @@
 - [[pascalorg-editor|editor]] — Open-source 3D architectural editor with a local CLI, MCP to...
 - [[patchy631-ai-engineering-hub|ai-engineering-hub]] — In-depth tutorials on LLMs, RAGs and real-world AI agent app...
 - [[pathofbuildingcommunity-pathofbuilding-poe2|PathOfBuilding-PoE2]] — No description 🆕
-- [[pbakaus-impeccable|impeccable]] — The design vocabulary for your coding agent. Steer with poli... 🔥
+- [[pbakaus-impeccable|impeccable]] — The design vocabulary for your coding agent. Steer with poli...
 - [[peetzweg-opendisplay|opendisplay]] — Free, open-source Sidecar/Duet alternative — use your iPhone...
 - [[penpot-penpot|penpot]] — Penpot: The open-source design platform for Product teams th...
 - [[permissionlesstech-bitchat|bitchat]] — bluetooth mesh chat, IRC vibes
@@ -810,6 +810,7 @@
 - [[shareai-lab-learn-claude-code|learn-claude-code]] — Bash is all you need - A nano claude code–like 「agent harnes...
 - [[sharex-sharex|ShareX]] — ShareX is a free and open-source application that enables us...
 - [[sherlock-project-sherlock|sherlock]] — Hunt down social media accounts by username across social ne... 🔥
+- [[shinyobjectz-raea|raea]] — Render Anything Engine: tell your AI what to make. Videos, m... 🆕
 - [[shiyu-coder-kronos|Kronos]] — Kronos: A Foundation Model for the Language of Financial Mar...
 - [[shubhamsaboo-awesome-llm-apps|awesome-llm-apps]] — 100+ AI Agents, Agent Skills and RAG Apps - Free and Open So...
 - [[shy3130-tick-stock-panel|tick-stock-panel]] — TSP自托管、零运维的 A 股「选股 + 监控 + 回测」量化工作台 | LLM能力驱使策略定制+个股分析+复盘 | 自...

@@ -36,7 +36,7 @@ Truly independent web browser
 
 ## 相关项目
 
-[[google-or-tools]] [[qbittorrent-qbittorrent]] [[yushui2022-moltskin-browser]] [[0x0funky-agent-sprite-forge]] [[kalil0321-reverse-api-engineer]]
+[[yushui2022-moltskin-browser]] [[kalil0321-reverse-api-engineer]] [[deepseek-ai-3fs]] [[0x0funky-agent-sprite-forge]] [[zeux-meshoptimizer]]
 
 **所属领域**: [[web]]
 

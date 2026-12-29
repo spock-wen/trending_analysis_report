@@ -36,7 +36,7 @@ language: "JavaScript"
 
 ## 相关项目
 
-[[mlflow-mlflow]] [[alibaba-open-code-review]] [[future-agi-future-agi]] [[rxinnotrstar-rxinns-video-museum]] [[google-gemini-demolab]]
+[[nvidia-warp]] [[google-gemini-demolab]] [[rxinnotrstar-rxinns-video-museum]] [[opendatalab-mineru]] [[jamwithai-production-agentic-rag-course]]
 
 **所属领域**: [[data]] [[education]]
 

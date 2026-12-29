@@ -38,7 +38,7 @@ Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory
 
 ## 相关项目
 
-[[thysrael-horizon]] [[bittersecurity-decepticon]] [[yushui2022-moltskin-browser]] [[mengto-skills]] [[0x0funky-agent-sprite-forge]]
+[[mattpocock-skills]] [[yushui2022-moltskin-browser]] [[kalil0321-reverse-api-engineer]] [[jakubantalik-transitions.dev]] [[0x0funky-agent-sprite-forge]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

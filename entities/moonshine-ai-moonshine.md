@@ -34,7 +34,7 @@ Very low latency speech to text, intent recognition, and text to speech, for bui
 
 ## 相关项目
 
-[[thysrael-horizon]] [[scenario-labs-skills]] [[google-or-tools]] [[qbittorrent-qbittorrent]] [[bittersecurity-decepticon]]
+[[mattpocock-skills]] [[deepseek-ai-3fs]] [[openai-whisper]] [[scenario-labs-skills]] [[zeux-meshoptimizer]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

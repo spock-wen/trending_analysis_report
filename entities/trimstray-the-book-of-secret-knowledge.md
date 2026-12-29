@@ -35,7 +35,7 @@ A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners,
 
 ## 相关项目
 
-[[thisnick-agent-wechat]] [[yushui2022-moltskin-browser]] [[0x0funky-agent-sprite-forge]] [[sergebulaev-linkedin-skills]] [[kalil0321-reverse-api-engineer]]
+[[mattpocock-skills]] [[yushui2022-moltskin-browser]] [[kalil0321-reverse-api-engineer]] [[0x0funky-agent-sprite-forge]] [[panniantong-agent-reach]]
 
 **所属领域**: [[web]] [[cli]]
 

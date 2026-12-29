@@ -34,7 +34,7 @@ Course to get into Large Language Models (LLMs) with roadmaps and Colab notebook
 
 ## 相关项目
 
-[[thysrael-horizon]] [[bittersecurity-decepticon]] [[mengto-skills]] [[opendatalab-mineru]] [[panniantong-agent-reach]]
+[[mattpocock-skills]] [[mengto-skills]] [[panniantong-agent-reach]] [[hindsightai-hindsight]] [[nousresearch-hermes-agent]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

@@ -35,7 +35,7 @@ Open-source anti-detect fingerprint browser built on patched Chromium — isolat
 
 ## 相关项目
 
-[[thysrael-horizon]] [[php-php-src]] [[bittersecurity-decepticon]] [[0x0funky-agent-sprite-forge]] [[kalil0321-reverse-api-engineer]]
+[[mattpocock-skills]] [[bittersecurity-decepticon]] [[kalil0321-reverse-api-engineer]] [[thysrael-horizon]] [[php-php-src]]
 
 **所属领域**: [[ai-agent]] [[web]] [[erp]]
 

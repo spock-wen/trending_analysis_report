@@ -34,7 +34,7 @@ This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is
 
 ## 相关项目
 
-[[php-php-src]] [[yushui2022-moltskin-browser]] [[0x0funky-agent-sprite-forge]] [[gamer92000-echo-dot-assist]] [[genymobile-scrcpy]]
+[[yushui2022-moltskin-browser]] [[kalil0321-reverse-api-engineer]] [[genymobile-scrcpy]] [[php-php-src]] [[0x0funky-agent-sprite-forge]]
 
 **所属领域**: [[web]]
 

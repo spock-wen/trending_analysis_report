@@ -38,7 +38,7 @@ Avoid common App Store and Google Play rejections. Open playbook and pre-submiss
 
 ## 相关项目
 
-[[thysrael-horizon]] [[affaan-m-ecc]] [[nvm-sh-nvm]] [[mlflow-mlflow]] [[thisnick-agent-wechat]]
+[[mattpocock-skills]] [[armanlife-arman-vpn-client]] [[bittersecurity-decepticon]] [[alibaba-open-code-review]] [[affaan-m-ecc]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]] [[security]]
 

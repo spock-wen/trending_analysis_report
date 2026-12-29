@@ -35,5 +35,5 @@ language: "JavaScript"
 
 ## 相关项目
 
-[[twbs-bootstrap]] [[rxinnotrstar-rxinns-video-museum]] [[google-gemini-demolab]] [[heyputer-everything]]
+[[heyputer-everything]] [[google-gemini-demolab]] [[twbs-bootstrap]] [[rxinnotrstar-rxinns-video-museum]]
 

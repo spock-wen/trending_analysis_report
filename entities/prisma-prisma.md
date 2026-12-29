@@ -36,7 +36,7 @@ Next-generation ORM for Node.js & TypeScript | PostgreSQL, MySQL, MariaDB, SQL S
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[scenario-labs-skills]] [[mlflow-mlflow]] [[vitejs-vite]] [[alibaba-open-code-review]]
+[[hacksider-deep-live-cam]] [[anthropics-claude-code-action]] [[shinyobjectz-raea]] [[opendatalab-mineru]] [[lusor-ai-lusor]]
 
 **所属领域**: [[data]] [[image-gen]]
 

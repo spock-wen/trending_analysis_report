@@ -38,7 +38,7 @@ The best way to control Claude Code, Codex and more from any computer or phone
 
 ## 相关项目
 
-[[thysrael-horizon]] [[anthropics-claude-code-action]] [[bittersecurity-decepticon]] [[lusor-ai-lusor]] [[opendatalab-mineru]]
+[[mattpocock-skills]] [[anthropics-claude-code-action]] [[shinyobjectz-raea]] [[lusor-ai-lusor]] [[panniantong-agent-reach]]
 
 **所属领域**: [[ai-agent]]
 

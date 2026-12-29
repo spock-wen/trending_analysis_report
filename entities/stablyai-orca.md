@@ -38,7 +38,7 @@ Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, 
 
 ## 相关项目
 
-[[thysrael-horizon]] [[anthropics-claude-code-action]] [[bittersecurity-decepticon]] [[lusor-ai-lusor]] [[opendatalab-mineru]]
+[[mattpocock-skills]] [[anthropics-claude-code-action]] [[shinyobjectz-raea]] [[lusor-ai-lusor]] [[panniantong-agent-reach]]
 
 **所属领域**: [[ai-agent]]
 

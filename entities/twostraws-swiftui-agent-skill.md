@@ -34,7 +34,7 @@ SwiftUI agent skill for Claude Code, Codex, and other AI tools.
 
 ## 相关项目
 
-[[panniantong-agent-reach]] [[thysrael-horizon]] [[bittersecurity-decepticon]] [[opendatalab-mineru]]
+[[mattpocock-skills]] [[panniantong-agent-reach]] [[pbakaus-impeccable]] [[nousresearch-hermes-agent]]
 
 **所属领域**: [[ai-agent]]
 

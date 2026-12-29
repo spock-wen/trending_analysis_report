@@ -35,7 +35,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[thysrael-horizon]] [[anthropics-claude-code-action]] [[mlflow-mlflow]] [[bittersecurity-decepticon]] [[lusor-ai-lusor]]
+[[mattpocock-skills]] [[nvidia-physicsnemo]] [[anthropics-claude-code-action]] [[shinyobjectz-raea]] [[mlflow-mlflow]]
 
 **所属领域**: [[ai-agent]] [[devops]]
 

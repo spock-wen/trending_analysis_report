@@ -34,7 +34,7 @@ eBPF-based Networking, Security, and Observability
 
 ## 相关项目
 
-[[affaan-m-ecc]] [[mlflow-mlflow]] [[armanlife-arman-vpn-client]] [[alibaba-open-code-review]] [[bittersecurity-decepticon]]
+[[armanlife-arman-vpn-client]] [[nvidia-physicsnemo]] [[bittersecurity-decepticon]] [[affaan-m-ecc]] [[f-prompts.chat]]
 
 **所属领域**: [[devops]] [[security]]
 

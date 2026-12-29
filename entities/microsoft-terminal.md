@@ -34,7 +34,7 @@ The new Windows Terminal and the original Windows console host, all in the same 
 
 ## 相关项目
 
-[[google-or-tools]] [[qbittorrent-qbittorrent]] [[thisnick-agent-wechat]] [[sergebulaev-linkedin-skills]] [[kalil0321-reverse-api-engineer]]
+[[mattpocock-skills]] [[deepseek-ai-3fs]] [[zeux-meshoptimizer]] [[panniantong-agent-reach]] [[thisnick-agent-wechat]]
 
 **所属领域**: [[cli]]
 

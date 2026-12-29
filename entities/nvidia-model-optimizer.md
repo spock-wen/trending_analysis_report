@@ -36,7 +36,7 @@ A unified library of SOTA model optimization techniques like quantization, disti
 
 ## 相关项目
 
-[[thysrael-horizon]] [[mlflow-mlflow]] [[bittersecurity-decepticon]] [[jamwithai-production-agentic-rag-course]] [[mengto-skills]]
+[[mattpocock-skills]] [[nvidia-physicsnemo]] [[bittersecurity-decepticon]] [[nvidia-warp]] [[thysrael-horizon]]
 
 **所属领域**: [[ai-agent]] [[devops]] [[education]]
 

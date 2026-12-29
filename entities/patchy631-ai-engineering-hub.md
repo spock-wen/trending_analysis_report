@@ -34,7 +34,7 @@ In-depth tutorials on LLMs, RAGs and real-world AI agent applications.
 
 ## 相关项目
 
-[[thysrael-horizon]] [[xiaolai-the-craft-of-selfteaching]] [[bittersecurity-decepticon]] [[lyogavin-airllm]] [[mengto-skills]]
+[[mattpocock-skills]] [[xiaolai-the-craft-of-selfteaching]] [[lyogavin-airllm]] [[mengto-skills]] [[panniantong-agent-reach]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

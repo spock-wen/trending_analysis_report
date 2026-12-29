@@ -38,7 +38,7 @@ TradingAgents: Towards Agentic Finance Research
 
 ## 相关项目
 
-[[thysrael-horizon]] [[anthropics-claude-code-action]] [[affaan-m-ecc]] [[google-or-tools]] [[bittersecurity-decepticon]]
+[[mattpocock-skills]] [[anthropics-claude-code-action]] [[affaan-m-ecc]] [[shinyobjectz-raea]] [[lusor-ai-lusor]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

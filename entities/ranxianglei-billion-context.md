@@ -36,5 +36,5 @@ A context-compression plugin for month-long single sessions (billions of tokens)
 
 ## 相关项目
 
-[[meta-astryx]] [[anthropics-claude-code-action]] [[agegr-pi-web]] [[lusor-ai-lusor]]
+[[lusor-ai-lusor]] [[anthropics-claude-code-action]] [[shinyobjectz-raea]] [[agegr-pi-web]]
 

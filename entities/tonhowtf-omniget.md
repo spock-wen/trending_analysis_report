@@ -35,7 +35,7 @@ Download Udemy and Hotmart courses, YouTube videos, music and books — 1,800+ s
 
 ## 相关项目
 
-[[scenario-labs-skills]] [[1jehuang-jcode]] [[thisnick-agent-wechat]] [[fastrepl-anarlog]] [[mengto-skills]]
+[[mattpocock-skills]] [[openai-whisper]] [[scenario-labs-skills]] [[mengto-skills]] [[debpalash-voicestudio]]
 
 **所属领域**: [[cli]] [[education]] [[audio]]
 

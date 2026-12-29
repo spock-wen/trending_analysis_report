@@ -35,7 +35,7 @@ Introduction to Autonomous Robots
 
 ## 相关项目
 
-[[thysrael-horizon]] [[bittersecurity-decepticon]] [[opendatalab-mineru]] [[panniantong-agent-reach]] [[cs341-illinois-coursebook]]
+[[cs341-illinois-coursebook]] [[mattpocock-skills]] [[panniantong-agent-reach]] [[nousresearch-hermes-agent]] [[pbakaus-impeccable]]
 
 **所属领域**: [[ai-agent]]
 

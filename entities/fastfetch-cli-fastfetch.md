@@ -35,7 +35,7 @@ A maintained, feature-rich and performance oriented, neofetch like system inform
 
 ## 相关项目
 
-[[thysrael-horizon]] [[php-php-src]] [[thisnick-agent-wechat]] [[bittersecurity-decepticon]] [[gamer92000-echo-dot-assist]]
+[[mattpocock-skills]] [[genymobile-scrcpy]] [[php-php-src]] [[antirez-ds4]] [[panniantong-agent-reach]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

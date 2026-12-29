@@ -38,7 +38,7 @@ The open, self-hostable alternative to closed AI bots. Production-ready, fully c
 
 ## 相关项目
 
-[[thysrael-horizon]] [[anthropics-claude-code-action]] [[scenario-labs-skills]] [[vitejs-vite]] [[bittersecurity-decepticon]]
+[[mattpocock-skills]] [[hacksider-deep-live-cam]] [[anthropics-claude-code-action]] [[shinyobjectz-raea]] [[lusor-ai-lusor]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
 

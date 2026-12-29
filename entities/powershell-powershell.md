@@ -34,7 +34,7 @@ PowerShell for every system!
 
 ## 相关项目
 
-[[thisnick-agent-wechat]] [[ntdevlabs-tiny11builder]] [[sergebulaev-linkedin-skills]] [[kalil0321-reverse-api-engineer]] [[jiafeimiao-k-cat-discimagestudio]]
+[[mattpocock-skills]] [[jiafeimiao-k-cat-discimagestudio]] [[sonarr-sonarr]] [[ntdevlabs-tiny11builder]] [[panniantong-agent-reach]]
 
 **所属领域**: [[cli]]
 

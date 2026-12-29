@@ -36,7 +36,7 @@ A collection of DESIGN.md files analysis by popular brand design systems. Drop o
 
 ## 相关项目
 
-[[panniantong-agent-reach]] [[thysrael-horizon]] [[bittersecurity-decepticon]] [[opendatalab-mineru]]
+[[mattpocock-skills]] [[panniantong-agent-reach]] [[pbakaus-impeccable]] [[nousresearch-hermes-agent]]
 
 **所属领域**: [[ai-agent]]
 

@@ -34,7 +34,7 @@ Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅
 
 ## 相关项目
 
-[[thysrael-horizon]] [[armanlife-arman-vpn-client]] [[alibaba-open-code-review]] [[bittersecurity-decepticon]] [[aquasecurity-trivy]]
+[[mattpocock-skills]] [[armanlife-arman-vpn-client]] [[panniantong-agent-reach]] [[nousresearch-hermes-agent]] [[infiniflow-ragflow]]
 
 **所属领域**: [[ai-agent]]
 

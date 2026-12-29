@@ -38,7 +38,7 @@ VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice D
 
 ## 相关项目
 
-[[thysrael-horizon]] [[scenario-labs-skills]] [[vitejs-vite]] [[bittersecurity-decepticon]] [[future-agi-future-agi]]
+[[bittersecurity-decepticon]] [[hacksider-deep-live-cam]] [[thysrael-horizon]] [[openai-whisper]] [[scenario-labs-skills]]
 
 **所属领域**: [[image-gen]] [[audio]]
 

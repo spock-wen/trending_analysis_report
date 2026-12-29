@@ -38,7 +38,7 @@ Open-source AI job search: scan job portals, evaluate listings with a structured
 
 ## 相关项目
 
-[[thysrael-horizon]] [[opendatalab-mineru]] [[thisnick-agent-wechat]] [[bittersecurity-decepticon]] [[rxinnotrstar-rxinns-video-museum]]
+[[mattpocock-skills]] [[google-gemini-demolab]] [[rxinnotrstar-rxinns-video-museum]] [[panniantong-agent-reach]] [[thisnick-agent-wechat]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

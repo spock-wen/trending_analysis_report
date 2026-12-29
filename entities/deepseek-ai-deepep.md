@@ -35,7 +35,7 @@ DeepEP: an efficient expert-parallel communication library
 
 ## 相关项目
 
-[[thysrael-horizon]] [[bittersecurity-decepticon]] [[moonshotai-flashkda]] [[opendatalab-mineru]] [[panniantong-agent-reach]]
+[[mattpocock-skills]] [[deepseek-ai-deepgemm]] [[moonshotai-flashkda]] [[panniantong-agent-reach]] [[nousresearch-hermes-agent]]
 
 **所属领域**: [[ai-agent]]
 

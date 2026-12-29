@@ -35,7 +35,7 @@ A light-weight and powerful meta-prompting, context engineering and spec-driven 
 
 ## 相关项目
 
-[[thysrael-horizon]] [[opendatalab-mineru]] [[bittersecurity-decepticon]] [[rxinnotrstar-rxinns-video-museum]] [[google-gemini-demolab]]
+[[mattpocock-skills]] [[google-gemini-demolab]] [[rxinnotrstar-rxinns-video-museum]] [[panniantong-agent-reach]] [[twbs-bootstrap]]
 
 **所属领域**: [[ai-agent]]
 

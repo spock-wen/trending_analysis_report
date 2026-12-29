@@ -34,7 +34,7 @@ This repository started out as a learning in public project for myself and has n
 
 ## 相关项目
 
-[[nvm-sh-nvm]] [[mlflow-mlflow]] [[thisnick-agent-wechat]] [[mjmirza-app-store-compliance]] [[nvidia-warp]]
+[[mattpocock-skills]] [[nvidia-physicsnemo]] [[nvidia-warp]] [[mlflow-mlflow]] [[obra-superpowers]]
 
 **所属领域**: [[cli]] [[devops]] [[education]]
 

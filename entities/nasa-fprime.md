@@ -34,5 +34,5 @@ F´ - A flight software and embedded systems framework
 
 ## 相关项目
 
-[[zeux-meshoptimizer]] [[google-or-tools]] [[deepseek-ai-3fs]] [[qbittorrent-qbittorrent]]
+[[zeux-meshoptimizer]] [[deepseek-ai-3fs]] [[qbittorrent-qbittorrent]] [[google-or-tools]]
 

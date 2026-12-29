@@ -36,7 +36,7 @@ language: "Python"
 
 ## 相关项目
 
-[[thysrael-horizon]] [[affaan-m-ecc]] [[armanlife-arman-vpn-client]] [[bittersecurity-decepticon]] [[f-prompts.chat]]
+[[armanlife-arman-vpn-client]] [[bittersecurity-decepticon]] [[thysrael-horizon]] [[affaan-m-ecc]] [[f-prompts.chat]]
 
 **所属领域**: [[security]]
 

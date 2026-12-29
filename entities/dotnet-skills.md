@@ -38,7 +38,7 @@ Repository for skills to assist AI coding agents with .NET and C#
 
 ## 相关项目
 
-[[thysrael-horizon]] [[opendatalab-mineru]] [[bittersecurity-decepticon]] [[ntdevlabs-tiny11builder]] [[jiafeimiao-k-cat-discimagestudio]]
+[[mattpocock-skills]] [[jiafeimiao-k-cat-discimagestudio]] [[sonarr-sonarr]] [[ntdevlabs-tiny11builder]] [[panniantong-agent-reach]]
 
 **所属领域**: [[ai-agent]]
 

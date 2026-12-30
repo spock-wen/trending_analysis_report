@@ -36,7 +36,7 @@ An open-source, GPU-accelerated physics simulation engine built upon NVIDIA Warp
 
 ## 相关项目
 
-[[bittersecurity-decepticon]] [[thysrael-horizon]] [[affaan-m-ecc]] [[panniantong-agent-reach]] [[google-research-harness2]]
+[[opendatalab-mineru]] [[google-or-tools]] [[affaan-m-ecc]] [[openbmb-voxcpm]] [[google-research-harness2]]
 
 **所属领域**: [[science]]
 

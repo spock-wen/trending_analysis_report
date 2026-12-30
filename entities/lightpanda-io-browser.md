@@ -38,7 +38,7 @@ Lightpanda: the headless browser designed for AI and automation
 
 ## 相关项目
 
-[[ghostty-org-ghostty]] [[mattpocock-skills]] [[yushui2022-moltskin-browser]] [[kalil0321-reverse-api-engineer]] [[0x0funky-agent-sprite-forge]]
+[[mattpocock-skills]] [[0x0funky-agent-sprite-forge]] [[yushui2022-moltskin-browser]] [[ashhart-tensorfold]] [[thisnick-agent-wechat]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

@@ -37,7 +37,7 @@ Next generation e2e testing framework for web and mobile apps.
 
 ## 相关项目
 
-[[yushui2022-moltskin-browser]] [[kalil0321-reverse-api-engineer]] [[anthropics-claude-code-action]] [[hacksider-deep-live-cam]] [[shinyobjectz-raea]]
+[[shinyobjectz-raea]] [[0x0funky-agent-sprite-forge]] [[cursor-plugins]] [[yushui2022-moltskin-browser]] [[thisnick-agent-wechat]]
 
 **所属领域**: [[web]] [[image-gen]]
 

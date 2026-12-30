@@ -36,7 +36,7 @@ Kimi Code CLI is your next CLI agent.
 
 ## 相关项目
 
-[[mattpocock-skills]] [[bittersecurity-decepticon]] [[thysrael-horizon]] [[panniantong-agent-reach]] [[thisnick-agent-wechat]]
+[[opendatalab-mineru]] [[mattpocock-skills]] [[panniantong-agent-reach]] [[pbakaus-impeccable]] [[sergebulaev-linkedin-skills]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

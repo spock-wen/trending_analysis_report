@@ -34,7 +34,7 @@ eBPF-based Networking, Security, and Observability
 
 ## 相关项目
 
-[[armanlife-arman-vpn-client]] [[nvidia-physicsnemo]] [[bittersecurity-decepticon]] [[affaan-m-ecc]] [[f-prompts.chat]]
+[[huskerminion-techo5]] [[alibaba-open-code-review]] [[armanlife-arman-vpn-client]] [[f-prompts.chat]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[devops]] [[security]]
 

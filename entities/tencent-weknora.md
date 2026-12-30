@@ -35,7 +35,7 @@ Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an 
 
 ## 相关项目
 
-[[mattpocock-skills]] [[armanlife-arman-vpn-client]] [[panniantong-agent-reach]] [[nousresearch-hermes-agent]] [[infiniflow-ragflow]]
+[[mattpocock-skills]] [[huskerminion-techo5]] [[alibaba-open-code-review]] [[armanlife-arman-vpn-client]] [[pbakaus-impeccable]]
 
 **所属领域**: [[ai-agent]]
 

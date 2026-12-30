@@ -37,5 +37,5 @@ Free and Open Source, Distributed, RESTful Search Engine
 
 ## 相关项目
 
-[[thealgorithms-java]] [[unitycatalog-unitycatalog]] [[floci-io-floci]]
+[[floci-io-floci]] [[thealgorithms-java]] [[unitycatalog-unitycatalog]]
 

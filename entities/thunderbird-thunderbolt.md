@@ -34,7 +34,7 @@ AI You Control: Choose your models. Own your data. Eliminate vendor lock-in.
 
 ## 相关项目
 
-[[mattpocock-skills]] [[anthropics-claude-code-action]] [[shinyobjectz-raea]] [[opendatalab-mineru]] [[lusor-ai-lusor]]
+[[shinyobjectz-raea]] [[opendatalab-mineru]] [[mattpocock-skills]] [[cursor-plugins]] [[alibaba-open-code-review]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

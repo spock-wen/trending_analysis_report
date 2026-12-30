@@ -38,7 +38,7 @@ Edit videos with coding agents
 
 ## 相关项目
 
-[[mattpocock-skills]] [[yushui2022-moltskin-browser]] [[bittersecurity-decepticon]] [[kalil0321-reverse-api-engineer]] [[thysrael-horizon]]
+[[opendatalab-mineru]] [[mattpocock-skills]] [[0x0funky-agent-sprite-forge]] [[yushui2022-moltskin-browser]] [[thisnick-agent-wechat]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

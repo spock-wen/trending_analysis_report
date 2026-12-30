@@ -35,7 +35,7 @@ Open source, privacy-first web analytics. Lightweight, cookie-free Google Analyt
 
 ## 相关项目
 
-[[armanlife-arman-vpn-client]] [[yushui2022-moltskin-browser]] [[kalil0321-reverse-api-engineer]] [[bittersecurity-decepticon]] [[teslamate-org-teslamate]]
+[[agentjido-jido]] [[opendatalab-mineru]] [[teslamate-org-teslamate]] [[0x0funky-agent-sprite-forge]] [[yushui2022-moltskin-browser]]
 
 **所属领域**: [[web]] [[data]] [[security]]
 

@@ -38,5 +38,5 @@ Open source inference engine that spreads models across your GPU, RAM, and SSD s
 
 ## 相关项目
 
-[[pydantic-monty]] [[thisnick-agent-wechat]] [[pbakaus-impeccable]] [[fastrepl-anarlog]]
+[[fastrepl-anarlog]] [[pydantic-monty]] [[physicsdolphin-nv-uefi-unlocker]] [[pbakaus-impeccable]]
 

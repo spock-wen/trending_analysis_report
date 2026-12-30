@@ -36,7 +36,7 @@ A high-performance distributed file system designed to address the challenges of
 
 ## 相关项目
 
-[[mattpocock-skills]] [[zeux-meshoptimizer]] [[panniantong-agent-reach]] [[nousresearch-hermes-agent]] [[pbakaus-impeccable]]
+[[zeux-meshoptimizer]] [[mattpocock-skills]] [[google-or-tools]] [[qbittorrent-qbittorrent]] [[pbakaus-impeccable]]
 
 **所属领域**: [[ai-agent]]
 

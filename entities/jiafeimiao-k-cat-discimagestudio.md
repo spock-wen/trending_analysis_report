@@ -35,7 +35,7 @@ No description
 
 ## 相关项目
 
-[[sonarr-sonarr]] [[hacksider-deep-live-cam]] [[ntdevlabs-tiny11builder]] [[zaneris-passenger]] [[future-agi-future-agi]]
+[[ntdevlabs-tiny11builder]] [[sonarr-sonarr]] [[future-agi-future-agi]] [[zaneris-passenger]] [[hacksider-deep-live-cam]]
 
 **所属领域**: [[image-gen]]
 

@@ -35,7 +35,7 @@ A Python framework for GPU-accelerated simulation, robotics, and machine learnin
 
 ## 相关项目
 
-[[bittersecurity-decepticon]] [[thysrael-horizon]] [[panniantong-agent-reach]] [[hindsightai-hindsight]] [[nousresearch-hermes-agent]]
+[[hindsightai-hindsight]] [[opendatalab-mineru]] [[bittersecurity-decepticon]] [[jamwithai-production-agentic-rag-course]] [[openbmb-voxcpm]]
 
 **所属领域**: [[education]]
 

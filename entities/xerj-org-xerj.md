@@ -36,7 +36,7 @@ XERJ is the new way for AI to search data. Its autoindex capability activates ag
 
 ## 相关项目
 
-[[mattpocock-skills]] [[armanlife-arman-vpn-client]] [[bittersecurity-decepticon]] [[affaan-m-ecc]] [[f-prompts.chat]]
+[[fastrepl-anarlog]] [[opendatalab-mineru]] [[mattpocock-skills]] [[alibaba-open-code-review]] [[armanlife-arman-vpn-client]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]] [[security]]
 

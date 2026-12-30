@@ -34,7 +34,7 @@ Declarative Continuous Deployment for Kubernetes
 
 ## 相关项目
 
-[[armanlife-arman-vpn-client]] [[nvidia-physicsnemo]] [[mlflow-mlflow]] [[lusor-ai-lusor]] [[infiniflow-ragflow]]
+[[huskerminion-techo5]] [[alibaba-open-code-review]] [[armanlife-arman-vpn-client]] [[firecrawl-firecrawl]] [[mlflow-mlflow]]
 
 **所属领域**: [[devops]]
 

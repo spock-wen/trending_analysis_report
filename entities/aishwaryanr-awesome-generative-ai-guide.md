@@ -34,7 +34,7 @@ A one stop repository for generative AI research updates, interview resources, n
 
 ## 相关项目
 
-[[cathrynlavery-diagram-design]] [[mattpocock-skills]] [[yushui2022-moltskin-browser]] [[kalil0321-reverse-api-engineer]] [[affaan-m-ecc]]
+[[mattpocock-skills]] [[0x0funky-agent-sprite-forge]] [[yushui2022-moltskin-browser]] [[google-or-tools]] [[thisnick-agent-wechat]]
 
 **所属领域**: [[ai-agent]] [[web]] [[science]]
 

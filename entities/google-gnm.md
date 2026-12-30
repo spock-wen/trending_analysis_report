@@ -38,7 +38,7 @@ An open ecosystem of parametric human models and perception stacks, starting wit
 
 ## 相关项目
 
-[[bittersecurity-decepticon]] [[thysrael-horizon]] [[opendatalab-mineru]] [[panniantong-agent-reach]] [[future-agi-future-agi]]
+[[opendatalab-mineru]] [[alibaba-open-code-review]] [[coreyhaines31-marketingskills]] [[openbmb-voxcpm]] [[infiniflow-ragflow]]
 
 **所属领域**: [[data]]
 

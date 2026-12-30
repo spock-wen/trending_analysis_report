@@ -37,7 +37,7 @@ web development for the rest of us
 
 ## 相关项目
 
-[[yushui2022-moltskin-browser]] [[kalil0321-reverse-api-engineer]] [[google-gemini-demolab]] [[0x0funky-agent-sprite-forge]] [[rxinnotrstar-rxinns-video-museum]]
+[[0x0funky-agent-sprite-forge]] [[yushui2022-moltskin-browser]] [[heyputer-everything]] [[thisnick-agent-wechat]] [[coreyhaines31-marketingskills]]
 
 **所属领域**: [[web]]
 

@@ -35,7 +35,7 @@ Explain complex systems using visuals and simple terms. Help you prepare for sys
 
 ## 相关项目
 
-[[mattpocock-skills]] [[panniantong-agent-reach]] [[pbakaus-impeccable]] [[nousresearch-hermes-agent]]
+[[pbakaus-impeccable]] [[mattpocock-skills]] [[nousresearch-hermes-agent]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]]
 

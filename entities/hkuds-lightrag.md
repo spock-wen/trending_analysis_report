@@ -34,7 +34,7 @@ language: "Python"
 
 ## 相关项目
 
-[[bittersecurity-decepticon]] [[hacksider-deep-live-cam]] [[thysrael-horizon]] [[panniantong-agent-reach]] [[future-agi-future-agi]]
+[[opendatalab-mineru]] [[future-agi-future-agi]] [[hacksider-deep-live-cam]] [[openbmb-voxcpm]] [[infiniflow-ragflow]]
 
 **所属领域**: [[image-gen]]
 

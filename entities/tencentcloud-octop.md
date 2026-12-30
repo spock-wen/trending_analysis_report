@@ -35,7 +35,7 @@ A smarter, self-hosted AI assistant — multi-user, multi-agent.
 
 ## 相关项目
 
-[[mattpocock-skills]] [[bittersecurity-decepticon]] [[thysrael-horizon]] [[panniantong-agent-reach]] [[nousresearch-hermes-agent]]
+[[opendatalab-mineru]] [[mattpocock-skills]] [[pbakaus-impeccable]] [[openbmb-voxcpm]] [[bittersecurity-decepticon]]
 
 **所属领域**: [[ai-agent]]
 

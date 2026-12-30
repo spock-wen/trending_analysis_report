@@ -35,7 +35,7 @@ FreeToken brings datacenter-scale model serving to your desktop. Run massive mod
 
 ## 相关项目
 
-[[bittersecurity-decepticon]] [[thysrael-horizon]] [[opendatalab-mineru]] [[panniantong-agent-reach]] [[future-agi-future-agi]]
+[[opendatalab-mineru]] [[alibaba-open-code-review]] [[coreyhaines31-marketingskills]] [[openbmb-voxcpm]] [[infiniflow-ragflow]]
 
 **所属领域**: [[data]]
 

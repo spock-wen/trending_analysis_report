@@ -36,7 +36,7 @@ No description
 
 ## 相关项目
 
-[[bittersecurity-decepticon]] [[thysrael-horizon]] [[affaan-m-ecc]] [[panniantong-agent-reach]] [[nousresearch-hermes-agent]]
+[[opendatalab-mineru]] [[google-or-tools]] [[affaan-m-ecc]] [[openbmb-voxcpm]] [[bittersecurity-decepticon]]
 
 **所属领域**: [[science]]
 

@@ -34,7 +34,7 @@ Stable Diffusion web UI
 
 ## 相关项目
 
-[[yushui2022-moltskin-browser]] [[bittersecurity-decepticon]] [[kalil0321-reverse-api-engineer]] [[hacksider-deep-live-cam]] [[thysrael-horizon]]
+[[opendatalab-mineru]] [[0x0funky-agent-sprite-forge]] [[yushui2022-moltskin-browser]] [[thisnick-agent-wechat]] [[future-agi-future-agi]]
 
 **所属领域**: [[web]] [[image-gen]]
 

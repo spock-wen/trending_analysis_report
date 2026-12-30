@@ -37,7 +37,7 @@ language: "Python"
 
 ## 相关项目
 
-[[mattpocock-skills]] [[yushui2022-moltskin-browser]] [[bittersecurity-decepticon]] [[thysrael-horizon]] [[affaan-m-ecc]]
+[[zeux-meshoptimizer]] [[opendatalab-mineru]] [[mattpocock-skills]] [[yushui2022-moltskin-browser]] [[google-or-tools]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[erp]] [[science]]
 

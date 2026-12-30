@@ -34,7 +34,7 @@ DevOps Interview Guide
 
 ## 相关项目
 
-[[lusor-ai-lusor]] [[nvidia-physicsnemo]] [[mlflow-mlflow]] [[infiniflow-ragflow]]
+[[lusor-ai-lusor]] [[firecrawl-firecrawl]] [[mlflow-mlflow]] [[infiniflow-ragflow]]
 
 **所属领域**: [[devops]]
 

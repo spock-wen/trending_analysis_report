@@ -34,7 +34,7 @@ Free, open-source Windows optimization tool for performance, privacy, and simpli
 
 ## 相关项目
 
-[[armanlife-arman-vpn-client]] [[jiafeimiao-k-cat-discimagestudio]] [[sonarr-sonarr]] [[bittersecurity-decepticon]] [[affaan-m-ecc]]
+[[ntdevlabs-tiny11builder]] [[sonarr-sonarr]] [[armanlife-arman-vpn-client]] [[f-prompts.chat]] [[zaneris-passenger]]
 
 **所属领域**: [[security]]
 

@@ -34,7 +34,7 @@ CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. S
 
 ## 相关项目
 
-[[mattpocock-skills]] [[panniantong-agent-reach]] [[pydantic-monty]] [[thisnick-agent-wechat]] [[nousresearch-hermes-agent]]
+[[fastrepl-anarlog]] [[mattpocock-skills]] [[pydantic-monty]] [[panniantong-agent-reach]] [[pbakaus-impeccable]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

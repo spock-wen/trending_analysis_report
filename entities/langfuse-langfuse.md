@@ -34,7 +34,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[mattpocock-skills]] [[nvidia-physicsnemo]] [[anthropics-claude-code-action]] [[shinyobjectz-raea]] [[mlflow-mlflow]]
+[[shinyobjectz-raea]] [[opendatalab-mineru]] [[mattpocock-skills]] [[cursor-plugins]] [[alibaba-open-code-review]]
 
 **所属领域**: [[ai-agent]] [[data]] [[devops]]
 

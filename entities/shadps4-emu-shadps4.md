@@ -34,5 +34,5 @@ PlayStation 4 emulator for Windows, Linux and macOS written in C++
 
 ## 相关项目
 
-[[zeux-meshoptimizer]] [[deepseek-ai-3fs]] [[qbittorrent-qbittorrent]] [[google-or-tools]]
+[[google-or-tools]] [[zeux-meshoptimizer]] [[deepseek-ai-3fs]] [[qbittorrent-qbittorrent]]
 

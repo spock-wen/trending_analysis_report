@@ -34,7 +34,7 @@ language: "Kotlin"
 
 ## 相关项目
 
-[[bannedbook-fanqiang]] [[yushui2022-moltskin-browser]] [[kalil0321-reverse-api-engineer]] [[0x0funky-agent-sprite-forge]] [[mahlernim-google-timeline-visualizer]]
+[[0x0funky-agent-sprite-forge]] [[yushui2022-moltskin-browser]] [[mahlernim-google-timeline-visualizer]] [[thisnick-agent-wechat]] [[ravindu644-droidspaces-oss]]
 
 **所属领域**: [[web]]
 

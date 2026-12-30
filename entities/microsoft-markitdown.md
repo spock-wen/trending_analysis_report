@@ -38,5 +38,5 @@ Python tool for converting files and office documents to Markdown.
 
 ## 相关项目
 
-[[panniantong-agent-reach]] [[bittersecurity-decepticon]] [[nousresearch-hermes-agent]] [[thysrael-horizon]]
+[[opendatalab-mineru]] [[bittersecurity-decepticon]] [[nousresearch-hermes-agent]] [[openbmb-voxcpm]]
 

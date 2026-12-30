@@ -37,7 +37,7 @@ Unrestricted Open-source alternative to AI video platforms — Free AI image & v
 
 ## 相关项目
 
-[[mattpocock-skills]] [[hacksider-deep-live-cam]] [[google-gemini-demolab]] [[rxinnotrstar-rxinns-video-museum]] [[panniantong-agent-reach]]
+[[mattpocock-skills]] [[heyputer-everything]] [[coreyhaines31-marketingskills]] [[future-agi-future-agi]] [[pbakaus-impeccable]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
 

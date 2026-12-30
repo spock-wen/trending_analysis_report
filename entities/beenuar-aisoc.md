@@ -34,7 +34,7 @@ Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE
 
 ## 相关项目
 
-[[mattpocock-skills]] [[armanlife-arman-vpn-client]] [[bittersecurity-decepticon]] [[hacksider-deep-live-cam]] [[thysrael-horizon]]
+[[opendatalab-mineru]] [[mattpocock-skills]] [[armanlife-arman-vpn-client]] [[f-prompts.chat]] [[future-agi-future-agi]]
 
 **所属领域**: [[ai-agent]] [[security]] [[image-gen]]
 

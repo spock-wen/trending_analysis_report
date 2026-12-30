@@ -36,7 +36,7 @@ OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixi
 
 ## 相关项目
 
-[[mattpocock-skills]] [[armanlife-arman-vpn-client]] [[yushui2022-moltskin-browser]] [[kalil0321-reverse-api-engineer]] [[anthropics-claude-code-action]]
+[[shinyobjectz-raea]] [[mattpocock-skills]] [[cursor-plugins]] [[0x0funky-agent-sprite-forge]] [[yushui2022-moltskin-browser]]
 
 **所属领域**: [[ai-agent]] [[web]] [[cli]] [[security]]
 

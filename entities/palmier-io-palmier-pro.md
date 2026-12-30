@@ -38,7 +38,7 @@ macOS video editor built for AI
 
 ## 相关项目
 
-[[mattpocock-skills]] [[manaflow-ai-cmux]] [[seemoo-lab-openhaystack]] [[panniantong-agent-reach]] [[nousresearch-hermes-agent]]
+[[mattpocock-skills]] [[manaflow-ai-cmux]] [[xtool-org-xtool]] [[pbakaus-impeccable]] [[vorssaint-vorssaint-utils]]
 
 **所属领域**: [[ai-agent]]
 

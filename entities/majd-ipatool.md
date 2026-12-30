@@ -35,7 +35,7 @@ Command-line tool that allows searching and downloading app packages (known as i
 
 ## 相关项目
 
-[[mattpocock-skills]] [[armanlife-arman-vpn-client]] [[panniantong-agent-reach]] [[thisnick-agent-wechat]] [[infiniflow-ragflow]]
+[[mattpocock-skills]] [[huskerminion-techo5]] [[alibaba-open-code-review]] [[armanlife-arman-vpn-client]] [[panniantong-agent-reach]]
 
 **所属领域**: [[cli]]
 

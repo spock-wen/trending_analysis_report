@@ -35,7 +35,7 @@ An open-source cross-platform alternative to AirDrop
 
 ## 相关项目
 
-[[mattpocock-skills]] [[ccch1mneyyy-dsh-go]] [[chen08209-flclash]] [[panniantong-agent-reach]] [[nousresearch-hermes-agent]]
+[[mattpocock-skills]] [[ccch1mneyyy-dsh-go]] [[flutter-flutter]] [[pbakaus-impeccable]] [[chen08209-flclash]]
 
 **所属领域**: [[ai-agent]]
 

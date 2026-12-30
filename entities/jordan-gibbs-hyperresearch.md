@@ -34,7 +34,7 @@ Agent-driven research knowledge base. Agents collect, search, and synthesize web
 
 ## 相关项目
 
-[[mattpocock-skills]] [[yushui2022-moltskin-browser]] [[bittersecurity-decepticon]] [[kalil0321-reverse-api-engineer]] [[thysrael-horizon]]
+[[opendatalab-mineru]] [[mattpocock-skills]] [[0x0funky-agent-sprite-forge]] [[yushui2022-moltskin-browser]] [[google-or-tools]]
 
 **所属领域**: [[ai-agent]] [[web]] [[science]]
 

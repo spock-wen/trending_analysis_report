@@ -34,7 +34,7 @@ A WiFi security auditing software
 
 ## 相关项目
 
-[[mattpocock-skills]] [[armanlife-arman-vpn-client]] [[bittersecurity-decepticon]] [[affaan-m-ecc]] [[f-prompts.chat]]
+[[fastrepl-anarlog]] [[mattpocock-skills]] [[armanlife-arman-vpn-client]] [[f-prompts.chat]] [[pydantic-monty]]
 
 **所属领域**: [[ai-agent]] [[security]]
 

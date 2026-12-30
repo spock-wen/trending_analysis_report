@@ -34,7 +34,7 @@ The CLI and skills that turn any coding assistant into an expert at creating, ev
 
 ## 相关项目
 
-[[mattpocock-skills]] [[nvidia-physicsnemo]] [[bittersecurity-decepticon]] [[thysrael-horizon]] [[mlflow-mlflow]]
+[[opendatalab-mineru]] [[mattpocock-skills]] [[panniantong-agent-reach]] [[pbakaus-impeccable]] [[sergebulaev-linkedin-skills]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[devops]]
 

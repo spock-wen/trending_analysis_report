@@ -35,7 +35,7 @@ No description
 
 ## 相关项目
 
-[[mattpocock-skills]] [[manaflow-ai-cmux]] [[seemoo-lab-openhaystack]] [[panniantong-agent-reach]] [[thisnick-agent-wechat]]
+[[mattpocock-skills]] [[manaflow-ai-cmux]] [[panniantong-agent-reach]] [[xtool-org-xtool]] [[sergebulaev-linkedin-skills]]
 
 **所属领域**: [[cli]]
 

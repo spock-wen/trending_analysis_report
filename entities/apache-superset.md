@@ -35,7 +35,7 @@ Apache Superset is a Data Visualization and Data Exploration Platform
 
 ## 相关项目
 
-[[anthropics-claude-code-action]] [[shinyobjectz-raea]] [[opendatalab-mineru]] [[lusor-ai-lusor]] [[future-agi-future-agi]]
+[[shinyobjectz-raea]] [[opendatalab-mineru]] [[cursor-plugins]] [[alibaba-open-code-review]] [[coreyhaines31-marketingskills]]
 
 **所属领域**: [[data]]
 

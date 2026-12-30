@@ -37,7 +37,7 @@ language: "Python"
 
 ## 相关项目
 
-[[mattpocock-skills]] [[bittersecurity-decepticon]] [[thysrael-horizon]] [[openai-whisper]] [[scenario-labs-skills]]
+[[hindsightai-hindsight]] [[opendatalab-mineru]] [[mattpocock-skills]] [[gamer92000-echo-dot-assist]] [[jamwithai-production-agentic-rag-course]]
 
 **所属领域**: [[ai-agent]] [[education]] [[audio]]
 

@@ -35,7 +35,7 @@ Agent framework and applications built upon Qwen>=3.0, featuring Function Callin
 
 ## 相关项目
 
-[[mattpocock-skills]] [[yushui2022-moltskin-browser]] [[bittersecurity-decepticon]] [[kalil0321-reverse-api-engineer]] [[thysrael-horizon]]
+[[zeux-meshoptimizer]] [[opendatalab-mineru]] [[mattpocock-skills]] [[0x0funky-agent-sprite-forge]] [[yushui2022-moltskin-browser]]
 
 **所属领域**: [[ai-agent]] [[web]] [[erp]]
 

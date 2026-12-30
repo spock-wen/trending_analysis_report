@@ -35,7 +35,7 @@ Fault-tolerant, highly scalable GPU orchestration, and a machine learning framew
 
 ## 相关项目
 
-[[mattpocock-skills]] [[xiaolai-the-craft-of-selfteaching]] [[lyogavin-airllm]] [[mengto-skills]] [[panniantong-agent-reach]]
+[[hindsightai-hindsight]] [[mattpocock-skills]] [[xiaolai-the-craft-of-selfteaching]] [[jamwithai-production-agentic-rag-course]] [[patchy631-ai-engineering-hub]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

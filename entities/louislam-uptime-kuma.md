@@ -35,7 +35,7 @@ A fancy self-hosted monitoring tool
 
 ## 相关项目
 
-[[nvidia-physicsnemo]] [[google-gemini-demolab]] [[mlflow-mlflow]] [[rxinnotrstar-rxinns-video-museum]] [[lusor-ai-lusor]]
+[[heyputer-everything]] [[coreyhaines31-marketingskills]] [[firecrawl-firecrawl]] [[mlflow-mlflow]] [[infiniflow-ragflow]]
 
 **所属领域**: [[devops]]
 

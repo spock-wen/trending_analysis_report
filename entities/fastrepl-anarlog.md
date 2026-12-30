@@ -38,7 +38,7 @@ Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite
 
 ## 相关项目
 
-[[mattpocock-skills]] [[opendatalab-mineru]] [[panniantong-agent-reach]] [[pydantic-monty]] [[future-agi-future-agi]]
+[[opendatalab-mineru]] [[mattpocock-skills]] [[alibaba-open-code-review]] [[coreyhaines31-marketingskills]] [[pydantic-monty]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

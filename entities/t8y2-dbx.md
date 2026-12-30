@@ -35,7 +35,7 @@ language: "Rust"
 
 ## 相关项目
 
-[[mattpocock-skills]] [[opendatalab-mineru]] [[panniantong-agent-reach]] [[pydantic-monty]] [[future-agi-future-agi]]
+[[fastrepl-anarlog]] [[opendatalab-mineru]] [[mattpocock-skills]] [[alibaba-open-code-review]] [[coreyhaines31-marketingskills]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]]
 

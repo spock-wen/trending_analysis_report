@@ -34,7 +34,7 @@ A Hardware Hacking Tool with Web-Based CLI That Speaks Every Protocol
 
 ## 相关项目
 
-[[mattpocock-skills]] [[yushui2022-moltskin-browser]] [[kalil0321-reverse-api-engineer]] [[deepseek-ai-3fs]] [[0x0funky-agent-sprite-forge]]
+[[zeux-meshoptimizer]] [[mattpocock-skills]] [[deepseek-ai-3fs]] [[0x0funky-agent-sprite-forge]] [[yushui2022-moltskin-browser]]
 
 **所属领域**: [[web]] [[cli]]
 

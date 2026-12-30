@@ -34,7 +34,7 @@ language: "Elixir"
 
 ## 相关项目
 
-[[mattpocock-skills]] [[plausible-analytics]] [[teslamate-org-teslamate]] [[panniantong-agent-reach]] [[nousresearch-hermes-agent]]
+[[plausible-analytics]] [[mattpocock-skills]] [[teslamate-org-teslamate]] [[obra-superpowers]] [[nousresearch-hermes-agent]]
 
 **所属领域**: [[ai-agent]]
 

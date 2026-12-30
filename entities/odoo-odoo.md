@@ -35,7 +35,7 @@ Odoo. Open Source Apps To Grow Your Business.
 
 ## 相关项目
 
-[[yushui2022-moltskin-browser]] [[bittersecurity-decepticon]] [[thysrael-horizon]] [[php-php-src]] [[zeux-meshoptimizer]]
+[[zeux-meshoptimizer]] [[opendatalab-mineru]] [[yushui2022-moltskin-browser]] [[openbmb-voxcpm]] [[php-php-src]]
 
 **所属领域**: [[erp]]
 

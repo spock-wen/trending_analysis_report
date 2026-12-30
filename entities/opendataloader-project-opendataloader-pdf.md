@@ -38,7 +38,7 @@ PDF Parser for AI-ready data. Automate PDF accessibility. Open-source.
 
 ## 相关项目
 
-[[mattpocock-skills]] [[floci-io-floci]] [[elastic-elasticsearch]] [[opendatalab-mineru]] [[panniantong-agent-reach]]
+[[opendatalab-mineru]] [[floci-io-floci]] [[thealgorithms-java]] [[mattpocock-skills]] [[elastic-elasticsearch]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

@@ -35,7 +35,7 @@ ADR secures enterprise AI agents through observability, security benchmarking, a
 
 ## 相关项目
 
-[[mattpocock-skills]] [[armanlife-arman-vpn-client]] [[nvidia-physicsnemo]] [[yushui2022-moltskin-browser]] [[bittersecurity-decepticon]]
+[[zeux-meshoptimizer]] [[opendatalab-mineru]] [[mattpocock-skills]] [[yushui2022-moltskin-browser]] [[armanlife-arman-vpn-client]]
 
 **所属领域**: [[ai-agent]] [[devops]] [[security]] [[erp]]
 

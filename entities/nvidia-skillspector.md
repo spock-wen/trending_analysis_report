@@ -38,7 +38,7 @@ Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns
 
 ## 相关项目
 
-[[mattpocock-skills]] [[armanlife-arman-vpn-client]] [[bittersecurity-decepticon]] [[thysrael-horizon]] [[affaan-m-ecc]]
+[[opendatalab-mineru]] [[mattpocock-skills]] [[alibaba-open-code-review]] [[armanlife-arman-vpn-client]] [[coreyhaines31-marketingskills]]
 
 **所属领域**: [[ai-agent]] [[data]] [[security]]
 

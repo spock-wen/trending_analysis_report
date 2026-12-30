@@ -37,7 +37,7 @@ Protocol Buffers - Google's data interchange format
 
 ## 相关项目
 
-[[deepseek-ai-3fs]] [[alibaba-open-code-review]] [[zeux-meshoptimizer]] [[opendatalab-mineru]] [[future-agi-future-agi]]
+[[zeux-meshoptimizer]] [[opendatalab-mineru]] [[deepseek-ai-3fs]] [[google-or-tools]] [[alibaba-open-code-review]]
 
 **所属领域**: [[data]]
 

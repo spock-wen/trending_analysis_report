@@ -38,7 +38,7 @@ The fastest browser for AI agents to run browser automation, built for sharing y
 
 ## 相关项目
 
-[[mattpocock-skills]] [[yushui2022-moltskin-browser]] [[kalil0321-reverse-api-engineer]] [[google-gemini-demolab]] [[0x0funky-agent-sprite-forge]]
+[[mattpocock-skills]] [[0x0funky-agent-sprite-forge]] [[yushui2022-moltskin-browser]] [[heyputer-everything]] [[thisnick-agent-wechat]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

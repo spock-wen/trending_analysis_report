@@ -35,7 +35,7 @@ A Patch for GIMP 3+ for Photoshop Users
 
 ## 相关项目
 
-[[xiaomingx-ai-money-maker-handbook]] [[yushui2022-moltskin-browser]] [[kalil0321-reverse-api-engineer]] [[php-php-src]] [[0x0funky-agent-sprite-forge]]
+[[zeux-meshoptimizer]] [[yushui2022-moltskin-browser]] [[0x0funky-agent-sprite-forge]] [[thisnick-agent-wechat]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[web]] [[erp]]
 

@@ -36,7 +36,7 @@ Warp is an agentic development environment, born out of the terminal.
 
 ## 相关项目
 
-[[mattpocock-skills]] [[panniantong-agent-reach]] [[pydantic-monty]] [[thisnick-agent-wechat]] [[nousresearch-hermes-agent]]
+[[fastrepl-anarlog]] [[mattpocock-skills]] [[pydantic-monty]] [[panniantong-agent-reach]] [[pbakaus-impeccable]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

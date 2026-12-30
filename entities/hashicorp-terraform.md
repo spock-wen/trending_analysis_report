@@ -35,7 +35,7 @@ Terraform enables you to safely and predictably create, change, and improve infr
 
 ## 相关项目
 
-[[mattpocock-skills]] [[armanlife-arman-vpn-client]] [[nvidia-physicsnemo]] [[mlflow-mlflow]] [[lusor-ai-lusor]]
+[[mattpocock-skills]] [[huskerminion-techo5]] [[alibaba-open-code-review]] [[armanlife-arman-vpn-client]] [[pbakaus-impeccable]]
 
 **所属领域**: [[ai-agent]] [[devops]]
 

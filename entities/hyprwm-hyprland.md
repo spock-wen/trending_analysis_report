@@ -37,5 +37,5 @@ Hyprland is an independent, highly customizable, dynamic tiling Wayland composit
 
 ## 相关项目
 
-[[zeux-meshoptimizer]] [[deepseek-ai-3fs]] [[qbittorrent-qbittorrent]] [[google-or-tools]]
+[[google-or-tools]] [[zeux-meshoptimizer]] [[deepseek-ai-3fs]] [[qbittorrent-qbittorrent]]
 

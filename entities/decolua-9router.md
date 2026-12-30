@@ -38,7 +38,7 @@ Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor, Cline, Copilot, An
 
 ## 相关项目
 
-[[mattpocock-skills]] [[google-gemini-demolab]] [[rxinnotrstar-rxinns-video-museum]] [[panniantong-agent-reach]] [[thisnick-agent-wechat]]
+[[mattpocock-skills]] [[heyputer-everything]] [[coreyhaines31-marketingskills]] [[panniantong-agent-reach]] [[pbakaus-impeccable]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

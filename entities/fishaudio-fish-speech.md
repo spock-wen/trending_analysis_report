@@ -37,7 +37,7 @@ SOTA Open Source TTS
 
 ## 相关项目
 
-[[bittersecurity-decepticon]] [[openai-whisper]] [[thysrael-horizon]] [[scenario-labs-skills]] [[panniantong-agent-reach]]
+[[opendatalab-mineru]] [[gamer92000-echo-dot-assist]] [[debpalash-voicestudio]] [[openai-whisper]] [[openbmb-voxcpm]]
 
 **所属领域**: [[audio]]
 

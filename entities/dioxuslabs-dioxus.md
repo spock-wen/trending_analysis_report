@@ -35,7 +35,7 @@ Fullstack app framework for web, desktop, and mobile.
 
 ## 相关项目
 
-[[yushui2022-moltskin-browser]] [[kalil0321-reverse-api-engineer]] [[0x0funky-agent-sprite-forge]] [[pydantic-monty]] [[thisnick-agent-wechat]]
+[[fastrepl-anarlog]] [[0x0funky-agent-sprite-forge]] [[yushui2022-moltskin-browser]] [[thisnick-agent-wechat]] [[pydantic-monty]]
 
 **所属领域**: [[web]]
 

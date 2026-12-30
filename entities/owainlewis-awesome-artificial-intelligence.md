@@ -35,7 +35,7 @@ A curated list of Artificial Intelligence (AI) courses, books, video lectures an
 
 ## 相关项目
 
-[[mattpocock-skills]] [[affaan-m-ecc]] [[mengto-skills]] [[panniantong-agent-reach]] [[hindsightai-hindsight]]
+[[hindsightai-hindsight]] [[mattpocock-skills]] [[google-or-tools]] [[obra-superpowers]] [[jamwithai-production-agentic-rag-course]]
 
 **所属领域**: [[ai-agent]] [[education]] [[science]]
 

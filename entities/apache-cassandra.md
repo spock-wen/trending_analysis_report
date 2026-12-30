@@ -34,7 +34,7 @@ Open source transactional distributed database. Linear scalability and proven fa
 
 ## 相关项目
 
-[[nvidia-physicsnemo]] [[floci-io-floci]] [[elastic-elasticsearch]] [[mlflow-mlflow]] [[opendatalab-mineru]]
+[[opendatalab-mineru]] [[floci-io-floci]] [[thealgorithms-java]] [[elastic-elasticsearch]] [[alibaba-open-code-review]]
 
 **所属领域**: [[data]] [[devops]]
 

@@ -38,7 +38,7 @@ Open-source AI job search: scan job portals, evaluate listings with a structured
 
 ## 相关项目
 
-[[mattpocock-skills]] [[google-gemini-demolab]] [[rxinnotrstar-rxinns-video-museum]] [[panniantong-agent-reach]] [[thisnick-agent-wechat]]
+[[mattpocock-skills]] [[heyputer-everything]] [[coreyhaines31-marketingskills]] [[panniantong-agent-reach]] [[pbakaus-impeccable]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

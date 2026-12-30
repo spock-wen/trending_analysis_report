@@ -35,7 +35,7 @@ A maintained, feature-rich and performance oriented, neofetch like system inform
 
 ## 相关项目
 
-[[mattpocock-skills]] [[genymobile-scrcpy]] [[php-php-src]] [[antirez-ds4]] [[panniantong-agent-reach]]
+[[mattpocock-skills]] [[genymobile-scrcpy]] [[antirez-ds4]] [[gamer92000-echo-dot-assist]] [[panniantong-agent-reach]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

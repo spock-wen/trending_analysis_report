@@ -37,7 +37,7 @@ A curated list of practical Codex skills for automating workflows across the Cod
 
 ## 相关项目
 
-[[mattpocock-skills]] [[bittersecurity-decepticon]] [[thysrael-horizon]] [[panniantong-agent-reach]] [[thisnick-agent-wechat]]
+[[opendatalab-mineru]] [[mattpocock-skills]] [[panniantong-agent-reach]] [[pbakaus-impeccable]] [[sergebulaev-linkedin-skills]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

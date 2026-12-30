@@ -38,7 +38,7 @@ Your Personal AI super intelligence. A brain that builds a local-first memory of
 
 ## 相关项目
 
-[[mattpocock-skills]] [[affaan-m-ecc]] [[panniantong-agent-reach]] [[pydantic-monty]] [[thisnick-agent-wechat]]
+[[fastrepl-anarlog]] [[mattpocock-skills]] [[google-or-tools]] [[pydantic-monty]] [[pbakaus-impeccable]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

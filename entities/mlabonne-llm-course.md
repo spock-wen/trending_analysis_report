@@ -34,7 +34,7 @@ Course to get into Large Language Models (LLMs) with roadmaps and Colab notebook
 
 ## 相关项目
 
-[[mattpocock-skills]] [[mengto-skills]] [[panniantong-agent-reach]] [[hindsightai-hindsight]] [[nousresearch-hermes-agent]]
+[[hindsightai-hindsight]] [[mattpocock-skills]] [[obra-superpowers]] [[jamwithai-production-agentic-rag-course]] [[nvidia-warp]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

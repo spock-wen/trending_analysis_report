@@ -34,5 +34,5 @@ language: "JavaScript"
 
 ## 相关项目
 
-[[heyputer-everything]] [[google-gemini-demolab]] [[twbs-bootstrap]]
+[[heyputer-everything]] [[google-gemini-demolab]] [[coreyhaines31-marketingskills]]
 

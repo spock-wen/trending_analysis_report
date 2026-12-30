@@ -36,7 +36,7 @@ Developer-first error tracking and performance monitoring
 
 ## 相关项目
 
-[[nvidia-physicsnemo]] [[bittersecurity-decepticon]] [[thysrael-horizon]] [[mlflow-mlflow]] [[lusor-ai-lusor]]
+[[opendatalab-mineru]] [[firecrawl-firecrawl]] [[mlflow-mlflow]] [[openbmb-voxcpm]] [[infiniflow-ragflow]]
 
 **所属领域**: [[devops]]
 

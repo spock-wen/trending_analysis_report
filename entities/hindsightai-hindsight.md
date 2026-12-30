@@ -36,7 +36,7 @@ Hindsight: Agent Memory That Learns
 
 ## 相关项目
 
-[[mattpocock-skills]] [[bittersecurity-decepticon]] [[thysrael-horizon]] [[mengto-skills]] [[panniantong-agent-reach]]
+[[opendatalab-mineru]] [[mattpocock-skills]] [[jamwithai-production-agentic-rag-course]] [[mengto-skills]] [[pbakaus-impeccable]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

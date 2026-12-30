@@ -34,7 +34,7 @@ The agent harness performance optimization system. Skills, instincts, memory, se
 
 ## 相关项目
 
-[[mattpocock-skills]] [[armanlife-arman-vpn-client]] [[bittersecurity-decepticon]] [[affaan-m-ecc]] [[google-gemini-demolab]]
+[[mattpocock-skills]] [[heyputer-everything]] [[google-or-tools]] [[bittersecurity-decepticon]] [[coreyhaines31-marketingskills]]
 
 **所属领域**: [[ai-agent]] [[security]] [[science]]
 

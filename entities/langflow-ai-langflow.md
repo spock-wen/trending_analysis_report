@@ -34,7 +34,7 @@ Langflow is a powerful tool for building and deploying AI-powered agents and wor
 
 ## 相关项目
 
-[[mattpocock-skills]] [[nvidia-physicsnemo]] [[bittersecurity-decepticon]] [[thysrael-horizon]] [[mlflow-mlflow]]
+[[opendatalab-mineru]] [[mattpocock-skills]] [[pbakaus-impeccable]] [[firecrawl-firecrawl]] [[mlflow-mlflow]]
 
 **所属领域**: [[ai-agent]] [[devops]]
 

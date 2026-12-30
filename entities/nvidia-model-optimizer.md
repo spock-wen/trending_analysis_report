@@ -36,7 +36,7 @@ A unified library of SOTA model optimization techniques like quantization, disti
 
 ## 相关项目
 
-[[mattpocock-skills]] [[nvidia-physicsnemo]] [[bittersecurity-decepticon]] [[nvidia-warp]] [[thysrael-horizon]]
+[[hindsightai-hindsight]] [[opendatalab-mineru]] [[mattpocock-skills]] [[jamwithai-production-agentic-rag-course]] [[mengto-skills]]
 
 **所属领域**: [[ai-agent]] [[devops]] [[education]]
 

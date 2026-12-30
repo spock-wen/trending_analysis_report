@@ -35,7 +35,7 @@ Agent skills for Obsidian. Teach your agent to use Obsidian CLI and open formats
 
 ## 相关项目
 
-[[mattpocock-skills]] [[mengto-skills]] [[panniantong-agent-reach]] [[thisnick-agent-wechat]] [[hindsightai-hindsight]]
+[[hindsightai-hindsight]] [[mattpocock-skills]] [[obra-superpowers]] [[jamwithai-production-agentic-rag-course]] [[panniantong-agent-reach]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[education]]
 

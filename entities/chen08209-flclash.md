@@ -35,7 +35,7 @@ A multi-platform proxy client based on ClashMeta,simple and easy to use, open-so
 
 ## 相关项目
 
-[[mattpocock-skills]] [[ccch1mneyyy-dsh-go]] [[localsend-localsend]] [[panniantong-agent-reach]] [[thisnick-agent-wechat]]
+[[mattpocock-skills]] [[ccch1mneyyy-dsh-go]] [[flutter-flutter]] [[localsend-localsend]] [[panniantong-agent-reach]]
 
 **所属领域**: [[cli]]
 

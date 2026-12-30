@@ -38,7 +38,7 @@ PM Skills Marketplace: 100+ agentic skills, commands, and plugins — from disco
 
 ## 相关项目
 
-[[mattpocock-skills]] [[panniantong-agent-reach]] [[thisnick-agent-wechat]] [[nousresearch-hermes-agent]] [[sergebulaev-linkedin-skills]]
+[[mattpocock-skills]] [[obra-superpowers]] [[panniantong-agent-reach]] [[sergebulaev-linkedin-skills]] [[nousresearch-hermes-agent]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

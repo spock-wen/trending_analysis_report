@@ -35,7 +35,7 @@ A community-supported supercharged document management system: scan, index and a
 
 ## 相关项目
 
-[[bittersecurity-decepticon]] [[thysrael-horizon]] [[affaan-m-ecc]] [[panniantong-agent-reach]] [[google-research-harness2]]
+[[opendatalab-mineru]] [[google-or-tools]] [[affaan-m-ecc]] [[openbmb-voxcpm]] [[google-research-harness2]]
 
 **所属领域**: [[science]]
 

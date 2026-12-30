@@ -38,7 +38,7 @@ Open-source 3D architectural editor with a local CLI, MCP tools, and practical w
 
 ## 相关项目
 
-[[mattpocock-skills]] [[anthropics-claude-code-action]] [[shinyobjectz-raea]] [[lusor-ai-lusor]] [[panniantong-agent-reach]]
+[[shinyobjectz-raea]] [[mattpocock-skills]] [[cursor-plugins]] [[panniantong-agent-reach]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

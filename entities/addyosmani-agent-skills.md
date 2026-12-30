@@ -38,7 +38,7 @@ Production-grade engineering skills for AI coding agents.
 
 ## 相关项目
 
-[[mattpocock-skills]] [[google-gemini-demolab]] [[rxinnotrstar-rxinns-video-museum]] [[panniantong-agent-reach]] [[twbs-bootstrap]]
+[[mattpocock-skills]] [[heyputer-everything]] [[coreyhaines31-marketingskills]] [[pbakaus-impeccable]] [[google-gemini-demolab]]
 
 **所属领域**: [[ai-agent]]
 

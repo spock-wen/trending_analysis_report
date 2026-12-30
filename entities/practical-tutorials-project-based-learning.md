@@ -34,7 +34,7 @@ Curated list of project-based tutorials
 
 ## 相关项目
 
-[[bittersecurity-decepticon]] [[thysrael-horizon]] [[panniantong-agent-reach]] [[hindsightai-hindsight]] [[nousresearch-hermes-agent]]
+[[hindsightai-hindsight]] [[opendatalab-mineru]] [[jamwithai-production-agentic-rag-course]] [[mengto-skills]] [[nvidia-warp]]
 
 **所属领域**: [[education]]
 

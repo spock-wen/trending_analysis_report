@@ -34,7 +34,7 @@ Open-source, end-to-end platform for evaluating, observing, and improving LLM an
 
 ## 相关项目
 
-[[mattpocock-skills]] [[bittersecurity-decepticon]] [[hacksider-deep-live-cam]] [[thysrael-horizon]] [[opendatalab-mineru]]
+[[opendatalab-mineru]] [[mattpocock-skills]] [[alibaba-open-code-review]] [[coreyhaines31-marketingskills]] [[pbakaus-impeccable]]
 
 **所属领域**: [[ai-agent]] [[data]] [[image-gen]]
 

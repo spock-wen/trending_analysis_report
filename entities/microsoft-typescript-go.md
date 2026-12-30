@@ -35,5 +35,5 @@ Staging repo for development of native port of TypeScript
 
 ## 相关项目
 
-[[armanlife-arman-vpn-client]] [[alibaba-open-code-review]] [[huskerminion-techo5]] [[infiniflow-ragflow]]
+[[alibaba-open-code-review]] [[armanlife-arman-vpn-client]] [[infiniflow-ragflow]] [[huskerminion-techo5]]
 

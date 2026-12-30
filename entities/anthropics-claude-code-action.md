@@ -35,7 +35,7 @@ No description
 
 ## 相关项目
 
-[[mattpocock-skills]] [[shinyobjectz-raea]] [[lusor-ai-lusor]] [[panniantong-agent-reach]] [[agegr-pi-web]]
+[[shinyobjectz-raea]] [[mattpocock-skills]] [[cursor-plugins]] [[firecrawl-firecrawl]] [[pbakaus-impeccable]]
 
 **所属领域**: [[ai-agent]]
 

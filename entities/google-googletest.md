@@ -36,5 +36,5 @@ GoogleTest - Google Testing and Mocking Framework
 
 ## 相关项目
 
-[[zeux-meshoptimizer]] [[deepseek-ai-3fs]] [[qbittorrent-qbittorrent]] [[google-or-tools]]
+[[google-or-tools]] [[zeux-meshoptimizer]] [[deepseek-ai-3fs]] [[qbittorrent-qbittorrent]]
 

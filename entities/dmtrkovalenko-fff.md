@@ -34,7 +34,7 @@ The fastest and the most accurate file search toolkit for AI agents, Neovim, Rus
 
 ## 相关项目
 
-[[mattpocock-skills]] [[panniantong-agent-reach]] [[pydantic-monty]] [[thisnick-agent-wechat]] [[nousresearch-hermes-agent]]
+[[fastrepl-anarlog]] [[mattpocock-skills]] [[pydantic-monty]] [[pbakaus-impeccable]] [[nousresearch-hermes-agent]]
 
 **所属领域**: [[ai-agent]]
 

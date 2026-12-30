@@ -34,7 +34,7 @@ A feature-rich command-line audio/video downloader
 
 ## 相关项目
 
-[[mattpocock-skills]] [[bittersecurity-decepticon]] [[thysrael-horizon]] [[openai-whisper]] [[scenario-labs-skills]]
+[[opendatalab-mineru]] [[mattpocock-skills]] [[gamer92000-echo-dot-assist]] [[debpalash-voicestudio]] [[panniantong-agent-reach]]
 
 **所属领域**: [[cli]] [[audio]]
 

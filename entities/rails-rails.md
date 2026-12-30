@@ -34,7 +34,7 @@ Ruby on Rails
 
 ## 相关项目
 
-[[mattpocock-skills]] [[we-promise-sure]] [[chatwoot-chatwoot]] [[panniantong-agent-reach]] [[nousresearch-hermes-agent]]
+[[docusealco-docuseal]] [[mattpocock-skills]] [[chatwoot-chatwoot]] [[we-promise-sure]] [[pbakaus-impeccable]]
 
 **所属领域**: [[ai-agent]]
 

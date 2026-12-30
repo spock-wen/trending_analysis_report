@@ -38,7 +38,7 @@ language: "Python"
 
 ## 相关项目
 
-[[bittersecurity-decepticon]] [[thysrael-horizon]] [[affaan-m-ecc]] [[opendatalab-mineru]] [[panniantong-agent-reach]]
+[[opendatalab-mineru]] [[google-or-tools]] [[alibaba-open-code-review]] [[coreyhaines31-marketingskills]] [[affaan-m-ecc]]
 
 **所属领域**: [[data]] [[science]]
 

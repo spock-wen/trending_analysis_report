@@ -35,7 +35,7 @@ LLM Inference Engine for Metal, CUDA and Vulkan.
 
 ## 相关项目
 
-[[ghostty-org-ghostty]] [[mattpocock-skills]] [[lightpanda-io-browser]] [[panniantong-agent-reach]] [[nousresearch-hermes-agent]]
+[[lightpanda-io-browser]] [[mattpocock-skills]] [[obra-superpowers]] [[ghostty-org-ghostty]] [[nousresearch-hermes-agent]]
 
 **所属领域**: [[ai-agent]]
 

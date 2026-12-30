@@ -38,7 +38,7 @@ language: "Python"
 
 ## 相关项目
 
-[[mattpocock-skills]] [[bittersecurity-decepticon]] [[panniantong-agent-reach]] [[nousresearch-hermes-agent]] [[pbakaus-impeccable]]
+[[opendatalab-mineru]] [[mattpocock-skills]] [[pbakaus-impeccable]] [[openbmb-voxcpm]] [[bittersecurity-decepticon]]
 
 **所属领域**: [[ai-agent]]
 

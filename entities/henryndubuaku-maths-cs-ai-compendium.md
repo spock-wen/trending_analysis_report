@@ -36,7 +36,7 @@ Become a cracked AI/ML Research Engineer
 
 ## 相关项目
 
-[[mattpocock-skills]] [[anthropics-claude-code-action]] [[affaan-m-ecc]] [[shinyobjectz-raea]] [[lusor-ai-lusor]]
+[[shinyobjectz-raea]] [[mattpocock-skills]] [[cursor-plugins]] [[google-or-tools]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

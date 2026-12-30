@@ -36,7 +36,7 @@ Big AI models on any consumer hardware: one-click install for Windows / Linux / 
 
 ## 相关项目
 
-[[mattpocock-skills]] [[deepseek-ai-3fs]] [[zeux-meshoptimizer]] [[panniantong-agent-reach]] [[thisnick-agent-wechat]]
+[[zeux-meshoptimizer]] [[mattpocock-skills]] [[deepseek-ai-3fs]] [[google-or-tools]] [[qbittorrent-qbittorrent]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

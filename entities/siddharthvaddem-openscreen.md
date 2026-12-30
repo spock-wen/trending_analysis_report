@@ -37,5 +37,5 @@ Create stunning demos for free. Open-source, no subscriptions, no watermarks, an
 
 ## 相关项目
 
-[[lusor-ai-lusor]] [[anthropics-claude-code-action]] [[shinyobjectz-raea]] [[agegr-pi-web]]
+[[shinyobjectz-raea]] [[lusor-ai-lusor]] [[firecrawl-firecrawl]] [[cursor-plugins]]
 

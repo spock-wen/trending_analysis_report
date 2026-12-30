@@ -38,7 +38,7 @@ AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI
 
 ## 相关项目
 
-[[mattpocock-skills]] [[anthropics-claude-code-action]] [[shinyobjectz-raea]] [[lusor-ai-lusor]] [[panniantong-agent-reach]]
+[[shinyobjectz-raea]] [[mattpocock-skills]] [[cursor-plugins]] [[panniantong-agent-reach]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

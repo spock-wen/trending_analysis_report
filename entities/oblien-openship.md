@@ -37,7 +37,7 @@ Self-hosted deployment platform
 
 ## 相关项目
 
-[[nvidia-physicsnemo]] [[anthropics-claude-code-action]] [[shinyobjectz-raea]] [[mlflow-mlflow]] [[lusor-ai-lusor]]
+[[shinyobjectz-raea]] [[cursor-plugins]] [[firecrawl-firecrawl]] [[mlflow-mlflow]] [[infiniflow-ragflow]]
 
 **所属领域**: [[devops]]
 

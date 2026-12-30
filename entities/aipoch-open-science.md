@@ -34,7 +34,7 @@ Open Science by AIPOCH is an open-source, local-first, model-agnostic AI researc
 
 ## 相关项目
 
-[[mattpocock-skills]] [[anthropics-claude-code-action]] [[affaan-m-ecc]] [[shinyobjectz-raea]] [[opendatalab-mineru]]
+[[shinyobjectz-raea]] [[opendatalab-mineru]] [[mattpocock-skills]] [[cursor-plugins]] [[google-or-tools]]
 
 **所属领域**: [[ai-agent]] [[data]] [[science]]
 

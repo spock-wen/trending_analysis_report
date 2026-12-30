@@ -36,7 +36,7 @@ The Prometheus monitoring system and time series database.
 
 ## 相关项目
 
-[[armanlife-arman-vpn-client]] [[nvidia-physicsnemo]] [[mlflow-mlflow]] [[opendatalab-mineru]] [[lusor-ai-lusor]]
+[[opendatalab-mineru]] [[huskerminion-techo5]] [[alibaba-open-code-review]] [[armanlife-arman-vpn-client]] [[coreyhaines31-marketingskills]]
 
 **所属领域**: [[data]] [[devops]]
 

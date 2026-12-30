@@ -35,7 +35,7 @@ The all-in-one local AI studio for your desktop: chat, image and video generatio
 
 ## 相关项目
 
-[[mattpocock-skills]] [[hacksider-deep-live-cam]] [[anthropics-claude-code-action]] [[shinyobjectz-raea]] [[lusor-ai-lusor]]
+[[shinyobjectz-raea]] [[mattpocock-skills]] [[cursor-plugins]] [[future-agi-future-agi]] [[panniantong-agent-reach]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[image-gen]]
 

@@ -34,7 +34,7 @@ language: ""
 
 ## 相关项目
 
-[[future-agi-future-agi]] [[opendatalab-mineru]] [[alibaba-open-code-review]] [[infiniflow-ragflow]]
+[[alibaba-open-code-review]] [[opendatalab-mineru]] [[coreyhaines31-marketingskills]] [[infiniflow-ragflow]]
 
 **所属领域**: [[data]]
 

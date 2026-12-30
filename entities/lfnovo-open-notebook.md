@@ -37,5 +37,5 @@ An Open Source implementation of Notebook LM with more flexibility and features
 
 ## 相关项目
 
-[[lusor-ai-lusor]] [[anthropics-claude-code-action]] [[shinyobjectz-raea]] [[agegr-pi-web]]
+[[shinyobjectz-raea]] [[lusor-ai-lusor]] [[firecrawl-firecrawl]] [[cursor-plugins]]
 

@@ -35,7 +35,7 @@ A secure Python sandbox, written in Rust, for code written by AI.
 
 ## 相关项目
 
-[[mattpocock-skills]] [[panniantong-agent-reach]] [[thisnick-agent-wechat]] [[nousresearch-hermes-agent]] [[pbakaus-impeccable]]
+[[fastrepl-anarlog]] [[mattpocock-skills]] [[pbakaus-impeccable]] [[nousresearch-hermes-agent]] [[physicsdolphin-nv-uefi-unlocker]]
 
 **所属领域**: [[ai-agent]]
 

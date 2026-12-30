@@ -35,7 +35,7 @@ No description
 
 ## 相关项目
 
-[[yushui2022-moltskin-browser]] [[anthropics-claude-code-action]] [[php-php-src]] [[shinyobjectz-raea]] [[zeux-meshoptimizer]]
+[[shinyobjectz-raea]] [[zeux-meshoptimizer]] [[cursor-plugins]] [[yushui2022-moltskin-browser]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[erp]]
 

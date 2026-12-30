@@ -38,7 +38,7 @@ A Claude Code skill bundle for bug hunting and external red-team work - 85 skill
 
 ## 相关项目
 
-[[mattpocock-skills]] [[nvidia-physicsnemo]] [[yushui2022-moltskin-browser]] [[bittersecurity-decepticon]] [[thysrael-horizon]]
+[[zeux-meshoptimizer]] [[opendatalab-mineru]] [[mattpocock-skills]] [[yushui2022-moltskin-browser]] [[panniantong-agent-reach]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[devops]] [[erp]]
 

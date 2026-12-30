@@ -1,20 +1,20 @@
 ---
 title: "OpenBMB/VoxCPM"
 created: 2026-04-10
-updated: 2026-10-24
-last_active: 2026-10-24
+updated: 2026-12-31
+last_active: 2026-12-31
 type: tool
 tags: [python, image-gen, audio]
-sources: [raw/trending/2026-10-24.json]
+sources: [raw/trending/2026-12-31.json]
 confidence: high
-trending_count_daily: 10
+trending_count_daily: 11
 trending_count_weekly: 0
 trending_count_monthly: 1
 consecutive_days: 1
 first_trending: 2026-04-10
-last_trending: 2026-10-24
+last_trending: 2026-12-31
 peak_rank: 4
-total_stars: 40230
+total_stars: 46654
 language: "Python"
 ---
 
@@ -23,22 +23,22 @@ language: "Python"
 VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning
 
 - 语言: Python
-- 上榜次数: 10 次
+- 上榜次数: 11 次
 - 连续上榜: 1 天
 - 最高排名: #4
 - 链接: [OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM)
 
 ## 上榜历史
 
+  - 2026-12-31: #4, +487⭐
   - 2026-10-24: #7, +144⭐
   - 2026-09-15: #14, +204⭐
   - 2026-06-17: #10, +413⭐
   - 2026-06-03: #7, +779⭐
-  - 2026-06-02: #13, +880⭐
 
 ## 相关项目
 
-[[bittersecurity-decepticon]] [[hacksider-deep-live-cam]] [[thysrael-horizon]] [[openai-whisper]] [[scenario-labs-skills]]
+[[opendatalab-mineru]] [[gamer92000-echo-dot-assist]] [[future-agi-future-agi]] [[debpalash-voicestudio]] [[openai-whisper]]
 
 **所属领域**: [[image-gen]] [[audio]]
 

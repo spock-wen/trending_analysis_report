@@ -38,7 +38,7 @@ Anti-AI-slop design skill for Claude Code, Cursor, and Codex.
 
 ## 相关项目
 
-[[mattpocock-skills]] [[diolinux-photogimp]] [[xiaomingx-ai-money-maker-handbook]] [[yushui2022-moltskin-browser]] [[kalil0321-reverse-api-engineer]]
+[[mattpocock-skills]] [[0x0funky-agent-sprite-forge]] [[yushui2022-moltskin-browser]] [[thisnick-agent-wechat]] [[xiaomingx-ai-money-maker-handbook]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

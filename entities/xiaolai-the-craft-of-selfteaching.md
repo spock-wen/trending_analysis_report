@@ -34,7 +34,7 @@ One has no future if one couldn't teach themself.
 
 ## 相关项目
 
-[[mattpocock-skills]] [[lyogavin-airllm]] [[mengto-skills]] [[panniantong-agent-reach]] [[openai-openai-cookbook]]
+[[hindsightai-hindsight]] [[mattpocock-skills]] [[jamwithai-production-agentic-rag-course]] [[patchy631-ai-engineering-hub]] [[pbakaus-impeccable]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

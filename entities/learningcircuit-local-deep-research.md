@@ -34,7 +34,7 @@ language: "Python"
 
 ## 相关项目
 
-[[mattpocock-skills]] [[armanlife-arman-vpn-client]] [[bittersecurity-decepticon]] [[thysrael-horizon]] [[affaan-m-ecc]]
+[[hindsightai-hindsight]] [[opendatalab-mineru]] [[mattpocock-skills]] [[google-or-tools]] [[armanlife-arman-vpn-client]]
 
 **所属领域**: [[ai-agent]] [[security]] [[education]] [[science]]
 

@@ -34,7 +34,7 @@ One brain for all your agents
 
 ## 相关项目
 
-[[mattpocock-skills]] [[anthropics-claude-code-action]] [[shinyobjectz-raea]] [[lusor-ai-lusor]] [[panniantong-agent-reach]]
+[[shinyobjectz-raea]] [[mattpocock-skills]] [[cursor-plugins]] [[firecrawl-firecrawl]] [[pbakaus-impeccable]]
 
 **所属领域**: [[ai-agent]]
 

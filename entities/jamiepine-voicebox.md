@@ -38,7 +38,7 @@ The open-source AI voice studio. Clone, dictate, create.
 
 ## 相关项目
 
-[[mattpocock-skills]] [[anthropics-claude-code-action]] [[openai-whisper]] [[scenario-labs-skills]] [[shinyobjectz-raea]]
+[[shinyobjectz-raea]] [[mattpocock-skills]] [[cursor-plugins]] [[gamer92000-echo-dot-assist]] [[debpalash-voicestudio]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

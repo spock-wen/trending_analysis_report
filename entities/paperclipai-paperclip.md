@@ -38,7 +38,7 @@ The open-source app everyone uses to manage agents at work
 
 ## 相关项目
 
-[[mattpocock-skills]] [[anthropics-claude-code-action]] [[affaan-m-ecc]] [[shinyobjectz-raea]] [[lusor-ai-lusor]]
+[[shinyobjectz-raea]] [[mattpocock-skills]] [[cursor-plugins]] [[google-or-tools]] [[panniantong-agent-reach]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[science]]
 

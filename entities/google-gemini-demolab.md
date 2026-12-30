@@ -37,7 +37,7 @@ Skills, prompts, and scripts used to build and reproduce Gemini model demos
 
 ## 相关项目
 
-[[mattpocock-skills]] [[rxinnotrstar-rxinns-video-museum]] [[panniantong-agent-reach]] [[twbs-bootstrap]] [[nousresearch-hermes-agent]]
+[[mattpocock-skills]] [[heyputer-everything]] [[coreyhaines31-marketingskills]] [[pbakaus-impeccable]] [[rxinnotrstar-rxinns-video-museum]]
 
 **所属领域**: [[ai-agent]]
 

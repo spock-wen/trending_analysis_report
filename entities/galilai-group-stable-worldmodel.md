@@ -35,7 +35,7 @@ A platform for reproducible world model research and evaluation
 
 ## 相关项目
 
-[[mattpocock-skills]] [[bittersecurity-decepticon]] [[hacksider-deep-live-cam]] [[thysrael-horizon]] [[affaan-m-ecc]]
+[[opendatalab-mineru]] [[mattpocock-skills]] [[google-or-tools]] [[future-agi-future-agi]] [[pbakaus-impeccable]]
 
 **所属领域**: [[ai-agent]] [[image-gen]] [[science]]
 

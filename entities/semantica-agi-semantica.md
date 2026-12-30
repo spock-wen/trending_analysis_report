@@ -38,7 +38,7 @@ Graph-Native Infrastructure for Context and Accountable AI Systems
 
 ## 相关项目
 
-[[mattpocock-skills]] [[nvidia-physicsnemo]] [[bittersecurity-decepticon]] [[thysrael-horizon]] [[mlflow-mlflow]]
+[[opendatalab-mineru]] [[mattpocock-skills]] [[pbakaus-impeccable]] [[firecrawl-firecrawl]] [[mlflow-mlflow]]
 
 **所属领域**: [[ai-agent]] [[devops]]
 

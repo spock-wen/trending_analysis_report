@@ -38,7 +38,7 @@ A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Kar
 
 ## 相关项目
 
-[[mattpocock-skills]] [[panniantong-agent-reach]] [[pbakaus-impeccable]] [[nousresearch-hermes-agent]]
+[[pbakaus-impeccable]] [[mattpocock-skills]] [[nousresearch-hermes-agent]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]]
 

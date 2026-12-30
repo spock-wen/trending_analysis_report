@@ -34,7 +34,7 @@ Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Andr
 
 ## 相关项目
 
-[[mattpocock-skills]] [[armanlife-arman-vpn-client]] [[openai-whisper]] [[scenario-labs-skills]] [[debpalash-voicestudio]]
+[[mattpocock-skills]] [[alibaba-open-code-review]] [[armanlife-arman-vpn-client]] [[gamer92000-echo-dot-assist]] [[debpalash-voicestudio]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

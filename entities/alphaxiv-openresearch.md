@@ -38,7 +38,7 @@ Turn your coding agents into research agents
 
 ## 相关项目
 
-[[mattpocock-skills]] [[affaan-m-ecc]] [[panniantong-agent-reach]] [[pydantic-monty]] [[thisnick-agent-wechat]]
+[[fastrepl-anarlog]] [[mattpocock-skills]] [[google-or-tools]] [[pydantic-monty]] [[pbakaus-impeccable]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

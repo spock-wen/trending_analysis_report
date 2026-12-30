@@ -37,7 +37,7 @@ Agent for collecting, processing, aggregating, and writing metrics, logs, and ot
 
 ## 相关项目
 
-[[mattpocock-skills]] [[armanlife-arman-vpn-client]] [[opendatalab-mineru]] [[panniantong-agent-reach]] [[future-agi-future-agi]]
+[[opendatalab-mineru]] [[mattpocock-skills]] [[huskerminion-techo5]] [[alibaba-open-code-review]] [[armanlife-arman-vpn-client]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

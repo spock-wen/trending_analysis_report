@@ -34,7 +34,7 @@ Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voi
 
 ## 相关项目
 
-[[genymobile-scrcpy]] [[openai-whisper]] [[scenario-labs-skills]] [[php-php-src]] [[antirez-ds4]]
+[[genymobile-scrcpy]] [[antirez-ds4]] [[debpalash-voicestudio]] [[openai-whisper]] [[openbmb-voxcpm]]
 
 **所属领域**: [[audio]]
 

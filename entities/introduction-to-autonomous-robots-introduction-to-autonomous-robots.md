@@ -35,7 +35,7 @@ Introduction to Autonomous Robots
 
 ## 相关项目
 
-[[cs341-illinois-coursebook]] [[mattpocock-skills]] [[panniantong-agent-reach]] [[nousresearch-hermes-agent]] [[pbakaus-impeccable]]
+[[mattpocock-skills]] [[obra-superpowers]] [[cs341-illinois-coursebook]] [[nousresearch-hermes-agent]] [[pbakaus-impeccable]]
 
 **所属领域**: [[ai-agent]]
 

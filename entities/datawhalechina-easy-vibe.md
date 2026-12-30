@@ -36,7 +36,7 @@ language: "JavaScript"
 
 ## 相关项目
 
-[[nvidia-warp]] [[google-gemini-demolab]] [[rxinnotrstar-rxinns-video-museum]] [[opendatalab-mineru]] [[jamwithai-production-agentic-rag-course]]
+[[hindsightai-hindsight]] [[opendatalab-mineru]] [[heyputer-everything]] [[alibaba-open-code-review]] [[coreyhaines31-marketingskills]]
 
 **所属领域**: [[data]] [[education]]
 

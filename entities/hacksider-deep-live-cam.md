@@ -37,7 +37,7 @@ real time face swap and one-click video deepfake with only a single image
 
 ## 相关项目
 
-[[mattpocock-skills]] [[bittersecurity-decepticon]] [[thysrael-horizon]] [[panniantong-agent-reach]] [[future-agi-future-agi]]
+[[opendatalab-mineru]] [[mattpocock-skills]] [[future-agi-future-agi]] [[panniantong-agent-reach]] [[sergebulaev-linkedin-skills]]
 
 **所属领域**: [[cli]] [[image-gen]]
 

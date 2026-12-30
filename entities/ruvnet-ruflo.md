@@ -38,7 +38,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[mattpocock-skills]] [[nvidia-physicsnemo]] [[anthropics-claude-code-action]] [[nvidia-warp]] [[shinyobjectz-raea]]
+[[shinyobjectz-raea]] [[hindsightai-hindsight]] [[mattpocock-skills]] [[cursor-plugins]] [[jamwithai-production-agentic-rag-course]]
 
 **所属领域**: [[ai-agent]] [[devops]] [[education]]
 

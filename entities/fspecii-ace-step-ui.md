@@ -35,7 +35,7 @@ language: "JavaScript"
 
 ## 相关项目
 
-[[mattpocock-skills]] [[hacksider-deep-live-cam]] [[openai-whisper]] [[scenario-labs-skills]] [[google-gemini-demolab]]
+[[mattpocock-skills]] [[heyputer-everything]] [[coreyhaines31-marketingskills]] [[gamer92000-echo-dot-assist]] [[future-agi-future-agi]]
 
 **所属领域**: [[ai-agent]] [[image-gen]] [[audio]]
 

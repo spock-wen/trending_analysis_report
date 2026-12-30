@@ -37,7 +37,7 @@ No description
 
 ## 相关项目
 
-[[mattpocock-skills]] [[bittersecurity-decepticon]] [[thysrael-horizon]] [[mengto-skills]] [[panniantong-agent-reach]]
+[[hindsightai-hindsight]] [[opendatalab-mineru]] [[mattpocock-skills]] [[mengto-skills]] [[pbakaus-impeccable]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

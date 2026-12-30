@@ -37,7 +37,7 @@ Open source Ghostty-based macOS terminal with vertical tabs and notifications fo
 
 ## 相关项目
 
-[[mattpocock-skills]] [[seemoo-lab-openhaystack]] [[panniantong-agent-reach]] [[thisnick-agent-wechat]] [[nousresearch-hermes-agent]]
+[[mattpocock-skills]] [[panniantong-agent-reach]] [[xtool-org-xtool]] [[pbakaus-impeccable]] [[sergebulaev-linkedin-skills]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

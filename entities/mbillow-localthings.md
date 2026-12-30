@@ -34,5 +34,5 @@ Control your Samsung appliances from Home Assistant over your home network, with
 
 ## 相关项目
 
-[[panniantong-agent-reach]] [[bittersecurity-decepticon]] [[nousresearch-hermes-agent]] [[thysrael-horizon]]
+[[opendatalab-mineru]] [[bittersecurity-decepticon]] [[nousresearch-hermes-agent]] [[openbmb-voxcpm]]
 

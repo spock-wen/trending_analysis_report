@@ -34,7 +34,7 @@ A practical Douyin downloader for both single-item and profile batch downloads, 
 
 ## 相关项目
 
-[[yushui2022-moltskin-browser]] [[bittersecurity-decepticon]] [[kalil0321-reverse-api-engineer]] [[thysrael-horizon]] [[0x0funky-agent-sprite-forge]]
+[[opendatalab-mineru]] [[0x0funky-agent-sprite-forge]] [[yushui2022-moltskin-browser]] [[alibaba-open-code-review]] [[thisnick-agent-wechat]]
 
 **所属领域**: [[web]] [[data]]
 

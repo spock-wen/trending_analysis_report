@@ -38,7 +38,7 @@ Reverse Engineering / Authorized Penetration Testing / Security Research Skill R
 
 ## 相关项目
 
-[[mattpocock-skills]] [[armanlife-arman-vpn-client]] [[raphire-win11debloat]] [[bittersecurity-decepticon]] [[actions-runner-images]]
+[[mattpocock-skills]] [[actions-runner-images]] [[google-or-tools]] [[armanlife-arman-vpn-client]] [[bwya77-vscode-dark-islands]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[security]] [[science]]
 

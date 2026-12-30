@@ -34,7 +34,7 @@ Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D a
 
 ## 相关项目
 
-[[mattpocock-skills]] [[anthropics-claude-code-action]] [[lusor-ai-lusor]] [[panniantong-agent-reach]] [[agegr-pi-web]]
+[[mattpocock-skills]] [[cursor-plugins]] [[firecrawl-firecrawl]] [[pbakaus-impeccable]] [[lusor-ai-lusor]]
 
 **所属领域**: [[ai-agent]]
 

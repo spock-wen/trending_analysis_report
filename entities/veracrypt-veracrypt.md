@@ -34,7 +34,7 @@ Disk encryption with strong security based on TrueCrypt
 
 ## 相关项目
 
-[[armanlife-arman-vpn-client]] [[bittersecurity-decepticon]] [[genymobile-scrcpy]] [[affaan-m-ecc]] [[php-php-src]]
+[[genymobile-scrcpy]] [[armanlife-arman-vpn-client]] [[f-prompts.chat]] [[antirez-ds4]] [[gamer92000-echo-dot-assist]]
 
 **所属领域**: [[security]]
 

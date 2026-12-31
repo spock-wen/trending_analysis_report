@@ -16,7 +16,6 @@ last_trending: 2026-12-31
 peak_rank: 3
 total_stars: 5768
 language: "HTML"
-contested: true
 ---
 
 # thisnick/agent-wechat
@@ -37,17 +36,7 @@ Paused. Updates: thisnick.me/updates
 
 ## 相关项目
 
-[[mattpocock-skills]] [[0x0funky-agent-sprite-forge]] [[yushui2022-moltskin-browser]] [[pbakaus-impeccable]] [[firecrawl-firecrawl]]
+[[bytedance-deer-flow]] [[mengto-skills]] [[soxoj-maigret]] [[0x0funky-agent-sprite-forge]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[ai-agent]] [[web]]
-
-
-## ⚠️ 描述变更（2026-12-31）
-
-该项目描述近期发生过重大变化，可能存在定位调整：
-
-- **旧描述**: Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端
-- **新描述**: Paused. Updates: thisnick.me/updates
-
-> 此标记由 P1 Contradiction Detection 自动生成，需人工审核。
 

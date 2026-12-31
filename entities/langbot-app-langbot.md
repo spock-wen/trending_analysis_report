@@ -37,7 +37,7 @@ AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[mattpocock-skills]] [[pbakaus-impeccable]] [[openbmb-voxcpm]] [[bittersecurity-decepticon]]
+[[opendatalab-mineru]] [[keygraphhq-shannon]] [[0x0funky-agent-sprite-forge]] [[soxoj-maigret]] [[bytedance-deer-flow]]
 
 **所属领域**: [[ai-agent]]
 

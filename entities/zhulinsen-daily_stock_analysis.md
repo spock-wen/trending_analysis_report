@@ -38,7 +38,7 @@ LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、�
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[mattpocock-skills]] [[alibaba-open-code-review]] [[coreyhaines31-marketingskills]] [[pbakaus-impeccable]]
+[[opendatalab-mineru]] [[keygraphhq-shannon]] [[0x0funky-agent-sprite-forge]] [[soxoj-maigret]] [[coreyhaines31-marketingskills]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

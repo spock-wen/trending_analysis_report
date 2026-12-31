@@ -36,7 +36,7 @@ ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更�
 
 ## 相关项目
 
-[[hindsightai-hindsight]] [[mattpocock-skills]] [[0x0funky-agent-sprite-forge]] [[yushui2022-moltskin-browser]] [[thisnick-agent-wechat]]
+[[hindsightai-hindsight]] [[bytedance-deer-flow]] [[jamwithai-production-agentic-rag-course]] [[nutlope-hallmark]] [[soxoj-maigret]]
 
 **所属领域**: [[ai-agent]] [[web]] [[education]]
 

@@ -37,7 +37,7 @@ The open-source alternative to Webflow, Framer and WordPress. Agentic self-hoste
 
 ## 相关项目
 
-[[shinyobjectz-raea]] [[opendatalab-mineru]] [[mattpocock-skills]] [[cursor-plugins]] [[0x0funky-agent-sprite-forge]]
+[[opendatalab-mineru]] [[shinyobjectz-raea]] [[bytedance-deer-flow]] [[coreyhaines31-marketingskills]] [[soxoj-maigret]]
 
 **所属领域**: [[ai-agent]] [[web]] [[data]]
 

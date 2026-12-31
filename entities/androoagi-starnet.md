@@ -34,7 +34,7 @@ A living pixel-art station where real AI agents do real work. Local-first deskto
 
 ## 相关项目
 
-[[mattpocock-skills]] [[heyputer-everything]] [[coreyhaines31-marketingskills]] [[pbakaus-impeccable]] [[google-gemini-demolab]]
+[[bytedance-deer-flow]] [[rxinnotrstar-rxinns-video-museum]] [[heyputer-everything]] [[coreyhaines31-marketingskills]] [[soxoj-maigret]]
 
 **所属领域**: [[ai-agent]]
 

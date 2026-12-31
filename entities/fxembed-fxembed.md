@@ -34,7 +34,7 @@ Fix X/Twitter and Bluesky embeds! Use multiple images, videos, polls, translatio
 
 ## 相关项目
 
-[[shinyobjectz-raea]] [[cursor-plugins]] [[future-agi-future-agi]] [[firecrawl-firecrawl]] [[hacksider-deep-live-cam]]
+[[shinyobjectz-raea]] [[hacksider-deep-live-cam]] [[openbmb-voxcpm]] [[future-agi-future-agi]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[image-gen]]
 

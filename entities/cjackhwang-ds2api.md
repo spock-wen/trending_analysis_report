@@ -37,7 +37,7 @@ Deepseek to API: A lightweight, high-performance full-stack middleware convertin
 
 ## 相关项目
 
-[[mattpocock-skills]] [[huskerminion-techo5]] [[alibaba-open-code-review]] [[armanlife-arman-vpn-client]] [[panniantong-agent-reach]]
+[[bytedance-deer-flow]] [[sergebulaev-linkedin-skills]] [[obra-superpowers]] [[soxoj-maigret]] [[hatchet-dev-hatchet]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

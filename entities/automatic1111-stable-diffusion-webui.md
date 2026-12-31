@@ -34,7 +34,7 @@ Stable Diffusion web UI
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[0x0funky-agent-sprite-forge]] [[yushui2022-moltskin-browser]] [[thisnick-agent-wechat]] [[future-agi-future-agi]]
+[[opendatalab-mineru]] [[hacksider-deep-live-cam]] [[openbmb-voxcpm]] [[keygraphhq-shannon]] [[0x0funky-agent-sprite-forge]]
 
 **所属领域**: [[web]] [[image-gen]]
 

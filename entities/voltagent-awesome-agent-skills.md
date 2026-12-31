@@ -35,7 +35,7 @@ A curated collection of 1000+ agent skills from official dev teams and the commu
 
 ## 相关项目
 
-[[mattpocock-skills]] [[obra-superpowers]] [[panniantong-agent-reach]] [[sergebulaev-linkedin-skills]] [[nousresearch-hermes-agent]]
+[[bytedance-deer-flow]] [[sergebulaev-linkedin-skills]] [[obra-superpowers]] [[soxoj-maigret]] [[panniantong-agent-reach]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

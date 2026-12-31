@@ -38,7 +38,7 @@ An advanced guide to learn English which might benefit you a lot 🎉 . 人生�
 
 ## 相关项目
 
-[[jamwithai-production-agentic-rag-course]] [[hindsightai-hindsight]] [[mengto-skills]] [[nvidia-warp]]
+[[jamwithai-production-agentic-rag-course]] [[hindsightai-hindsight]] [[nvidia-warp]] [[mengto-skills]]
 
 **所属领域**: [[education]]
 

@@ -36,7 +36,7 @@ ConardLi's open-source Skills collection, featuring web design, knowledge retrie
 
 ## 相关项目
 
-[[mattpocock-skills]] [[0x0funky-agent-sprite-forge]] [[yushui2022-moltskin-browser]] [[heyputer-everything]] [[thisnick-agent-wechat]]
+[[hacksider-deep-live-cam]] [[bytedance-deer-flow]] [[openbmb-voxcpm]] [[rxinnotrstar-rxinns-video-museum]] [[heyputer-everything]]
 
 **所属领域**: [[ai-agent]] [[web]] [[image-gen]]
 

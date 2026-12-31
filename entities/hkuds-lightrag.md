@@ -34,7 +34,7 @@ language: "Python"
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[future-agi-future-agi]] [[hacksider-deep-live-cam]] [[openbmb-voxcpm]] [[infiniflow-ragflow]]
+[[opendatalab-mineru]] [[hacksider-deep-live-cam]] [[openbmb-voxcpm]] [[0x0funky-agent-sprite-forge]] [[soxoj-maigret]]
 
 **所属领域**: [[image-gen]]
 

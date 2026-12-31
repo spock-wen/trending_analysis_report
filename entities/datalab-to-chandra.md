@@ -36,7 +36,7 @@ OCR model that handles complex tables, forms, handwriting with full layout.
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[alibaba-open-code-review]] [[coreyhaines31-marketingskills]] [[openbmb-voxcpm]] [[infiniflow-ragflow]]
+[[opendatalab-mineru]] [[coreyhaines31-marketingskills]] [[0x0funky-agent-sprite-forge]] [[soxoj-maigret]] [[bytedance-deer-flow]]
 
 **所属领域**: [[data]]
 

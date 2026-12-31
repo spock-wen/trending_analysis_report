@@ -38,5 +38,5 @@ Incredibly fast JavaScript runtime, bundler, test runner, and package manager �
 
 ## 相关项目
 
-[[fastrepl-anarlog]] [[pydantic-monty]] [[physicsdolphin-nv-uefi-unlocker]] [[pbakaus-impeccable]]
+[[physicsdolphin-nv-uefi-unlocker]] [[fastrepl-anarlog]] [[pydantic-monty]] [[pbakaus-impeccable]]
 

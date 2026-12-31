@@ -38,7 +38,7 @@ There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next
 
 ## 相关项目
 
-[[shinyobjectz-raea]] [[mattpocock-skills]] [[cursor-plugins]] [[armanlife-arman-vpn-client]] [[f-prompts.chat]]
+[[shinyobjectz-raea]] [[bytedance-deer-flow]] [[f-prompts.chat]] [[soxoj-maigret]] [[affaan-m-ecc]]
 
 **所属领域**: [[ai-agent]] [[security]]
 

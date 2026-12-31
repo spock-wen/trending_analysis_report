@@ -34,7 +34,7 @@ A curated list of awesome remote jobs and resources. Inspired by https://github.
 
 ## 相关项目
 
-[[firecrawl-firecrawl]] [[thisnick-agent-wechat]] [[0x0funky-agent-sprite-forge]] [[yushui2022-moltskin-browser]]
+[[keygraphhq-shannon]] [[firecrawl-firecrawl]] [[0x0funky-agent-sprite-forge]] [[soxoj-maigret]]
 
 **所属领域**: [[web]]
 

@@ -36,7 +36,7 @@ Open-source anti-detect fingerprint browser built on patched Chromium — isolat
 
 ## 相关项目
 
-[[zeux-meshoptimizer]] [[opendatalab-mineru]] [[mattpocock-skills]] [[0x0funky-agent-sprite-forge]] [[thisnick-agent-wechat]]
+[[opendatalab-mineru]] [[php-php-src]] [[zeux-meshoptimizer]] [[obra-superpowers]] [[keygraphhq-shannon]]
 
 **所属领域**: [[ai-agent]] [[web]] [[erp]]
 

@@ -36,7 +36,7 @@ OpenRAG is a comprehensive, single package Retrieval-Augmented Generation platfo
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[mattpocock-skills]] [[future-agi-future-agi]] [[panniantong-agent-reach]] [[pbakaus-impeccable]]
+[[opendatalab-mineru]] [[hacksider-deep-live-cam]] [[sergebulaev-linkedin-skills]] [[openbmb-voxcpm]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[image-gen]]
 

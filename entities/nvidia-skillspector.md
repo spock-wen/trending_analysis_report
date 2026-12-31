@@ -38,7 +38,7 @@ Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[mattpocock-skills]] [[alibaba-open-code-review]] [[armanlife-arman-vpn-client]] [[coreyhaines31-marketingskills]]
+[[opendatalab-mineru]] [[f-prompts.chat]] [[keygraphhq-shannon]] [[0x0funky-agent-sprite-forge]] [[soxoj-maigret]]
 
 **所属领域**: [[ai-agent]] [[data]] [[security]]
 

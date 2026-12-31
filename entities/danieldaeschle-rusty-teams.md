@@ -36,7 +36,7 @@ A fast, native Microsoft Teams chat client.
 
 ## 相关项目
 
-[[fastrepl-anarlog]] [[mattpocock-skills]] [[pydantic-monty]] [[panniantong-agent-reach]] [[pbakaus-impeccable]]
+[[physicsdolphin-nv-uefi-unlocker]] [[pydantic-monty]] [[sergebulaev-linkedin-skills]] [[obra-superpowers]] [[fastrepl-anarlog]]
 
 **所属领域**: [[cli]]
 

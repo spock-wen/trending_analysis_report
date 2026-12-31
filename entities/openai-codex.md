@@ -37,7 +37,7 @@ Lightweight coding agent that runs in your terminal
 
 ## 相关项目
 
-[[fastrepl-anarlog]] [[mattpocock-skills]] [[pydantic-monty]] [[panniantong-agent-reach]] [[pbakaus-impeccable]]
+[[physicsdolphin-nv-uefi-unlocker]] [[pydantic-monty]] [[bytedance-deer-flow]] [[sergebulaev-linkedin-skills]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

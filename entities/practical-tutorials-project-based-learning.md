@@ -34,7 +34,7 @@ Curated list of project-based tutorials
 
 ## 相关项目
 
-[[hindsightai-hindsight]] [[opendatalab-mineru]] [[jamwithai-production-agentic-rag-course]] [[mengto-skills]] [[nvidia-warp]]
+[[opendatalab-mineru]] [[hindsightai-hindsight]] [[jamwithai-production-agentic-rag-course]] [[0x0funky-agent-sprite-forge]] [[soxoj-maigret]]
 
 **所属领域**: [[education]]
 

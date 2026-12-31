@@ -34,7 +34,7 @@ A free, open source, and extensible speech-to-text application that works comple
 
 ## 相关项目
 
-[[fastrepl-anarlog]] [[mattpocock-skills]] [[gamer92000-echo-dot-assist]] [[debpalash-voicestudio]] [[pydantic-monty]]
+[[gamer92000-echo-dot-assist]] [[physicsdolphin-nv-uefi-unlocker]] [[pydantic-monty]] [[debpalash-voicestudio]] [[bytedance-deer-flow]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

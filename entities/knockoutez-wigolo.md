@@ -37,7 +37,7 @@ The go-to web for your AI coding agent — local-first search, fetch, crawl & re
 
 ## 相关项目
 
-[[shinyobjectz-raea]] [[mattpocock-skills]] [[cursor-plugins]] [[0x0funky-agent-sprite-forge]] [[yushui2022-moltskin-browser]]
+[[shinyobjectz-raea]] [[nousresearch-hermes-agent]] [[google-research-harness2]] [[bytedance-deer-flow]] [[soxoj-maigret]]
 
 **所属领域**: [[ai-agent]] [[web]] [[science]]
 

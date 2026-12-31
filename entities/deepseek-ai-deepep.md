@@ -35,7 +35,7 @@ DeepEP: an efficient expert-parallel communication library
 
 ## 相关项目
 
-[[mattpocock-skills]] [[obra-superpowers]] [[moonshotai-flashkda]] [[deepseek-ai-deepgemm]] [[nousresearch-hermes-agent]]
+[[bytedance-deer-flow]] [[soxoj-maigret]] [[moonshotai-flashkda]] [[keygraphhq-shannon]] [[deepseek-ai-deepgemm]]
 
 **所属领域**: [[ai-agent]]
 

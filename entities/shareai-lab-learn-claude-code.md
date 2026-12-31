@@ -37,7 +37,7 @@ Bash is all you need - A nano claude code–like 「agent harness」, built from
 
 ## 相关项目
 
-[[shinyobjectz-raea]] [[hindsightai-hindsight]] [[mattpocock-skills]] [[cursor-plugins]] [[jamwithai-production-agentic-rag-course]]
+[[shinyobjectz-raea]] [[hindsightai-hindsight]] [[bytedance-deer-flow]] [[jamwithai-production-agentic-rag-course]] [[soxoj-maigret]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

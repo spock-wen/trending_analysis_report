@@ -37,5 +37,5 @@ Create stunning demos for free. Open-source, no subscriptions, no watermarks, an
 
 ## 相关项目
 
-[[shinyobjectz-raea]] [[lusor-ai-lusor]] [[firecrawl-firecrawl]] [[cursor-plugins]]
+[[keygraphhq-shannon]] [[firecrawl-firecrawl]] [[shinyobjectz-raea]] [[cursor-plugins]]
 

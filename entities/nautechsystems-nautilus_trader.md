@@ -34,5 +34,5 @@ A high-performance algorithmic trading platform and event-driven backtester
 
 ## 相关项目
 
-[[fastrepl-anarlog]] [[pydantic-monty]] [[physicsdolphin-nv-uefi-unlocker]] [[pbakaus-impeccable]]
+[[physicsdolphin-nv-uefi-unlocker]] [[fastrepl-anarlog]] [[pydantic-monty]] [[pbakaus-impeccable]]
 

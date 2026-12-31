@@ -34,7 +34,7 @@ DSH's officially top-recommended TUI plugin — high performance, low overhead, 
 
 ## 相关项目
 
-[[shinyobjectz-raea]] [[mattpocock-skills]] [[cursor-plugins]] [[panniantong-agent-reach]] [[firecrawl-firecrawl]]
+[[shinyobjectz-raea]] [[sergebulaev-linkedin-skills]] [[obra-superpowers]] [[firecrawl-firecrawl]] [[panniantong-agent-reach]]
 
 **所属领域**: [[cli]]
 

@@ -37,7 +37,7 @@ Talk to any LLM with hands-free voice interaction, voice interruption, and Live2
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[mattpocock-skills]] [[gamer92000-echo-dot-assist]] [[debpalash-voicestudio]] [[pbakaus-impeccable]]
+[[opendatalab-mineru]] [[gamer92000-echo-dot-assist]] [[debpalash-voicestudio]] [[openbmb-voxcpm]] [[keygraphhq-shannon]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

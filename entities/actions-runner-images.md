@@ -34,7 +34,7 @@ GitHub Actions runner images
 
 ## 相关项目
 
-[[mattpocock-skills]] [[zhaoxuya520-reverse-skill]] [[bwya77-vscode-dark-islands]] [[future-agi-future-agi]] [[panniantong-agent-reach]]
+[[raphire-win11debloat]] [[hacksider-deep-live-cam]] [[sergebulaev-linkedin-skills]] [[openbmb-voxcpm]] [[obra-superpowers]]
 
 **所属领域**: [[cli]] [[image-gen]]
 

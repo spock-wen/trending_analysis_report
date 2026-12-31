@@ -35,7 +35,7 @@ Create Reddit Videos with just✨ one command ✨
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[mattpocock-skills]] [[panniantong-agent-reach]] [[sergebulaev-linkedin-skills]] [[openbmb-voxcpm]]
+[[opendatalab-mineru]] [[sergebulaev-linkedin-skills]] [[obra-superpowers]] [[0x0funky-agent-sprite-forge]] [[soxoj-maigret]]
 
 **所属领域**: [[cli]]
 

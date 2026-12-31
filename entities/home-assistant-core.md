@@ -36,7 +36,7 @@ language: "Python"
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[armanlife-arman-vpn-client]] [[f-prompts.chat]] [[affaan-m-ecc]] [[openbmb-voxcpm]]
+[[opendatalab-mineru]] [[f-prompts.chat]] [[0x0funky-agent-sprite-forge]] [[soxoj-maigret]] [[affaan-m-ecc]]
 
 **所属领域**: [[security]]
 

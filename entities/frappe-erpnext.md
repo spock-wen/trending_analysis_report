@@ -34,7 +34,7 @@ Free and Open Source Enterprise Resource Planning (ERP)
 
 ## 相关项目
 
-[[zeux-meshoptimizer]] [[opendatalab-mineru]] [[yushui2022-moltskin-browser]] [[openbmb-voxcpm]] [[php-php-src]]
+[[opendatalab-mineru]] [[php-php-src]] [[yushui2022-moltskin-browser]] [[zeux-meshoptimizer]] [[obra-superpowers]]
 
 **所属领域**: [[erp]]
 

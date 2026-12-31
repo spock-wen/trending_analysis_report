@@ -36,7 +36,7 @@ Cross-platform GUI written in Rust using ADB to debloat non-rooted Android devic
 
 ## 相关项目
 
-[[fastrepl-anarlog]] [[armanlife-arman-vpn-client]] [[f-prompts.chat]] [[future-agi-future-agi]] [[pydantic-monty]]
+[[physicsdolphin-nv-uefi-unlocker]] [[pydantic-monty]] [[hacksider-deep-live-cam]] [[f-prompts.chat]] [[openbmb-voxcpm]]
 
 **所属领域**: [[security]] [[image-gen]]
 

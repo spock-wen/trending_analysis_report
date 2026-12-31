@@ -35,7 +35,7 @@ A light-weight and powerful meta-prompting, context engineering and spec-driven 
 
 ## 相关项目
 
-[[mattpocock-skills]] [[heyputer-everything]] [[coreyhaines31-marketingskills]] [[pbakaus-impeccable]] [[google-gemini-demolab]]
+[[bytedance-deer-flow]] [[rxinnotrstar-rxinns-video-museum]] [[heyputer-everything]] [[coreyhaines31-marketingskills]] [[soxoj-maigret]]
 
 **所属领域**: [[ai-agent]]
 

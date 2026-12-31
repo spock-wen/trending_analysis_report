@@ -34,7 +34,7 @@ language: "HTML"
 
 ## 相关项目
 
-[[hindsightai-hindsight]] [[0x0funky-agent-sprite-forge]] [[yushui2022-moltskin-browser]] [[thisnick-agent-wechat]] [[jamwithai-production-agentic-rag-course]]
+[[thisnick-agent-wechat]] [[hindsightai-hindsight]] [[jamwithai-production-agentic-rag-course]] [[mengto-skills]] [[soxoj-maigret]]
 
 **所属领域**: [[web]] [[education]]
 

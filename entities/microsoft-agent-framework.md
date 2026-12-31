@@ -34,7 +34,7 @@ A framework for building, orchestrating and deploying AI agents and multi-agent 
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[mattpocock-skills]] [[pbakaus-impeccable]] [[firecrawl-firecrawl]] [[mlflow-mlflow]]
+[[opendatalab-mineru]] [[mlflow-mlflow]] [[keygraphhq-shannon]] [[0x0funky-agent-sprite-forge]] [[soxoj-maigret]]
 
 **所属领域**: [[ai-agent]] [[devops]]
 

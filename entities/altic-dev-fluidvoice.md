@@ -38,7 +38,7 @@ Fastest and only macOS Dictation app with on-device STT and custom trained AI en
 
 ## 相关项目
 
-[[mattpocock-skills]] [[0x0funky-agent-sprite-forge]] [[yushui2022-moltskin-browser]] [[manaflow-ai-cmux]] [[thisnick-agent-wechat]]
+[[gamer92000-echo-dot-assist]] [[vorssaint-vorssaint-utils]] [[debpalash-voicestudio]] [[manaflow-ai-cmux]] [[bytedance-deer-flow]]
 
 **所属领域**: [[ai-agent]] [[web]] [[audio]]
 

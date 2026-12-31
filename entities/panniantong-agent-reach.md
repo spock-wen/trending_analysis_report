@@ -38,7 +38,7 @@ Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddi
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[mattpocock-skills]] [[pbakaus-impeccable]] [[sergebulaev-linkedin-skills]] [[openbmb-voxcpm]]
+[[opendatalab-mineru]] [[sergebulaev-linkedin-skills]] [[obra-superpowers]] [[keygraphhq-shannon]] [[0x0funky-agent-sprite-forge]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

@@ -37,7 +37,7 @@ SOTA Open Source TTS
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[gamer92000-echo-dot-assist]] [[debpalash-voicestudio]] [[openai-whisper]] [[openbmb-voxcpm]]
+[[opendatalab-mineru]] [[gamer92000-echo-dot-assist]] [[debpalash-voicestudio]] [[openbmb-voxcpm]] [[0x0funky-agent-sprite-forge]]
 
 **所属领域**: [[audio]]
 

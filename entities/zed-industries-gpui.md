@@ -36,7 +36,7 @@ A GPU-accelerated, open-source UI framework for Rust that combines immediate and
 
 ## 相关项目
 
-[[fastrepl-anarlog]] [[mattpocock-skills]] [[pydantic-monty]] [[pbakaus-impeccable]] [[nousresearch-hermes-agent]]
+[[physicsdolphin-nv-uefi-unlocker]] [[pydantic-monty]] [[bytedance-deer-flow]] [[fastrepl-anarlog]] [[soxoj-maigret]]
 
 **所属领域**: [[ai-agent]]
 

@@ -34,7 +34,7 @@ The open-source cloud for agents & devs. Including Auth, Databases, Storage, Fun
 
 ## 相关项目
 
-[[shinyobjectz-raea]] [[opendatalab-mineru]] [[mattpocock-skills]] [[cursor-plugins]] [[alibaba-open-code-review]]
+[[opendatalab-mineru]] [[shinyobjectz-raea]] [[bytedance-deer-flow]] [[coreyhaines31-marketingskills]] [[soxoj-maigret]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

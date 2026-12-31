@@ -38,7 +38,7 @@ Stealth Chromium that passes every bot detection test. Drop-in Playwright replac
 
 ## 相关项目
 
-[[zeux-meshoptimizer]] [[opendatalab-mineru]] [[0x0funky-agent-sprite-forge]] [[yushui2022-moltskin-browser]] [[thisnick-agent-wechat]]
+[[opendatalab-mineru]] [[php-php-src]] [[yushui2022-moltskin-browser]] [[f-prompts.chat]] [[zeux-meshoptimizer]]
 
 **所属领域**: [[web]] [[security]] [[erp]]
 

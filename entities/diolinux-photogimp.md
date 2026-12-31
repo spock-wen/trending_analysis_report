@@ -35,7 +35,7 @@ A Patch for GIMP 3+ for Photoshop Users
 
 ## 相关项目
 
-[[zeux-meshoptimizer]] [[yushui2022-moltskin-browser]] [[0x0funky-agent-sprite-forge]] [[thisnick-agent-wechat]] [[firecrawl-firecrawl]]
+[[php-php-src]] [[yushui2022-moltskin-browser]] [[zeux-meshoptimizer]] [[obra-superpowers]] [[nutlope-hallmark]]
 
 **所属领域**: [[web]] [[erp]]
 

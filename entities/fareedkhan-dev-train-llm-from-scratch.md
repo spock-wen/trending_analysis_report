@@ -37,7 +37,7 @@ A straightforward method for training your LLM, from downloading data to generat
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[mattpocock-skills]] [[alibaba-open-code-review]] [[coreyhaines31-marketingskills]] [[pbakaus-impeccable]]
+[[opendatalab-mineru]] [[keygraphhq-shannon]] [[0x0funky-agent-sprite-forge]] [[soxoj-maigret]] [[coreyhaines31-marketingskills]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

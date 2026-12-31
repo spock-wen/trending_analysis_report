@@ -34,7 +34,7 @@ Vulnerability scanner written in Go which uses the data provided by https://osv.
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[0x0funky-agent-sprite-forge]] [[huskerminion-techo5]] [[yushui2022-moltskin-browser]] [[alibaba-open-code-review]]
+[[opendatalab-mineru]] [[coreyhaines31-marketingskills]] [[soxoj-maigret]] [[hatchet-dev-hatchet]] [[0x0funky-agent-sprite-forge]]
 
 **所属领域**: [[web]] [[data]]
 

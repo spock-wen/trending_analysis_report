@@ -36,7 +36,7 @@ Learn how to design large-scale systems. Prep for the system design interview. I
 
 ## 相关项目
 
-[[hindsightai-hindsight]] [[opendatalab-mineru]] [[jamwithai-production-agentic-rag-course]] [[mengto-skills]] [[nvidia-warp]]
+[[opendatalab-mineru]] [[hindsightai-hindsight]] [[jamwithai-production-agentic-rag-course]] [[0x0funky-agent-sprite-forge]] [[soxoj-maigret]]
 
 **所属领域**: [[education]]
 

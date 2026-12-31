@@ -36,7 +36,7 @@ language: "JavaScript"
 
 ## 相关项目
 
-[[hindsightai-hindsight]] [[opendatalab-mineru]] [[heyputer-everything]] [[alibaba-open-code-review]] [[coreyhaines31-marketingskills]]
+[[opendatalab-mineru]] [[hindsightai-hindsight]] [[jamwithai-production-agentic-rag-course]] [[rxinnotrstar-rxinns-video-museum]] [[heyputer-everything]]
 
 **所属领域**: [[data]] [[education]]
 

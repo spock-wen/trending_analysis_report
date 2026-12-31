@@ -35,7 +35,7 @@ ONNX Runtime: cross-platform, high performance ML inferencing and training accel
 
 ## 相关项目
 
-[[zeux-meshoptimizer]] [[mattpocock-skills]] [[deepseek-ai-3fs]] [[google-or-tools]] [[qbittorrent-qbittorrent]]
+[[deepseek-ai-3fs]] [[qbittorrent-qbittorrent]] [[zeux-meshoptimizer]] [[bytedance-deer-flow]] [[soxoj-maigret]]
 
 **所属领域**: [[ai-agent]]
 

@@ -36,7 +36,7 @@ The open framework AI agents use to share knowledge with one another. Pack knowl
 
 ## 相关项目
 
-[[mattpocock-skills]] [[heyputer-everything]] [[coreyhaines31-marketingskills]] [[future-agi-future-agi]] [[pbakaus-impeccable]]
+[[hacksider-deep-live-cam]] [[bytedance-deer-flow]] [[openbmb-voxcpm]] [[rxinnotrstar-rxinns-video-museum]] [[heyputer-everything]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
 

@@ -34,7 +34,7 @@ Agent-driven research knowledge base. Agents collect, search, and synthesize web
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[mattpocock-skills]] [[0x0funky-agent-sprite-forge]] [[yushui2022-moltskin-browser]] [[google-or-tools]]
+[[opendatalab-mineru]] [[nousresearch-hermes-agent]] [[google-research-harness2]] [[keygraphhq-shannon]] [[0x0funky-agent-sprite-forge]]
 
 **所属领域**: [[ai-agent]] [[web]] [[science]]
 

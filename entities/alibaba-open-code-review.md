@@ -38,7 +38,7 @@ Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture c
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[mattpocock-skills]] [[huskerminion-techo5]] [[armanlife-arman-vpn-client]] [[coreyhaines31-marketingskills]]
+[[opendatalab-mineru]] [[bytedance-deer-flow]] [[coreyhaines31-marketingskills]] [[soxoj-maigret]] [[hatchet-dev-hatchet]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

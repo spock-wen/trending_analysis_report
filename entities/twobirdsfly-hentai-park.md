@@ -37,7 +37,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[shinyobjectz-raea]] [[mattpocock-skills]] [[cursor-plugins]] [[armanlife-arman-vpn-client]] [[f-prompts.chat]]
+[[shinyobjectz-raea]] [[hacksider-deep-live-cam]] [[bytedance-deer-flow]] [[sergebulaev-linkedin-skills]] [[f-prompts.chat]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[security]] [[image-gen]]
 

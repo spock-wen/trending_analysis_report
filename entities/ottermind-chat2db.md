@@ -35,7 +35,7 @@ language: "Java"
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[floci-io-floci]] [[thealgorithms-java]] [[mattpocock-skills]] [[elastic-elasticsearch]]
+[[opendatalab-mineru]] [[floci-io-floci]] [[bytedance-deer-flow]] [[thealgorithms-java]] [[sergebulaev-linkedin-skills]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]]
 

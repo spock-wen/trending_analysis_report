@@ -38,7 +38,7 @@ LIST OF ALL MY JAILBREAKS
 
 ## 相关项目
 
-[[pbakaus-impeccable]] [[mattpocock-skills]] [[nousresearch-hermes-agent]] [[obra-superpowers]]
+[[keygraphhq-shannon]] [[bytedance-deer-flow]] [[soxoj-maigret]] [[mattpocock-skills]]
 
 **所属领域**: [[ai-agent]]
 

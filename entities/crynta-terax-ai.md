@@ -34,7 +34,7 @@ Lightweight (7MB) Terminal-first AI-native dev workspace
 
 ## 相关项目
 
-[[shinyobjectz-raea]] [[mattpocock-skills]] [[cursor-plugins]] [[panniantong-agent-reach]] [[firecrawl-firecrawl]]
+[[shinyobjectz-raea]] [[bytedance-deer-flow]] [[sergebulaev-linkedin-skills]] [[obra-superpowers]] [[soxoj-maigret]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

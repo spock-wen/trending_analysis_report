@@ -38,7 +38,7 @@ claude-red is a curated library of offensive security skills designed for the Cl
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[mattpocock-skills]] [[alibaba-open-code-review]] [[armanlife-arman-vpn-client]] [[coreyhaines31-marketingskills]]
+[[opendatalab-mineru]] [[sergebulaev-linkedin-skills]] [[f-prompts.chat]] [[obra-superpowers]] [[keygraphhq-shannon]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]] [[security]]
 

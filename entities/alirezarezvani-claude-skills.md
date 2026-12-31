@@ -37,7 +37,7 @@ language: "Python"
 
 ## 相关项目
 
-[[zeux-meshoptimizer]] [[opendatalab-mineru]] [[mattpocock-skills]] [[yushui2022-moltskin-browser]] [[google-or-tools]]
+[[opendatalab-mineru]] [[php-php-src]] [[nousresearch-hermes-agent]] [[google-research-harness2]] [[sergebulaev-linkedin-skills]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[erp]] [[science]]
 

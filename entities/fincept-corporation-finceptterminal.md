@@ -35,7 +35,7 @@ FinceptTerminal is a modern finance application offering advanced market analyti
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[mattpocock-skills]] [[google-or-tools]] [[alibaba-open-code-review]] [[coreyhaines31-marketingskills]]
+[[opendatalab-mineru]] [[nousresearch-hermes-agent]] [[google-research-harness2]] [[sergebulaev-linkedin-skills]] [[obra-superpowers]]
 
 **所属领域**: [[cli]] [[data]] [[science]]
 

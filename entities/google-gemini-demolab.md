@@ -37,7 +37,7 @@ Skills, prompts, and scripts used to build and reproduce Gemini model demos
 
 ## 相关项目
 
-[[mattpocock-skills]] [[heyputer-everything]] [[coreyhaines31-marketingskills]] [[pbakaus-impeccable]] [[rxinnotrstar-rxinns-video-museum]]
+[[bytedance-deer-flow]] [[rxinnotrstar-rxinns-video-museum]] [[heyputer-everything]] [[coreyhaines31-marketingskills]] [[soxoj-maigret]]
 
 **所属领域**: [[ai-agent]]
 

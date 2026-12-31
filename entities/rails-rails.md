@@ -34,7 +34,7 @@ Ruby on Rails
 
 ## 相关项目
 
-[[docusealco-docuseal]] [[mattpocock-skills]] [[chatwoot-chatwoot]] [[we-promise-sure]] [[pbakaus-impeccable]]
+[[bytedance-deer-flow]] [[keygraphhq-shannon]] [[soxoj-maigret]] [[docusealco-docuseal]] [[we-promise-sure]]
 
 **所属领域**: [[ai-agent]]
 

@@ -38,7 +38,7 @@ Repository for skills to assist AI coding agents with .NET and C#
 
 ## 相关项目
 
-[[ntdevlabs-tiny11builder]] [[sonarr-sonarr]] [[mattpocock-skills]] [[pbakaus-impeccable]] [[zaneris-passenger]]
+[[sonarr-sonarr]] [[bytedance-deer-flow]] [[soxoj-maigret]] [[zaneris-passenger]] [[keygraphhq-shannon]]
 
 **所属领域**: [[ai-agent]]
 

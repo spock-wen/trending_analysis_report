@@ -34,7 +34,7 @@ Open, Multi-modal Catalog for Data & AI
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[floci-io-floci]] [[thealgorithms-java]] [[mattpocock-skills]] [[elastic-elasticsearch]]
+[[opendatalab-mineru]] [[floci-io-floci]] [[bytedance-deer-flow]] [[thealgorithms-java]] [[coreyhaines31-marketingskills]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

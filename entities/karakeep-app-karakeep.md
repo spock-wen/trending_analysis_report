@@ -34,7 +34,7 @@ A self-hostable bookmark-everything app (links, notes and images) with AI-based 
 
 ## 相关项目
 
-[[shinyobjectz-raea]] [[mattpocock-skills]] [[cursor-plugins]] [[future-agi-future-agi]] [[firecrawl-firecrawl]]
+[[shinyobjectz-raea]] [[hacksider-deep-live-cam]] [[bytedance-deer-flow]] [[openbmb-voxcpm]] [[soxoj-maigret]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
 

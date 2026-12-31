@@ -38,7 +38,7 @@ language: "HTML"
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[mattpocock-skills]] [[0x0funky-agent-sprite-forge]] [[yushui2022-moltskin-browser]] [[alibaba-open-code-review]]
+[[opendatalab-mineru]] [[thisnick-agent-wechat]] [[bytedance-deer-flow]] [[coreyhaines31-marketingskills]] [[mengto-skills]]
 
 **所属领域**: [[ai-agent]] [[web]] [[data]]
 

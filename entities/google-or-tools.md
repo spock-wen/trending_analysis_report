@@ -36,7 +36,7 @@ Google's Operations Research tools:
 
 ## 相关项目
 
-[[zeux-meshoptimizer]] [[deepseek-ai-3fs]] [[qbittorrent-qbittorrent]] [[affaan-m-ecc]] [[google-research-harness2]]
+[[deepseek-ai-3fs]] [[nousresearch-hermes-agent]] [[qbittorrent-qbittorrent]] [[zeux-meshoptimizer]] [[google-research-harness2]]
 
 **所属领域**: [[science]]
 

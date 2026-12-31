@@ -35,7 +35,7 @@ Open source, privacy-first web analytics. Lightweight, cookie-free Google Analyt
 
 ## 相关项目
 
-[[agentjido-jido]] [[opendatalab-mineru]] [[teslamate-org-teslamate]] [[0x0funky-agent-sprite-forge]] [[yushui2022-moltskin-browser]]
+[[opendatalab-mineru]] [[teslamate-org-teslamate]] [[f-prompts.chat]] [[coreyhaines31-marketingskills]] [[soxoj-maigret]]
 
 **所属领域**: [[web]] [[data]] [[security]]
 

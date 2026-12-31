@@ -35,7 +35,7 @@ A collection of AI agent skills for working with Expo projects and Expo Applicat
 
 ## 相关项目
 
-[[mattpocock-skills]] [[panniantong-agent-reach]] [[pbakaus-impeccable]] [[sergebulaev-linkedin-skills]] [[nvm-sh-nvm]]
+[[bytedance-deer-flow]] [[sergebulaev-linkedin-skills]] [[obra-superpowers]] [[nvm-sh-nvm]] [[mjmirza-app-store-compliance]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

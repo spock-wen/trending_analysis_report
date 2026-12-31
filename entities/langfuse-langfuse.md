@@ -34,7 +34,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[shinyobjectz-raea]] [[opendatalab-mineru]] [[mattpocock-skills]] [[cursor-plugins]] [[alibaba-open-code-review]]
+[[opendatalab-mineru]] [[shinyobjectz-raea]] [[mlflow-mlflow]] [[bytedance-deer-flow]] [[coreyhaines31-marketingskills]]
 
 **所属领域**: [[ai-agent]] [[data]] [[devops]]
 

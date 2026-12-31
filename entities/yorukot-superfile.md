@@ -36,7 +36,7 @@ Pretty fancy and modern terminal file manager
 
 ## 相关项目
 
-[[mattpocock-skills]] [[huskerminion-techo5]] [[alibaba-open-code-review]] [[armanlife-arman-vpn-client]] [[panniantong-agent-reach]]
+[[sergebulaev-linkedin-skills]] [[obra-superpowers]] [[hatchet-dev-hatchet]] [[panniantong-agent-reach]] [[armanlife-arman-vpn-client]]
 
 **所属领域**: [[cli]]
 

@@ -38,5 +38,5 @@ Tool for automatic PS5 executables porting to Linux and Windows
 
 ## 相关项目
 
-[[google-or-tools]] [[zeux-meshoptimizer]] [[deepseek-ai-3fs]] [[qbittorrent-qbittorrent]]
+[[qbittorrent-qbittorrent]] [[google-or-tools]] [[zeux-meshoptimizer]] [[deepseek-ai-3fs]]
 

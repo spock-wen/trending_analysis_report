@@ -35,7 +35,7 @@ Local voice dictation for mac, windows and linux
 
 ## 相关项目
 
-[[fastrepl-anarlog]] [[gamer92000-echo-dot-assist]] [[debpalash-voicestudio]] [[pydantic-monty]] [[openai-whisper]]
+[[physicsdolphin-nv-uefi-unlocker]] [[pydantic-monty]] [[debpalash-voicestudio]] [[openbmb-voxcpm]] [[fastrepl-anarlog]]
 
 **所属领域**: [[audio]]
 

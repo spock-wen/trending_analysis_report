@@ -34,7 +34,7 @@ Voice-to-text dictation app with local (Nvidia Parakeet/Whisper) and cloud model
 
 ## 相关项目
 
-[[mattpocock-skills]] [[heyputer-everything]] [[bittersecurity-decepticon]] [[coreyhaines31-marketingskills]] [[armanlife-arman-vpn-client]]
+[[gamer92000-echo-dot-assist]] [[debpalash-voicestudio]] [[bytedance-deer-flow]] [[f-prompts.chat]] [[openbmb-voxcpm]]
 
 **所属领域**: [[ai-agent]] [[security]] [[audio]]
 

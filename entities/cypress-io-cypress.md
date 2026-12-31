@@ -37,7 +37,7 @@ Fast, easy and reliable testing for anything that runs in a browser.
 
 ## 相关项目
 
-[[shinyobjectz-raea]] [[0x0funky-agent-sprite-forge]] [[cursor-plugins]] [[yushui2022-moltskin-browser]] [[thisnick-agent-wechat]]
+[[shinyobjectz-raea]] [[soxoj-maigret]] [[0x0funky-agent-sprite-forge]] [[firecrawl-firecrawl]] [[keygraphhq-shannon]]
 
 **所属领域**: [[web]]
 

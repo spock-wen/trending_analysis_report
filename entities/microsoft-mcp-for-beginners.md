@@ -34,7 +34,7 @@ This open-source curriculum introduces the fundamentals of Model Context Protoco
 
 ## 相关项目
 
-[[hindsightai-hindsight]] [[mattpocock-skills]] [[xiaolai-the-craft-of-selfteaching]] [[jamwithai-production-agentic-rag-course]] [[patchy631-ai-engineering-hub]]
+[[lyogavin-airllm]] [[hindsightai-hindsight]] [[openai-openai-cookbook]] [[bytedance-deer-flow]] [[jamwithai-production-agentic-rag-course]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

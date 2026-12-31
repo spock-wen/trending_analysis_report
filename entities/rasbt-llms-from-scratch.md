@@ -36,7 +36,7 @@ Implement a ChatGPT-like LLM in PyTorch from scratch, step by step
 
 ## 相关项目
 
-[[mattpocock-skills]] [[xiaolai-the-craft-of-selfteaching]] [[patchy631-ai-engineering-hub]] [[pbakaus-impeccable]] [[openai-openai-cookbook]]
+[[lyogavin-airllm]] [[openai-openai-cookbook]] [[bytedance-deer-flow]] [[soxoj-maigret]] [[xiaolai-the-craft-of-selfteaching]]
 
 **所属领域**: [[ai-agent]]
 

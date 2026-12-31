@@ -36,7 +36,7 @@ Sample code and notebooks for Generative AI on Google Cloud, with Gemini on Vert
 
 ## 相关项目
 
-[[mattpocock-skills]] [[xiaolai-the-craft-of-selfteaching]] [[patchy631-ai-engineering-hub]] [[pbakaus-impeccable]] [[openai-openai-cookbook]]
+[[lyogavin-airllm]] [[openai-openai-cookbook]] [[bytedance-deer-flow]] [[soxoj-maigret]] [[xiaolai-the-craft-of-selfteaching]]
 
 **所属领域**: [[ai-agent]]
 

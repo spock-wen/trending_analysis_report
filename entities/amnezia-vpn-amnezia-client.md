@@ -34,7 +34,7 @@ Amnezia VPN Client (Desktop+Mobile)
 
 ## 相关项目
 
-[[zeux-meshoptimizer]] [[mattpocock-skills]] [[deepseek-ai-3fs]] [[google-or-tools]] [[armanlife-arman-vpn-client]]
+[[deepseek-ai-3fs]] [[qbittorrent-qbittorrent]] [[zeux-meshoptimizer]] [[sergebulaev-linkedin-skills]] [[f-prompts.chat]]
 
 **所属领域**: [[cli]] [[security]]
 

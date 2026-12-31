@@ -35,7 +35,7 @@ A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back d
 
 ## 相关项目
 
-[[ntdevlabs-tiny11builder]] [[sonarr-sonarr]] [[mattpocock-skills]] [[opendatalab-mineru]] [[alibaba-open-code-review]]
+[[opendatalab-mineru]] [[sonarr-sonarr]] [[bytedance-deer-flow]] [[coreyhaines31-marketingskills]] [[soxoj-maigret]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

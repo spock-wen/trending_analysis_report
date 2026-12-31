@@ -38,5 +38,5 @@ Cursor plugin specification and official plugins
 
 ## 相关项目
 
-[[shinyobjectz-raea]] [[lusor-ai-lusor]] [[firecrawl-firecrawl]]
+[[keygraphhq-shannon]] [[firecrawl-firecrawl]] [[shinyobjectz-raea]]
 

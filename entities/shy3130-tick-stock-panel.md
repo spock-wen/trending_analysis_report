@@ -34,7 +34,7 @@ TSP自托管、零运维的 A 股「选股 + 监控 + 回测」量化工作台 |
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[mattpocock-skills]] [[pbakaus-impeccable]] [[openbmb-voxcpm]] [[bittersecurity-decepticon]]
+[[opendatalab-mineru]] [[keygraphhq-shannon]] [[0x0funky-agent-sprite-forge]] [[soxoj-maigret]] [[bytedance-deer-flow]]
 
 **所属领域**: [[ai-agent]]
 

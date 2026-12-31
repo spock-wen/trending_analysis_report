@@ -35,5 +35,5 @@ We're rebuilding and open-sourcing the world’s software from scratch.
 
 ## 相关项目
 
-[[google-gemini-demolab]] [[rxinnotrstar-rxinns-video-museum]] [[coreyhaines31-marketingskills]]
+[[rxinnotrstar-rxinns-video-museum]] [[coreyhaines31-marketingskills]] [[google-gemini-demolab]]
 

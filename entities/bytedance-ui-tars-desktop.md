@@ -37,7 +37,7 @@ The Open-Source Multimodal AI Agent Stack: Connecting Cutting-Edge AI Models and
 
 ## 相关项目
 
-[[shinyobjectz-raea]] [[mattpocock-skills]] [[cursor-plugins]] [[firecrawl-firecrawl]] [[pbakaus-impeccable]]
+[[shinyobjectz-raea]] [[mlflow-mlflow]] [[bytedance-deer-flow]] [[soxoj-maigret]] [[lusor-ai-lusor]]
 
 **所属领域**: [[ai-agent]] [[devops]]
 

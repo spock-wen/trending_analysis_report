@@ -34,7 +34,7 @@ Open Source Identity and Access Management For Modern Applications and Services
 
 ## 相关项目
 
-[[floci-io-floci]] [[thealgorithms-java]] [[elastic-elasticsearch]] [[armanlife-arman-vpn-client]] [[unitycatalog-unitycatalog]]
+[[floci-io-floci]] [[thealgorithms-java]] [[f-prompts.chat]] [[bittersecurity-decepticon]] [[armanlife-arman-vpn-client]]
 
 **所属领域**: [[security]]
 

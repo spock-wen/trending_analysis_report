@@ -35,5 +35,5 @@ Advanced UX and interoperability extension for Wand (WeMod) app
 
 ## 相关项目
 
-[[ntdevlabs-tiny11builder]] [[jiafeimiao-k-cat-discimagestudio]] [[zaneris-passenger]] [[sonarr-sonarr]]
+[[zaneris-passenger]] [[ntdevlabs-tiny11builder]] [[jiafeimiao-k-cat-discimagestudio]] [[sonarr-sonarr]]
 

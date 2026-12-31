@@ -34,7 +34,7 @@ Fine-tune LLMs from one YAML. Layer streaming trains an 8B model on a 4 GB lapto
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[mattpocock-skills]] [[pbakaus-impeccable]] [[openbmb-voxcpm]] [[bittersecurity-decepticon]]
+[[opendatalab-mineru]] [[keygraphhq-shannon]] [[0x0funky-agent-sprite-forge]] [[soxoj-maigret]] [[bytedance-deer-flow]]
 
 **所属领域**: [[ai-agent]]
 

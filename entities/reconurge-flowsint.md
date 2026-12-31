@@ -37,7 +37,7 @@ A modern platform for visual, flexible, and extensible graph-based investigation
 
 ## 相关项目
 
-[[shinyobjectz-raea]] [[cursor-plugins]] [[armanlife-arman-vpn-client]] [[f-prompts.chat]] [[firecrawl-firecrawl]]
+[[shinyobjectz-raea]] [[f-prompts.chat]] [[affaan-m-ecc]] [[firecrawl-firecrawl]] [[bittersecurity-decepticon]]
 
 **所属领域**: [[security]]
 

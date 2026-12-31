@@ -38,7 +38,7 @@ language: "Python"
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[mattpocock-skills]] [[0x0funky-agent-sprite-forge]] [[yushui2022-moltskin-browser]] [[alibaba-open-code-review]]
+[[opendatalab-mineru]] [[mlflow-mlflow]] [[keygraphhq-shannon]] [[0x0funky-agent-sprite-forge]] [[soxoj-maigret]]
 
 **所属领域**: [[ai-agent]] [[web]] [[data]] [[devops]]
 

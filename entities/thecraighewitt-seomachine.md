@@ -38,7 +38,7 @@ A specialized Claude Code workspace for creating long-form, SEO-optimized blog c
 
 ## 相关项目
 
-[[zeux-meshoptimizer]] [[opendatalab-mineru]] [[mattpocock-skills]] [[yushui2022-moltskin-browser]] [[google-or-tools]]
+[[opendatalab-mineru]] [[php-php-src]] [[nousresearch-hermes-agent]] [[google-research-harness2]] [[yushui2022-moltskin-browser]]
 
 **所属领域**: [[ai-agent]] [[erp]] [[science]]
 

@@ -35,7 +35,7 @@ Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS
 
 ## 相关项目
 
-[[0x0funky-agent-sprite-forge]] [[huskerminion-techo5]] [[yushui2022-moltskin-browser]] [[alibaba-open-code-review]] [[thisnick-agent-wechat]]
+[[soxoj-maigret]] [[hatchet-dev-hatchet]] [[0x0funky-agent-sprite-forge]] [[firecrawl-firecrawl]] [[armanlife-arman-vpn-client]]
 
 **所属领域**: [[web]]
 

@@ -38,7 +38,7 @@ Autonomous Hacking Agent for Red Team
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[mattpocock-skills]] [[armanlife-arman-vpn-client]] [[f-prompts.chat]] [[pbakaus-impeccable]]
+[[opendatalab-mineru]] [[f-prompts.chat]] [[keygraphhq-shannon]] [[0x0funky-agent-sprite-forge]] [[soxoj-maigret]]
 
 **所属领域**: [[ai-agent]] [[security]]
 

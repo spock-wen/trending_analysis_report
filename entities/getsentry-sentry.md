@@ -36,7 +36,7 @@ Developer-first error tracking and performance monitoring
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[firecrawl-firecrawl]] [[mlflow-mlflow]] [[openbmb-voxcpm]] [[infiniflow-ragflow]]
+[[opendatalab-mineru]] [[mlflow-mlflow]] [[0x0funky-agent-sprite-forge]] [[soxoj-maigret]] [[lusor-ai-lusor]]
 
 **所属领域**: [[devops]]
 

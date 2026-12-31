@@ -34,7 +34,7 @@ Replace port numbers with stable, named local URLs. For humans and agents.
 
 ## 相关项目
 
-[[shinyobjectz-raea]] [[mattpocock-skills]] [[cursor-plugins]] [[future-agi-future-agi]] [[firecrawl-firecrawl]]
+[[shinyobjectz-raea]] [[hacksider-deep-live-cam]] [[bytedance-deer-flow]] [[openbmb-voxcpm]] [[soxoj-maigret]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
 

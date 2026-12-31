@@ -34,7 +34,7 @@ Miles is an enterprise-facing reinforcement learning framework for LLM and VLM p
 
 ## 相关项目
 
-[[hindsightai-hindsight]] [[zeux-meshoptimizer]] [[opendatalab-mineru]] [[mattpocock-skills]] [[yushui2022-moltskin-browser]]
+[[opendatalab-mineru]] [[hindsightai-hindsight]] [[php-php-src]] [[yushui2022-moltskin-browser]] [[zeux-meshoptimizer]]
 
 **所属领域**: [[ai-agent]] [[education]] [[erp]]
 

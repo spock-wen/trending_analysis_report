@@ -34,7 +34,7 @@ Free and open-source macOS menu bar toolkit.
 
 ## 相关项目
 
-[[mattpocock-skills]] [[manaflow-ai-cmux]] [[xtool-org-xtool]] [[pbakaus-impeccable]] [[seemoo-lab-openhaystack]]
+[[manaflow-ai-cmux]] [[bytedance-deer-flow]] [[soxoj-maigret]] [[xtool-org-xtool]] [[keygraphhq-shannon]]
 
 **所属领域**: [[ai-agent]]
 

@@ -34,7 +34,7 @@ language: "C"
 
 ## 相关项目
 
-[[mattpocock-skills]] [[genymobile-scrcpy]] [[antirez-ds4]] [[gamer92000-echo-dot-assist]] [[panniantong-agent-reach]]
+[[genymobile-scrcpy]] [[php-php-src]] [[sergebulaev-linkedin-skills]] [[antirez-ds4]] [[obra-superpowers]]
 
 **所属领域**: [[cli]]
 

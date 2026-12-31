@@ -34,7 +34,7 @@ Examples and guides for using the OpenAI API
 
 ## 相关项目
 
-[[mattpocock-skills]] [[xiaolai-the-craft-of-selfteaching]] [[patchy631-ai-engineering-hub]] [[pbakaus-impeccable]] [[nousresearch-hermes-agent]]
+[[lyogavin-airllm]] [[bytedance-deer-flow]] [[soxoj-maigret]] [[xiaolai-the-craft-of-selfteaching]] [[keygraphhq-shannon]]
 
 **所属领域**: [[ai-agent]]
 

@@ -38,7 +38,7 @@ Local-first code intelligence graph for MCP and CLI. Builds a persistent map of 
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[mattpocock-skills]] [[panniantong-agent-reach]] [[pbakaus-impeccable]] [[sergebulaev-linkedin-skills]]
+[[opendatalab-mineru]] [[sergebulaev-linkedin-skills]] [[obra-superpowers]] [[keygraphhq-shannon]] [[0x0funky-agent-sprite-forge]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

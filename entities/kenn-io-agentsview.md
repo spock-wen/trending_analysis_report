@@ -35,7 +35,7 @@ Local-first session intelligence and analytics for coding agents, supporting Cla
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[mattpocock-skills]] [[huskerminion-techo5]] [[alibaba-open-code-review]] [[armanlife-arman-vpn-client]]
+[[opendatalab-mineru]] [[bytedance-deer-flow]] [[coreyhaines31-marketingskills]] [[soxoj-maigret]] [[hatchet-dev-hatchet]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

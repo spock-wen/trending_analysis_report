@@ -38,7 +38,7 @@ Claude Code is an agentic coding tool that lives in your terminal, understands y
 
 ## 相关项目
 
-[[shinyobjectz-raea]] [[mattpocock-skills]] [[cursor-plugins]] [[panniantong-agent-reach]] [[firecrawl-firecrawl]]
+[[shinyobjectz-raea]] [[bytedance-deer-flow]] [[sergebulaev-linkedin-skills]] [[obra-superpowers]] [[soxoj-maigret]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

@@ -35,7 +35,7 @@ Generate any location from the real world in Minecraft with a high level of deta
 
 ## 相关项目
 
-[[fastrepl-anarlog]] [[mattpocock-skills]] [[pydantic-monty]] [[pbakaus-impeccable]] [[nousresearch-hermes-agent]]
+[[physicsdolphin-nv-uefi-unlocker]] [[pydantic-monty]] [[bytedance-deer-flow]] [[fastrepl-anarlog]] [[soxoj-maigret]]
 
 **所属领域**: [[ai-agent]]
 

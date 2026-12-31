@@ -37,5 +37,5 @@ Tensors and Dynamic neural networks in Python with strong GPU acceleration
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[bittersecurity-decepticon]] [[nousresearch-hermes-agent]] [[openbmb-voxcpm]]
+[[bytedance-deer-flow]] [[opendatalab-mineru]] [[0x0funky-agent-sprite-forge]] [[soxoj-maigret]]
 

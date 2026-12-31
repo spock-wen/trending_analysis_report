@@ -38,7 +38,7 @@ An autonomous agent for deep financial research
 
 ## 相关项目
 
-[[shinyobjectz-raea]] [[mattpocock-skills]] [[cursor-plugins]] [[google-or-tools]] [[firecrawl-firecrawl]]
+[[shinyobjectz-raea]] [[nousresearch-hermes-agent]] [[google-research-harness2]] [[bytedance-deer-flow]] [[soxoj-maigret]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

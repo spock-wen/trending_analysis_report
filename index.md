@@ -1,7 +1,7 @@
 # GitHub Trending Wiki Index
 
 > 内容目录。所有 wiki 页面按类型分组，每条一行：wikilink + 摘要。
-> 最后更新：2026-12-31 | 总页面：1012
+> 最后更新：2027-01-01 | 总页面：1014
 
 ## Entities
 
@@ -296,7 +296,7 @@
 - [[figma-mcp-server-guide|mcp-server-guide]] — A guide on how to use the Figma MCP server
 - [[fincept-corporation-finceptterminal|FinceptTerminal]] — FinceptTerminal is a modern finance application offering adv...
 - [[firebase-firebase-ios-sdk|firebase-ios-sdk]] — Firebase SDK for Apple App Development 🆕
-- [[firecrawl-firecrawl|firecrawl]] — Firecrawl is the knowledge infrastructure to make your agent...
+- [[firecrawl-firecrawl|firecrawl]] — Firecrawl is the knowledge infrastructure to make your agent... 🆕
 - [[firecrawl-pdf-inspector|pdf-inspector]] — Fast Rust library for PDF inspection, classification, and te... 🔥
 - [[fishaudio-fish-speech|fish-speech]] — SOTA Open Source TTS 🔥
 - [[fission-ai-openspec|OpenSpec]] — Spec-driven development (SDD) for AI coding assistants.
@@ -388,6 +388,7 @@
 - [[harveyai-harvey-labs|harvey-labs]] — A benchmark built to evaluate and improve agent capabilities...
 - [[hasaneyldrm-exercises-dataset|exercises-dataset]] — 1,324-exercise fitness dataset — animation GIFs, 180×180 thu... 🔥
 - [[hashicorp-terraform|terraform]] — Terraform enables you to safely and predictably create, chan... 🆕
+- [[hatchet-dev-hatchet|hatchet]] — 🪓 An orchestration engine for background tasks, AI agents, a... 🆕
 - [[headroomlabs-ai-headroom|headroom]] — Compress tool outputs, logs, files, and RAG chunks before th... 🔥
 - [[helm-helm|helm]] — The Kubernetes Package Manager
 - [[henryndubuaku-maths-cs-ai-compendium|maths-cs-ai-compendium]] — Become a cracked AI/ML Research Engineer
@@ -484,7 +485,7 @@
 - [[kenn-io-agentsview|agentsview]] — Local-first session intelligence and analytics for coding ag...
 - [[kepano-obsidian-skills|obsidian-skills]] — Agent skills for Obsidian. Teach your agent to use Obsidian ...
 - [[keycloak-keycloak|keycloak]] — Open Source Identity and Access Management For Modern Applic...
-- [[keygraphhq-shannon|shannon]] — Shannon is an AI pentester for web applications and APIs. It... 🆕
+- [[keygraphhq-shannon|shannon]] — Shannon is an AI pentester for web applications and APIs. It...
 - [[kilo-org-kilocode|kilocode]] — Kilo is the all-in-one agentic engineering platform. Build, ...
 - [[kkkkhazix-khazix-skills|khazix-skills]] — 数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-a...
 - [[knadh-listmonk|listmonk]] — High performance, self-hosted, newsletter and mailing list m...
@@ -556,7 +557,7 @@
 - [[martin-olivier-airgorah|airgorah]] — A WiFi security auditing software
 - [[masterking32-masterdnsvpn|MasterDnsVPN]] — Advanced DNS tunneling VPN for censorship bypass, optimized ... 🔥
 - [[mattermost-mattermost|mattermost]] — Mattermost is an open source platform for secure collaborati... 🆕
-- [[mattpocock-skills|skills]] — Skills for Real Engineers. Straight from my .agents director... 🆕
+- [[mattpocock-skills|skills]] — Skills for Real Engineers. Straight from my .agents director... 🔥
 - [[mauriceboe-trek|TREK]] — A self-hosted travel/trip planner with real-time collaborati... 🆕
 - [[max-sixty-worktrunk|worktrunk]] — Worktrunk is a CLI for Git worktree management, designed for... 🔥
 - [[maziyarpanahi-openmed|openmed]] — open-source healthcare ai 🔥
@@ -681,12 +682,13 @@
 - [[openai-whisper|whisper]] — Robust Speech Recognition via Large-Scale Weak Supervision
 - [[openbao-openbao|openbao]] — OpenBao is a software solution to manage, store, and distrib... 🆕
 - [[openbmb-chatdev|ChatDev]] — ChatDev 2.0: Dev All through LLM-powered Multi-Agent Collabo...
+- [[openbmb-minicpm-o|MiniCPM-o]] — See, listen, and speak while thinking and acting. 🆕
 - [[openbmb-voxcpm|VoxCPM]] — VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generati...
 - [[openclaw-openclaw-windows-node|openclaw-windows-node]] — Windows companion suite for OpenClaw - System Tray app, Shar... 🆕
 - [[openclaw-openclaw|openclaw]] — The AI that really does things. Any OS. Any Platform. The lo...
 - [[opencut-app-opencut|OpenCut]] — The open-source CapCut alternative 🆕
 - [[opencv-opencv|opencv]] — Open Source Computer Vision Library
-- [[opendatalab-mineru|MinerU]] — Transforms complex documents like PDFs and Office docs into ...
+- [[opendatalab-mineru|MinerU]] — Transforms complex documents like PDFs and Office docs into ... 🆕
 - [[opendataloader-project-opendataloader-pdf|opendataloader-pdf]] — PDF Parser for AI-ready data. Automate PDF accessibility. Op...
 - [[opengeos-geolibre|GeoLibre]] — A lightweight, cloud-native GIS platform for visualizing, ex... 🔥
 - [[openhackai-openhack|OpenHack]] — The #1 Open Source Pentest Harness 🔥
@@ -829,7 +831,7 @@
 - [[sngyai-sequoia-x|Sequoia-X]] — A股自动选股系统 — 多种技术形态自动扫描，收盘后自动运行并推送飞书
 - [[solidjs-solid|solid]] — A declarative, efficient, and flexible JavaScript library fo...
 - [[sonarr-sonarr|Sonarr]] — Smart PVR for newsgroup and bittorrent users. 🆕
-- [[soxoj-maigret|maigret]] — 🕵️‍♂️ Collect a dossier on a person by username from 3000+ s...
+- [[soxoj-maigret|maigret]] — 🕵️‍♂️ Collect a dossier on a person by username from 30K web...
 - [[spotify-portal-ai-plugins|portal-ai-plugins]] — No description
 - [[st-tech-ppf-contact-solver|ppf-contact-solver]] — A contact solver for physics-based simulations involving 👚 s...
 - [[stablyai-orca|orca]] — Orca lets you run a fleet of bots with your own subscription...

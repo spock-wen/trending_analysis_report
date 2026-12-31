@@ -38,7 +38,7 @@ language: "Rust"
 
 ## 相关项目
 
-[[fastrepl-anarlog]] [[pydantic-monty]] [[firecrawl-firecrawl]] [[mlflow-mlflow]] [[infiniflow-ragflow]]
+[[mlflow-mlflow]] [[physicsdolphin-nv-uefi-unlocker]] [[pydantic-monty]] [[fastrepl-anarlog]] [[lusor-ai-lusor]]
 
 **所属领域**: [[devops]]
 

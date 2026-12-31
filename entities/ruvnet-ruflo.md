@@ -38,7 +38,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[shinyobjectz-raea]] [[hindsightai-hindsight]] [[mattpocock-skills]] [[cursor-plugins]] [[jamwithai-production-agentic-rag-course]]
+[[shinyobjectz-raea]] [[mlflow-mlflow]] [[hindsightai-hindsight]] [[bytedance-deer-flow]] [[jamwithai-production-agentic-rag-course]]
 
 **所属领域**: [[ai-agent]] [[devops]] [[education]]
 

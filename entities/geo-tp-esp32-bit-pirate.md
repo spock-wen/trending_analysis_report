@@ -34,7 +34,7 @@ A Hardware Hacking Tool with Web-Based CLI That Speaks Every Protocol
 
 ## 相关项目
 
-[[zeux-meshoptimizer]] [[mattpocock-skills]] [[deepseek-ai-3fs]] [[0x0funky-agent-sprite-forge]] [[yushui2022-moltskin-browser]]
+[[deepseek-ai-3fs]] [[qbittorrent-qbittorrent]] [[zeux-meshoptimizer]] [[sergebulaev-linkedin-skills]] [[obra-superpowers]]
 
 **所属领域**: [[web]] [[cli]]
 

@@ -34,7 +34,7 @@ Get up and running with Kimi-K2.5, GLM-5, MiniMax, DeepSeek, gpt-oss, Qwen, Gemm
 
 ## 相关项目
 
-[[mattpocock-skills]] [[huskerminion-techo5]] [[alibaba-open-code-review]] [[armanlife-arman-vpn-client]] [[pbakaus-impeccable]]
+[[bytedance-deer-flow]] [[soxoj-maigret]] [[hatchet-dev-hatchet]] [[armanlife-arman-vpn-client]] [[keygraphhq-shannon]]
 
 **所属领域**: [[ai-agent]]
 

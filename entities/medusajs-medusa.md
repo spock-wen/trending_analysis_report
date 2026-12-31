@@ -34,7 +34,7 @@ The world's most flexible commerce platform.
 
 ## 相关项目
 
-[[shinyobjectz-raea]] [[zeux-meshoptimizer]] [[cursor-plugins]] [[yushui2022-moltskin-browser]] [[firecrawl-firecrawl]]
+[[shinyobjectz-raea]] [[php-php-src]] [[yushui2022-moltskin-browser]] [[zeux-meshoptimizer]] [[obra-superpowers]]
 
 **所属领域**: [[erp]]
 

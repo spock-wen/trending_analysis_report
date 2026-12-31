@@ -37,7 +37,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[shinyobjectz-raea]] [[mattpocock-skills]] [[cursor-plugins]] [[0x0funky-agent-sprite-forge]] [[yushui2022-moltskin-browser]]
+[[shinyobjectz-raea]] [[bytedance-deer-flow]] [[sergebulaev-linkedin-skills]] [[obra-superpowers]] [[soxoj-maigret]]
 
 **所属领域**: [[ai-agent]] [[web]] [[cli]]
 

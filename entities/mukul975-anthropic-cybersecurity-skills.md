@@ -38,7 +38,7 @@ language: "Python"
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[mattpocock-skills]] [[armanlife-arman-vpn-client]] [[f-prompts.chat]] [[panniantong-agent-reach]]
+[[opendatalab-mineru]] [[sergebulaev-linkedin-skills]] [[f-prompts.chat]] [[obra-superpowers]] [[keygraphhq-shannon]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[security]]
 

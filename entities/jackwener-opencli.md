@@ -35,7 +35,7 @@ Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude
 
 ## 相关项目
 
-[[mattpocock-skills]] [[0x0funky-agent-sprite-forge]] [[yushui2022-moltskin-browser]] [[heyputer-everything]] [[thisnick-agent-wechat]]
+[[bytedance-deer-flow]] [[sergebulaev-linkedin-skills]] [[rxinnotrstar-rxinns-video-museum]] [[heyputer-everything]] [[coreyhaines31-marketingskills]]
 
 **所属领域**: [[ai-agent]] [[web]] [[cli]]
 

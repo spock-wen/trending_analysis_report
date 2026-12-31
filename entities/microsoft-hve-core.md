@@ -36,7 +36,7 @@ A refined collection of Hypervelocity Engineering components (instructions, prom
 
 ## 相关项目
 
-[[zhaoxuya520-reverse-skill]] [[mattpocock-skills]] [[actions-runner-images]] [[bwya77-vscode-dark-islands]] [[panniantong-agent-reach]]
+[[raphire-win11debloat]] [[bytedance-deer-flow]] [[sergebulaev-linkedin-skills]] [[obra-superpowers]] [[soxoj-maigret]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

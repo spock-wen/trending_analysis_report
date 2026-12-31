@@ -35,7 +35,7 @@ language: "JavaScript"
 
 ## 相关项目
 
-[[mattpocock-skills]] [[heyputer-everything]] [[coreyhaines31-marketingskills]] [[gamer92000-echo-dot-assist]] [[future-agi-future-agi]]
+[[gamer92000-echo-dot-assist]] [[debpalash-voicestudio]] [[hacksider-deep-live-cam]] [[bytedance-deer-flow]] [[openbmb-voxcpm]]
 
 **所属领域**: [[ai-agent]] [[image-gen]] [[audio]]
 

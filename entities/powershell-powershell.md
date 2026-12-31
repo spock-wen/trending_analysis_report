@@ -34,7 +34,7 @@ PowerShell for every system!
 
 ## 相关项目
 
-[[ntdevlabs-tiny11builder]] [[sonarr-sonarr]] [[mattpocock-skills]] [[panniantong-agent-reach]] [[sergebulaev-linkedin-skills]]
+[[sonarr-sonarr]] [[sergebulaev-linkedin-skills]] [[obra-superpowers]] [[zaneris-passenger]] [[panniantong-agent-reach]]
 
 **所属领域**: [[cli]]
 

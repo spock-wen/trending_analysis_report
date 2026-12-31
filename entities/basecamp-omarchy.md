@@ -38,7 +38,7 @@ Beautiful, Modern & Opinionated Linux
 
 ## 相关项目
 
-[[mattpocock-skills]] [[panniantong-agent-reach]] [[sergebulaev-linkedin-skills]] [[nvm-sh-nvm]] [[mjmirza-app-store-compliance]]
+[[sergebulaev-linkedin-skills]] [[obra-superpowers]] [[nvm-sh-nvm]] [[mjmirza-app-store-compliance]] [[panniantong-agent-reach]]
 
 **所属领域**: [[cli]]
 

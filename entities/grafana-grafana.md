@@ -34,7 +34,7 @@ The open and composable observability and data visualization platform. Visualize
 
 ## 相关项目
 
-[[shinyobjectz-raea]] [[opendatalab-mineru]] [[cursor-plugins]] [[alibaba-open-code-review]] [[coreyhaines31-marketingskills]]
+[[opendatalab-mineru]] [[shinyobjectz-raea]] [[mlflow-mlflow]] [[coreyhaines31-marketingskills]] [[lusor-ai-lusor]]
 
 **所属领域**: [[data]] [[devops]]
 

@@ -38,7 +38,7 @@ AI 时代的伯克希尔：基于 Claude Code / Codex 的价值投资研究框�
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[mattpocock-skills]] [[google-or-tools]] [[pbakaus-impeccable]] [[affaan-m-ecc]]
+[[opendatalab-mineru]] [[nousresearch-hermes-agent]] [[google-research-harness2]] [[keygraphhq-shannon]] [[0x0funky-agent-sprite-forge]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

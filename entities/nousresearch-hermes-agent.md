@@ -38,7 +38,7 @@ The agent that grows with you
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[mattpocock-skills]] [[google-or-tools]] [[pbakaus-impeccable]] [[affaan-m-ecc]]
+[[opendatalab-mineru]] [[google-research-harness2]] [[keygraphhq-shannon]] [[0x0funky-agent-sprite-forge]] [[soxoj-maigret]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

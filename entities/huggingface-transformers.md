@@ -37,7 +37,7 @@ language: "Python"
 
 ## 相关项目
 
-[[hindsightai-hindsight]] [[opendatalab-mineru]] [[mattpocock-skills]] [[gamer92000-echo-dot-assist]] [[jamwithai-production-agentic-rag-course]]
+[[opendatalab-mineru]] [[gamer92000-echo-dot-assist]] [[hindsightai-hindsight]] [[debpalash-voicestudio]] [[openbmb-voxcpm]]
 
 **所属领域**: [[ai-agent]] [[education]] [[audio]]
 

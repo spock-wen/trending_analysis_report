@@ -34,7 +34,7 @@ A feature-rich command-line audio/video downloader
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[mattpocock-skills]] [[gamer92000-echo-dot-assist]] [[debpalash-voicestudio]] [[panniantong-agent-reach]]
+[[opendatalab-mineru]] [[gamer92000-echo-dot-assist]] [[debpalash-voicestudio]] [[sergebulaev-linkedin-skills]] [[openbmb-voxcpm]]
 
 **所属领域**: [[cli]] [[audio]]
 

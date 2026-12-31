@@ -35,7 +35,7 @@ OpenBao is a software solution to manage, store, and distribute sensitive data i
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[huskerminion-techo5]] [[alibaba-open-code-review]] [[armanlife-arman-vpn-client]] [[coreyhaines31-marketingskills]]
+[[opendatalab-mineru]] [[coreyhaines31-marketingskills]] [[hatchet-dev-hatchet]] [[armanlife-arman-vpn-client]] [[infiniflow-ragflow]]
 
 **所属领域**: [[data]]
 

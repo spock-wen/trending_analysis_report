@@ -34,7 +34,7 @@ A simple tool for coordinating several AI agents.
 
 ## 相关项目
 
-[[mattpocock-skills]] [[obra-superpowers]] [[penpot-penpot]] [[nousresearch-hermes-agent]] [[pbakaus-impeccable]]
+[[penpot-penpot]] [[bytedance-deer-flow]] [[soxoj-maigret]] [[keygraphhq-shannon]] [[mattpocock-skills]]
 
 **所属领域**: [[ai-agent]]
 

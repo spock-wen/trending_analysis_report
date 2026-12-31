@@ -34,7 +34,7 @@ Linux, Jenkins, AWS, SRE, Prometheus, Docker, Python, Ansible, Git, Kubernetes, 
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[alibaba-open-code-review]] [[coreyhaines31-marketingskills]] [[firecrawl-firecrawl]] [[mlflow-mlflow]]
+[[opendatalab-mineru]] [[mlflow-mlflow]] [[coreyhaines31-marketingskills]] [[0x0funky-agent-sprite-forge]] [[soxoj-maigret]]
 
 **所属领域**: [[data]] [[devops]]
 

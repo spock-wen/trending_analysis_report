@@ -35,7 +35,7 @@ The all-in-one local AI studio for your desktop: chat, image and video generatio
 
 ## 相关项目
 
-[[shinyobjectz-raea]] [[mattpocock-skills]] [[cursor-plugins]] [[future-agi-future-agi]] [[panniantong-agent-reach]]
+[[shinyobjectz-raea]] [[hacksider-deep-live-cam]] [[bytedance-deer-flow]] [[sergebulaev-linkedin-skills]] [[openbmb-voxcpm]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[image-gen]]
 

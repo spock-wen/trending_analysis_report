@@ -35,7 +35,7 @@ A platform for reproducible world model research and evaluation
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[mattpocock-skills]] [[google-or-tools]] [[future-agi-future-agi]] [[pbakaus-impeccable]]
+[[opendatalab-mineru]] [[hacksider-deep-live-cam]] [[nousresearch-hermes-agent]] [[google-research-harness2]] [[openbmb-voxcpm]]
 
 **所属领域**: [[ai-agent]] [[image-gen]] [[science]]
 

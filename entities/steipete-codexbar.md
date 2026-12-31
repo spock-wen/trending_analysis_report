@@ -36,7 +36,7 @@ Show usage stats for OpenAI Codex and Claude Code, without having to login.
 
 ## 相关项目
 
-[[mattpocock-skills]] [[manaflow-ai-cmux]] [[xtool-org-xtool]] [[pbakaus-impeccable]] [[vorssaint-vorssaint-utils]]
+[[vorssaint-vorssaint-utils]] [[manaflow-ai-cmux]] [[bytedance-deer-flow]] [[soxoj-maigret]] [[xtool-org-xtool]]
 
 **所属领域**: [[ai-agent]]
 

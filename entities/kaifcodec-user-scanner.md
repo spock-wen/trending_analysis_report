@@ -35,7 +35,7 @@ language: "Python"
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[mattpocock-skills]] [[google-or-tools]] [[alibaba-open-code-review]] [[armanlife-arman-vpn-client]]
+[[opendatalab-mineru]] [[nousresearch-hermes-agent]] [[google-research-harness2]] [[f-prompts.chat]] [[keygraphhq-shannon]]
 
 **所属领域**: [[ai-agent]] [[data]] [[security]] [[science]]
 

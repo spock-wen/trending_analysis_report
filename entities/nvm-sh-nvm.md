@@ -38,7 +38,7 @@ Node Version Manager - POSIX-compliant bash script to manage multiple active nod
 
 ## 相关项目
 
-[[mattpocock-skills]] [[panniantong-agent-reach]] [[sergebulaev-linkedin-skills]] [[mjmirza-app-store-compliance]] [[obra-superpowers]]
+[[obra-superpowers]] [[mjmirza-app-store-compliance]] [[panniantong-agent-reach]] [[mattpocock-skills]] [[sergebulaev-linkedin-skills]]
 
 **所属领域**: [[cli]]
 

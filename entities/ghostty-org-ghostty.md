@@ -34,7 +34,7 @@ language: "Zig"
 
 ## 相关项目
 
-[[lightpanda-io-browser]] [[mattpocock-skills]] [[ashhart-tensorfold]] [[panniantong-agent-reach]] [[sergebulaev-linkedin-skills]]
+[[ashhart-tensorfold]] [[lightpanda-io-browser]] [[sergebulaev-linkedin-skills]] [[obra-superpowers]] [[panniantong-agent-reach]]
 
 **所属领域**: [[cli]]
 

@@ -36,7 +36,7 @@ Next generation frontend tooling. It's fast!
 
 ## 相关项目
 
-[[shinyobjectz-raea]] [[0x0funky-agent-sprite-forge]] [[cursor-plugins]] [[yushui2022-moltskin-browser]] [[thisnick-agent-wechat]]
+[[shinyobjectz-raea]] [[hacksider-deep-live-cam]] [[openbmb-voxcpm]] [[soxoj-maigret]] [[0x0funky-agent-sprite-forge]]
 
 **所属领域**: [[web]] [[image-gen]]
 

@@ -38,7 +38,7 @@ VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice clo
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[gamer92000-echo-dot-assist]] [[openai-whisper]] [[openbmb-voxcpm]] [[bittersecurity-decepticon]]
+[[opendatalab-mineru]] [[gamer92000-echo-dot-assist]] [[openbmb-voxcpm]] [[0x0funky-agent-sprite-forge]] [[soxoj-maigret]]
 
 **所属领域**: [[audio]]
 

@@ -36,7 +36,7 @@ Get production-ready images, video, audio, and 3D from any AI agent: skills that
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[mattpocock-skills]] [[gamer92000-echo-dot-assist]] [[future-agi-future-agi]] [[debpalash-voicestudio]]
+[[opendatalab-mineru]] [[gamer92000-echo-dot-assist]] [[debpalash-voicestudio]] [[hacksider-deep-live-cam]] [[openbmb-voxcpm]]
 
 **所属领域**: [[ai-agent]] [[image-gen]] [[audio]]
 

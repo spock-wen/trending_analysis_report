@@ -34,5 +34,5 @@ GitHub Stacked PRs
 
 ## 相关项目
 
-[[alibaba-open-code-review]] [[armanlife-arman-vpn-client]] [[infiniflow-ragflow]] [[huskerminion-techo5]]
+[[infiniflow-ragflow]] [[alibaba-open-code-review]] [[armanlife-arman-vpn-client]] [[hatchet-dev-hatchet]]
 

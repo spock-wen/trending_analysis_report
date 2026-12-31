@@ -35,7 +35,7 @@ Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at 
 
 ## 相关项目
 
-[[shinyobjectz-raea]] [[mattpocock-skills]] [[cursor-plugins]] [[firecrawl-firecrawl]] [[pbakaus-impeccable]]
+[[shinyobjectz-raea]] [[mlflow-mlflow]] [[bytedance-deer-flow]] [[soxoj-maigret]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[ai-agent]] [[devops]]
 

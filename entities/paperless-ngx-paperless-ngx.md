@@ -35,7 +35,7 @@ A community-supported supercharged document management system: scan, index and a
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[google-or-tools]] [[affaan-m-ecc]] [[openbmb-voxcpm]] [[google-research-harness2]]
+[[opendatalab-mineru]] [[nousresearch-hermes-agent]] [[google-research-harness2]] [[0x0funky-agent-sprite-forge]] [[soxoj-maigret]]
 
 **所属领域**: [[science]]
 

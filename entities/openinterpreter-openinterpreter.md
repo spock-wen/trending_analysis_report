@@ -36,7 +36,7 @@ A coding agent for open models like Kimi K3
 
 ## 相关项目
 
-[[fastrepl-anarlog]] [[zeux-meshoptimizer]] [[mattpocock-skills]] [[yushui2022-moltskin-browser]] [[pydantic-monty]]
+[[physicsdolphin-nv-uefi-unlocker]] [[pydantic-monty]] [[php-php-src]] [[bytedance-deer-flow]] [[yushui2022-moltskin-browser]]
 
 **所属领域**: [[ai-agent]] [[erp]]
 

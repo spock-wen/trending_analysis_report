@@ -35,7 +35,7 @@ language: "Rust"
 
 ## 相关项目
 
-[[fastrepl-anarlog]] [[mattpocock-skills]] [[0x0funky-agent-sprite-forge]] [[yushui2022-moltskin-browser]] [[thisnick-agent-wechat]]
+[[physicsdolphin-nv-uefi-unlocker]] [[pydantic-monty]] [[sergebulaev-linkedin-skills]] [[obra-superpowers]] [[fastrepl-anarlog]]
 
 **所属领域**: [[web]] [[cli]]
 

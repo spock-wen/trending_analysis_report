@@ -38,7 +38,7 @@ language: "Python"
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[google-or-tools]] [[alibaba-open-code-review]] [[coreyhaines31-marketingskills]] [[affaan-m-ecc]]
+[[opendatalab-mineru]] [[nousresearch-hermes-agent]] [[google-research-harness2]] [[coreyhaines31-marketingskills]] [[0x0funky-agent-sprite-forge]]
 
 **所属领域**: [[data]] [[science]]
 

@@ -38,7 +38,7 @@ Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, 
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[mattpocock-skills]] [[future-agi-future-agi]] [[pbakaus-impeccable]] [[hacksider-deep-live-cam]]
+[[opendatalab-mineru]] [[hacksider-deep-live-cam]] [[openbmb-voxcpm]] [[keygraphhq-shannon]] [[0x0funky-agent-sprite-forge]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
 

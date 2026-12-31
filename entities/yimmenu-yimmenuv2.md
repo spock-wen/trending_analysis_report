@@ -35,5 +35,5 @@ Experimental menu for GTA 5: Enhanced
 
 ## 相关项目
 
-[[google-or-tools]] [[zeux-meshoptimizer]] [[deepseek-ai-3fs]] [[qbittorrent-qbittorrent]]
+[[qbittorrent-qbittorrent]] [[google-or-tools]] [[zeux-meshoptimizer]] [[deepseek-ai-3fs]]
 

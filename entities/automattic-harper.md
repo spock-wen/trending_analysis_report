@@ -36,7 +36,7 @@ Offline, privacy-first grammar checker. Fast, open-source, Rust-powered
 
 ## 相关项目
 
-[[fastrepl-anarlog]] [[armanlife-arman-vpn-client]] [[f-prompts.chat]] [[pydantic-monty]] [[affaan-m-ecc]]
+[[physicsdolphin-nv-uefi-unlocker]] [[pydantic-monty]] [[f-prompts.chat]] [[fastrepl-anarlog]] [[bittersecurity-decepticon]]
 
 **所属领域**: [[security]]
 

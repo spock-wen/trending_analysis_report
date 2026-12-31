@@ -35,7 +35,7 @@ An Open Source Machine Learning Framework for Everyone
 
 ## 相关项目
 
-[[hindsightai-hindsight]] [[zeux-meshoptimizer]] [[deepseek-ai-3fs]] [[google-or-tools]] [[qbittorrent-qbittorrent]]
+[[deepseek-ai-3fs]] [[hindsightai-hindsight]] [[qbittorrent-qbittorrent]] [[zeux-meshoptimizer]] [[jamwithai-production-agentic-rag-course]]
 
 **所属领域**: [[education]]
 

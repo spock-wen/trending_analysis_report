@@ -38,7 +38,7 @@ Turn your coding agents into research agents
 
 ## 相关项目
 
-[[fastrepl-anarlog]] [[mattpocock-skills]] [[google-or-tools]] [[pydantic-monty]] [[pbakaus-impeccable]]
+[[physicsdolphin-nv-uefi-unlocker]] [[pydantic-monty]] [[nousresearch-hermes-agent]] [[google-research-harness2]] [[bytedance-deer-flow]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

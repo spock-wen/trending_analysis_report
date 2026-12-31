@@ -36,7 +36,7 @@ The PHP Interpreter
 
 ## 相关项目
 
-[[zeux-meshoptimizer]] [[genymobile-scrcpy]] [[yushui2022-moltskin-browser]] [[antirez-ds4]] [[gamer92000-echo-dot-assist]]
+[[genymobile-scrcpy]] [[yushui2022-moltskin-browser]] [[zeux-meshoptimizer]] [[antirez-ds4]] [[obra-superpowers]]
 
 **所属领域**: [[erp]]
 

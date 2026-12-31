@@ -34,7 +34,7 @@ OpenReel Video - Professional browser-based video editor. Open source CapCut alt
 
 ## 相关项目
 
-[[shinyobjectz-raea]] [[0x0funky-agent-sprite-forge]] [[cursor-plugins]] [[yushui2022-moltskin-browser]] [[thisnick-agent-wechat]]
+[[shinyobjectz-raea]] [[soxoj-maigret]] [[0x0funky-agent-sprite-forge]] [[firecrawl-firecrawl]] [[keygraphhq-shannon]]
 
 **所属领域**: [[web]]
 

@@ -34,7 +34,7 @@ An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that 
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[mattpocock-skills]] [[alibaba-open-code-review]] [[swoole-typephp]] [[coreyhaines31-marketingskills]]
+[[grokability-snipe-it]] [[opendatalab-mineru]] [[mlflow-mlflow]] [[hacksider-deep-live-cam]] [[sergebulaev-linkedin-skills]]
 
 **所属领域**: [[cli]] [[data]] [[devops]] [[image-gen]]
 

@@ -36,7 +36,7 @@ No description
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[google-or-tools]] [[affaan-m-ecc]] [[openbmb-voxcpm]] [[bittersecurity-decepticon]]
+[[opendatalab-mineru]] [[nousresearch-hermes-agent]] [[0x0funky-agent-sprite-forge]] [[soxoj-maigret]] [[bytedance-deer-flow]]
 
 **所属领域**: [[science]]
 

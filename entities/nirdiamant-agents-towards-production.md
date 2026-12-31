@@ -34,7 +34,7 @@ End-to-end, code-first tutorials for building production-grade GenAI agents. Fro
 
 ## 相关项目
 
-[[mattpocock-skills]] [[yushui2022-moltskin-browser]] [[infiniflow-ragflow]] [[lusor-ai-lusor]] [[pbakaus-impeccable]]
+[[lyogavin-airllm]] [[php-php-src]] [[zeux-meshoptimizer]] [[obra-superpowers]] [[soxoj-maigret]]
 
 **所属领域**: [[ai-agent]] [[devops]] [[education]] [[erp]]
 

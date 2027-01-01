@@ -35,7 +35,7 @@ The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic T
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[php-php-src]] [[nousresearch-hermes-agent]] [[google-research-harness2]] [[yushui2022-moltskin-browser]]
+[[huggingface-speech-to-speech]] [[nvidia-skillevaluator]] [[unslothai-unsloth]] [[zeux-meshoptimizer]] [[google-or-tools]]
 
 **所属领域**: [[ai-agent]] [[erp]] [[science]]
 

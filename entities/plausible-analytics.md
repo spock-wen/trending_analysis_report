@@ -35,7 +35,7 @@ Open source, privacy-first web analytics. Lightweight, cookie-free Google Analyt
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[teslamate-org-teslamate]] [[f-prompts.chat]] [[coreyhaines31-marketingskills]] [[soxoj-maigret]]
+[[teslamate-org-teslamate]] [[bittersecurity-decepticon]] [[nvidia-skillevaluator]] [[coreyhaines31-marketingskills]] [[ladybirdbrowser-ladybird]]
 
 **所属领域**: [[web]] [[data]] [[security]]
 

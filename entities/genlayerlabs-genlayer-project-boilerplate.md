@@ -35,7 +35,7 @@ No description
 
 ## 相关项目
 
-[[shinyobjectz-raea]] [[php-php-src]] [[yushui2022-moltskin-browser]] [[zeux-meshoptimizer]] [[obra-superpowers]]
+[[zeux-meshoptimizer]] [[cursor-plugins]] [[php-php-src]] [[obra-superpowers]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[erp]]
 

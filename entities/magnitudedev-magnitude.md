@@ -38,5 +38,5 @@ Open source inference engine that spreads models across your GPU, RAM, and SSD s
 
 ## 相关项目
 
-[[physicsdolphin-nv-uefi-unlocker]] [[fastrepl-anarlog]] [[pydantic-monty]] [[pbakaus-impeccable]]
+[[pbakaus-impeccable]] [[ladybirdbrowser-ladybird]] [[physicsdolphin-nv-uefi-unlocker]] [[alexsjones-llmfit]]
 

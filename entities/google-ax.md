@@ -37,7 +37,7 @@ Google's open agentic orchestration runtime
 
 ## 相关项目
 
-[[bytedance-deer-flow]] [[soxoj-maigret]] [[hatchet-dev-hatchet]] [[armanlife-arman-vpn-client]] [[keygraphhq-shannon]]
+[[soxoj-maigret]] [[google-osv-scanner]] [[t8y2-motty]] [[firecrawl-firecrawl]] [[infiniflow-ragflow]]
 
 **所属领域**: [[ai-agent]]
 

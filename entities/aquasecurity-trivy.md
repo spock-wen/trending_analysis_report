@@ -38,7 +38,7 @@ Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes
 
 ## 相关项目
 
-[[bytedance-deer-flow]] [[f-prompts.chat]] [[soxoj-maigret]] [[hatchet-dev-hatchet]] [[affaan-m-ecc]]
+[[bittersecurity-decepticon]] [[nvidia-skillevaluator]] [[armanlife-arman-vpn-client]] [[soxoj-maigret]] [[google-osv-scanner]]
 
 **所属领域**: [[ai-agent]] [[security]]
 

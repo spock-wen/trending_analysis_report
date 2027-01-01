@@ -34,7 +34,7 @@ WinUI app for building smaller, customized Windows 11 images.
 
 ## 相关项目
 
-[[sonarr-sonarr]] [[hacksider-deep-live-cam]] [[openbmb-voxcpm]] [[future-agi-future-agi]] [[zaneris-passenger]]
+[[openbmb-voxcpm]] [[nvidia-skillevaluator]] [[zaneris-passenger]] [[unslothai-unsloth]] [[sonarr-sonarr]]
 
 **所属领域**: [[image-gen]]
 

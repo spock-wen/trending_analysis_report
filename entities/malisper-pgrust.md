@@ -35,5 +35,5 @@ Postgres rewritten in Rust, now passing 100% of the Postgres regression tests
 
 ## 相关项目
 
-[[physicsdolphin-nv-uefi-unlocker]] [[fastrepl-anarlog]] [[pydantic-monty]] [[pbakaus-impeccable]]
+[[pbakaus-impeccable]] [[ladybirdbrowser-ladybird]] [[physicsdolphin-nv-uefi-unlocker]] [[alexsjones-llmfit]]
 

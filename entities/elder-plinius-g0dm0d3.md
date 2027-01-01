@@ -34,7 +34,7 @@ LIBERATED AI CHAT
 
 ## 相关项目
 
-[[shinyobjectz-raea]] [[bytedance-deer-flow]] [[soxoj-maigret]] [[firecrawl-firecrawl]] [[keygraphhq-shannon]]
+[[mattpocock-skills]] [[cursor-plugins]] [[soxoj-maigret]] [[firecrawl-firecrawl]] [[keygraphhq-shannon]]
 
 **所属领域**: [[ai-agent]]
 

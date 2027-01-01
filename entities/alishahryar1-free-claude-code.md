@@ -38,7 +38,7 @@ Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harne
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[gamer92000-echo-dot-assist]] [[debpalash-voicestudio]] [[sergebulaev-linkedin-skills]] [[openbmb-voxcpm]]
+[[huggingface-speech-to-speech]] [[openbmb-voxcpm]] [[nvidia-skillevaluator]] [[unslothai-unsloth]] [[gamer92000-echo-dot-assist]]
 
 **所属领域**: [[ai-agent]] [[web]] [[cli]] [[audio]]
 

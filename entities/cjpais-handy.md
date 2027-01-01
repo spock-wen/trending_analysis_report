@@ -34,7 +34,7 @@ A free, open source, and extensible speech-to-text application that works comple
 
 ## 相关项目
 
-[[gamer92000-echo-dot-assist]] [[physicsdolphin-nv-uefi-unlocker]] [[pydantic-monty]] [[debpalash-voicestudio]] [[bytedance-deer-flow]]
+[[huggingface-speech-to-speech]] [[openbmb-voxcpm]] [[physicsdolphin-nv-uefi-unlocker]] [[gamer92000-echo-dot-assist]] [[pbakaus-impeccable]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

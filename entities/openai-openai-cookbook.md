@@ -34,7 +34,7 @@ Examples and guides for using the OpenAI API
 
 ## 相关项目
 
-[[lyogavin-airllm]] [[bytedance-deer-flow]] [[soxoj-maigret]] [[xiaolai-the-craft-of-selfteaching]] [[keygraphhq-shannon]]
+[[xiaolai-the-craft-of-selfteaching]] [[soxoj-maigret]] [[firecrawl-firecrawl]] [[lyogavin-airllm]] [[keygraphhq-shannon]]
 
 **所属领域**: [[ai-agent]]
 

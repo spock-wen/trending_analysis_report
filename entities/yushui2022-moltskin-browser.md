@@ -36,7 +36,7 @@ Open-source anti-detect fingerprint browser built on patched Chromium — isolat
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[php-php-src]] [[zeux-meshoptimizer]] [[obra-superpowers]] [[keygraphhq-shannon]]
+[[huggingface-speech-to-speech]] [[nvidia-skillevaluator]] [[unslothai-unsloth]] [[zeux-meshoptimizer]] [[php-php-src]]
 
 **所属领域**: [[ai-agent]] [[web]] [[erp]]
 

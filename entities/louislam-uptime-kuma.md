@@ -35,7 +35,7 @@ A fancy self-hosted monitoring tool
 
 ## 相关项目
 
-[[mlflow-mlflow]] [[rxinnotrstar-rxinns-video-museum]] [[heyputer-everything]] [[coreyhaines31-marketingskills]] [[lusor-ai-lusor]]
+[[google-gemini-demolab]] [[coreyhaines31-marketingskills]] [[firecrawl-firecrawl]] [[infiniflow-ragflow]] [[heyputer-everything]]
 
 **所属领域**: [[devops]]
 

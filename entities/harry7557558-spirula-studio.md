@@ -34,7 +34,7 @@ Cross-vendor 3D Gaussian Splatting trainer - video to splat to mesh, Vulkan or C
 
 ## 相关项目
 
-[[deepseek-ai-3fs]] [[qbittorrent-qbittorrent]] [[zeux-meshoptimizer]] [[bytedance-deer-flow]] [[soxoj-maigret]]
+[[zeux-meshoptimizer]] [[google-or-tools]] [[deepseek-ai-3fs]] [[soxoj-maigret]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[ai-agent]]
 

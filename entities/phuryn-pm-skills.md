@@ -38,7 +38,7 @@ PM Skills Marketplace: 100+ agentic skills, commands, and plugins — from disco
 
 ## 相关项目
 
-[[bytedance-deer-flow]] [[sergebulaev-linkedin-skills]] [[obra-superpowers]] [[soxoj-maigret]] [[panniantong-agent-reach]]
+[[soxoj-maigret]] [[obra-superpowers]] [[panniantong-agent-reach]] [[firecrawl-firecrawl]] [[alexsjones-llmfit]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

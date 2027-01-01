@@ -35,7 +35,7 @@ Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipeli
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[shinyobjectz-raea]] [[hacksider-deep-live-cam]] [[openbmb-voxcpm]] [[coreyhaines31-marketingskills]]
+[[openbmb-voxcpm]] [[nvidia-skillevaluator]] [[unslothai-unsloth]] [[cursor-plugins]] [[coreyhaines31-marketingskills]]
 
 **所属领域**: [[data]] [[image-gen]]
 

@@ -38,7 +38,7 @@ Solution for long term memory for agent coding CLIs and to facilitate handoff be
 
 ## 相关项目
 
-[[physicsdolphin-nv-uefi-unlocker]] [[pydantic-monty]] [[bytedance-deer-flow]] [[sergebulaev-linkedin-skills]] [[obra-superpowers]]
+[[physicsdolphin-nv-uefi-unlocker]] [[pbakaus-impeccable]] [[ladybirdbrowser-ladybird]] [[soxoj-maigret]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

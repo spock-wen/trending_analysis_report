@@ -38,7 +38,7 @@ An agentic skills framework & software development methodology that works.
 
 ## 相关项目
 
-[[php-php-src]] [[bytedance-deer-flow]] [[sergebulaev-linkedin-skills]] [[yushui2022-moltskin-browser]] [[zeux-meshoptimizer]]
+[[nvm-sh-nvm]] [[zeux-meshoptimizer]] [[php-php-src]] [[soxoj-maigret]] [[panniantong-agent-reach]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[erp]]
 

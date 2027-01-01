@@ -38,7 +38,7 @@ Avoid common App Store and Google Play rejections. Open playbook and pre-submiss
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[bytedance-deer-flow]] [[sergebulaev-linkedin-skills]] [[f-prompts.chat]] [[obra-superpowers]]
+[[nvm-sh-nvm]] [[nvidia-skillevaluator]] [[bittersecurity-decepticon]] [[coreyhaines31-marketingskills]] [[armanlife-arman-vpn-client]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]] [[security]]
 

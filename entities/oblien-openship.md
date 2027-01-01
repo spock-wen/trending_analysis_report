@@ -37,7 +37,7 @@ Self-hosted deployment platform
 
 ## 相关项目
 
-[[shinyobjectz-raea]] [[mlflow-mlflow]] [[lusor-ai-lusor]] [[firecrawl-firecrawl]] [[keygraphhq-shannon]]
+[[cursor-plugins]] [[firecrawl-firecrawl]] [[infiniflow-ragflow]] [[lusor-ai-lusor]] [[keygraphhq-shannon]]
 
 **所属领域**: [[devops]]
 

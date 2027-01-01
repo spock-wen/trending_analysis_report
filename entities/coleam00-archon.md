@@ -38,7 +38,7 @@ The first open-source harness builder for AI coding. Make AI coding deterministi
 
 ## 相关项目
 
-[[shinyobjectz-raea]] [[bytedance-deer-flow]] [[soxoj-maigret]] [[firecrawl-firecrawl]] [[keygraphhq-shannon]]
+[[mattpocock-skills]] [[cursor-plugins]] [[soxoj-maigret]] [[firecrawl-firecrawl]] [[keygraphhq-shannon]]
 
 **所属领域**: [[ai-agent]]
 

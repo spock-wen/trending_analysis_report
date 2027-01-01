@@ -38,7 +38,7 @@ A curated list of awesome libraries, packages, strategies, books, blogs, tutoria
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[hindsightai-hindsight]] [[nousresearch-hermes-agent]] [[google-research-harness2]] [[jamwithai-production-agentic-rag-course]]
+[[huggingface-speech-to-speech]] [[nvidia-skillevaluator]] [[unslothai-unsloth]] [[google-or-tools]] [[mengto-skills]]
 
 **所属领域**: [[education]] [[science]]
 

@@ -35,7 +35,7 @@ A platform for reproducible world model research and evaluation
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[hacksider-deep-live-cam]] [[nousresearch-hermes-agent]] [[google-research-harness2]] [[openbmb-voxcpm]]
+[[huggingface-speech-to-speech]] [[openbmb-voxcpm]] [[nvidia-skillevaluator]] [[unslothai-unsloth]] [[google-or-tools]]
 
 **所属领域**: [[ai-agent]] [[image-gen]] [[science]]
 

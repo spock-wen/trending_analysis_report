@@ -38,7 +38,7 @@ An open-source long-horizon SuperAgent harness that researches, codes, and creat
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[nousresearch-hermes-agent]] [[google-research-harness2]] [[0x0funky-agent-sprite-forge]] [[soxoj-maigret]]
+[[huggingface-speech-to-speech]] [[nvidia-skillevaluator]] [[unslothai-unsloth]] [[google-or-tools]] [[soxoj-maigret]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

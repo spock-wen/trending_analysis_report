@@ -34,7 +34,7 @@ Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Andr
 
 ## 相关项目
 
-[[gamer92000-echo-dot-assist]] [[debpalash-voicestudio]] [[bytedance-deer-flow]] [[openbmb-voxcpm]] [[soxoj-maigret]]
+[[huggingface-speech-to-speech]] [[openbmb-voxcpm]] [[gamer92000-echo-dot-assist]] [[soxoj-maigret]] [[google-osv-scanner]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

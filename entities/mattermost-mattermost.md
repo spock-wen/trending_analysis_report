@@ -35,5 +35,5 @@ Mattermost is an open source platform for secure collaboration across the entire
 
 ## 相关项目
 
-[[keygraphhq-shannon]] [[firecrawl-firecrawl]] [[shinyobjectz-raea]] [[cursor-plugins]]
+[[keygraphhq-shannon]] [[shinyobjectz-raea]] [[firecrawl-firecrawl]] [[cursor-plugins]]
 

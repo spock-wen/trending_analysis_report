@@ -35,7 +35,7 @@ Terraform enables you to safely and predictably create, change, and improve infr
 
 ## 相关项目
 
-[[mlflow-mlflow]] [[bytedance-deer-flow]] [[soxoj-maigret]] [[hatchet-dev-hatchet]] [[lusor-ai-lusor]]
+[[soxoj-maigret]] [[google-osv-scanner]] [[t8y2-motty]] [[firecrawl-firecrawl]] [[infiniflow-ragflow]]
 
 **所属领域**: [[ai-agent]] [[devops]]
 

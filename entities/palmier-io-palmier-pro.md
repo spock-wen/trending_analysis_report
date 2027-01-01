@@ -38,7 +38,7 @@ macOS video editor built for AI
 
 ## 相关项目
 
-[[vorssaint-vorssaint-utils]] [[manaflow-ai-cmux]] [[bytedance-deer-flow]] [[soxoj-maigret]] [[xtool-org-xtool]]
+[[manaflow-ai-cmux]] [[vorssaint-vorssaint-utils]] [[seemoo-lab-openhaystack]] [[soxoj-maigret]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[ai-agent]]
 

@@ -36,7 +36,7 @@ DFlash: Block Diffusion for Flash Speculative Decoding
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[hacksider-deep-live-cam]] [[openbmb-voxcpm]] [[0x0funky-agent-sprite-forge]] [[soxoj-maigret]]
+[[huggingface-speech-to-speech]] [[openbmb-voxcpm]] [[nvidia-skillevaluator]] [[unslothai-unsloth]] [[soxoj-maigret]]
 
 **所属领域**: [[image-gen]]
 

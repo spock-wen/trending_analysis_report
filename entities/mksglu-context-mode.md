@@ -38,7 +38,7 @@ Free, local plugin that keeps tool output out of your coding agent's context win
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[bytedance-deer-flow]] [[sergebulaev-linkedin-skills]] [[rxinnotrstar-rxinns-video-museum]] [[heyputer-everything]]
+[[google-gemini-demolab]] [[nvidia-skillevaluator]] [[coreyhaines31-marketingskills]] [[opendatalab-mineru]] [[soxoj-maigret]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]]
 

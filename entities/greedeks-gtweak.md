@@ -34,5 +34,5 @@ Portable Tool for an Ideal Windows Setup
 
 ## 相关项目
 
-[[zaneris-passenger]] [[ntdevlabs-tiny11builder]] [[jiafeimiao-k-cat-discimagestudio]] [[sonarr-sonarr]]
+[[jiafeimiao-k-cat-discimagestudio]] [[zaneris-passenger]] [[sonarr-sonarr]] [[ntdevlabs-tiny11builder]]
 

@@ -34,7 +34,7 @@ language: "HTML"
 
 ## 相关项目
 
-[[thisnick-agent-wechat]] [[mengto-skills]] [[soxoj-maigret]] [[0x0funky-agent-sprite-forge]] [[firecrawl-firecrawl]]
+[[jakubantalik-transitions.dev]] [[mengto-skills]] [[ladybirdbrowser-ladybird]] [[thisnick-agent-wechat]] [[soxoj-maigret]]
 
 **所属领域**: [[web]]
 

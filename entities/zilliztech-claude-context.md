@@ -36,7 +36,7 @@ Code search MCP for Claude Code. Make entire codebase the context for any coding
 
 ## 相关项目
 
-[[shinyobjectz-raea]] [[bytedance-deer-flow]] [[soxoj-maigret]] [[firecrawl-firecrawl]] [[keygraphhq-shannon]]
+[[mattpocock-skills]] [[cursor-plugins]] [[soxoj-maigret]] [[firecrawl-firecrawl]] [[keygraphhq-shannon]]
 
 **所属领域**: [[ai-agent]]
 

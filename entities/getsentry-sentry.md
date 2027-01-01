@@ -36,7 +36,7 @@ Developer-first error tracking and performance monitoring
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[mlflow-mlflow]] [[0x0funky-agent-sprite-forge]] [[soxoj-maigret]] [[lusor-ai-lusor]]
+[[huggingface-speech-to-speech]] [[nvidia-skillevaluator]] [[unslothai-unsloth]] [[soxoj-maigret]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[devops]]
 

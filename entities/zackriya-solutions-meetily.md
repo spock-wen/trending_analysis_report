@@ -37,7 +37,7 @@ Privacy first, AI meeting assistant with 4x faster Parakeet/Whisper live transcr
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[physicsdolphin-nv-uefi-unlocker]] [[pydantic-monty]] [[bytedance-deer-flow]] [[f-prompts.chat]]
+[[bittersecurity-decepticon]] [[nvidia-skillevaluator]] [[physicsdolphin-nv-uefi-unlocker]] [[coreyhaines31-marketingskills]] [[pbakaus-impeccable]]
 
 **所属领域**: [[ai-agent]] [[web]] [[data]] [[security]]
 

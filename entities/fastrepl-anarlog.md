@@ -38,7 +38,7 @@ Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[physicsdolphin-nv-uefi-unlocker]] [[pydantic-monty]] [[bytedance-deer-flow]] [[coreyhaines31-marketingskills]]
+[[nvidia-skillevaluator]] [[physicsdolphin-nv-uefi-unlocker]] [[coreyhaines31-marketingskills]] [[pbakaus-impeccable]] [[ladybirdbrowser-ladybird]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

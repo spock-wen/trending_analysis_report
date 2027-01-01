@@ -34,7 +34,7 @@ Minecraft 启动器 Plain Craft Launcher（PCL）。
 
 ## 相关项目
 
-[[keygraphhq-shannon]] [[bytedance-deer-flow]] [[soxoj-maigret]] [[mattpocock-skills]]
+[[keygraphhq-shannon]] [[mattpocock-skills]] [[firecrawl-firecrawl]] [[soxoj-maigret]]
 
 **所属领域**: [[ai-agent]]
 

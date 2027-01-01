@@ -35,7 +35,7 @@ LLM Inference Engine for Metal, CUDA and Vulkan.
 
 ## 相关项目
 
-[[lightpanda-io-browser]] [[bytedance-deer-flow]] [[soxoj-maigret]] [[keygraphhq-shannon]] [[ghostty-org-ghostty]]
+[[lightpanda-io-browser]] [[soxoj-maigret]] [[ghostty-org-ghostty]] [[firecrawl-firecrawl]] [[keygraphhq-shannon]]
 
 **所属领域**: [[ai-agent]]
 

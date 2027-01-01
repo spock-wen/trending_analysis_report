@@ -38,7 +38,7 @@ Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science,
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[nousresearch-hermes-agent]] [[google-research-harness2]] [[keygraphhq-shannon]] [[0x0funky-agent-sprite-forge]]
+[[huggingface-speech-to-speech]] [[nvidia-skillevaluator]] [[unslothai-unsloth]] [[coreyhaines31-marketingskills]] [[google-or-tools]]
 
 **所属领域**: [[ai-agent]] [[data]] [[science]]
 

@@ -38,7 +38,7 @@ language: "HTML"
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[thisnick-agent-wechat]] [[bytedance-deer-flow]] [[coreyhaines31-marketingskills]] [[mengto-skills]]
+[[nvidia-skillevaluator]] [[jakubantalik-transitions.dev]] [[coreyhaines31-marketingskills]] [[mengto-skills]] [[ladybirdbrowser-ladybird]]
 
 **所属领域**: [[ai-agent]] [[web]] [[data]]
 

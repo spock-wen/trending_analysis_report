@@ -34,7 +34,7 @@ Build, deploy, and orchestrate AI agents. Sim is the central intelligence layer 
 
 ## 相关项目
 
-[[shinyobjectz-raea]] [[mlflow-mlflow]] [[bytedance-deer-flow]] [[soxoj-maigret]] [[lusor-ai-lusor]]
+[[mattpocock-skills]] [[cursor-plugins]] [[soxoj-maigret]] [[firecrawl-firecrawl]] [[infiniflow-ragflow]]
 
 **所属领域**: [[ai-agent]] [[devops]]
 

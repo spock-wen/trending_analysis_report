@@ -1,7 +1,7 @@
 # GitHub Trending Wiki Index
 
 > 内容目录。所有 wiki 页面按类型分组，每条一行：wikilink + 摘要。
-> 最后更新：2027-01-01 | 总页面：1014
+> 最后更新：2027-01-02 | 总页面：1016
 
 ## Entities
 
@@ -47,7 +47,7 @@
 - [[akitaonrails-ai-memory|ai-memory]] — Solution for long term memory for agent coding CLIs and to f...
 - [[alchaincyf-huashu-design|huashu-design]] — Huashu Design 3.0 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / 可编辑...
 - [[alchaincyf-zhangxuefeng-skill|zhangxuefeng-skill]] — 张雪峰.skill — 张雪峰的认知操作系统。高考志愿/考研/职业规划的实战思维框架。由女娲.skill生成。
-- [[alexsjones-llmfit|llmfit]] — Hundreds of models & providers. One command to find what run... 🆕
+- [[alexsjones-llmfit|llmfit]] — Hundreds of models & providers. One command to find what run...
 - [[alexzhang13-rlm|rlm]] — General plug-and-play inference library for Recursive Langua...
 - [[alibaba-open-code-review|open-code-review]] — Secure, fast, efficient, battle-tested at Alibaba's scale. H... 🔥
 - [[alibaba-opensandbox|OpenSandbox]] — OpenSandbox is a general-purpose sandbox platform for AI app... 🆕
@@ -229,6 +229,7 @@
 - [[datatalksclub-data-engineering-zoomcamp|data-engineering-zoomcamp]] — Data Engineering Zoomcamp is a free 9-week course on buildin... 🆕
 - [[datawhalechina-easy-vibe|easy-vibe]] — 💻 vibe coding 2026 | Your first modern Coding course for beg... 🔥
 - [[datawhalechina-hello-agents|hello-agents]] — 📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程
+- [[davidhdev-react-bits|react-bits]] — The largest open-source library of animated, interactive, an... 🆕
 - [[davila7-claude-code-templates|claude-code-templates]] — CLI tool for configuring and monitoring Claude Code 🆕
 - [[dayuanjiang-next-ai-draw-io|next-ai-draw-io]] — A next.js web application that integrates AI capabilities wi...
 - [[dbt-labs-dbt-core|dbt-core]] — dbt enables data analysts and engineers to transform their d...
@@ -296,7 +297,7 @@
 - [[figma-mcp-server-guide|mcp-server-guide]] — A guide on how to use the Figma MCP server
 - [[fincept-corporation-finceptterminal|FinceptTerminal]] — FinceptTerminal is a modern finance application offering adv...
 - [[firebase-firebase-ios-sdk|firebase-ios-sdk]] — Firebase SDK for Apple App Development 🆕
-- [[firecrawl-firecrawl|firecrawl]] — Firecrawl is the knowledge infrastructure to make your agent... 🆕
+- [[firecrawl-firecrawl|firecrawl]] — Firecrawl is the knowledge infrastructure to make your agent... 🔥
 - [[firecrawl-pdf-inspector|pdf-inspector]] — Fast Rust library for PDF inspection, classification, and te... 🔥
 - [[fishaudio-fish-speech|fish-speech]] — SOTA Open Source TTS 🔥
 - [[fission-ai-openspec|OpenSpec]] — Spec-driven development (SDD) for AI coding assistants.
@@ -416,7 +417,7 @@
 - [[hsliuping-tradingagents-cn|TradingAgents-CN]] — 基于多智能体LLM的中文金融交易框架 - TradingAgents中文增强版 🔥
 - [[huangruiteng-loopx|loopx]] — Lightweight loop engineering state kernel for long-running A... 🆕
 - [[huggingface-ml-intern|ml-intern]] — 🤗 ml-intern: an open-source ML engineer that reads papers, t... 🔥
-- [[huggingface-speech-to-speech|speech-to-speech]] — Build local voice agents with open-source models
+- [[huggingface-speech-to-speech|speech-to-speech]] — Build voice agents with open-source models
 - [[huggingface-transformers|transformers]] — 🤗 Transformers: the model-definition framework for state-of-...
 - [[hugohe3-ppt-master|ppt-master]] — AI turns documents or topics into real, native PowerPoint de...
 - [[humanlayer-12-factor-agents|12-factor-agents]] — What are the principles we can use to build LLM-powered soft... 🆕
@@ -485,7 +486,7 @@
 - [[kenn-io-agentsview|agentsview]] — Local-first session intelligence and analytics for coding ag...
 - [[kepano-obsidian-skills|obsidian-skills]] — Agent skills for Obsidian. Teach your agent to use Obsidian ...
 - [[keycloak-keycloak|keycloak]] — Open Source Identity and Access Management For Modern Applic...
-- [[keygraphhq-shannon|shannon]] — Shannon is an AI pentester for web applications and APIs. It...
+- [[keygraphhq-shannon|shannon]] — Shannon is an AI pentester for web applications and APIs. It... 🆕
 - [[kilo-org-kilocode|kilocode]] — Kilo is the all-in-one agentic engineering platform. Build, ...
 - [[kkkkhazix-khazix-skills|khazix-skills]] — 数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-a...
 - [[knadh-listmonk|listmonk]] — High performance, self-hosted, newsletter and mailing list m...
@@ -727,7 +728,7 @@
 - [[permissionlesstech-bitchat|bitchat]] — bluetooth mesh chat, IRC vibes
 - [[php-php-src|php-src]] — The PHP Interpreter
 - [[phuryn-pm-skills|pm-skills]] — PM Skills Marketplace: 100+ agentic skills, commands, and pl... 🔥
-- [[physicsdolphin-nv-uefi-unlocker|nv-uefi-unlocker]] — UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.)... 🆕
+- [[physicsdolphin-nv-uefi-unlocker|nv-uefi-unlocker]] — UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.)... 🔥
 - [[pingdotgg-t3code|t3code]] — The best way to control Claude Code, Codex and more from any... 🆕
 - [[pkuflyingpig-cs-self-learning|cs-self-learning]] — 计算机自学指南
 - [[plausible-analytics|analytics]] — Open source, privacy-first web analytics. Lightweight, cooki... 🆕
@@ -831,7 +832,7 @@
 - [[sngyai-sequoia-x|Sequoia-X]] — A股自动选股系统 — 多种技术形态自动扫描，收盘后自动运行并推送飞书
 - [[solidjs-solid|solid]] — A declarative, efficient, and flexible JavaScript library fo...
 - [[sonarr-sonarr|Sonarr]] — Smart PVR for newsgroup and bittorrent users. 🆕
-- [[soxoj-maigret|maigret]] — 🕵️‍♂️ Collect a dossier on a person by username from 30K web...
+- [[soxoj-maigret|maigret]] — 🕵️‍♂️ Collect a dossier on a person by username from 30K web... 🆕
 - [[spotify-portal-ai-plugins|portal-ai-plugins]] — No description
 - [[st-tech-ppf-contact-solver|ppf-contact-solver]] — A contact solver for physics-based simulations involving 👚 s...
 - [[stablyai-orca|orca]] — Orca lets you run a fleet of bots with your own subscription...
@@ -855,6 +856,7 @@
 - [[symfony-symfony|symfony]] — The Symfony PHP framework
 - [[systemd-systemd|systemd]] — The systemd System and Service Manager
 - [[t8y2-dbx|dbx]] — 25 MB lightweight cross-platform database client for 100+ da... 🆕
+- [[t8y2-motty|motty]] — SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in... 🆕
 - [[tailscale-tailcat|tailcat]] — like netcat, but over Tailscale's data plane, without Tailsc...
 - [[tailscale-tailscale|tailscale]] — The easiest, most secure way to use WireGuard and 2FA.
 - [[tailwindlabs-tailwindcss|tailwindcss]] — A utility-first CSS framework for rapid UI development.
@@ -922,7 +924,7 @@
 - [[unitycatalog-unitycatalog|unitycatalog]] — Open, Multi-modal Catalog for Data & AI
 - [[universal-debloater-alliance-universal-android-debloater-next-generation|universal-android-debloater-next-generation]] — Cross-platform GUI written in Rust using ADB to debloat non-... 🔥
 - [[universidade-livre-ciencia-da-computacao|ciencia-da-computacao]] — 🎓 Um caminho para a educação autodidata em Ciência da Comput...
-- [[unslothai-unsloth|unsloth]] — Local UI to run and train LLMs and diffusion models. Support... 🔥
+- [[unslothai-unsloth|unsloth]] — Run and train LLMs and diffusion models locally. Supports GG...
 - [[usagi-org-ai-goofish-monitor|ai-goofish-monitor]] — 基于 Playwright 和AI实现的闲鱼多任务实时/定时监控与智能分析系统，配备了功能完善的后台管理UI。帮助用户从...
 - [[usekaneo-kaneo|kaneo]] — 🎯 All you need. Nothing you don't. Open source project manag... 🔥
 - [[usestrix-strix|strix]] — Open-source AI penetration testing tool to find and fix your...

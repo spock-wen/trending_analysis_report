@@ -35,17 +35,7 @@ Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D a
 
 ## 相关项目
 
-[[bytedance-deer-flow]] [[soxoj-maigret]] [[firecrawl-firecrawl]] [[keygraphhq-shannon]] [[cursor-plugins]]
+[[mattpocock-skills]] [[soxoj-maigret]] [[firecrawl-firecrawl]] [[keygraphhq-shannon]] [[cursor-plugins]]
 
 **所属领域**: [[ai-agent]]
-
-
-## ⚠️ 描述变更（2027-01-01）
-
-该项目描述近期发生过重大变化，可能存在定位调整：
-
-- **旧描述**: Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.
-- **新描述**: Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.
-
-> 此标记由 P1 Contradiction Detection 自动生成，需人工审核。
 

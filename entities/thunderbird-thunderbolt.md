@@ -34,7 +34,7 @@ AI You Control: Choose your models. Own your data. Eliminate vendor lock-in.
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[shinyobjectz-raea]] [[bytedance-deer-flow]] [[coreyhaines31-marketingskills]] [[soxoj-maigret]]
+[[nvidia-skillevaluator]] [[mattpocock-skills]] [[cursor-plugins]] [[coreyhaines31-marketingskills]] [[opendatalab-mineru]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

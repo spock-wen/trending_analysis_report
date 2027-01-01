@@ -34,7 +34,7 @@ The new Windows Terminal and the original Windows console host, all in the same 
 
 ## 相关项目
 
-[[deepseek-ai-3fs]] [[qbittorrent-qbittorrent]] [[zeux-meshoptimizer]] [[sergebulaev-linkedin-skills]] [[obra-superpowers]]
+[[zeux-meshoptimizer]] [[google-or-tools]] [[deepseek-ai-3fs]] [[obra-superpowers]] [[panniantong-agent-reach]]
 
 **所属领域**: [[cli]]
 

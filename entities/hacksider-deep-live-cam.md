@@ -37,7 +37,7 @@ real time face swap and one-click video deepfake with only a single image
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[sergebulaev-linkedin-skills]] [[openbmb-voxcpm]] [[obra-superpowers]] [[0x0funky-agent-sprite-forge]]
+[[huggingface-speech-to-speech]] [[openbmb-voxcpm]] [[nvidia-skillevaluator]] [[unslothai-unsloth]] [[soxoj-maigret]]
 
 **所属领域**: [[cli]] [[image-gen]]
 

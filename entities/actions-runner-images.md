@@ -34,7 +34,7 @@ GitHub Actions runner images
 
 ## 相关项目
 
-[[raphire-win11debloat]] [[hacksider-deep-live-cam]] [[sergebulaev-linkedin-skills]] [[openbmb-voxcpm]] [[obra-superpowers]]
+[[zhaoxuya520-reverse-skill]] [[openbmb-voxcpm]] [[nvidia-skillevaluator]] [[bwya77-vscode-dark-islands]] [[unslothai-unsloth]]
 
 **所属领域**: [[cli]] [[image-gen]]
 

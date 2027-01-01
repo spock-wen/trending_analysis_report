@@ -38,7 +38,7 @@ The open-source AI voice studio. Clone, dictate, create.
 
 ## 相关项目
 
-[[shinyobjectz-raea]] [[gamer92000-echo-dot-assist]] [[debpalash-voicestudio]] [[bytedance-deer-flow]] [[openbmb-voxcpm]]
+[[huggingface-speech-to-speech]] [[openbmb-voxcpm]] [[mattpocock-skills]] [[cursor-plugins]] [[gamer92000-echo-dot-assist]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

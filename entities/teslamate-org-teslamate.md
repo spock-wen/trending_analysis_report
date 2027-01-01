@@ -35,7 +35,7 @@ A self-hosted data logger for your Tesla 🚘 [main maintainer=@JakobLichterfeld
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[bytedance-deer-flow]] [[coreyhaines31-marketingskills]] [[soxoj-maigret]] [[keygraphhq-shannon]]
+[[plausible-analytics]] [[nvidia-skillevaluator]] [[coreyhaines31-marketingskills]] [[opendatalab-mineru]] [[soxoj-maigret]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

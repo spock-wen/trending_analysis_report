@@ -36,7 +36,7 @@ ConardLi's open-source Skills collection, featuring web design, knowledge retrie
 
 ## 相关项目
 
-[[hacksider-deep-live-cam]] [[bytedance-deer-flow]] [[openbmb-voxcpm]] [[rxinnotrstar-rxinns-video-museum]] [[heyputer-everything]]
+[[openbmb-voxcpm]] [[google-gemini-demolab]] [[nvidia-skillevaluator]] [[unslothai-unsloth]] [[coreyhaines31-marketingskills]]
 
 **所属领域**: [[ai-agent]] [[web]] [[image-gen]]
 

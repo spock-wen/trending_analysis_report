@@ -38,7 +38,7 @@ Learn AI Engineering! Learn it. Build it. Ship it for others.
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[hindsightai-hindsight]] [[jamwithai-production-agentic-rag-course]] [[keygraphhq-shannon]] [[0x0funky-agent-sprite-forge]]
+[[huggingface-speech-to-speech]] [[nvidia-skillevaluator]] [[unslothai-unsloth]] [[mengto-skills]] [[hindsightai-hindsight]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

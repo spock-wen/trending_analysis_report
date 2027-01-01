@@ -37,7 +37,7 @@ A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, 
 
 ## 相关项目
 
-[[shinyobjectz-raea]] [[bytedance-deer-flow]] [[soxoj-maigret]] [[0x0funky-agent-sprite-forge]] [[firecrawl-firecrawl]]
+[[mattpocock-skills]] [[cursor-plugins]] [[ladybirdbrowser-ladybird]] [[soxoj-maigret]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

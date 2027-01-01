@@ -34,7 +34,7 @@ AI coding assistant skill (Claude Code, Codex, OpenCode, Cursor, Gemini CLI, and
 
 ## 相关项目
 
-[[hacksider-deep-live-cam]] [[openbmb-voxcpm]] [[obra-superpowers]] [[0x0funky-agent-sprite-forge]] [[soxoj-maigret]]
+[[nvidia-skillevaluator]] [[coreyhaines31-marketingskills]] [[keygraphhq-shannon]] [[mattpocock-skills]] [[mlflow-mlflow]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]] [[devops]] [[image-gen]] [[science]]
 

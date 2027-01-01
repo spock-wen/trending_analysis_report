@@ -35,7 +35,7 @@ An open-source cross-platform alternative to AirDrop
 
 ## 相关项目
 
-[[chen08209-flclash]] [[bytedance-deer-flow]] [[flutter-flutter]] [[soxoj-maigret]] [[ccch1mneyyy-dsh-go]]
+[[chen08209-flclash]] [[flutter-flutter]] [[soxoj-maigret]] [[firecrawl-firecrawl]] [[ccch1mneyyy-dsh-go]]
 
 **所属领域**: [[ai-agent]]
 

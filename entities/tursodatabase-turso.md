@@ -36,7 +36,7 @@ Turso is an in-process SQL database, compatible with SQLite.
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[physicsdolphin-nv-uefi-unlocker]] [[pydantic-monty]] [[fastrepl-anarlog]] [[coreyhaines31-marketingskills]]
+[[nvidia-skillevaluator]] [[physicsdolphin-nv-uefi-unlocker]] [[coreyhaines31-marketingskills]] [[pbakaus-impeccable]] [[ladybirdbrowser-ladybird]]
 
 **所属领域**: [[data]]
 

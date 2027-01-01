@@ -35,7 +35,7 @@ A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back d
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[sonarr-sonarr]] [[bytedance-deer-flow]] [[coreyhaines31-marketingskills]] [[soxoj-maigret]]
+[[nvidia-skillevaluator]] [[sonarr-sonarr]] [[coreyhaines31-marketingskills]] [[opendatalab-mineru]] [[soxoj-maigret]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

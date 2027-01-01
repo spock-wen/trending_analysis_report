@@ -35,7 +35,7 @@ Agent framework and applications built upon Qwen>=3.0, featuring Function Callin
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[php-php-src]] [[yushui2022-moltskin-browser]] [[zeux-meshoptimizer]] [[obra-superpowers]]
+[[huggingface-speech-to-speech]] [[nvidia-skillevaluator]] [[unslothai-unsloth]] [[zeux-meshoptimizer]] [[php-php-src]]
 
 **所属领域**: [[ai-agent]] [[web]] [[erp]]
 

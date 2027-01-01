@@ -34,7 +34,7 @@ The CLI and skills that turn any coding assistant into an expert at creating, ev
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[mlflow-mlflow]] [[sergebulaev-linkedin-skills]] [[obra-superpowers]] [[keygraphhq-shannon]]
+[[huggingface-speech-to-speech]] [[nvidia-skillevaluator]] [[unslothai-unsloth]] [[soxoj-maigret]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[devops]]
 

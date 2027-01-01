@@ -34,7 +34,7 @@ Technical resources for AI developers to build applications, agents, and systems
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[lyogavin-airllm]] [[openai-openai-cookbook]] [[bytedance-deer-flow]] [[coreyhaines31-marketingskills]]
+[[nvidia-skillevaluator]] [[xiaolai-the-craft-of-selfteaching]] [[coreyhaines31-marketingskills]] [[opendatalab-mineru]] [[soxoj-maigret]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

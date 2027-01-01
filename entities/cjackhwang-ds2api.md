@@ -37,7 +37,7 @@ Deepseek to API: A lightweight, high-performance full-stack middleware convertin
 
 ## 相关项目
 
-[[bytedance-deer-flow]] [[sergebulaev-linkedin-skills]] [[obra-superpowers]] [[soxoj-maigret]] [[hatchet-dev-hatchet]]
+[[soxoj-maigret]] [[google-osv-scanner]] [[obra-superpowers]] [[t8y2-motty]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

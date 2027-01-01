@@ -34,7 +34,7 @@ A one stop repository for generative AI research updates, interview resources, n
 
 ## 相关项目
 
-[[thisnick-agent-wechat]] [[nousresearch-hermes-agent]] [[google-research-harness2]] [[bytedance-deer-flow]] [[mengto-skills]]
+[[jakubantalik-transitions.dev]] [[google-or-tools]] [[mengto-skills]] [[ladybirdbrowser-ladybird]] [[thisnick-agent-wechat]]
 
 **所属领域**: [[ai-agent]] [[web]] [[science]]
 

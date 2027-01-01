@@ -1,0 +1,224 @@
+{
+  "month": "2027-01",
+  "date_range": "2027-01-01 ~ 2027-01-31",
+  "overview": {
+    "total_repos": 11,
+    "total_stars": 8048,
+    "days_with_data": 1,
+    "date_range": "2027-01-01 ~ 2027-01-31",
+    "avg_daily_repos": 11.0
+  },
+  "retention": {
+    "bucket_1day": {
+      "count": 11,
+      "ratio": 1.0
+    },
+    "bucket_2_3days": {
+      "count": 0,
+      "ratio": 0.0
+    },
+    "bucket_4_7days": {
+      "count": 0,
+      "ratio": 0.0
+    },
+    "bucket_8plus": {
+      "count": 0,
+      "ratio": 0.0
+    }
+  },
+  "weekly_domains": {
+    "week_1": {
+      "Python": 5,
+      "TypeScript": 3,
+      "Go": 1,
+      "Shell": 1,
+      "Rust": 1
+    }
+  },
+  "top_repos": {
+    "endurance": [
+      {
+        "repo": "0x0funky/agent-sprite-forge",
+        "days_on_chart": 1,
+        "language": "Python",
+        "total_monthly_stars": 1251,
+        "best_rank": 1,
+        "peak_daily_stars": 1251
+      },
+      {
+        "repo": "KeygraphHQ/shannon",
+        "days_on_chart": 1,
+        "language": "TypeScript",
+        "total_monthly_stars": 178,
+        "best_rank": 3,
+        "peak_daily_stars": 178
+      },
+      {
+        "repo": "OpenBMB/MiniCPM-o",
+        "days_on_chart": 1,
+        "language": "Python",
+        "total_monthly_stars": 208,
+        "best_rank": 11,
+        "peak_daily_stars": 208
+      },
+      {
+        "repo": "bytedance/deer-flow",
+        "days_on_chart": 1,
+        "language": "Python",
+        "total_monthly_stars": 403,
+        "best_rank": 9,
+        "peak_daily_stars": 403
+      },
+      {
+        "repo": "firecrawl/firecrawl",
+        "days_on_chart": 1,
+        "language": "TypeScript",
+        "total_monthly_stars": 1192,
+        "best_rank": 6,
+        "peak_daily_stars": 1192
+      },
+      {
+        "repo": "hatchet-dev/hatchet",
+        "days_on_chart": 1,
+        "language": "Go",
+        "total_monthly_stars": 22,
+        "best_rank": 8,
+        "peak_daily_stars": 22
+      },
+      {
+        "repo": "mattpocock/skills",
+        "days_on_chart": 1,
+        "language": "Shell",
+        "total_monthly_stars": 1482,
+        "best_rank": 2,
+        "peak_daily_stars": 1482
+      },
+      {
+        "repo": "opendatalab/MinerU",
+        "days_on_chart": 1,
+        "language": "Python",
+        "total_monthly_stars": 971,
+        "best_rank": 4,
+        "peak_daily_stars": 971
+      }
+    ],
+    "explosiveness": [
+      {
+        "repo": "physicsdolphin/nv-uefi-unlocker",
+        "peak_daily_stars": 1777,
+        "peak_date": "2027-01-01",
+        "language": "Rust"
+      },
+      {
+        "repo": "mattpocock/skills",
+        "peak_daily_stars": 1482,
+        "peak_date": "2027-01-01",
+        "language": "Shell"
+      },
+      {
+        "repo": "0x0funky/agent-sprite-forge",
+        "peak_daily_stars": 1251,
+        "peak_date": "2027-01-01",
+        "language": "Python"
+      },
+      {
+        "repo": "firecrawl/firecrawl",
+        "peak_daily_stars": 1192,
+        "peak_date": "2027-01-01",
+        "language": "TypeScript"
+      },
+      {
+        "repo": "opendatalab/MinerU",
+        "peak_daily_stars": 971,
+        "peak_date": "2027-01-01",
+        "language": "Python"
+      },
+      {
+        "repo": "shinyobjectz/raea",
+        "peak_daily_stars": 430,
+        "peak_date": "2027-01-01",
+        "language": "TypeScript"
+      },
+      {
+        "repo": "bytedance/deer-flow",
+        "peak_daily_stars": 403,
+        "peak_date": "2027-01-01",
+        "language": "Python"
+      },
+      {
+        "repo": "OpenBMB/MiniCPM-o",
+        "peak_daily_stars": 208,
+        "peak_date": "2027-01-01",
+        "language": "Python"
+      }
+    ],
+    "newcomer": [],
+    "veteran": [
+      {
+        "repo": "0x0funky/agent-sprite-forge",
+        "total_daily_count": 7,
+        "max_consecutive_days": 7,
+        "this_month_days": 1,
+        "this_month_stars": 1251,
+        "peak_stars": 2252
+      },
+      {
+        "repo": "KeygraphHQ/shannon",
+        "total_daily_count": 8,
+        "max_consecutive_days": 2,
+        "this_month_days": 1,
+        "this_month_stars": 178,
+        "peak_stars": 2926
+      },
+      {
+        "repo": "firecrawl/firecrawl",
+        "total_daily_count": 20,
+        "max_consecutive_days": 15,
+        "this_month_days": 1,
+        "this_month_stars": 1192,
+        "peak_stars": 1226
+      },
+      {
+        "repo": "mattpocock/skills",
+        "total_daily_count": 57,
+        "max_consecutive_days": 6,
+        "this_month_days": 1,
+        "this_month_stars": 1482,
+        "peak_stars": 3886
+      },
+      {
+        "repo": "opendatalab/MinerU",
+        "total_daily_count": 8,
+        "max_consecutive_days": 3,
+        "this_month_days": 1,
+        "this_month_stars": 971,
+        "peak_stars": 1076
+      },
+      {
+        "repo": "physicsdolphin/nv-uefi-unlocker",
+        "total_daily_count": 2,
+        "max_consecutive_days": 2,
+        "this_month_days": 1,
+        "this_month_stars": 1777,
+        "peak_stars": 1777
+      },
+      {
+        "repo": "shinyobjectz/raea",
+        "total_daily_count": 2,
+        "max_consecutive_days": 1,
+        "this_month_days": 1,
+        "this_month_stars": 430,
+        "peak_stars": 430
+      }
+    ]
+  },
+  "month_over_month": {
+    "prev_month_days": 31,
+    "prev_month_repos": 171,
+    "prev_month_stars": 310332,
+    "repo_change": -160,
+    "stars_change": -302284,
+    "repo_change_pct": -93.6,
+    "stars_change_pct": -97.4
+  }
+}

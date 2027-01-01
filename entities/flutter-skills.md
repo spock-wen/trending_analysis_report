@@ -34,7 +34,7 @@ No description
 
 ## 相关项目
 
-[[chen08209-flclash]] [[bytedance-deer-flow]] [[flutter-flutter]] [[keygraphhq-shannon]] [[soxoj-maigret]]
+[[localsend-localsend]] [[chen08209-flclash]] [[flutter-flutter]] [[soxoj-maigret]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[ai-agent]]
 

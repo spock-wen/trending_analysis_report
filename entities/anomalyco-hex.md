@@ -35,7 +35,7 @@ Local voice dictation for mac, windows and linux
 
 ## 相关项目
 
-[[physicsdolphin-nv-uefi-unlocker]] [[pydantic-monty]] [[debpalash-voicestudio]] [[openbmb-voxcpm]] [[fastrepl-anarlog]]
+[[huggingface-speech-to-speech]] [[openbmb-voxcpm]] [[physicsdolphin-nv-uefi-unlocker]] [[gamer92000-echo-dot-assist]] [[pbakaus-impeccable]]
 
 **所属领域**: [[audio]]
 

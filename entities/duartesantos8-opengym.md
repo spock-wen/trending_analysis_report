@@ -36,7 +36,7 @@ Self-hosted gym & body-weight tracker — plan routines, log workouts (supersets
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[bytedance-deer-flow]] [[rxinnotrstar-rxinns-video-museum]] [[heyputer-everything]] [[coreyhaines31-marketingskills]]
+[[google-gemini-demolab]] [[nvidia-skillevaluator]] [[coreyhaines31-marketingskills]] [[opendatalab-mineru]] [[soxoj-maigret]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

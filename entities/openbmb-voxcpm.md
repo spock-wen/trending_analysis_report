@@ -38,7 +38,7 @@ VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice D
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[gamer92000-echo-dot-assist]] [[debpalash-voicestudio]] [[hacksider-deep-live-cam]] [[0x0funky-agent-sprite-forge]]
+[[huggingface-speech-to-speech]] [[nvidia-skillevaluator]] [[unslothai-unsloth]] [[gamer92000-echo-dot-assist]] [[soxoj-maigret]]
 
 **所属领域**: [[image-gen]] [[audio]]
 

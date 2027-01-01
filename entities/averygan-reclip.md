@@ -36,7 +36,7 @@ Download videos from almost any website. Lightweight, self-hosted media download
 
 ## 相关项目
 
-[[thisnick-agent-wechat]] [[sergebulaev-linkedin-skills]] [[obra-superpowers]] [[mengto-skills]] [[soxoj-maigret]]
+[[jakubantalik-transitions.dev]] [[mengto-skills]] [[ladybirdbrowser-ladybird]] [[thisnick-agent-wechat]] [[soxoj-maigret]]
 
 **所属领域**: [[web]] [[cli]]
 

@@ -34,7 +34,7 @@ Course to get into Large Language Models (LLMs) with roadmaps and Colab notebook
 
 ## 相关项目
 
-[[hindsightai-hindsight]] [[bytedance-deer-flow]] [[jamwithai-production-agentic-rag-course]] [[soxoj-maigret]] [[mengto-skills]]
+[[mengto-skills]] [[hindsightai-hindsight]] [[soxoj-maigret]] [[jamwithai-production-agentic-rag-course]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

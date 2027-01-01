@@ -37,7 +37,7 @@ A Claude Code plugin that shows what's happening - context usage, active tools, 
 
 ## 相关项目
 
-[[gamer92000-echo-dot-assist]] [[debpalash-voicestudio]] [[bytedance-deer-flow]] [[openbmb-voxcpm]] [[rxinnotrstar-rxinns-video-museum]]
+[[huggingface-speech-to-speech]] [[google-gemini-demolab]] [[openbmb-voxcpm]] [[coreyhaines31-marketingskills]] [[gamer92000-echo-dot-assist]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

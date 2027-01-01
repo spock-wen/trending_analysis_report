@@ -38,7 +38,7 @@ Lightpanda: the headless browser designed for AI and automation
 
 ## 相关项目
 
-[[ashhart-tensorfold]] [[bytedance-deer-flow]] [[soxoj-maigret]] [[0x0funky-agent-sprite-forge]] [[firecrawl-firecrawl]]
+[[ladybirdbrowser-ladybird]] [[ashhart-tensorfold]] [[soxoj-maigret]] [[ghostty-org-ghostty]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

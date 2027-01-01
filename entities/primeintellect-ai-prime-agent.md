@@ -38,7 +38,7 @@ A self-improving RLM agent for coding workflows and long-running autonomous task
 
 ## 相关项目
 
-[[shinyobjectz-raea]] [[bytedance-deer-flow]] [[soxoj-maigret]] [[firecrawl-firecrawl]] [[keygraphhq-shannon]]
+[[mattpocock-skills]] [[cursor-plugins]] [[soxoj-maigret]] [[firecrawl-firecrawl]] [[keygraphhq-shannon]]
 
 **所属领域**: [[ai-agent]]
 

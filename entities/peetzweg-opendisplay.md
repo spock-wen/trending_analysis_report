@@ -34,7 +34,7 @@ Free, open-source Sidecar/Duet alternative — use your iPhone or iPad as a true
 
 ## 相关项目
 
-[[mlflow-mlflow]] [[vorssaint-vorssaint-utils]] [[manaflow-ai-cmux]] [[lusor-ai-lusor]] [[firecrawl-firecrawl]]
+[[manaflow-ai-cmux]] [[vorssaint-vorssaint-utils]] [[seemoo-lab-openhaystack]] [[firecrawl-firecrawl]] [[infiniflow-ragflow]]
 
 **所属领域**: [[devops]]
 

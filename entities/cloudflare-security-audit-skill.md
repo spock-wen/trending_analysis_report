@@ -38,7 +38,7 @@ A coding-agent skill for multi-phase security audits with independently verified
 
 ## 相关项目
 
-[[bytedance-deer-flow]] [[f-prompts.chat]] [[rxinnotrstar-rxinns-video-museum]] [[heyputer-everything]] [[coreyhaines31-marketingskills]]
+[[google-gemini-demolab]] [[nvidia-skillevaluator]] [[bittersecurity-decepticon]] [[coreyhaines31-marketingskills]] [[armanlife-arman-vpn-client]]
 
 **所属领域**: [[ai-agent]] [[security]]
 

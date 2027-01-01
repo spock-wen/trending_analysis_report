@@ -35,7 +35,7 @@ UI motion agent, a library of 43+ crafted transitions, a skill that fits your wo
 
 ## 相关项目
 
-[[thisnick-agent-wechat]] [[bytedance-deer-flow]] [[mengto-skills]] [[soxoj-maigret]] [[0x0funky-agent-sprite-forge]]
+[[mengto-skills]] [[ladybirdbrowser-ladybird]] [[thisnick-agent-wechat]] [[soxoj-maigret]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

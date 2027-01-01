@@ -36,7 +36,7 @@ The open framework AI agents use to share knowledge with one another. Pack knowl
 
 ## 相关项目
 
-[[hacksider-deep-live-cam]] [[bytedance-deer-flow]] [[openbmb-voxcpm]] [[rxinnotrstar-rxinns-video-museum]] [[heyputer-everything]]
+[[openbmb-voxcpm]] [[google-gemini-demolab]] [[nvidia-skillevaluator]] [[unslothai-unsloth]] [[coreyhaines31-marketingskills]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
 

@@ -35,7 +35,7 @@ language: "Rust"
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[physicsdolphin-nv-uefi-unlocker]] [[pydantic-monty]] [[bytedance-deer-flow]] [[sergebulaev-linkedin-skills]]
+[[nvidia-skillevaluator]] [[physicsdolphin-nv-uefi-unlocker]] [[coreyhaines31-marketingskills]] [[pbakaus-impeccable]] [[ladybirdbrowser-ladybird]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[data]]
 

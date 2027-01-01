@@ -35,7 +35,7 @@ An advanced guide which might benefit you a lot 🎉 . 韩先凯的人生进阶�
 
 ## 相关项目
 
-[[bytedance-deer-flow]] [[rxinnotrstar-rxinns-video-museum]] [[heyputer-everything]] [[coreyhaines31-marketingskills]] [[soxoj-maigret]]
+[[google-gemini-demolab]] [[coreyhaines31-marketingskills]] [[soxoj-maigret]] [[firecrawl-firecrawl]] [[heyputer-everything]]
 
 **所属领域**: [[ai-agent]]
 

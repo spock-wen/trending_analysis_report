@@ -35,7 +35,7 @@ A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners,
 
 ## 相关项目
 
-[[sergebulaev-linkedin-skills]] [[obra-superpowers]] [[0x0funky-agent-sprite-forge]] [[soxoj-maigret]] [[firecrawl-firecrawl]]
+[[ladybirdbrowser-ladybird]] [[soxoj-maigret]] [[obra-superpowers]] [[panniantong-agent-reach]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[web]] [[cli]]
 

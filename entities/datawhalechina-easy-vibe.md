@@ -36,7 +36,7 @@ language: "JavaScript"
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[hindsightai-hindsight]] [[jamwithai-production-agentic-rag-course]] [[rxinnotrstar-rxinns-video-museum]] [[heyputer-everything]]
+[[google-gemini-demolab]] [[nvidia-skillevaluator]] [[coreyhaines31-marketingskills]] [[mengto-skills]] [[hindsightai-hindsight]]
 
 **所属领域**: [[data]] [[education]]
 

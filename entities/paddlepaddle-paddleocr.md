@@ -37,7 +37,7 @@ Turn any PDF or image document into structured data for your AI. A powerful, lig
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[hacksider-deep-live-cam]] [[openbmb-voxcpm]] [[keygraphhq-shannon]] [[0x0funky-agent-sprite-forge]]
+[[huggingface-speech-to-speech]] [[openbmb-voxcpm]] [[nvidia-skillevaluator]] [[unslothai-unsloth]] [[coreyhaines31-marketingskills]]
 
 **所属领域**: [[ai-agent]] [[data]] [[image-gen]]
 

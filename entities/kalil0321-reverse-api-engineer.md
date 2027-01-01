@@ -38,7 +38,7 @@ Reverse engineer any website into a typed API client. Works with Claude Code, Co
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[sergebulaev-linkedin-skills]] [[obra-superpowers]] [[keygraphhq-shannon]] [[0x0funky-agent-sprite-forge]]
+[[huggingface-speech-to-speech]] [[nvidia-skillevaluator]] [[unslothai-unsloth]] [[ladybirdbrowser-ladybird]] [[soxoj-maigret]]
 
 **所属领域**: [[ai-agent]] [[web]] [[cli]]
 

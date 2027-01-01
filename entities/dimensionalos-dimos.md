@@ -34,5 +34,5 @@ The Dimensional Framework
 
 ## 相关项目
 
-[[bytedance-deer-flow]] [[opendatalab-mineru]] [[0x0funky-agent-sprite-forge]] [[soxoj-maigret]]
+[[huggingface-speech-to-speech]] [[nvidia-skillevaluator]] [[unslothai-unsloth]] [[soxoj-maigret]]
 

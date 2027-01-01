@@ -34,7 +34,7 @@ Declarative Continuous Deployment for Kubernetes
 
 ## 相关项目
 
-[[mlflow-mlflow]] [[hatchet-dev-hatchet]] [[lusor-ai-lusor]] [[firecrawl-firecrawl]] [[armanlife-arman-vpn-client]]
+[[google-osv-scanner]] [[t8y2-motty]] [[firecrawl-firecrawl]] [[infiniflow-ragflow]] [[lusor-ai-lusor]]
 
 **所属领域**: [[devops]]
 

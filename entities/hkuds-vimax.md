@@ -35,7 +35,7 @@ language: "Python"
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[hacksider-deep-live-cam]] [[openbmb-voxcpm]] [[keygraphhq-shannon]] [[0x0funky-agent-sprite-forge]]
+[[huggingface-speech-to-speech]] [[openbmb-voxcpm]] [[nvidia-skillevaluator]] [[unslothai-unsloth]] [[soxoj-maigret]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
 

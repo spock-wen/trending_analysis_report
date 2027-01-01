@@ -37,5 +37,5 @@ IP addresses break, dial keys instead. Modular networking stack in Rust.
 
 ## 相关项目
 
-[[physicsdolphin-nv-uefi-unlocker]] [[fastrepl-anarlog]] [[pydantic-monty]] [[pbakaus-impeccable]]
+[[pbakaus-impeccable]] [[ladybirdbrowser-ladybird]] [[physicsdolphin-nv-uefi-unlocker]] [[alexsjones-llmfit]]
 

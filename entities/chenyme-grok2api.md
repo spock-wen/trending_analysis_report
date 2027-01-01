@@ -35,7 +35,7 @@ Multi-account API gateway for Grok Build, Grok Web, and Grok Console
 
 ## 相关项目
 
-[[sergebulaev-linkedin-skills]] [[obra-superpowers]] [[soxoj-maigret]] [[hatchet-dev-hatchet]] [[0x0funky-agent-sprite-forge]]
+[[ladybirdbrowser-ladybird]] [[soxoj-maigret]] [[google-osv-scanner]] [[obra-superpowers]] [[t8y2-motty]]
 
 **所属领域**: [[web]] [[cli]]
 

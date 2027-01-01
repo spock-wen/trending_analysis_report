@@ -38,7 +38,7 @@ High performance coding agent harness written in Rust, built for heavy multi-age
 
 ## 相关项目
 
-[[physicsdolphin-nv-uefi-unlocker]] [[pydantic-monty]] [[bytedance-deer-flow]] [[fastrepl-anarlog]] [[soxoj-maigret]]
+[[physicsdolphin-nv-uefi-unlocker]] [[pbakaus-impeccable]] [[ladybirdbrowser-ladybird]] [[soxoj-maigret]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[ai-agent]]
 

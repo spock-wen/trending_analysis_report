@@ -38,7 +38,7 @@ The open-source app everyone uses to manage agents at work
 
 ## 相关项目
 
-[[shinyobjectz-raea]] [[nousresearch-hermes-agent]] [[google-research-harness2]] [[bytedance-deer-flow]] [[sergebulaev-linkedin-skills]]
+[[mattpocock-skills]] [[cursor-plugins]] [[google-or-tools]] [[soxoj-maigret]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[science]]
 

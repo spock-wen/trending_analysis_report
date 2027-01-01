@@ -38,7 +38,7 @@ Reverse Engineering / Authorized Penetration Testing / Security Research Skill R
 
 ## 相关项目
 
-[[raphire-win11debloat]] [[nousresearch-hermes-agent]] [[bytedance-deer-flow]] [[sergebulaev-linkedin-skills]] [[f-prompts.chat]]
+[[bittersecurity-decepticon]] [[nvidia-skillevaluator]] [[bwya77-vscode-dark-islands]] [[actions-runner-images]] [[raphire-win11debloat]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[security]] [[science]]
 

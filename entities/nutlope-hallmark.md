@@ -38,7 +38,7 @@ Anti-AI-slop design skill for Claude Code, Cursor, and Codex.
 
 ## 相关项目
 
-[[bytedance-deer-flow]] [[xiaomingx-ai-money-maker-handbook]] [[soxoj-maigret]] [[0x0funky-agent-sprite-forge]] [[firecrawl-firecrawl]]
+[[diolinux-photogimp]] [[ladybirdbrowser-ladybird]] [[soxoj-maigret]] [[firecrawl-firecrawl]] [[xiaomingx-ai-money-maker-handbook]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

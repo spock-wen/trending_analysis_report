@@ -34,5 +34,5 @@ No description
 
 ## 相关项目
 
-[[openai-openai-cookbook]] [[lyogavin-airllm]] [[patchy631-ai-engineering-hub]] [[xiaolai-the-craft-of-selfteaching]]
+[[lyogavin-airllm]] [[openai-openai-cookbook]] [[patchy631-ai-engineering-hub]] [[xiaolai-the-craft-of-selfteaching]]
 

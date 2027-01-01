@@ -38,7 +38,7 @@ Open-source live-chat, email support, omni-channel desk. An alternative to Inter
 
 ## 相关项目
 
-[[bytedance-deer-flow]] [[rails-rails]] [[keygraphhq-shannon]] [[soxoj-maigret]] [[docusealco-docuseal]]
+[[we-promise-sure]] [[docusealco-docuseal]] [[soxoj-maigret]] [[rails-rails]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[ai-agent]]
 

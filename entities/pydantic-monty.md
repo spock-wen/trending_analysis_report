@@ -35,7 +35,7 @@ A secure Python sandbox, written in Rust, for code written by AI.
 
 ## 相关项目
 
-[[physicsdolphin-nv-uefi-unlocker]] [[bytedance-deer-flow]] [[fastrepl-anarlog]] [[soxoj-maigret]] [[pbakaus-impeccable]]
+[[physicsdolphin-nv-uefi-unlocker]] [[pbakaus-impeccable]] [[ladybirdbrowser-ladybird]] [[soxoj-maigret]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[ai-agent]]
 

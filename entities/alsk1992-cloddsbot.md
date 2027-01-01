@@ -36,7 +36,7 @@ Open Source AI trading agent that operates autonomously across 1000+ markets - P
 
 ## 相关项目
 
-[[shinyobjectz-raea]] [[php-php-src]] [[bytedance-deer-flow]] [[yushui2022-moltskin-browser]] [[zeux-meshoptimizer]]
+[[mattpocock-skills]] [[zeux-meshoptimizer]] [[cursor-plugins]] [[php-php-src]] [[soxoj-maigret]]
 
 **所属领域**: [[ai-agent]] [[erp]]
 

@@ -34,7 +34,7 @@ A simple tool for coordinating several AI agents.
 
 ## 相关项目
 
-[[penpot-penpot]] [[bytedance-deer-flow]] [[soxoj-maigret]] [[keygraphhq-shannon]] [[mattpocock-skills]]
+[[penpot-penpot]] [[soxoj-maigret]] [[firecrawl-firecrawl]] [[keygraphhq-shannon]] [[mattpocock-skills]]
 
 **所属领域**: [[ai-agent]]
 

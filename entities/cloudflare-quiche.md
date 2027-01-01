@@ -35,7 +35,7 @@ language: "Rust"
 
 ## 相关项目
 
-[[physicsdolphin-nv-uefi-unlocker]] [[pydantic-monty]] [[fastrepl-anarlog]] [[soxoj-maigret]] [[0x0funky-agent-sprite-forge]]
+[[physicsdolphin-nv-uefi-unlocker]] [[pbakaus-impeccable]] [[ladybirdbrowser-ladybird]] [[soxoj-maigret]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[web]]
 

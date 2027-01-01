@@ -38,7 +38,7 @@ The agent that grows with you
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[google-research-harness2]] [[keygraphhq-shannon]] [[0x0funky-agent-sprite-forge]] [[soxoj-maigret]]
+[[huggingface-speech-to-speech]] [[nvidia-skillevaluator]] [[unslothai-unsloth]] [[google-or-tools]] [[soxoj-maigret]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

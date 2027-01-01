@@ -37,7 +37,7 @@ YuE2: frontier music generation with symbolic planning, zero-shot covers, and ag
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[gamer92000-echo-dot-assist]] [[debpalash-voicestudio]] [[hacksider-deep-live-cam]] [[openbmb-voxcpm]]
+[[huggingface-speech-to-speech]] [[openbmb-voxcpm]] [[nvidia-skillevaluator]] [[unslothai-unsloth]] [[gamer92000-echo-dot-assist]]
 
 **所属领域**: [[ai-agent]] [[image-gen]] [[audio]]
 

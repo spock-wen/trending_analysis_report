@@ -34,7 +34,7 @@ language: "HTML"
 
 ## 相关项目
 
-[[thisnick-agent-wechat]] [[hacksider-deep-live-cam]] [[openbmb-voxcpm]] [[mengto-skills]] [[soxoj-maigret]]
+[[openbmb-voxcpm]] [[nvidia-skillevaluator]] [[unslothai-unsloth]] [[jakubantalik-transitions.dev]] [[mengto-skills]]
 
 **所属领域**: [[web]] [[image-gen]]
 

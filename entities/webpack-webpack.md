@@ -34,7 +34,7 @@ A bundler for javascript and friends. Packs many modules into a few bundled asse
 
 ## 相关项目
 
-[[hacksider-deep-live-cam]] [[openbmb-voxcpm]] [[rxinnotrstar-rxinns-video-museum]] [[heyputer-everything]] [[coreyhaines31-marketingskills]]
+[[openbmb-voxcpm]] [[google-gemini-demolab]] [[nvidia-skillevaluator]] [[unslothai-unsloth]] [[coreyhaines31-marketingskills]]
 
 **所属领域**: [[web]] [[image-gen]]
 

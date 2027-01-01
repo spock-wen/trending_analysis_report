@@ -36,7 +36,7 @@ Offline, privacy-first grammar checker. Fast, open-source, Rust-powered
 
 ## 相关项目
 
-[[physicsdolphin-nv-uefi-unlocker]] [[pydantic-monty]] [[f-prompts.chat]] [[fastrepl-anarlog]] [[bittersecurity-decepticon]]
+[[bittersecurity-decepticon]] [[nvidia-skillevaluator]] [[physicsdolphin-nv-uefi-unlocker]] [[pbakaus-impeccable]] [[ladybirdbrowser-ladybird]]
 
 **所属领域**: [[security]]
 

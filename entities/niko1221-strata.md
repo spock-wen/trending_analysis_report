@@ -36,7 +36,7 @@ Big AI models on any consumer hardware: one-click install for Windows / Linux / 
 
 ## 相关项目
 
-[[deepseek-ai-3fs]] [[qbittorrent-qbittorrent]] [[zeux-meshoptimizer]] [[bytedance-deer-flow]] [[sergebulaev-linkedin-skills]]
+[[zeux-meshoptimizer]] [[google-or-tools]] [[deepseek-ai-3fs]] [[soxoj-maigret]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

@@ -37,7 +37,7 @@ language: "Python"
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[php-php-src]] [[nousresearch-hermes-agent]] [[google-research-harness2]] [[sergebulaev-linkedin-skills]]
+[[huggingface-speech-to-speech]] [[nvidia-skillevaluator]] [[unslothai-unsloth]] [[zeux-meshoptimizer]] [[google-or-tools]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[erp]] [[science]]
 

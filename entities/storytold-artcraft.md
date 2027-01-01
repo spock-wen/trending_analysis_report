@@ -38,5 +38,5 @@ ArtCraft is an intentional crafting engine for artists, designers, and filmmaker
 
 ## 相关项目
 
-[[physicsdolphin-nv-uefi-unlocker]] [[fastrepl-anarlog]] [[pydantic-monty]] [[pbakaus-impeccable]]
+[[pbakaus-impeccable]] [[ladybirdbrowser-ladybird]] [[physicsdolphin-nv-uefi-unlocker]] [[alexsjones-llmfit]]
 

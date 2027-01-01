@@ -35,5 +35,5 @@ An extremely fast Python linter and code formatter, written in Rust.
 
 ## 相关项目
 
-[[physicsdolphin-nv-uefi-unlocker]] [[fastrepl-anarlog]] [[pydantic-monty]] [[pbakaus-impeccable]]
+[[pbakaus-impeccable]] [[ladybirdbrowser-ladybird]] [[physicsdolphin-nv-uefi-unlocker]] [[alexsjones-llmfit]]
 

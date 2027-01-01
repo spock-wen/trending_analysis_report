@@ -37,7 +37,7 @@ Ansible is a radically simple IT automation platform that makes your application
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[mlflow-mlflow]] [[keygraphhq-shannon]] [[0x0funky-agent-sprite-forge]] [[soxoj-maigret]]
+[[huggingface-speech-to-speech]] [[nvidia-skillevaluator]] [[unslothai-unsloth]] [[ladybirdbrowser-ladybird]] [[soxoj-maigret]]
 
 **所属领域**: [[ai-agent]] [[web]] [[devops]]
 

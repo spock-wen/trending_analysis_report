@@ -38,7 +38,7 @@ High-performance code intelligence MCP server. Indexes codebases into a persiste
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[genymobile-scrcpy]] [[php-php-src]] [[bytedance-deer-flow]] [[antirez-ds4]]
+[[nvidia-skillevaluator]] [[mattpocock-skills]] [[gamer92000-echo-dot-assist]] [[php-php-src]] [[coreyhaines31-marketingskills]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

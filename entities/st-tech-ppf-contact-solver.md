@@ -34,7 +34,7 @@ A contact solver for physics-based simulations involving 👚 shells, 🪵 solid
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[sergebulaev-linkedin-skills]] [[obra-superpowers]] [[0x0funky-agent-sprite-forge]] [[soxoj-maigret]]
+[[huggingface-speech-to-speech]] [[nvidia-skillevaluator]] [[unslothai-unsloth]] [[soxoj-maigret]] [[obra-superpowers]]
 
 **所属领域**: [[cli]]
 

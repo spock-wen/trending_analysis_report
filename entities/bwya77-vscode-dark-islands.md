@@ -34,7 +34,7 @@ VSCode theme based off the easemate IDE and Jetbrains islands theme
 
 ## 相关项目
 
-[[raphire-win11debloat]] [[bytedance-deer-flow]] [[sergebulaev-linkedin-skills]] [[obra-superpowers]] [[soxoj-maigret]]
+[[zhaoxuya520-reverse-skill]] [[actions-runner-images]] [[raphire-win11debloat]] [[soxoj-maigret]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

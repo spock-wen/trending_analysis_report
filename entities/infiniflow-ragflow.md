@@ -38,7 +38,7 @@ RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engi
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[mlflow-mlflow]] [[hacksider-deep-live-cam]] [[bytedance-deer-flow]] [[openbmb-voxcpm]]
+[[openbmb-voxcpm]] [[nvidia-skillevaluator]] [[unslothai-unsloth]] [[coreyhaines31-marketingskills]] [[opendatalab-mineru]]
 
 **所属领域**: [[ai-agent]] [[data]] [[devops]] [[image-gen]]
 

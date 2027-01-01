@@ -35,7 +35,7 @@ yoink any video from your terminal. no shady ads.
 
 ## 相关项目
 
-[[shinyobjectz-raea]] [[sergebulaev-linkedin-skills]] [[obra-superpowers]] [[firecrawl-firecrawl]] [[panniantong-agent-reach]]
+[[mattpocock-skills]] [[cursor-plugins]] [[obra-superpowers]] [[panniantong-agent-reach]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[cli]]
 

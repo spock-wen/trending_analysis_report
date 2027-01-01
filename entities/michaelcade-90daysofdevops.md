@@ -34,7 +34,7 @@ This repository started out as a learning in public project for myself and has n
 
 ## 相关项目
 
-[[mlflow-mlflow]] [[hindsightai-hindsight]] [[sergebulaev-linkedin-skills]] [[jamwithai-production-agentic-rag-course]] [[obra-superpowers]]
+[[nvm-sh-nvm]] [[mengto-skills]] [[hindsightai-hindsight]] [[obra-superpowers]] [[panniantong-agent-reach]]
 
 **所属领域**: [[cli]] [[devops]] [[education]]
 

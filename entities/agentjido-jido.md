@@ -34,7 +34,7 @@ language: "Elixir"
 
 ## 相关项目
 
-[[teslamate-org-teslamate]] [[bytedance-deer-flow]] [[soxoj-maigret]] [[keygraphhq-shannon]] [[plausible-analytics]]
+[[teslamate-org-teslamate]] [[plausible-analytics]] [[soxoj-maigret]] [[firecrawl-firecrawl]] [[keygraphhq-shannon]]
 
 **所属领域**: [[ai-agent]]
 

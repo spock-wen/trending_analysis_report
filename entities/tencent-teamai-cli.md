@@ -35,7 +35,7 @@ Make Every Team AI Native
 
 ## 相关项目
 
-[[shinyobjectz-raea]] [[bytedance-deer-flow]] [[sergebulaev-linkedin-skills]] [[obra-superpowers]] [[soxoj-maigret]]
+[[mattpocock-skills]] [[cursor-plugins]] [[soxoj-maigret]] [[obra-superpowers]] [[panniantong-agent-reach]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

@@ -34,7 +34,7 @@ SwiftUI agent skill for Claude Code, Codex, and other AI tools.
 
 ## 相关项目
 
-[[keygraphhq-shannon]] [[bytedance-deer-flow]] [[soxoj-maigret]] [[mattpocock-skills]]
+[[keygraphhq-shannon]] [[mattpocock-skills]] [[firecrawl-firecrawl]] [[soxoj-maigret]]
 
 **所属领域**: [[ai-agent]]
 

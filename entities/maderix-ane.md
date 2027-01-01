@@ -34,7 +34,7 @@ Training neural networks on Apple Neural Engine via reverse-engineered private A
 
 ## 相关项目
 
-[[pookjw-hermesenabler]] [[bytedance-deer-flow]] [[soxoj-maigret]] [[keygraphhq-shannon]] [[mattpocock-skills]]
+[[soxoj-maigret]] [[firecrawl-firecrawl]] [[keygraphhq-shannon]] [[mattpocock-skills]] [[pookjw-hermesenabler]]
 
 **所属领域**: [[ai-agent]]
 

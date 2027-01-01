@@ -35,5 +35,5 @@ A cross-platform Electron Desktop App to stream and download any Movie, TV Serie
 
 ## 相关项目
 
-[[heyputer-everything]] [[rxinnotrstar-rxinns-video-museum]] [[coreyhaines31-marketingskills]] [[google-gemini-demolab]]
+[[coreyhaines31-marketingskills]] [[google-gemini-demolab]] [[davidhdev-react-bits]] [[heyputer-everything]]
 

@@ -35,7 +35,7 @@ Create Reddit Videos with just✨ one command ✨
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[sergebulaev-linkedin-skills]] [[obra-superpowers]] [[0x0funky-agent-sprite-forge]] [[soxoj-maigret]]
+[[huggingface-speech-to-speech]] [[nvidia-skillevaluator]] [[unslothai-unsloth]] [[soxoj-maigret]] [[obra-superpowers]]
 
 **所属领域**: [[cli]]
 

@@ -34,7 +34,7 @@ A WiFi security auditing software
 
 ## 相关项目
 
-[[physicsdolphin-nv-uefi-unlocker]] [[pydantic-monty]] [[bytedance-deer-flow]] [[f-prompts.chat]] [[fastrepl-anarlog]]
+[[bittersecurity-decepticon]] [[nvidia-skillevaluator]] [[physicsdolphin-nv-uefi-unlocker]] [[pbakaus-impeccable]] [[ladybirdbrowser-ladybird]]
 
 **所属领域**: [[ai-agent]] [[security]]
 

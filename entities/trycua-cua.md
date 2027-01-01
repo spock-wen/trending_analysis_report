@@ -38,7 +38,7 @@ Scale computer-use 2.0 with open-source drivers, cross-OS fleets, and benchmarks
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[physicsdolphin-nv-uefi-unlocker]] [[pydantic-monty]] [[hacksider-deep-live-cam]] [[bytedance-deer-flow]]
+[[openbmb-voxcpm]] [[nvidia-skillevaluator]] [[unslothai-unsloth]] [[physicsdolphin-nv-uefi-unlocker]] [[coreyhaines31-marketingskills]]
 
 **所属领域**: [[ai-agent]] [[data]] [[image-gen]]
 

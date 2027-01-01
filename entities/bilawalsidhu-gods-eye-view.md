@@ -38,7 +38,7 @@ A spy satellite simulator in your browser, except the data is real. Live open so
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[rxinnotrstar-rxinns-video-museum]] [[heyputer-everything]] [[coreyhaines31-marketingskills]] [[soxoj-maigret]]
+[[google-gemini-demolab]] [[nvidia-skillevaluator]] [[coreyhaines31-marketingskills]] [[ladybirdbrowser-ladybird]] [[opendatalab-mineru]]
 
 **所属领域**: [[web]] [[data]]
 

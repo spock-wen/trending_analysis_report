@@ -35,7 +35,7 @@ Download Udemy and Hotmart courses, YouTube videos, music and books — 1,800+ s
 
 ## 相关项目
 
-[[physicsdolphin-nv-uefi-unlocker]] [[pydantic-monty]] [[hindsightai-hindsight]] [[debpalash-voicestudio]] [[sergebulaev-linkedin-skills]]
+[[huggingface-speech-to-speech]] [[openbmb-voxcpm]] [[physicsdolphin-nv-uefi-unlocker]] [[gamer92000-echo-dot-assist]] [[mengto-skills]]
 
 **所属领域**: [[cli]] [[education]] [[audio]]
 

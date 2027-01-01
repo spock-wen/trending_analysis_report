@@ -36,7 +36,7 @@ A unified library of SOTA model optimization techniques like quantization, disti
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[mlflow-mlflow]] [[hindsightai-hindsight]] [[jamwithai-production-agentic-rag-course]] [[keygraphhq-shannon]]
+[[huggingface-speech-to-speech]] [[nvidia-skillevaluator]] [[unslothai-unsloth]] [[mengto-skills]] [[hindsightai-hindsight]]
 
 **所属领域**: [[ai-agent]] [[devops]] [[education]]
 

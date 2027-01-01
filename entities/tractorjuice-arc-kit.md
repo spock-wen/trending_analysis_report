@@ -34,7 +34,7 @@ Enterprise Architecture Governance & Vendor Procurement Toolkit
 
 ## 相关项目
 
-[[thisnick-agent-wechat]] [[php-php-src]] [[yushui2022-moltskin-browser]] [[zeux-meshoptimizer]] [[obra-superpowers]]
+[[jakubantalik-transitions.dev]] [[zeux-meshoptimizer]] [[mengto-skills]] [[ladybirdbrowser-ladybird]] [[thisnick-agent-wechat]]
 
 **所属领域**: [[web]] [[erp]]
 

@@ -35,5 +35,5 @@ A self-hosted travel/trip planner with real-time collaboration, interactive maps
 
 ## 相关项目
 
-[[keygraphhq-shannon]] [[firecrawl-firecrawl]] [[shinyobjectz-raea]] [[cursor-plugins]]
+[[keygraphhq-shannon]] [[shinyobjectz-raea]] [[firecrawl-firecrawl]] [[cursor-plugins]]
 

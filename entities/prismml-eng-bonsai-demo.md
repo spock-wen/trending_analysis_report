@@ -35,7 +35,7 @@ Bonsai Demo
 
 ## 相关项目
 
-[[bytedance-deer-flow]] [[sergebulaev-linkedin-skills]] [[obra-superpowers]] [[nvm-sh-nvm]] [[mjmirza-app-store-compliance]]
+[[nvm-sh-nvm]] [[soxoj-maigret]] [[obra-superpowers]] [[panniantong-agent-reach]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

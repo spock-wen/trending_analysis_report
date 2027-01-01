@@ -34,7 +34,7 @@ language: "Kotlin"
 
 ## 相关项目
 
-[[ravindu644-droidspaces-oss]] [[bannedbook-fanqiang]] [[soxoj-maigret]] [[mahlernim-google-timeline-visualizer]] [[0x0funky-agent-sprite-forge]]
+[[android-skills]] [[mahlernim-google-timeline-visualizer]] [[ladybirdbrowser-ladybird]] [[soxoj-maigret]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[web]]
 

@@ -38,7 +38,7 @@ Lightning-Fast, On-Device, Multilingual TTS running natively via ONNX.
 
 ## 相关项目
 
-[[vorssaint-vorssaint-utils]] [[debpalash-voicestudio]] [[manaflow-ai-cmux]] [[openbmb-voxcpm]] [[xtool-org-xtool]]
+[[huggingface-speech-to-speech]] [[openbmb-voxcpm]] [[manaflow-ai-cmux]] [[vorssaint-vorssaint-utils]] [[seemoo-lab-openhaystack]]
 
 **所属领域**: [[audio]]
 

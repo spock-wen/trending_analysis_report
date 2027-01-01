@@ -38,7 +38,7 @@ A meta-skill that designs domain-specific agent teams, defines specialized agent
 
 ## 相关项目
 
-[[thisnick-agent-wechat]] [[bytedance-deer-flow]] [[mengto-skills]] [[soxoj-maigret]] [[0x0funky-agent-sprite-forge]]
+[[jakubantalik-transitions.dev]] [[mengto-skills]] [[ladybirdbrowser-ladybird]] [[thisnick-agent-wechat]] [[soxoj-maigret]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

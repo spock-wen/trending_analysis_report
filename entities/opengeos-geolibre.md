@@ -36,7 +36,7 @@ A lightweight, cloud-native GIS platform for visualizing, exploring, and analyzi
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[shinyobjectz-raea]] [[coreyhaines31-marketingskills]] [[soxoj-maigret]] [[0x0funky-agent-sprite-forge]]
+[[nvidia-skillevaluator]] [[cursor-plugins]] [[coreyhaines31-marketingskills]] [[ladybirdbrowser-ladybird]] [[opendatalab-mineru]]
 
 **所属领域**: [[web]] [[data]]
 

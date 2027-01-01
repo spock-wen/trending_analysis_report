@@ -36,7 +36,7 @@ Paused. Updates: thisnick.me/updates
 
 ## 相关项目
 
-[[bytedance-deer-flow]] [[mengto-skills]] [[soxoj-maigret]] [[0x0funky-agent-sprite-forge]] [[firecrawl-firecrawl]]
+[[jakubantalik-transitions.dev]] [[mengto-skills]] [[ladybirdbrowser-ladybird]] [[soxoj-maigret]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

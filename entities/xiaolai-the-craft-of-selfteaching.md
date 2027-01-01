@@ -34,7 +34,7 @@ One has no future if one couldn't teach themself.
 
 ## 相关项目
 
-[[lyogavin-airllm]] [[hindsightai-hindsight]] [[openai-openai-cookbook]] [[bytedance-deer-flow]] [[jamwithai-production-agentic-rag-course]]
+[[mengto-skills]] [[hindsightai-hindsight]] [[soxoj-maigret]] [[jamwithai-production-agentic-rag-course]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

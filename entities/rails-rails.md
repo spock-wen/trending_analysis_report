@@ -34,7 +34,7 @@ Ruby on Rails
 
 ## 相关项目
 
-[[bytedance-deer-flow]] [[keygraphhq-shannon]] [[soxoj-maigret]] [[docusealco-docuseal]] [[we-promise-sure]]
+[[we-promise-sure]] [[docusealco-docuseal]] [[soxoj-maigret]] [[firecrawl-firecrawl]] [[chatwoot-chatwoot]]
 
 **所属领域**: [[ai-agent]]
 

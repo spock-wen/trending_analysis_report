@@ -37,5 +37,5 @@ An Open Source implementation of Notebook LM with more flexibility and features
 
 ## 相关项目
 
-[[keygraphhq-shannon]] [[firecrawl-firecrawl]] [[shinyobjectz-raea]] [[cursor-plugins]]
+[[keygraphhq-shannon]] [[shinyobjectz-raea]] [[firecrawl-firecrawl]] [[cursor-plugins]]
 

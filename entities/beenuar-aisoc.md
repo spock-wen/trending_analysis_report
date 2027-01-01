@@ -34,7 +34,7 @@ Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[hacksider-deep-live-cam]] [[f-prompts.chat]] [[openbmb-voxcpm]] [[keygraphhq-shannon]]
+[[huggingface-speech-to-speech]] [[bittersecurity-decepticon]] [[nvidia-skillevaluator]] [[unslothai-unsloth]] [[openbmb-voxcpm]]
 
 **所属领域**: [[ai-agent]] [[security]] [[image-gen]]
 

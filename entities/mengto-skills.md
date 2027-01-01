@@ -36,7 +36,7 @@ Agent skills for designers and builders using Codex, Claude, Cursor, and other A
 
 ## 相关项目
 
-[[thisnick-agent-wechat]] [[hindsightai-hindsight]] [[bytedance-deer-flow]] [[jamwithai-production-agentic-rag-course]] [[soxoj-maigret]]
+[[jakubantalik-transitions.dev]] [[nvidia-warp]] [[ladybirdbrowser-ladybird]] [[thisnick-agent-wechat]] [[hindsightai-hindsight]]
 
 **所属领域**: [[ai-agent]] [[web]] [[education]]
 

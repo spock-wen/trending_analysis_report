@@ -35,7 +35,7 @@ DeepEP: an efficient expert-parallel communication library
 
 ## 相关项目
 
-[[bytedance-deer-flow]] [[soxoj-maigret]] [[moonshotai-flashkda]] [[keygraphhq-shannon]] [[deepseek-ai-deepgemm]]
+[[deepseek-ai-deepgemm]] [[soxoj-maigret]] [[firecrawl-firecrawl]] [[moonshotai-flashkda]] [[keygraphhq-shannon]]
 
 **所属领域**: [[ai-agent]]
 

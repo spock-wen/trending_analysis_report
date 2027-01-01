@@ -36,7 +36,7 @@ Graphics Creation Tools
 
 ## 相关项目
 
-[[genymobile-scrcpy]] [[php-php-src]] [[bytedance-deer-flow]] [[antirez-ds4]] [[keygraphhq-shannon]]
+[[mattpocock-skills]] [[gamer92000-echo-dot-assist]] [[php-php-src]] [[soxoj-maigret]] [[genymobile-scrcpy]]
 
 **所属领域**: [[ai-agent]]
 

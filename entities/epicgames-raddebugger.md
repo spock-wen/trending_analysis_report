@@ -35,5 +35,5 @@ A native, user-mode, multi-process, graphical debugger.
 
 ## 相关项目
 
-[[gamer92000-echo-dot-assist]] [[antirez-ds4]] [[genymobile-scrcpy]] [[php-php-src]]
+[[gamer92000-echo-dot-assist]] [[antirez-ds4]] [[php-php-src]] [[genymobile-scrcpy]]
 

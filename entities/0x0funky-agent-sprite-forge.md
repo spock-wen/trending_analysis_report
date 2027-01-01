@@ -38,7 +38,7 @@ Agent skills that turn a request into 2D game art: characters, moves, maps, and 
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[keygraphhq-shannon]] [[soxoj-maigret]] [[firecrawl-firecrawl]] [[bytedance-deer-flow]]
+[[huggingface-speech-to-speech]] [[nvidia-skillevaluator]] [[unslothai-unsloth]] [[ladybirdbrowser-ladybird]] [[soxoj-maigret]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

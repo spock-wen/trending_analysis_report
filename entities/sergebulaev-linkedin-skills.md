@@ -36,7 +36,7 @@ Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sou
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[obra-superpowers]] [[keygraphhq-shannon]] [[0x0funky-agent-sprite-forge]] [[soxoj-maigret]]
+[[huggingface-speech-to-speech]] [[nvidia-skillevaluator]] [[unslothai-unsloth]] [[soxoj-maigret]] [[obra-superpowers]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

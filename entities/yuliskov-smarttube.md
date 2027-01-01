@@ -35,5 +35,5 @@ Browse media content with your own rules on Android TV
 
 ## 相关项目
 
-[[unitycatalog-unitycatalog]] [[elastic-elasticsearch]] [[thealgorithms-java]] [[floci-io-floci]]
+[[unitycatalog-unitycatalog]] [[elastic-elasticsearch]] [[floci-io-floci]] [[thealgorithms-java]]
 

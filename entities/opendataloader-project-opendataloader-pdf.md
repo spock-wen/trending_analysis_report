@@ -38,7 +38,7 @@ PDF Parser for AI-ready data. Automate PDF accessibility. Open-source.
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[floci-io-floci]] [[bytedance-deer-flow]] [[thealgorithms-java]] [[coreyhaines31-marketingskills]]
+[[nvidia-skillevaluator]] [[coreyhaines31-marketingskills]] [[floci-io-floci]] [[opendatalab-mineru]] [[soxoj-maigret]]
 
 **所属领域**: [[ai-agent]] [[data]]
 

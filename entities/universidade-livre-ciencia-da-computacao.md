@@ -34,7 +34,7 @@ language: ""
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[infiniflow-ragflow]] [[alibaba-open-code-review]] [[coreyhaines31-marketingskills]]
+[[coreyhaines31-marketingskills]] [[nvidia-skillevaluator]] [[opendatalab-mineru]] [[google-osv-scanner]]
 
 **所属领域**: [[data]]
 

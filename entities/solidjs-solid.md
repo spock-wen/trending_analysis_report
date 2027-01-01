@@ -34,5 +34,5 @@ A declarative, efficient, and flexible JavaScript library for building user inte
 
 ## 相关项目
 
-[[keygraphhq-shannon]] [[firecrawl-firecrawl]] [[shinyobjectz-raea]] [[cursor-plugins]]
+[[keygraphhq-shannon]] [[shinyobjectz-raea]] [[firecrawl-firecrawl]] [[cursor-plugins]]
 

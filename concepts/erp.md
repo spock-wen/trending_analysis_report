@@ -1,7 +1,7 @@
 ---
 title: "erp"
 created: 2026-05-20
-updated: 2027-01-01
+updated: 2027-01-02
 type: concept
 tags: [erp]
 confidence: medium

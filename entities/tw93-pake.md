@@ -35,7 +35,7 @@ language: "Rust"
 
 ## 相关项目
 
-[[physicsdolphin-nv-uefi-unlocker]] [[pydantic-monty]] [[sergebulaev-linkedin-skills]] [[obra-superpowers]] [[fastrepl-anarlog]]
+[[physicsdolphin-nv-uefi-unlocker]] [[pbakaus-impeccable]] [[ladybirdbrowser-ladybird]] [[soxoj-maigret]] [[obra-superpowers]]
 
 **所属领域**: [[web]] [[cli]]
 

@@ -36,7 +36,7 @@ Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanni
 
 ## 相关项目
 
-[[shinyobjectz-raea]] [[mlflow-mlflow]] [[bytedance-deer-flow]] [[sergebulaev-linkedin-skills]] [[obra-superpowers]]
+[[mattpocock-skills]] [[cursor-plugins]] [[soxoj-maigret]] [[obra-superpowers]] [[panniantong-agent-reach]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[devops]]
 

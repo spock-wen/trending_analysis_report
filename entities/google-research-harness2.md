@@ -36,7 +36,7 @@ No description
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[nousresearch-hermes-agent]] [[0x0funky-agent-sprite-forge]] [[soxoj-maigret]] [[bytedance-deer-flow]]
+[[huggingface-speech-to-speech]] [[nvidia-skillevaluator]] [[unslothai-unsloth]] [[google-or-tools]] [[soxoj-maigret]]
 
 **所属领域**: [[science]]
 

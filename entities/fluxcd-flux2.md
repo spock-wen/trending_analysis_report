@@ -34,5 +34,5 @@ Open and extensible continuous delivery solution for Kubernetes. Powered by GitO
 
 ## 相关项目
 
-[[infiniflow-ragflow]] [[alibaba-open-code-review]] [[armanlife-arman-vpn-client]] [[hatchet-dev-hatchet]]
+[[t8y2-motty]] [[hatchet-dev-hatchet]] [[infiniflow-ragflow]] [[google-osv-scanner]]
 

@@ -36,7 +36,7 @@ Hindsight: Agent Memory That Learns
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[jamwithai-production-agentic-rag-course]] [[keygraphhq-shannon]] [[0x0funky-agent-sprite-forge]] [[soxoj-maigret]]
+[[huggingface-speech-to-speech]] [[nvidia-skillevaluator]] [[unslothai-unsloth]] [[mengto-skills]] [[soxoj-maigret]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

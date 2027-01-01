@@ -37,7 +37,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[shinyobjectz-raea]] [[hacksider-deep-live-cam]] [[bytedance-deer-flow]] [[sergebulaev-linkedin-skills]] [[f-prompts.chat]]
+[[openbmb-voxcpm]] [[bittersecurity-decepticon]] [[nvidia-skillevaluator]] [[unslothai-unsloth]] [[mattpocock-skills]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[security]] [[image-gen]]
 

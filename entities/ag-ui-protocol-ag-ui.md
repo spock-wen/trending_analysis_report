@@ -38,7 +38,7 @@ AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applicati
 
 ## 相关项目
 
-[[shinyobjectz-raea]] [[bytedance-deer-flow]] [[soxoj-maigret]] [[0x0funky-agent-sprite-forge]] [[firecrawl-firecrawl]]
+[[mattpocock-skills]] [[cursor-plugins]] [[ladybirdbrowser-ladybird]] [[soxoj-maigret]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[ai-agent]] [[web]]
 

@@ -35,7 +35,7 @@ Desktop app to generate 3D models from images or prompt using local AI — runs 
 
 ## 相关项目
 
-[[shinyobjectz-raea]] [[hacksider-deep-live-cam]] [[bytedance-deer-flow]] [[openbmb-voxcpm]] [[soxoj-maigret]]
+[[openbmb-voxcpm]] [[nvidia-skillevaluator]] [[unslothai-unsloth]] [[mattpocock-skills]] [[cursor-plugins]]
 
 **所属领域**: [[ai-agent]] [[image-gen]]
 

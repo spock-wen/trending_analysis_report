@@ -37,7 +37,7 @@ A gallery that showcases on-device ML/GenAI use cases and allows people to try a
 
 ## 相关项目
 
-[[ravindu644-droidspaces-oss]] [[bytedance-deer-flow]] [[bannedbook-fanqiang]] [[soxoj-maigret]] [[mahlernim-google-timeline-visualizer]]
+[[android-skills]] [[mahlernim-google-timeline-visualizer]] [[soxoj-maigret]] [[firecrawl-firecrawl]] [[keygraphhq-shannon]]
 
 **所属领域**: [[ai-agent]]
 

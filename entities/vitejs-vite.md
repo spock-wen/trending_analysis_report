@@ -36,7 +36,7 @@ Next generation frontend tooling. It's fast!
 
 ## 相关项目
 
-[[shinyobjectz-raea]] [[hacksider-deep-live-cam]] [[openbmb-voxcpm]] [[soxoj-maigret]] [[0x0funky-agent-sprite-forge]]
+[[openbmb-voxcpm]] [[nvidia-skillevaluator]] [[unslothai-unsloth]] [[cursor-plugins]] [[ladybirdbrowser-ladybird]]
 
 **所属领域**: [[web]] [[image-gen]]
 

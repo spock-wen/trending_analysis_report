@@ -38,7 +38,7 @@ Makes your AI agent think like the laziest senior dev in the room. The best code
 
 ## 相关项目
 
-[[bytedance-deer-flow]] [[rxinnotrstar-rxinns-video-museum]] [[heyputer-everything]] [[coreyhaines31-marketingskills]] [[soxoj-maigret]]
+[[google-gemini-demolab]] [[coreyhaines31-marketingskills]] [[soxoj-maigret]] [[firecrawl-firecrawl]] [[heyputer-everything]]
 
 **所属领域**: [[ai-agent]]
 

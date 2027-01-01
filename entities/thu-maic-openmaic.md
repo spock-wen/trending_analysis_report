@@ -38,7 +38,7 @@ Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learnin
 
 ## 相关项目
 
-[[shinyobjectz-raea]] [[hindsightai-hindsight]] [[bytedance-deer-flow]] [[sergebulaev-linkedin-skills]] [[jamwithai-production-agentic-rag-course]]
+[[mattpocock-skills]] [[cursor-plugins]] [[mengto-skills]] [[hindsightai-hindsight]] [[soxoj-maigret]]
 
 **所属领域**: [[ai-agent]] [[cli]] [[education]]
 

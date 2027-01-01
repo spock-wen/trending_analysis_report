@@ -35,7 +35,7 @@ Fault-tolerant, highly scalable GPU orchestration, and a machine learning framew
 
 ## 相关项目
 
-[[lyogavin-airllm]] [[hindsightai-hindsight]] [[openai-openai-cookbook]] [[bytedance-deer-flow]] [[jamwithai-production-agentic-rag-course]]
+[[xiaolai-the-craft-of-selfteaching]] [[mengto-skills]] [[hindsightai-hindsight]] [[soxoj-maigret]] [[jamwithai-production-agentic-rag-course]]
 
 **所属领域**: [[ai-agent]] [[education]]
 

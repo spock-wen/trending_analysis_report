@@ -35,7 +35,7 @@ Introduction to Autonomous Robots
 
 ## 相关项目
 
-[[bytedance-deer-flow]] [[soxoj-maigret]] [[keygraphhq-shannon]] [[cs341-illinois-coursebook]] [[mattpocock-skills]]
+[[soxoj-maigret]] [[cs341-illinois-coursebook]] [[firecrawl-firecrawl]] [[keygraphhq-shannon]] [[mattpocock-skills]]
 
 **所属领域**: [[ai-agent]]
 

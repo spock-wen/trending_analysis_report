@@ -38,7 +38,7 @@ Fastest and only macOS Dictation app with on-device STT and custom trained AI en
 
 ## 相关项目
 
-[[gamer92000-echo-dot-assist]] [[vorssaint-vorssaint-utils]] [[debpalash-voicestudio]] [[manaflow-ai-cmux]] [[bytedance-deer-flow]]
+[[huggingface-speech-to-speech]] [[openbmb-voxcpm]] [[manaflow-ai-cmux]] [[vorssaint-vorssaint-utils]] [[seemoo-lab-openhaystack]]
 
 **所属领域**: [[ai-agent]] [[web]] [[audio]]
 

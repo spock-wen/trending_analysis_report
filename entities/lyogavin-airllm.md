@@ -38,7 +38,7 @@ AirLLM 2.8T LLM inference with single 4GB GPU
 
 ## 相关项目
 
-[[openai-openai-cookbook]] [[bytedance-deer-flow]] [[soxoj-maigret]] [[xiaolai-the-craft-of-selfteaching]] [[keygraphhq-shannon]]
+[[xiaolai-the-craft-of-selfteaching]] [[soxoj-maigret]] [[firecrawl-firecrawl]] [[keygraphhq-shannon]] [[mattpocock-skills]]
 
 **所属领域**: [[ai-agent]]
 

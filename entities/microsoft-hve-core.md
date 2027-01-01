@@ -36,7 +36,7 @@ A refined collection of Hypervelocity Engineering components (instructions, prom
 
 ## 相关项目
 
-[[raphire-win11debloat]] [[bytedance-deer-flow]] [[sergebulaev-linkedin-skills]] [[obra-superpowers]] [[soxoj-maigret]]
+[[zhaoxuya520-reverse-skill]] [[bwya77-vscode-dark-islands]] [[actions-runner-images]] [[raphire-win11debloat]] [[soxoj-maigret]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

@@ -38,7 +38,7 @@ Autonomous Hacking Agent for Red Team
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[f-prompts.chat]] [[keygraphhq-shannon]] [[0x0funky-agent-sprite-forge]] [[soxoj-maigret]]
+[[huggingface-speech-to-speech]] [[nvidia-skillevaluator]] [[unslothai-unsloth]] [[armanlife-arman-vpn-client]] [[soxoj-maigret]]
 
 **所属领域**: [[ai-agent]] [[security]]
 

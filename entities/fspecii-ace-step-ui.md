@@ -35,7 +35,7 @@ language: "JavaScript"
 
 ## 相关项目
 
-[[gamer92000-echo-dot-assist]] [[debpalash-voicestudio]] [[hacksider-deep-live-cam]] [[bytedance-deer-flow]] [[openbmb-voxcpm]]
+[[openbmb-voxcpm]] [[google-gemini-demolab]] [[nvidia-skillevaluator]] [[unslothai-unsloth]] [[huggingface-speech-to-speech]]
 
 **所属领域**: [[ai-agent]] [[image-gen]] [[audio]]
 

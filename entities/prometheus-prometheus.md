@@ -36,7 +36,7 @@ The Prometheus monitoring system and time series database.
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[mlflow-mlflow]] [[coreyhaines31-marketingskills]] [[hatchet-dev-hatchet]] [[lusor-ai-lusor]]
+[[nvidia-skillevaluator]] [[coreyhaines31-marketingskills]] [[opendatalab-mineru]] [[google-osv-scanner]] [[t8y2-motty]]
 
 **所属领域**: [[data]] [[devops]]
 

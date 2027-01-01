@@ -35,7 +35,7 @@ Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS
 
 ## 相关项目
 
-[[soxoj-maigret]] [[hatchet-dev-hatchet]] [[0x0funky-agent-sprite-forge]] [[firecrawl-firecrawl]] [[armanlife-arman-vpn-client]]
+[[ladybirdbrowser-ladybird]] [[soxoj-maigret]] [[google-osv-scanner]] [[t8y2-motty]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[web]]
 

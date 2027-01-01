@@ -36,7 +36,7 @@ Pretty fancy and modern terminal file manager
 
 ## 相关项目
 
-[[sergebulaev-linkedin-skills]] [[obra-superpowers]] [[hatchet-dev-hatchet]] [[panniantong-agent-reach]] [[armanlife-arman-vpn-client]]
+[[google-osv-scanner]] [[obra-superpowers]] [[t8y2-motty]] [[panniantong-agent-reach]] [[infiniflow-ragflow]]
 
 **所属领域**: [[cli]]
 

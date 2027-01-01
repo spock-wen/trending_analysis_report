@@ -34,7 +34,7 @@ language: "HTML"
 
 ## 相关项目
 
-[[thisnick-agent-wechat]] [[hindsightai-hindsight]] [[jamwithai-production-agentic-rag-course]] [[mengto-skills]] [[soxoj-maigret]]
+[[jakubantalik-transitions.dev]] [[nvidia-warp]] [[mengto-skills]] [[ladybirdbrowser-ladybird]] [[thisnick-agent-wechat]]
 
 **所属领域**: [[web]] [[education]]
 

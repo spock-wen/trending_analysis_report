@@ -36,7 +36,7 @@ language: "Python"
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[f-prompts.chat]] [[0x0funky-agent-sprite-forge]] [[soxoj-maigret]] [[affaan-m-ecc]]
+[[huggingface-speech-to-speech]] [[bittersecurity-decepticon]] [[nvidia-skillevaluator]] [[unslothai-unsloth]] [[armanlife-arman-vpn-client]]
 
 **所属领域**: [[security]]
 

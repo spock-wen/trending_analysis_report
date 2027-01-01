@@ -36,7 +36,7 @@ language: "TypeScript"
 
 ## 相关项目
 
-[[shinyobjectz-raea]] [[bytedance-deer-flow]] [[f-prompts.chat]] [[soxoj-maigret]] [[affaan-m-ecc]]
+[[bittersecurity-decepticon]] [[nvidia-skillevaluator]] [[mattpocock-skills]] [[cursor-plugins]] [[armanlife-arman-vpn-client]]
 
 **所属领域**: [[ai-agent]] [[security]]
 

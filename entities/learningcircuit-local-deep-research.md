@@ -34,7 +34,7 @@ language: "Python"
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[hindsightai-hindsight]] [[nousresearch-hermes-agent]] [[google-research-harness2]] [[f-prompts.chat]]
+[[huggingface-speech-to-speech]] [[bittersecurity-decepticon]] [[nvidia-skillevaluator]] [[unslothai-unsloth]] [[google-or-tools]]
 
 **所属领域**: [[ai-agent]] [[security]] [[education]] [[science]]
 

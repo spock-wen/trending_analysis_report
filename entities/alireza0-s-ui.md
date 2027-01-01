@@ -34,7 +34,7 @@ An advanced Web Panel • Built for SagerNet/Sing-Box
 
 ## 相关项目
 
-[[soxoj-maigret]] [[hatchet-dev-hatchet]] [[0x0funky-agent-sprite-forge]] [[firecrawl-firecrawl]] [[armanlife-arman-vpn-client]]
+[[ladybirdbrowser-ladybird]] [[soxoj-maigret]] [[google-osv-scanner]] [[t8y2-motty]] [[firecrawl-firecrawl]]
 
 **所属领域**: [[web]]
 

@@ -38,7 +38,7 @@ Turn your coding agents into research agents
 
 ## 相关项目
 
-[[physicsdolphin-nv-uefi-unlocker]] [[pydantic-monty]] [[nousresearch-hermes-agent]] [[google-research-harness2]] [[bytedance-deer-flow]]
+[[physicsdolphin-nv-uefi-unlocker]] [[google-or-tools]] [[pbakaus-impeccable]] [[ladybirdbrowser-ladybird]] [[soxoj-maigret]]
 
 **所属领域**: [[ai-agent]] [[science]]
 

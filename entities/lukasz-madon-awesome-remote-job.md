@@ -34,7 +34,7 @@ A curated list of awesome remote jobs and resources. Inspired by https://github.
 
 ## 相关项目
 
-[[keygraphhq-shannon]] [[firecrawl-firecrawl]] [[0x0funky-agent-sprite-forge]] [[soxoj-maigret]]
+[[keygraphhq-shannon]] [[firecrawl-firecrawl]] [[soxoj-maigret]] [[ladybirdbrowser-ladybird]]
 
 **所属领域**: [[web]]
 

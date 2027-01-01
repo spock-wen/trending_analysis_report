@@ -35,7 +35,7 @@ A maintained, feature-rich and performance oriented, neofetch like system inform
 
 ## 相关项目
 
-[[genymobile-scrcpy]] [[php-php-src]] [[bytedance-deer-flow]] [[sergebulaev-linkedin-skills]] [[antirez-ds4]]
+[[mattpocock-skills]] [[gamer92000-echo-dot-assist]] [[php-php-src]] [[soxoj-maigret]] [[genymobile-scrcpy]]
 
 **所属领域**: [[ai-agent]] [[cli]]
 

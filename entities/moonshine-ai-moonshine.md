@@ -34,7 +34,7 @@ Very low latency speech to text, intent recognition, and text to speech, for bui
 
 ## 相关项目
 
-[[deepseek-ai-3fs]] [[gamer92000-echo-dot-assist]] [[debpalash-voicestudio]] [[qbittorrent-qbittorrent]] [[zeux-meshoptimizer]]
+[[huggingface-speech-to-speech]] [[openbmb-voxcpm]] [[zeux-meshoptimizer]] [[google-or-tools]] [[deepseek-ai-3fs]]
 
 **所属领域**: [[ai-agent]] [[audio]]
 

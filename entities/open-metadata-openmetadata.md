@@ -34,7 +34,7 @@ OpenMetadata is a unified metadata platform for data discovery, data observabili
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[shinyobjectz-raea]] [[mlflow-mlflow]] [[coreyhaines31-marketingskills]] [[lusor-ai-lusor]]
+[[nvidia-skillevaluator]] [[cursor-plugins]] [[coreyhaines31-marketingskills]] [[opendatalab-mineru]] [[google-osv-scanner]]
 
 **所属领域**: [[data]] [[devops]]
 

@@ -35,7 +35,7 @@ Local-first session intelligence and analytics for coding agents, supporting Cla
 
 ## 相关项目
 
-[[opendatalab-mineru]] [[bytedance-deer-flow]] [[coreyhaines31-marketingskills]] [[soxoj-maigret]] [[hatchet-dev-hatchet]]
+[[nvidia-skillevaluator]] [[coreyhaines31-marketingskills]] [[opendatalab-mineru]] [[soxoj-maigret]] [[google-osv-scanner]]
 
 **所属领域**: [[ai-agent]] [[data]]
 
